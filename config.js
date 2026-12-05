@@ -1,7 +1,7 @@
 /* Site settings. Yahan sirf 2 cheezein badalni hain (tag aur email). */
 window.VE_CONFIG = {
   // Amazon Associates tracking ID (jaise "vedikaedit-21"). Approval ke baad yahan daalo.
-  tag: "YOURTAG-21",
+  tag: "thevedikaedit-21",
   // Contact email (About page aur footer mein dikhega). Khali chhodo to nahi dikhega.
   email: "thevedikaedit@gmail.com"
 };
