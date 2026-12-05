@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://vedikaedit.in/og-image.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Vedika Edit", "url": "https://vedikaedit.in/hi.html", "inLanguage": "hi"}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,700&family=Hanken+Grotesk:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap">
@@ -99,6 +100,8 @@
   .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 40px; }
   .brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif; font-weight: 700; font-size: 1.4rem; letter-spacing: 0.01em; text-decoration: none; }
   .brand i { color: var(--gold); font-weight: 500; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; }
+  .brand-mark { height: 35px; width: auto; display: block; }
   .top nav { display: flex; gap: 22px; font-size: 0.9rem; }
   .top nav a { text-decoration: none; color: var(--hero-muted); }
   .top nav a:hover { color: var(--gold); }
@@ -274,7 +277,7 @@
 <div class="band-hero">
   <div class="inner">
     <header class="top">
-      <a class="brand" href="#top">The Vedika <i>Edit</i></a>
+      <a class="brand" href="#top"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
         <nav aria-label="सेक्शन">
           <a href="#finder">आउटफिट फाइंडर</a>
