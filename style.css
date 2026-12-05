@@ -69,6 +69,9 @@
   .tbl.mix td:last-child, .tbl.mix th:last-child { text-align: left; white-space: normal; }
 
   .note-small { font-size: 0.85rem; color: var(--muted); }
+  .split-bar { display: flex; gap: 3px; height: 14px; border-radius: 999px; overflow: hidden; margin: 6px 0 18px; }
+  .split-bar span { min-width: 6px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 10px; vertical-align: baseline; }
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
   .amz { text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); }
   .amz:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
