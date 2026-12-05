@@ -102,6 +102,24 @@
   .band-foot a { color: var(--hero-fg); }
   @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } .gcard:hover { transform: none; } }
 
+  img[src$="cat-kurti.webp"], img[src$="hero2.webp"] { object-position: 50% 78% !important; }
+  img[src$="cat-dress.webp"] { object-position: 50% 62% !important; }
+  .swatch { position: relative; place-items: end center !important; padding: 0 0 14px !important; min-height: 210px !important; isolation: isolate; }
+  .swatch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; z-index: -2; }
+  .swatch::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(30,8,30,.72), rgba(30,8,30,0) 55%); }
+  .swatch .deva { font-size: 1.9rem; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+  .hero-art.hp { position: static; width: 100%; max-width: 300px; opacity: 1; justify-self: center; margin-top: 8px; pointer-events: auto; }
+  .hp-frame { position: relative; }
+  .hp-frame .main { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border: 2px solid var(--gold); border-radius: 999px 999px 10px 10px; }
+  .hp-frame .mini { height: auto; position: absolute; left: -16px; bottom: -14px; width: 38%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 25%; border: 3px solid var(--hero-bg); outline: 2px solid var(--gold); border-radius: 999px 999px 8px 8px; }
+  @media (max-width: 819px) { .hero-art.hp { max-width: 220px; justify-self: start; margin: 4px 0 10px 16px; } }
+  .gthumb { display: block; margin: -20px -20px 10px; aspect-ratio: 16 / 10; overflow: hidden; background: var(--line); border-radius: 3px 3px 0 0; }
+  .gthumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+  .gphoto { margin: 0 0 24px; }
+  .gphoto img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; object-position: 50% 25%; border-radius: 8px; }
+  .gphoto figcaption { font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
+  .foot-photo { opacity: .8; font-size: .78rem; }
+
   /* language switcher */
   .top { align-items: center; }
   .top-right { display: flex; align-items: center; gap: 12px 22px; flex-wrap: wrap; margin-left: auto; }
