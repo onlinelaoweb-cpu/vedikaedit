@@ -3,10 +3,21 @@ window.VE_CONFIG = {
   // Amazon Associates tracking ID (jaise "vedikaedit-21"). Approval ke baad yahan daalo.
   tag: "thevedikaedit-21",
   // Contact email (About page aur footer mein dikhega). Khali chhodo to nahi dikhega.
-  email: "thevedikaedit@gmail.com"
+  email: "thevedikaedit@gmail.com",
+  // Microsoft Clarity project ID (free analytics). Khali chhodo to Clarity band rahega.
+  clarity: "zoi0193k1g"
 };
 (function () {
   var cfg = window.VE_CONFIG;
+
+  // Microsoft Clarity analytics (loads only if an ID is set above).
+  if (cfg.clarity && /^[a-z0-9]{6,12}$/.test(cfg.clarity)) {
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", cfg.clarity);
+  }
 
   // Regional languages: open the current page through Google Translate's translate.goog proxy.
   // Works only on the live public site (not on file:// or localhost).
