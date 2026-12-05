@@ -3,7 +3,7 @@ window.VE_CONFIG = {
   // Amazon Associates tracking ID (jaise "vedikaedit-21"). Approval ke baad yahan daalo.
   tag: "YOURTAG-21",
   // Contact email (About page aur footer mein dikhega). Khali chhodo to nahi dikhega.
-  email: ""
+  email: "thevedikaedit@gmail.com"
 };
 (function () {
   var cfg = window.VE_CONFIG;
