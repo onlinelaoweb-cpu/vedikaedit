@@ -460,7 +460,15 @@
       btn.id = "band-" + b.id;
       btn.setAttribute("aria-pressed", String(b.id === state.band));
       btn.innerHTML = "<b>" + b.num + "</b><span>" + b.sub + "</span>";
-      btn.addEventListener("click", function () { state.band = b.id; renderBands(); renderShop(); });
+      btn.addEventListener("click", function () {
+        state.band = b.id; renderBands(); renderShop();
+        var sh = document.getElementById("shop");
+        if (sh && sh.getBoundingClientRect().top > window.innerHeight * 0.6) {
+          var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          sh.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+          var nb = document.getElementById("band-" + b.id); if (nb) nb.focus({ preventScroll: true });
+        }
+      });
       li.appendChild(btn);
       ul.appendChild(li);
     });
