@@ -102,6 +102,20 @@
   .band-foot a { color: var(--hero-fg); }
   @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } .gcard:hover { transform: none; } }
 
+  @media (max-width: 599px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .swatch { min-height: 130px !important; }
+    .swatch .deva { font-size: 1.3rem; }
+    .cbody { padding: 10px 12px 14px; }
+    .card h3 { font-size: .92rem; }
+    .card p { display: none; }
+    .go { margin-top: 4px; font-size: .78rem; }
+    .guides .gcard:has(.gthumb) { display: grid; grid-template-columns: 96px minmax(0,1fr); column-gap: 14px; padding: 12px; align-items: start; }
+    .guides .gcard:has(.gthumb) .gthumb { grid-row: 1 / span 4; margin: 0; aspect-ratio: 1; border-radius: 6px; }
+    .guides .gcard:has(.gthumb) p { display: none; }
+    .guides .gcard:has(.gthumb) h3 { font-size: 1rem; }
+    .guides .gcard:has(.gthumb) .go { justify-self: start; }
+  }
   img[src$="cat-kurti.webp"], img[src$="hero2.webp"] { object-position: 50% 78% !important; }
   img[src$="cat-dress.webp"] { object-position: 50% 62% !important; }
   .swatch { position: relative; place-items: end center !important; padding: 0 0 14px !important; min-height: 210px !important; isolation: isolate; }
