@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://onlinelaoweb-cpu.github.io/vedikaedit/sitemap.xml
+Sitemap: https://vedikaedit.in/sitemap.xml
