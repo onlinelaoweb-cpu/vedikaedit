@@ -82,6 +82,13 @@
   .ctag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
   .cbtn { align-self: flex-start; text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); color: var(--ink); }
   .cbtn:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 32px; }
+  .chip { text-decoration: none; padding: 7px 14px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 0.88rem; font-weight: 500; color: var(--ink); background: var(--surface); }
+  .chip:hover { border-color: var(--accent); }
+  .chip[aria-current="true"] { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .cempty { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding-block: 36px 8px; }
+  .cempty p { margin: 0; max-width: 55ch; color: var(--muted); }
+  .ccard[hidden], .cempty[hidden] { display: none !important; }
   .cnote { padding-block: 8px 56px; }
   @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2 { font-size: 0.98rem; } .cbody p { display: none; } }
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
