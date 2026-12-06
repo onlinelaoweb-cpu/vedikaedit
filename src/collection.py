@@ -1,0 +1,38 @@
+# The Vedika Edit: "Collection" page data.
+# To add a product: copy one block, change url / photo / texts. Rebuild + push.
+#   url   : your amzn.to short link (SiteStripe > Get Link) or a full amazon.in product link.
+#           (a full amazon.in link without tag= gets tag=thevedikaedit-21 added automatically)
+#   cat   : kurti | saree | coord | dress | jhumka | bag | jutti | jacket
+#   photo : one of the site's own photos (cat-kurti, cat-saree, cat-dress, cat-coord, cat-jacket,
+#           cat-bag, cat-jhumka, cat-jutti, g-office, g-wedding, g-winter, g-haldi, g-nightwear, ...)
+#   Do NOT put price / rating / "best seller" here. They change and Amazon rules don't allow
+#   hand-typed prices. Do NOT use Amazon product photos.
+COLLECTION = [
+    {
+        "url": "https://www.amazon.in/dp/B0HP1P5PSB",
+        "cat": "coord",   # kurti saree coord dress jhumka bag jutti jacket
+        "photo": "cat-coord",
+        "en": {"tag": "Co-ord set", "name": "Blue floral print kurta with white wide-leg palazzo set",
+               "note": "A V-neck kurta with bell sleeves and a matching border palazzo. Light and easy to style."},
+        "hi": {"tag": "को-ऑर्ड सेट", "name": "नीला फ्लोरल प्रिंट कुर्ता और सफ़ेद वाइड-लेग पलाज़ो सेट",
+               "note": "बेल स्लीव्स वाला वी-नेक कुर्ता और मैचिंग बॉर्डर पलाज़ो। हल्का और आसानी से स्टाइल होने वाला।"},
+    },
+    {
+        "url": "https://www.amazon.in/dp/B0HSNPLKCT",
+        "cat": "saree",
+        "photo": "g-wedding",
+        "en": {"tag": "Lehenga", "name": "Green semi-stitched lehenga choli set with zari and sequin embroidery",
+               "note": "A festive lehenga choli with a net dupatta and lace border, for weddings and parties. Semi-stitched, free size."},
+        "hi": {"tag": "लहंगा", "name": "ज़री और सीक्वेन कढ़ाई वाला ग्रीन सेमी-स्टिच्ड लहंगा चोली सेट",
+               "note": "नेट दुपट्टे और लेस बॉर्डर वाला फेस्टिव लहंगा चोली, शादी और पार्टी के लिए। सेमी-स्टिच्ड, फ्री साइज़।"},
+    },
+    {
+        "url": "https://www.amazon.in/dp/B0D422GKNF",
+        "cat": "saree",
+        "photo": "cat-saree",
+        "en": {"tag": "Lehenga", "name": "Cotton silk blend lehenga choli dupatta set with zari weave",
+               "note": "A lehenga set in a pista green skirt with a contrast dupatta and zari border. Comes with an unstitched blouse piece, free size."},
+        "hi": {"tag": "लहंगा", "name": "ज़री वीव वाला कॉटन सिल्क ब्लेंड लहंगा चोली दुपट्टा सेट",
+               "note": "पिस्ता ग्रीन लहंगा, कंट्रास्ट दुपट्टा और ज़री बॉर्डर। अनस्टिच्ड ब्लाउज़ पीस के साथ, फ्री साइज़।"},
+    },
+]

@@ -1,0 +1,1196 @@
+# -*- coding: utf-8 -*-
+"""Builds the bilingual (English default + Hindi) Vedika Edit site into ./out.
+Home-page CSS and the hero SVG are taken from home_source.html; text comes from i18n_*.py."""
+import html, json, os, shutil, sys, urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "out")
+SITE_URL = os.environ.get("SITE_URL", "https://onlinelaoweb-cpu.github.io/vedikaedit").rstrip("/")
+import datetime
+TODAY = datetime.date.today().isoformat()
+sys.path.insert(0, HERE)
+from i18n_ui import UI, HOME, ABOUT, PRIVACY, REGIONAL, DEVA, CAT_Q  # noqa: E402
+from i18n_guides import GUIDES  # noqa: E402
+from i18n_guides2 import GUIDES2, CONTACT  # noqa: E402
+from i18n_guides3 import GUIDES3  # noqa: E402
+from i18n_guides4 import GUIDES4  # noqa: E402
+GUIDES = GUIDES + GUIDES2 + GUIDES3 + GUIDES4
+
+if os.path.isdir(OUT):
+    shutil.rmtree(OUT)
+os.makedirs(OUT)
+
+LANGS = ["en", "hi"]
+esc = lambda s: html.escape(s, quote=False)
+escq = lambda s: html.escape(s, quote=True)
+by_slug = {g["slug"]: g for g in GUIDES}
+
+
+def rupee(n):
+    if n >= 1000:
+        head, tail = str(n)[:-3], str(n)[-3:]
+        parts = []
+        while len(head) > 2:
+            parts.insert(0, head[-2:])
+            head = head[:-2]
+        if head:
+            parts.insert(0, head)
+        return "₹" + ",".join(parts + [tail])
+    return "₹" + str(n)
+
+
+from collection import COLLECTION
+from articles import ARTICLES
+CAT_SLUGS = ["kurti","saree","coord","dress","jhumka","bag","jutti","jacket"]
+
+
+def fname(lang, kind, slug=None):
+    pre = "" if lang == "en" else "hi-"
+    if kind == "home":
+        return "index.html" if lang == "en" else "hi.html"
+    if kind == "guide":
+        return f"{pre}{slug}.html"
+    if kind == "article":
+        return f"{pre}blog-{slug}.html"
+    return f"{pre}{kind}.html"  # about / privacy
+
+
+def seo_head(lang, kind, slug, title, desc, crumb=None):
+    """Canonical, hreflang, Open Graph, Twitter and JSON-LD tags. Skipped if SITE_URL is still a placeholder."""
+    if "YOURDOMAIN" in SITE_URL:
+        return ""
+    en_f, hi_f = fname("en", kind, slug), fname("hi", kind, slug)
+    def url(f):
+        return SITE_URL + "/" if f == "index.html" else f"{SITE_URL}/{f}"
+    me, en_u, hi_u = url(fname(lang, kind, slug)), url(en_f), url(hi_f)
+    loc, alt = ("en_IN", "hi_IN") if lang == "en" else ("hi_IN", "en_IN")
+    img = f"{SITE_URL}/og-image.png"
+    h = (f'<link rel="canonical" href="{escq(me)}">\n'
+         f'<link rel="alternate" hreflang="en" href="{escq(en_u)}">\n'
+         f'<link rel="alternate" hreflang="hi" href="{escq(hi_u)}">\n'
+         f'<link rel="alternate" hreflang="x-default" href="{escq(en_u)}">\n'
+         f'<meta property="og:site_name" content="The Vedika Edit">\n'
+         f'<meta property="og:type" content="{"website" if kind == "home" else "article"}">\n'
+         f'<meta property="og:title" content="{escq(title)}">\n'
+         f'<meta property="og:description" content="{escq(desc)}">\n'
+         f'<meta property="og:url" content="{escq(me)}">\n'
+         f'<meta property="og:locale" content="{loc}">\n'
+         f'<meta property="og:locale:alternate" content="{alt}">\n'
+         f'<meta property="og:image" content="{escq(img)}">\n'
+         f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+         f'<meta name="twitter:card" content="summary_large_image">\n'
+         f'<meta name="twitter:title" content="{escq(title)}">\n'
+         f'<meta name="twitter:description" content="{escq(desc)}">\n'
+         f'<meta name="twitter:image" content="{escq(img)}">\n')
+    if kind == "home":
+        ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "The Vedika Edit", "url": me, "inLanguage": "en-IN" if lang == "en" else "hi"}
+    else:
+        ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "The Vedika Edit", "item": url(fname(lang, "home"))},
+            {"@type": "ListItem", "position": 2, "name": title, "item": me}]}
+    h += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    return h
+
+
+def rep(s, old, new):
+    assert s.count(old) == 1, ("expected exactly one match", old[:70], s.count(old))
+    return s.replace(old, new)
+
+
+# ---------------------------------------------------------------- shared CSS
+FONT_BODY = '"Hanken Grotesk", "Noto Sans Devanagari", "Segoe UI", system-ui, sans-serif'
+FONT_DISPLAY = '"Bodoni Moda", "Tiro Devanagari Hindi", "Noto Serif Devanagari", "Didot", "Times New Roman", serif'
+
+TOKENS = """
+  :root {
+    --bg: #FAF5F7; --surface: #FFFFFF; --ink: #1F0F1D; --muted: #6E5B69; --line: #EADCE3;
+    --accent: #B0125B; --hero-bg: #3A0F3B; --hero-bg-2: #5A1A55; --hero-fg: #FFF7FA; --hero-muted: #D9BFD0;
+    --gold: #E2B04A; --gold-line: rgba(226, 176, 74, 0.55); --shadow: rgba(58, 15, 59, 0.28);
+    --font-display: %s;
+    --font-body: %s;
+    --font-deva: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #140B13; --surface: #211420; --ink: #F6ECF2; --muted: #B9A5B3; --line: #3A2B38;
+      --accent: #FF6FA8; --hero-bg: #2A0B2B; --hero-bg-2: #45143F; --shadow: rgba(0, 0, 0, 0.55);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #140B13; --surface: #211420; --ink: #F6ECF2; --muted: #B9A5B3; --line: #3A2B38;
+    --accent: #FF6FA8; --hero-bg: #2A0B2B; --hero-bg-2: #45143F; --shadow: rgba(0, 0, 0, 0.55);
+    color-scheme: dark;
+  }
+""" % (FONT_DISPLAY, FONT_BODY)
+
+LANG_CSS = """
+  /* language switcher */
+  .top { align-items: center; }
+  .top-right { display: flex; align-items: center; gap: 12px 22px; flex-wrap: wrap; margin-left: auto; }
+  .top-right nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  details.lang { position: relative; border: 0; padding: 0; font-size: 0.9rem; margin-left: auto; }
+  details.lang:last-of-type { border: 0; }
+  .lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px;
+    border: 1.5px solid var(--gold-line); border-radius: 999px; color: var(--hero-fg); font-weight: 500; }
+  .lang summary::-webkit-details-marker { display: none; }
+  .lang summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(45deg) translateY(-2px); }
+  .lang summary:hover, .lang[open] summary { border-color: var(--gold); background: rgba(226, 176, 74, 0.12); }
+  .lang-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; width: 250px; max-height: 70vh; overflow-y: auto;
+    background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px;
+    box-shadow: 0 24px 44px -24px var(--shadow); padding: 8px; display: flex; flex-direction: column; }
+  .lang-menu a { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 9px 10px; border-radius: 4px; text-decoration: none; color: var(--ink); }
+  .lang-menu a small { color: var(--muted); font-size: 0.75rem; }
+  .lang-menu a:hover { background: var(--bg); color: var(--accent); }
+  .lang-menu a[aria-current="true"] { font-weight: 600; background: var(--bg); }
+  .lang-menu a.off { opacity: 0.6; }
+  .lang-sep { margin: 8px 0 2px; padding: 10px 10px 4px; border-top: 1px solid var(--line); font-size: 0.72rem; color: var(--muted); }
+  .lang-hint { margin: 4px 10px 6px; font-size: 0.78rem; color: var(--accent); }
+  @media (max-width: 640px) { .top-right { width: 100%; justify-content: space-between; } }
+"""
+
+HI_CSS = """
+  /* Hindi: Devanagari needs more line-height, no letter-spacing, and Tiro has a single weight */
+  :root:lang(hi) body { line-height: 1.8; }
+  :root:lang(hi) h1, :root:lang(hi) h2, :root:lang(hi) h3 { font-weight: 400; line-height: 1.3; letter-spacing: 0; }
+  :root:lang(hi) h1 { max-width: 17ch; }
+  :root:lang(hi) h1 em { font-style: normal; }
+  :root:lang(hi) .label, :root:lang(hi) .glabel { letter-spacing: 0; text-transform: none; font-size: 0.85rem; }
+  :root:lang(hi) .tbl tfoot td { font-weight: 400; }
+  :root:lang(hi) .tag b, :root:lang(hi) .cap, :root:lang(hi) .total strong { font-weight: 700; }
+  :root:lang(hi) .deva-line.alt { font-family: var(--font-display); font-style: italic; letter-spacing: 0.02em; }
+"""
+
+HI_GUIDE_CSS = "  :root:lang(hi) h1 { max-width: 24ch; font-size: clamp(1.8rem, 5.6vw, 3rem); }\n"
+
+
+PHOTO_OF = {
+ "wedding-kurta-set-under-2000":"cat-kurti","college-kurti-under-500":"hero2","office-wear-under-4000":"cat-bag",
+ "winter-layering-shrug-guide":"g-winter","how-to-choose-jhumkas":"cat-jhumka","saree-under-1000":"cat-saree",
+ "ethnic-wear-footwear-jutti-sandals":"cat-jutti","online-fashion-shopping-mistakes":"g-shopping",
+ "co-ord-set-styling":"cat-coord","festive-look-under-1500":"hero1","how-to-measure-size-for-online-clothes":"cat-dress",
+ "party-dress-under-1500":"cat-dress","wedding-guest-outfit-under-3000":"g-wedding","winter-cardigan-sweater-under-1000":"g-office",
+ "women-watches-under-2000":"cat-bag","cotton-saree-daily-wear-under-1500":"hero3","daily-wear-flats-sandals-under-800":"cat-jutti",
+ "kurta-set-with-dupatta-under-1500":"hero2","haldi-mehendi-outfit-under-1500":"g-haldi","plus-size-kurti-under-1000":"hero2",
+ "winter-jacket-shawl-under-1500":"cat-jacket","cotton-night-suit-under-700":"g-nightwear","palazzo-leggings-pants-for-kurti":"cat-coord",
+ "oxidised-jewellery-under-500":"g-jewellery"}
+def _dims(name):
+    from PIL import Image
+    with Image.open(os.path.join(HERE, "assets", "photos", name + ".webp")) as im: return im.size
+def photo_img(name, alt="", cls="", eager=False):
+    w, h = _dims(name)
+    return (f'<img{(" class=%s" % chr(34)+cls+chr(34)) if cls else ""} src="photos/{name}.webp" width="{w}" height="{h}" alt="{escq(alt)}" '
+            f'{"fetchpriority=%shigh%s" % (chr(34),chr(34)) if eager else "loading=%slazy%s decoding=%sasync%s" % (chr(34),chr(34),chr(34),chr(34))}>')
+def gcard_thumb(slug, alt):
+    n = PHOTO_OF.get(slug)
+    return f'<span class="gthumb">{photo_img(n, alt)}</span>' if n else ""
+PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash). Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash)। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
+PHOTO_CSS = """
+  .guides.collapsed .xtra { display: none !important; }
+  .more-btn { text-align: center; margin: 22px 0 0; }
+  .more-btn button { font: inherit; font-weight: 600; cursor: pointer; padding: 12px 26px; border-radius: 999px; border: 1.5px solid var(--gold); background: var(--surface); color: var(--ink); }
+  .more-btn button:hover { background: var(--gold); }
+  .more-btn button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  @media (max-width: 599px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .swatch { min-height: 130px !important; }
+    .swatch .deva { font-size: 1.3rem; }
+    .cbody { padding: 10px 12px 14px; }
+    .card h3 { font-size: .92rem; }
+    .card p { display: none; }
+    .go { margin-top: 4px; font-size: .78rem; }
+    .guides .gcard:has(.gthumb) { display: grid; grid-template-columns: 96px minmax(0,1fr); column-gap: 14px; padding: 12px; align-items: start; }
+    .guides .gcard:has(.gthumb) .gthumb { grid-row: 1 / span 4; margin: 0; aspect-ratio: 1; border-radius: 6px; }
+    .guides .gcard:has(.gthumb) p { display: none; }
+    .guides .gcard:has(.gthumb) h3 { font-size: 1rem; }
+    .guides .gcard:has(.gthumb) .go { justify-self: start; }
+  }
+  img[src$="cat-kurti.webp"], img[src$="hero2.webp"] { object-position: 50% 78% !important; }
+  img[src$="cat-dress.webp"] { object-position: 50% 62% !important; }
+  .swatch { position: relative; place-items: end center !important; padding: 0 0 14px !important; min-height: 210px !important; isolation: isolate; }
+  .swatch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; z-index: -2; }
+  .swatch::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(30,8,30,.72), rgba(30,8,30,0) 55%); }
+  .swatch .deva { font-size: 1.9rem; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+  .hero-art.hp { position: static; width: 100%; max-width: 300px; opacity: 1; justify-self: center; margin-top: 8px; pointer-events: auto; }
+  .hp-frame { position: relative; }
+  .hp-frame .main { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border: 2px solid var(--gold); border-radius: 999px 999px 10px 10px; }
+  .hp-frame .mini { height: auto; position: absolute; left: -16px; bottom: -14px; width: 38%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 25%; border: 3px solid var(--hero-bg); outline: 2px solid var(--gold); border-radius: 999px 999px 8px 8px; }
+  @media (max-width: 819px) { .hero-art.hp { max-width: 220px; justify-self: start; margin: 4px 0 10px 16px; } }
+  .gthumb { display: block; margin: -20px -20px 10px; aspect-ratio: 16 / 10; overflow: hidden; background: var(--line); border-radius: 3px 3px 0 0; }
+  .gthumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+  .gphoto { margin: 0 0 24px; }
+  .gphoto img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; object-position: 50% 25%; border-radius: 8px; }
+  .gphoto figcaption { font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
+  .foot-photo { opacity: .8; font-size: .78rem; }
+"""
+
+GUIDE_CARD_CSS = """
+  .guides { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  .gcard { display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; text-decoration: none; transition: transform .18s ease, border-color .18s ease; }
+  .gcard:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .glabel { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .gcard h3 { font-family: var(--font-display); font-size: 1.15rem; line-height: 1.25; margin: 0; }
+  .gcard p { margin: 0; color: var(--muted); font-size: 0.9rem; flex: 1; }
+  .band-foot a { color: var(--hero-fg); }
+  @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } .gcard:hover { transform: none; } }
+"""
+
+STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy pages */\n" + TOKENS + """
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.65; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .inner { width: 100%; max-width: 1072px; margin-inline: auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+  .band-hero {
+    background:
+      radial-gradient(circle at 1px 1px, rgba(226, 176, 74, 0.16) 1.4px, transparent 1.7px) 0 0 / 22px 22px,
+      linear-gradient(165deg, var(--hero-bg) 0%, var(--hero-bg-2) 130%);
+    color: var(--hero-fg); padding-block: 18px 52px;
+  }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 28px; }
+  .brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif; font-weight: 700; font-size: 1.4rem; text-decoration: none; }
+  .brand i { color: var(--gold); font-weight: 500; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; }
+  .brand-mark { height: 35px; width: auto; display: block; }
+  .top nav { display: flex; gap: 22px; font-size: 0.9rem; }
+  .top nav a { text-decoration: none; color: var(--hero-muted); }
+  .top nav a:hover { color: var(--gold); }
+  .crumbs { font-size: 0.85rem; color: var(--hero-muted); margin-bottom: 18px; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { color: var(--gold); }
+  .label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .band-hero .label { color: var(--gold); }
+  h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6.4vw, 3.5rem); line-height: 1.08; margin: 8px 0 0; text-wrap: balance; max-width: 22ch; }
+  .updated { margin: 14px 0 0; font-size: 0.82rem; color: var(--hero-muted); }
+
+  .article { max-width: 720px; margin-inline: auto; padding-block: 48px 64px; display: flex; flex-direction: column; gap: 44px; }
+  .article section { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .article p { margin: 0; max-width: 65ch; }
+  .lead p { font-size: 1.08rem; }
+  h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.4rem, 4vw, 1.85rem); line-height: 1.15; margin: 0; text-wrap: balance; }
+  .checklist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .checklist li { position: relative; padding-left: 24px; max-width: 65ch; }
+  .checklist li::before { content: ""; position: absolute; left: 0; top: 0.8em; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .checklist strong { font-weight: 600; }
+
+  .tbl-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; }
+  .tbl { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+  .tbl th, .tbl td { padding: 11px 16px; text-align: left; border-bottom: 1px solid var(--line); }
+  .tbl td:last-child, .tbl th:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tbl tbody tr:last-child td { border-bottom: 0; }
+  .tbl tfoot td { font-weight: 700; border-top: 1px solid var(--ink); border-bottom: 0; font-family: var(--font-display); font-size: 1.1rem; }
+  .tbl.mix td:last-child, .tbl.mix th:last-child { text-align: left; white-space: normal; }
+
+  .note-small { font-size: 0.85rem; color: var(--muted); }
+  .split-bar { display: flex; gap: 3px; height: 14px; border-radius: 999px; overflow: hidden; margin: 6px 0 18px; }
+  .split-bar span { min-width: 6px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 10px; vertical-align: baseline; }
+
+  .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; padding-block: 40px 16px; }
+  .ccard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; overflow: hidden; min-width: 0; }
+  .ccard img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  .cbody { display: flex; flex-direction: column; gap: 8px; padding: 16px; flex: 1; }
+  .cbody h2 { font-size: 1.1rem; line-height: 1.25; }
+  .cbody p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
+  .ctag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .cbtn { align-self: flex-start; text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); color: var(--ink); }
+  .cbtn:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .cgrid-in { padding-block: 8px; }
+  .faq { border-top: 1px solid var(--line); padding: 12px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: 8px 0 0; color: var(--muted); }
+  .blog-list { padding-block: 40px 56px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 32px; }
+  .chip { text-decoration: none; padding: 7px 14px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 0.88rem; font-weight: 500; color: var(--ink); background: var(--surface); }
+  .chip:hover { border-color: var(--accent); }
+  .chip[aria-current="true"] { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .cempty { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding-block: 36px 8px; }
+  .cempty p { margin: 0; max-width: 55ch; color: var(--muted); }
+  .ccard[hidden], .cempty[hidden] { display: none !important; }
+  .cnote { padding-block: 8px 56px; }
+  @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2 { font-size: 0.98rem; } .cbody p { display: none; } }
+  .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .amz { text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); }
+  .amz:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin-top: 8px; color: var(--muted); }
+
+  .cta { padding: 26px; background: var(--hero-bg); color: var(--hero-fg); border-radius: 6px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+  .cta h2 { color: var(--hero-fg); }
+  .cta a { text-decoration: none; padding: 10px 18px; border-radius: 999px; background: var(--gold); color: #2A0B2B; font-weight: 600; }
+
+  .go { margin-top: 10px; font-size: 0.85rem; font-weight: 600; color: var(--ink); border-bottom: 2px solid var(--gold); align-self: flex-start; }
+
+  .band-foot { background: var(--hero-bg); color: var(--hero-muted); padding-block: 32px 36px; font-size: 0.85rem; }
+  .band-foot .inner { display: flex; flex-direction: column; gap: 8px; }
+  .band-foot p { margin: 0; max-width: 70ch; }
+  .foot-brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif; font-weight: 700; font-size: 1.2rem; color: var(--hero-fg); }
+  .foot-brand i { color: var(--gold); font-weight: 500; }
+""" + GUIDE_CARD_CSS + PHOTO_CSS + LANG_CSS + HI_CSS + HI_GUIDE_CSS
+
+FONT_CSS_FILES = []  # filled by build_fonts_css()
+def build_fonts_css():
+    LAT = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    EXT = "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+    DEV = "U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09"
+    faces = []
+    def face(fam, style, w, fn, rng):
+        faces.append("@font-face{font-family:'%s';font-style:%s;font-weight:%d;font-display:swap;src:url(fonts/%s) format('woff2');unicode-range:%s}" % (fam, style, w, fn, rng))
+    for st in ("normal", "italic"):
+        for w in (500, 700):
+            face("Bodoni Moda", st, w, f"bodoni-moda-latin-{w}-{st}.woff2", LAT)
+            face("Bodoni Moda", st, w, f"bodoni-moda-latin-ext-{w}-{st}.woff2", EXT)
+    for w in (400, 500, 600):
+        face("Hanken Grotesk", "normal", w, f"hanken-grotesk-latin-{w}-normal.woff2", LAT)
+        face("Hanken Grotesk", "normal", w, f"hanken-grotesk-latin-ext-{w}-normal.woff2", EXT)
+        face("Noto Sans Devanagari", "normal", w, f"noto-sans-devanagari-devanagari-{w}-normal.woff2", DEV)
+    face("Tiro Devanagari Hindi", "normal", 400, "tiro-devanagari-hindi-latin-400-normal.woff2", LAT)
+    face("Tiro Devanagari Hindi", "normal", 400, "tiro-devanagari-hindi-latin-ext-400-normal.woff2", EXT)
+    face("Tiro Devanagari Hindi", "normal", 400, "tiro-devanagari-hindi-devanagari-400-normal.woff2", DEV)
+    return "\n".join(faces) + "\n"
+
+FONT_LINKS = (
+    '<link rel="preload" href="fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
+    '<link rel="preload" href="fonts/bodoni-moda-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
+    '<link rel="stylesheet" href="fonts.css">'
+)
+
+CONFIG_JS = r"""/* Site settings. Yahan sirf 2 cheezein badalni hain (tag aur email). */
+window.VE_CONFIG = {
+  // Amazon Associates tracking ID (jaise "vedikaedit-21"). Approval ke baad yahan daalo.
+  tag: "thevedikaedit-21",
+  // Contact email (About page aur footer mein dikhega). Khali chhodo to nahi dikhega.
+  email: "thevedikaedit@gmail.com",
+  // Microsoft Clarity project ID (free analytics). Khali chhodo to Clarity band rahega.
+  clarity: "zoi0193k1g",
+  // Google Analytics 4 Measurement ID (G-XXXXXXXXXX). Khali chhodo to GA band rahega.
+  ga: "G-4WRLC140NR"
+};
+(function () {
+  var cfg = window.VE_CONFIG;
+
+  // Microsoft Clarity analytics (loads only if an ID is set above).
+  if (cfg.clarity && /^[a-z0-9]{6,12}$/.test(cfg.clarity)) {
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", cfg.clarity);
+  }
+
+  // Google Analytics 4 (loads only if an ID is set above).
+  if (cfg.ga && /^G-[A-Z0-9]{6,12}$/.test(cfg.ga)) {
+    var gs = document.createElement("script");
+    gs.async = true; gs.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(cfg.ga);
+    document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", cfg.ga, { anonymize_ip: true });
+  }
+
+  // Regional languages: open the current page through Google Translate's translate.goog proxy.
+  // Works only on the live public site (not on file:// or localhost).
+  function translateHref(code) {
+    var loc = window.location;
+    if (loc.protocol !== "http:" && loc.protocol !== "https:") return null;
+    var host = loc.hostname;
+    if (/\.translate\.goog$/.test(host) || host === "localhost" || /^[\d.]+$/.test(host)) return null;
+    var sl = (document.documentElement.lang || "en").split("-")[0];
+    var proxy = host.replace(/-/g, "--").replace(/\./g, "-") + ".translate.goog";
+    return "https://" + proxy + loc.pathname + "?_x_tr_sl=" + sl + "&_x_tr_tl=" + code + "&_x_tr_hl=" + code + "&_x_tr_pto=wapp";
+  }
+
+  function apply() {
+    var i, links = document.querySelectorAll("a[data-q]");
+    for (i = 0; i < links.length; i++) {
+      var q = links[i].getAttribute("data-q");
+      links[i].href = "https://www.amazon.in/s?k=" + encodeURIComponent(q) + "&tag=" + encodeURIComponent(cfg.tag);
+    }
+    if (cfg.email) {
+      var boxes = document.querySelectorAll("[data-contact]");
+      for (i = 0; i < boxes.length; i++) {
+        boxes[i].textContent = (boxes[i].getAttribute("data-label") || "") + cfg.email;
+        boxes[i].hidden = false;
+      }
+    }
+    var tl = document.querySelectorAll("a[data-tl]");
+    for (i = 0; i < tl.length; i++) {
+      (function (a) {
+        var href = translateHref(a.getAttribute("data-tl"));
+        if (href) { a.href = href; a.rel = "noopener"; return; }
+        a.classList.add("off");
+        a.setAttribute("aria-disabled", "true");
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          var hint = document.querySelector(".lang-hint");
+          if (hint) hint.hidden = false;
+        });
+      })(tl[i]);
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply);
+  else apply();
+
+  // Close the language menu on outside click or Escape.
+  document.addEventListener("click", function (e) {
+    var open = document.querySelectorAll("details.lang[open]");
+    for (var i = 0; i < open.length; i++) if (!open[i].contains(e.target)) open[i].removeAttribute("open");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var open = document.querySelectorAll("details.lang[open]");
+    for (var i = 0; i < open.length; i++) { open[i].removeAttribute("open"); var s = open[i].querySelector("summary"); if (s) s.focus(); }
+  });
+})();
+"""
+
+
+# ---------------------------------------------------------------- shared HTML pieces
+def lang_switcher(lang, en_file, hi_file):
+    u = UI[lang]
+    cur_en = ' aria-current="true"' if lang == "en" else ""
+    cur_hi = ' aria-current="true"' if lang == "hi" else ""
+    reg = "".join(
+        f'<a href="#" data-tl="{c}" lang="{c}">{native}<small>{eng}</small></a>' for c, native, eng in REGIONAL)
+    return (f'<details class="lang"><summary aria-label="{escq(u["lang_label"])}"><span aria-hidden="true">&#127760;</span> {esc(u["name"])}</summary>'
+            f'<div class="lang-menu">'
+            f'<a href="{en_file}" lang="en" hreflang="en"{cur_en}>English</a>'
+            f'<a href="{hi_file}" lang="hi" hreflang="hi"{cur_hi}>हिन्दी<small>Hindi</small></a>'
+            f'<div class="lang-sep">{esc(u["lang_more"])}</div>'
+            f'<p class="lang-hint" hidden>{esc(u["lang_hint"])}</p>{reg}'
+            f'</div></details>')
+
+
+def footer(lang):
+    u = UI[lang]
+    return f"""<footer class="band-foot">
+  <div class="inner">
+    <span class="foot-brand">The Vedika <i>Edit</i></span>
+    <p>{esc(u['foot_assoc'])}</p>
+    <p>{esc(u['foot_disc'])}</p>
+    <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a></p>
+    <p data-contact data-label="{escq(u['contact_label'])}" hidden></p>
+    <p class="foot-photo">{PHOTO_NOTE[lang]}</p>
+    <p>&copy; The Vedika Edit</p>
+  </div>
+</footer>"""
+
+
+def amazon_href(q):
+    return "https://www.amazon.in/s?k=" + urllib.parse.quote_plus(q)
+
+
+def bullet_html(text):
+    if ": " in text:
+        head, rest = text.split(": ", 1)
+        if len(head) <= 40:
+            return f"<li><strong>{esc(head)}:</strong> {esc(rest)}</li>"
+    return f"<li>{esc(text)}</li>"
+
+
+def document(lang, title, desc, body, extra_head="", kind=None, slug=None):
+    assert len(desc) <= 175, (title, len(desc))
+    if kind:
+        extra_head = seo_head(lang, kind, slug, title, desc) + extra_head
+    full = f"{title} | The Vedika Edit"
+    page_title = full if len(full) <= 62 else title
+    return f"""<!doctype html>
+<html lang="{UI[lang]['htmllang']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(page_title)}</title>
+<meta name="description" content="{escq(desc)}">
+<meta name="p:domain_verify" content="4a6755aecb58f4907e9792dc07021c1c"/>
+{FONT_LINKS}
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+{extra_head}<script src="config.js" defer></script>
+</head>
+<body>
+{body}
+</body>
+</html>
+"""
+
+
+def header_band(lang, en_file, hi_file, label, h1, updated=True):
+    u = UI[lang]
+    home = fname(lang, "home")
+    upd = f'<p class="updated">{esc(u["g_updated"])}</p>' if updated else ""
+    return f"""<div class="band-hero">
+  <div class="inner">
+    <header class="top">
+      <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
+      <div class="top-right">
+        <nav aria-label="{escq(u['nav_aria'])}"><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        {lang_switcher(lang, en_file, hi_file)}
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="{escq(u['crumb_aria'])}"><a href="{home}">{esc(u['g_home'])}</a> &rsaquo; <a href="{home}#guides">{esc(u['g_guides'])}</a> &rsaquo; {esc(h1)}</nav>
+    <span class="label">{esc(label)}</span>
+    <h1>{esc(h1)}</h1>
+    {upd}
+  </div>
+</div>"""
+
+
+def table_split(lang, title, names, amounts, total):
+    u = UI[lang]
+    assert len(names) == len(amounts) and sum(amounts) == total, (title, sum(amounts), total)
+    cols = ["#B0125B", "#E2B04A", "#1F7A6E", "#5A1A55", "#C2410C", "#3B5BA9"]
+    rows = "".join(f'<tr><td><i class="dot" style="background:{cols[i % 6]}"></i>{esc(n)}</td><td>{rupee(a)}</td></tr>' for i, (n, a) in enumerate(zip(names, amounts)))
+    bar = "".join(f'<span style="flex:{a};background:{cols[i % 6]}"></span>' for i, a in enumerate(amounts))
+    return f"""<section>
+  <h2>{esc(title)}</h2>
+  <div class="split-bar" aria-hidden="true">{bar}</div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>{esc(u['th_item'])}</th><th>{esc(u['th_budget'])}</th></tr></thead><tbody>{rows}</tbody>
+  <tfoot><tr><td>{esc(u['total'])}</td><td>{rupee(total)}</td></tr></tfoot></table></div>
+  <p class="note-small">{esc(u['split_note'])}</p>
+</section>"""
+
+
+def table_mix(lang, title, rows):
+    u = UI[lang]
+    body = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in rows)
+    return f"""<section>
+  <h2>{esc(title)}</h2>
+  <div class="tbl-wrap"><table class="tbl mix"><thead><tr><th>{esc(u['th_day'])}</th><th>{esc(u['th_look'])}</th></tr></thead><tbody>{body}</tbody></table></div>
+</section>"""
+
+
+def guide_page(g, lang):
+    u, t = UI[lang], g[lang]
+    assert len(g["qs"]) == len(t["links"]), g["slug"]
+    parts = ['<section class="lead">' + "".join(f"<p>{esc(p)}</p>" for p in t["intro"]) + "</section>"]
+    for s in t["sections"]:
+        inner = ""
+        if s.get("paras"):
+            inner += "".join(f"<p>{esc(p)}</p>" for p in s["paras"])
+        if s.get("bullets"):
+            inner += '<ul class="checklist">' + "".join(bullet_html(b) for b in s["bullets"]) + "</ul>"
+        parts.append(f"<section><h2>{esc(s['h'])}</h2>{inner}</section>")
+    if t.get("mix"):
+        parts.append(table_mix(lang, *t["mix"]))
+    if t.get("split"):
+        parts.append(table_split(lang, t["split"][0], t["split"][1], g["amounts"], g["total"]))
+    if t.get("mistakes"):
+        parts.append(f"<section><h2>{esc(u['mistakes_h'])}</h2><ul class=\"checklist\">" + "".join(bullet_html(m) for m in t["mistakes"]) + "</ul></section>")
+    links = "".join(
+        f'<a class="amz" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(l)} &rarr;</a>'
+        for l, q in zip(t["links"], g["qs"]))
+    parts.append(f"""<section>
+  <h2>{esc(u['amazon_h'])}</h2>
+  <p class="note-small">{esc(u['aff_note'])}</p>
+  <div class="amz-links">{links}</div>
+</section>""")
+    faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in t["faq"])
+    parts.append(f"<section><h2>{esc(u['faq_h'])}</h2><div>{faq}</div></section>")
+    parts.append(f"""<section class="cta"><h2>{esc(u['cta_h'])}</h2>
+  <p>{esc(u['cta_p'])}</p>
+  <a href="{fname(lang, 'home')}#finder">{esc(u['cta_btn'])}</a></section>""")
+    rel = "".join(
+        f'<a class="gcard" href="{fname(lang, "guide", r)}">{gcard_thumb(r, by_slug[r][lang]["h1"])}<span class="glabel">{esc(by_slug[r][lang]["label"])}</span><h3>{esc(by_slug[r][lang]["h1"])}</h3><p>{esc(by_slug[r][lang]["card"])}</p><span class="go">{esc(u["read"])} &rarr;</span></a>'
+        for r in g["related"])
+    parts.append(f'<section><h2>{esc(u["related_h"])}</h2><div class="guides">{rel}</div></section>')
+
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
+              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}
+    ld = json.dumps(faq_ld, ensure_ascii=False).replace("</", "<\\/")
+    extra = f'<script type="application/ld+json">{ld}</script>\n'
+    body = (header_band(lang, fname("en", "guide", g["slug"]), fname("hi", "guide", g["slug"]), t["label"], t["h1"])
+            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{photo_img(PHOTO_OF[g["slug"]], t["h1"], eager=True)}<figcaption>{PHOTO_NOTE[lang]}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
+    return document(lang, t["h1"], t["desc"], body, extra, "guide", g["slug"])
+
+
+
+COLL_TXT = {
+    "en": {"nav": "Collection", "h1": "Our Collection", "label": "Hand-picked",
+           "title": "Our Collection: hand-picked Amazon fashion finds",
+           "desc": "Hand-picked budget fashion finds from Amazon India, added one by one by the Vedika Edit team.",
+           "lede": "Pieces we like, added one at a time. Each button opens the product on Amazon.",
+           "btn": "View on Amazon", "all": "All", "cats_aria": "Filter by category", "empty": "No picks in this category yet. We are adding them one by one. Meanwhile you can browse it on Amazon.",
+           "note": "Price and availability change on Amazon, so check the product page. As an Amazon Associate I earn from qualifying purchases."},
+    "hi": {"nav": "कलेक्शन", "h1": "हमारा कलेक्शन", "label": "चुनी हुई पसंद",
+           "title": "हमारा कलेक्शन: अमेज़न से चुने हुए फैशन फाइंड्स",
+           "desc": "अमेज़न इंडिया से बजट फैशन की चुनी हुई चीज़ें, जो द वेदिका एडिट टीम एक-एक करके जोड़ती है।",
+           "lede": "वो चीज़ें जो हमें पसंद हैं, एक-एक करके जोड़ी गई। हर बटन अमेज़न पर प्रोडक्ट खोलता है।",
+           "btn": "अमेज़न पर देखें", "all": "सभी", "cats_aria": "कैटेगरी से फ़िल्टर करें", "empty": "इस कैटेगरी में अभी कोई पसंद नहीं जुड़ी है। हम एक-एक करके जोड़ रहे हैं। तब तक आप इसे अमेज़न पर देख सकते हैं।",
+           "note": "कीमत और उपलब्धता अमेज़न पर बदलती रहती है, इसलिए प्रोडक्ट पेज देख लें। एक अमेज़न एसोसिएट के रूप में मैं योग्य खरीदारी से कमाई करती हूँ।"},
+}
+
+
+def COLL_NAV(lang):
+    return f'<a href="{fname(lang, "collection")}">{esc(COLL_TXT[lang]["nav"])}</a>' if COLLECTION else ""
+
+
+def COLL_FOOT(lang):
+    return f'<a href="{fname(lang, "collection")}">{esc(COLL_TXT[lang]["nav"])}</a> &middot; ' if COLLECTION else ""
+
+
+def _coll_href(url):
+    host = urllib.parse.urlparse(url).netloc.lower()
+    assert host in ("amzn.to", "amzn.in", "www.amazon.in", "amazon.in"), url
+    if host.endswith("amazon.in") and "tag=" not in url:
+        url += ("&" if "?" in url else "?") + "tag=thevedikaedit-21"
+    return url
+
+
+def collection_page(lang):
+    from i18n_ui import CAT_Q
+    c = COLL_TXT[lang]
+    u = UI[lang]
+    names = [n for n, _ in HOME[lang]["cats"]]
+    cards = ""
+    for p in COLLECTION:
+        assert p["cat"] in CAT_SLUGS, p["cat"]
+        assert os.path.exists(os.path.join(HERE, "assets", "photos", p["photo"] + ".webp")), p["photo"]
+        t = p[lang]
+        cards += (f'<article class="ccard" data-cat="{p["cat"]}">{photo_img(p["photo"], t["name"])}'
+                  f'<div class="cbody"><span class="ctag">{esc(t["tag"])}</span><h2>{esc(t["name"])}</h2><p>{esc(t["note"])}</p>'
+                  f'<a class="cbtn" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(c["btn"])} &rarr;</a></div></article>')
+    counts = {s: sum(1 for p in COLLECTION if p["cat"] == s) for s in CAT_SLUGS}
+    chips = f'<a class="chip" href="#all" data-f="all">{esc(c["all"])}</a>' + "".join(
+        f'<a class="chip" href="#{s}" data-f="{s}">{esc(n)}</a>' for s, n in zip(CAT_SLUGS, names))
+    empties = "".join(
+        f'<div class="cempty" data-empty="{s}" hidden><p>{esc(c["empty"])}</p>'
+        f'<a class="cbtn" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(n)} &rarr; Amazon</a></div>'
+        for s, n, q in zip(CAT_SLUGS, names, CAT_Q) if counts[s] == 0)
+    js = """<script>
+(function () {
+  var chips = document.querySelectorAll(".chip"), cards = document.querySelectorAll(".ccard"), empties = document.querySelectorAll(".cempty");
+  function show() {
+    var f = (location.hash || "#all").slice(1) || "all", n = 0, i;
+    if (!document.querySelector('.chip[data-f="' + f + '"]')) f = "all";
+    for (i = 0; i < cards.length; i++) { var on = f === "all" || cards[i].getAttribute("data-cat") === f; cards[i].hidden = !on; if (on) n++; }
+    for (i = 0; i < empties.length; i++) empties[i].hidden = !(n === 0 && empties[i].getAttribute("data-empty") === f);
+    for (i = 0; i < chips.length; i++) { if (chips[i].getAttribute("data-f") === f) chips[i].setAttribute("aria-current", "true"); else chips[i].removeAttribute("aria-current"); }
+  }
+  window.addEventListener("hashchange", show); show();
+})();
+</script>"""
+    home = fname(lang, "home")
+    body = f"""<div class="band-hero">
+  <div class="inner">
+    <header class="top">
+      <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
+      <div class="top-right">
+        <nav aria-label="{escq(u['nav_aria'])}"><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        {lang_switcher(lang, fname('en', 'collection'), fname('hi', 'collection'))}
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="{escq(u['crumb_aria'])}"><a href="{home}">{esc(u['g_home'])}</a> &rsaquo; {esc(c['h1'])}</nav>
+    <span class="label">{esc(c['label'])}</span>
+    <h1>{esc(c['h1'])}</h1>
+    <p class="updated">{esc(c['lede'])}</p>
+  </div>
+</div>
+<main class="inner"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>
+{"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS)}<div class="cgrid">{cards}</div>{empties}
+<p class="note-small cnote">{esc(c['note'])}</p></main>
+""" + footer(lang) + js
+    return document(lang, c["title"], c["desc"], body, "", "collection")
+
+
+BLOG_TXT = {
+    "en": {"nav": "Journal", "h1": "The Journal", "label": "Style notes",
+           "title": "The Journal: budget fashion advice for Indian women",
+           "desc": "Simple, honest advice on kurtis, sarees, fabrics and festive outfits, written by the Vedika Edit team.",
+           "lede": "Plain, useful advice on what to wear and what to check before you buy.",
+           "read": "Read", "crumb": "Journal", "coll_h": "Picks from our Collection", "coll_p": "Hand-picked pieces related to this article.",
+           "coll_all": "See the whole Collection", "shop_h": "Browse on Amazon", "faq_h": "Quick answers", "more_h": "More from the Journal",
+           "pub": "Published", "months": ["January","February","March","April","May","June","July","August","September","October","November","December"]},
+    "hi": {"nav": "जर्नल", "h1": "द जर्नल", "label": "स्टाइल नोट्स",
+           "title": "द जर्नल: भारतीय महिलाओं के लिए बजट फैशन की सलाह",
+           "desc": "कुर्ती, साड़ी, फैब्रिक और त्योहारी आउटफिट पर सरल और ईमानदार सलाह, द वेदिका एडिट टीम की ओर से।",
+           "lede": "क्या पहनें और खरीदने से पहले क्या देखें, इस पर सीधी और काम की सलाह।",
+           "read": "पढ़ें", "crumb": "जर्नल", "coll_h": "हमारे कलेक्शन से चुनी हुई चीज़ें", "coll_p": "इस लेख से जुड़ी चुनी हुई चीज़ें।",
+           "coll_all": "पूरा कलेक्शन देखें", "shop_h": "अमेज़न पर देखें", "faq_h": "छोटे जवाब", "more_h": "जर्नल से और पढ़ें",
+           "pub": "प्रकाशित", "months": ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"]},
+}
+
+
+def BLOG_NAV(lang):
+    return f'<a href="{fname(lang, "blog")}">{esc(BLOG_TXT[lang]["nav"])}</a>' if ARTICLES else ""
+
+
+def BLOG_FOOT(lang):
+    return f'<a href="{fname(lang, "blog")}">{esc(BLOG_TXT[lang]["nav"])}</a> &middot; ' if ARTICLES else ""
+
+
+def _pub(lang, iso):
+    y, m, d = iso.split("-")
+    return f'{int(d)} {BLOG_TXT[lang]["months"][int(m) - 1]} {y}'
+
+
+def journal_band(lang, kind, slug, crumbs, label, h1, sub=""):
+    u = UI[lang]
+    home = fname(lang, "home")
+    sub_html = f'<p class="updated">{esc(sub)}</p>' if sub else ""
+    return f"""<div class="band-hero">
+  <div class="inner">
+    <header class="top">
+      <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
+      <div class="top-right">
+        <nav aria-label="{escq(u['nav_aria'])}"><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        {lang_switcher(lang, fname('en', kind, slug), fname('hi', kind, slug))}
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="{escq(u['crumb_aria'])}">{crumbs}</nav>
+    <span class="label">{esc(label)}</span>
+    <h1>{esc(h1)}</h1>
+    {sub_html}
+  </div>
+</div>"""
+
+
+def article_card(lang, a):
+    t = a[lang]
+    return (f'<a class="gcard" href="{fname(lang, "article", a["slug"])}"><span class="gthumb">{photo_img(a["photo"], t["title"])}</span>'
+            f'<span class="glabel">{esc(t["label"])}</span><h3>{esc(t["title"])}</h3><p>{esc(t["card"])}</p>'
+            f'<span class="go">{esc(BLOG_TXT[lang]["read"])} &rarr;</span></a>')
+
+
+def article_page(a, lang):
+    c = BLOG_TXT[lang]
+    t = a[lang]
+    home = fname(lang, "home")
+    parts = ['<section class="lead">' + "".join(f"<p>{esc(p)}</p>" for p in t["intro"]) + "</section>"]
+    for s in t["sections"]:
+        inner = "".join(f"<p>{esc(p)}</p>" for p in s.get("paras", []))
+        if s.get("bullets"):
+            inner += '<ul class="checklist">' + "".join(bullet_html(x) for x in s["bullets"]) + "</ul>"
+        parts.append(f"<section><h2>{esc(s['h'])}</h2>{inner}</section>")
+    picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
+    if picks:
+        cards = "".join(
+            f'<article class="ccard"><div class="cbody"><span class="ctag">{esc(p[lang]["tag"])}</span><h3>{esc(p[lang]["name"])}</h3>'
+            f'<a class="cbtn" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(COLL_TXT[lang]["btn"])} &rarr;</a></div></article>'
+            for p in picks)
+        parts.append(f'<section><h2>{esc(c["coll_h"])}</h2><p class="note-small">{esc(c["coll_p"])}</p><div class="cgrid cgrid-in">{cards}</div>'
+                     f'<a class="cbtn" href="{fname(lang, "collection")}#{a["cat"]}">{esc(c["coll_all"])} &rarr;</a></section>')
+    links = "".join(
+        f'<a class="amz" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(l_en if lang == "en" else l_hi)} &rarr;</a>'
+        for l_en, l_hi, q in a["links"])
+    parts.append(f'<section><h2>{esc(c["shop_h"])}</h2><p class="note-small">{esc(UI[lang]["aff_note"])}</p><div class="amz-links">{links}</div></section>')
+    parts.append(f'<section><h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in t["faq"]) + "</section>")
+    by = {x["slug"]: x for x in ARTICLES}
+    rel = [by[r] for r in a.get("related", []) if r in by]
+    if rel:
+        parts.append(f'<section><h2>{esc(c["more_h"])}</h2><div class="guides">' + "".join(article_card(lang, r) for r in rel) + "</div></section>")
+    page_url = f"{SITE_URL}/{fname(lang, 'article', a['slug'])}"
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"],
+           "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "en-IN" if lang == "en" else "hi",
+           "author": {"@type": "Organization", "name": "The Vedika Edit team"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
+           "mainEntityOfPage": page_url},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faq"]]}]
+    extra = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in ld)
+    crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a> &rsaquo; {esc(t["title"])}'
+    body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["pub"]}: {_pub(lang, a["date"])}')
+            + '\n<main class="inner"><article class="article">\n'
+            + f'<figure class="gphoto">{photo_img(a["photo"], t["title"], eager=True)}<figcaption>{PHOTO_NOTE[lang]}</figcaption></figure>\n'
+            + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
+    return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"])
+
+
+def blog_page(lang):
+    c = BLOG_TXT[lang]
+    home = fname(lang, "home")
+    crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; {esc(c["crumb"])}'
+    cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=lambda x: x["date"], reverse=True))
+    body = (journal_band(lang, "blog", None, crumbs, c["label"], c["h1"], c["lede"])
+            + f'\n<main class="inner"><div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+    return document(lang, c["title"], c["desc"], body, "", "blog")
+
+
+def simple_page(lang, kind, data, label, contact=False):
+    u = UI[lang]
+    secs = "".join(f"<section><h2>{esc(h)}</h2><p>{esc(p)}</p></section>" for h, p in data["paras"])
+    if contact:
+        secs += (f'<section><h2>{esc(u["contact_h"])}</h2><p data-contact data-label="{escq(u["contact_label"])}" hidden></p>'
+                 f'<p class="note-small">{esc(u["contact_note"])}</p></section>')
+    body = (header_band(lang, fname("en", kind), fname("hi", kind), label, data["title"], updated=False)
+            + '\n<main class="inner"><article class="article">\n' + secs + "\n</article></main>\n" + footer(lang))
+    return document(lang, data["title"], data["desc"], body, "", kind)
+
+
+def write(name, content):
+    with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+        f.write(content)
+
+
+# ---------------------------------------------------------------- home page
+SRC = open(os.path.join(HERE, "home_source.html"), encoding="utf-8").read()
+_s0 = SRC.index("<style>") + len("<style>")
+_s1 = SRC.index("</style>")
+HOME_CSS = SRC[_s0:_s1]
+HOME_CSS = rep(HOME_CSS, '--font-display: "Bodoni Moda", "Didot", "Times New Roman", serif;', f"--font-display: {FONT_DISPLAY};")
+HOME_CSS = rep(HOME_CSS, '--font-body: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;', f"--font-body: {FONT_BODY};")
+HOME_CSS = rep(HOME_CSS, "  .brand { font-family: var(--font-display);", '  .brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
+HOME_CSS = rep(HOME_CSS, "  .foot-brand { font-family: var(--font-display);", '  .foot-brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
+HOME_CSS = HOME_CSS + GUIDE_CARD_CSS + PHOTO_CSS + LANG_CSS + HI_CSS
+HERO_ART = '      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" alt="" loading="lazy"></div></div>\n'
+
+
+HOME_JS = r"""
+  var D = __DATA__;
+  var AFFILIATE_TAG = (window.VE_CONFIG && window.VE_CONFIG.tag) || "YOURTAG-21";
+  var BANDS = D.bands, CATS = D.cats, NOTES = D.notes, OCCS = D.occs, UI = D.ui;
+  var QUICK_BUDGETS = [1500, 3000, 5000, 8000];
+  var state = { band: "999" };
+  var fin = { occ: "shaadi", budget: 3000 };
+
+  function link(q, band) {
+    var query = band.suffix ? q + " " + band.suffix : q;
+    return "https://www.amazon.in/s?k=" + encodeURIComponent(query) + "&tag=" + encodeURIComponent(AFFILIATE_TAG);
+  }
+  function currentBand() {
+    for (var i = 0; i < BANDS.length; i++) if (BANDS[i].id === state.band) return BANDS[i];
+    return BANDS[0];
+  }
+  function rupee(n) { return "₹" + n.toLocaleString("en-IN"); }
+
+  function renderBands() {
+    var ul = document.getElementById("bands");
+    ul.innerHTML = "";
+    BANDS.forEach(function (b) {
+      var li = document.createElement("li");
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tag";
+      btn.id = "band-" + b.id;
+      btn.setAttribute("aria-pressed", String(b.id === state.band));
+      btn.innerHTML = "<b>" + b.num + "</b><span>" + b.sub + "</span>";
+      btn.addEventListener("click", function () {
+        state.band = b.id; renderBands(); renderShop();
+        var sh = document.getElementById("shop");
+        if (sh && sh.getBoundingClientRect().top > window.innerHeight * 0.6) {
+          var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          sh.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+          var nb = document.getElementById("band-" + b.id); if (nb) nb.focus({ preventScroll: true });
+        }
+      });
+      li.appendChild(btn);
+      ul.appendChild(li);
+    });
+  }
+
+  function renderShop() {
+    var band = currentBand();
+    document.getElementById("now").innerHTML = UI.now.replace("%s", band.say);
+    var grid = document.getElementById("grid");
+    grid.innerHTML = "";
+    CATS.forEach(function (c) {
+      var a = document.createElement("a");
+      a.className = "card";
+      if (c.coll) { a.href = c.coll; }
+      else { a.href = link(c.q, band); a.target = "_blank"; a.rel = "noopener noreferrer sponsored nofollow"; }
+      a.innerHTML = '<span class="swatch"><img src="photos/' + c.img + '.webp" alt="" loading="lazy" decoding="async"><span class="deva" lang="hi">' + c.deva + '</span></span><span class="cbody"><h3>' + c.name + "</h3><p>" + c.hint + '</p><span class="go">' + UI.see + " &rarr;</span></span>";
+      grid.appendChild(a);
+    });
+  }
+
+  function renderNotes() {
+    var wrap = document.getElementById("notesGrid");
+    NOTES.forEach(function (n) {
+      var d = document.createElement("article");
+      d.className = "note";
+      d.innerHTML = "<h3>" + n.h + "</h3><p>" + n.p + '</p><a href="' + link(n.q, BANDS[3]) + '" target="_blank" rel="noopener noreferrer sponsored nofollow">' + n.cta + " &rarr;</a>";
+      wrap.appendChild(d);
+    });
+  }
+
+  function renderFinder() {
+    var occUl = document.getElementById("occs");
+    occUl.innerHTML = "";
+    OCCS.forEach(function (o) {
+      var li = document.createElement("li");
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "pill"; b.textContent = o.label;
+      b.setAttribute("aria-pressed", String(o.id === fin.occ));
+      b.addEventListener("click", function () { fin.occ = o.id; renderFinder(); });
+      li.appendChild(b); occUl.appendChild(li);
+    });
+
+    var bUl = document.getElementById("budgets");
+    bUl.innerHTML = "";
+    QUICK_BUDGETS.forEach(function (n) {
+      var li = document.createElement("li");
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "pill"; b.textContent = rupee(n);
+      b.setAttribute("aria-pressed", String(n === fin.budget));
+      b.addEventListener("click", function () { fin.budget = n; renderFinder(); });
+      li.appendChild(b); bUl.appendChild(li);
+    });
+
+    var inp = document.getElementById("budget");
+    if (document.activeElement !== inp) inp.value = fin.budget;
+
+    var occ = OCCS[0];
+    for (var i = 0; i < OCCS.length; i++) if (OCCS[i].id === fin.occ) occ = OCCS[i];
+    var list = document.getElementById("look");
+    list.innerHTML = "";
+    var sum = 0;
+    occ.items.forEach(function (it) {
+      var cap = Math.max(150, Math.round(fin.budget * it.w / 100 / 50) * 50);
+      sum += cap;
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = link(it.q, { suffix: "under " + cap });
+      a.target = "_blank";
+      a.rel = "noopener noreferrer sponsored nofollow";
+      a.innerHTML = '<span class="nm">' + it.name + '</span><span class="cap">' + rupee(cap) + '</span><span class="sub">' + it.tip + " &middot; " + UI.see + " &rarr;</span>";
+      li.appendChild(a); list.appendChild(li);
+    });
+    document.getElementById("total").textContent = UI.total + rupee(sum);
+  }
+
+  document.getElementById("budget").addEventListener("input", function (e) {
+    var v = parseInt(e.target.value, 10);
+    if (v >= 500 && v <= 50000) { fin.budget = v; renderFinder(); }
+  });
+
+  var sm = document.getElementById("showMore");
+  if (sm) sm.addEventListener("click", function () {
+    document.getElementById("guideList").classList.remove("collapsed");
+    sm.parentNode.hidden = true;
+  });
+
+  renderBands();
+  renderFinder();
+  renderShop();
+  renderNotes();
+"""
+
+
+CAT_IMG = ["cat-kurti","cat-saree","cat-coord","cat-dress","cat-jhumka","cat-bag","cat-jutti","cat-jacket"]
+
+def home_data(lang):
+    h, u = HOME[lang], UI[lang]
+    assert len(h["cats"]) == 8 == len(DEVA) == len(CAT_Q)
+    d = {
+        "bands": [dict(id=a, num=b, sub=c, suffix=s, say=say) for a, b, c, s, say in h["bands"]],
+        "cats": [dict(deva=DEVA[i], name=n, hint=t, q=CAT_Q[i], img=CAT_IMG[i], coll=(fname(lang, "collection") + "#" + CAT_SLUGS[i]) if any(p["cat"] == CAT_SLUGS[i] for p in COLLECTION) else "") for i, (n, t) in enumerate(h["cats"])],
+        "notes": [dict(h=a, p=b, q=c, cta=e) for a, b, c, e in h["notes"]],
+        "occs": [dict(id=i, label=l, items=[dict(name=n, q=q, w=w, tip=t) for n, q, w, t in items]) for i, l, items in h["occs"]],
+        "ui": {"now": u["now_tpl"], "see": u["see_amazon"], "total": u["total_prefix"]},
+    }
+    for o in d["occs"]:
+        assert sum(it["w"] for it in o["items"]) == 100, o["id"]
+    return d
+
+
+def home_parts(lang):
+    """Returns (head_meta, body_and_script) for the home page of a language."""
+    u = UI[lang]
+    home, en_file, hi_file = fname(lang, "home"), fname("en", "home"), fname("hi", "home")
+    cards = "".join(
+        f'<a class="gcard" href="{fname(lang, "guide", g["slug"])}">{gcard_thumb(g["slug"], g[lang]["h1"])}<span class="glabel">{esc(g[lang]["label"])}</span><h3>{esc(g[lang]["h1"])}</h3><p>{esc(g[lang]["card"])}</p><span class="go">{esc(u["read"])} &rarr;</span></a>\n      '
+        for g in GUIDES)
+    _more = {"en": "Show all %d guides", "hi": "सभी %d गाइड देखें"}[lang] % len(GUIDES)
+    _p = cards.split('<a class="gcard"')
+    cards = _p[0] + "".join(('<a class="gcard xtra"' if i >= 9 else '<a class="gcard"') + x for i, x in enumerate(_p[1:]))
+    more_btn = f'<p class="more-btn"><button type="button" id="showMore" aria-expanded="false">{_more}</button></p>'
+    data = json.dumps(home_data(lang), ensure_ascii=False).replace("</", "<\\/")
+    js = HOME_JS.replace("__DATA__", data)
+    head = (f'<title>{esc(u["home_title"])}</title>\n'
+            f'<meta name="description" content="{escq(u["home_desc"])}">\n'
+            '<meta name="p:domain_verify" content="4a6755aecb58f4907e9792dc07021c1c"/>\n'
+            + seo_head(lang, "home", None, u["home_title"], u["home_desc"]))
+    body = f"""<div class="band-hero">
+  <div class="inner">
+    <header class="top">
+      <a class="brand" href="#top"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
+      <div class="top-right">
+        <nav aria-label="{escq(u['nav_aria'])}">
+          <a href="#finder">{esc(u['nav_finder'])}</a>
+          <a href="#shop">{esc(u['nav_shop'])}</a>
+          <a href="#guides">{esc(u['nav_guides'])}</a>
+          <a href="#notes">{esc(u['nav_notes'])}</a>
+          {COLL_NAV(lang)}
+          {BLOG_NAV(lang)}
+        </nav>
+        {lang_switcher(lang, en_file, hi_file)}
+      </div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <span class="label">{u['hero_label']}</span>
+        <h1>{u['h1']}</h1>
+        {u['alt_line']}
+        <p class="lede">{esc(u['lede'])}</p>
+        <ul class="tags" id="bands" aria-label="{escq(u['bands_aria'])}"></ul>
+        <p class="disclosure">{esc(u['disclosure'])}</p>
+      </div>
+{HERO_ART}    </section>
+  </div>
+</div>
+
+<main class="inner stack">
+  <section id="finder" aria-labelledby="finder-h">
+    <div class="section-head">
+      <span class="label">{esc(u['finder_label'])}</span>
+      <h2 id="finder-h">{esc(u['finder_h'])}</h2>
+      <p class="now">{esc(u['finder_now'])}</p>
+    </div>
+    <div class="finder">
+      <div class="f-row">
+        <span class="label" id="occ-label">{esc(u['occ_label'])}</span>
+        <ul class="pills" id="occs" aria-labelledby="occ-label"></ul>
+      </div>
+      <div class="f-row">
+        <label class="label" for="budget">{esc(u['budget_label'])}</label>
+        <div class="budget-input">
+          <ul class="pills" id="budgets" aria-label="{escq(u['budget_label'])}"></ul>
+          <span>{u['budget_or']}</span>
+          <input id="budget" type="number" inputmode="numeric" min="500" max="50000" step="100" value="3000">
+        </div>
+      </div>
+      <ul class="look" id="look" aria-live="polite"></ul>
+      <div class="total"><span>{esc(u['finder_note'])}</span><strong id="total"></strong></div>
+    </div>
+  </section>
+
+  <section id="shop" aria-labelledby="shop-h">
+    <div class="section-head">
+      <span class="label">{esc(u['shop_label'])}</span>
+      <h2 id="shop-h">{esc(u['shop_h'])}</h2>
+      <p class="now" id="now" aria-live="polite"></p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-h">
+    <div class="section-head">
+      <span class="label">{esc(u['guides_label'])}</span>
+      <h2 id="guides-h">{esc(u['guides_h'])}</h2>
+      <p class="now">{esc(u['guides_now'])}</p>
+    </div>
+    <div class="guides collapsed" id="guideList">
+      {cards}</div>
+    {more_btn}
+  </section>
+
+  <section id="notes" aria-labelledby="notes-h">
+    <div class="section-head">
+      <span class="label">{u['notes_label']}</span>
+      <h2 id="notes-h">{esc(u['notes_h'])}</h2>
+    </div>
+    <div class="notes" id="notesGrid"></div>
+  </section>
+</main>
+
+{footer(lang)}
+
+<script src="config.js"></script>
+<script>{js}</script>
+"""
+    return head, body
+
+
+FRAG_FONTS = FONT_LINKS + "\n"
+
+# English home: fragment (artifact preview) + standalone; Hindi home: standalone.
+head_en, body_en = home_parts("en")
+write("index.fragment.html", head_en + '<meta name="claude:viewport-fit-sides" content="cover">\n' + FRAG_FONTS + "<style>" + HOME_CSS + "</style>\n\n" + body_en)
+for lang in LANGS:
+    head, body = home_parts(lang)
+    write(fname(lang, "home"),
+          f'<!doctype html>\n<html lang="{UI[lang]["htmllang"]}">\n<head>\n<meta charset="utf-8">\n'
+          '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+          + head + '<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n' + FRAG_FONTS + "<style>" + HOME_CSS + "</style>\n</head>\n<body>\n" + body + "</body>\n</html>\n")
+
+# ---------------------------------------------------------------- other pages
+for lang in LANGS:
+    for g in GUIDES:
+        write(fname(lang, "guide", g["slug"]), guide_page(g, lang))
+    write(fname(lang, "about"), simple_page(lang, "about", ABOUT[lang], UI[lang]["about"], contact=True))
+    write(fname(lang, "privacy"), simple_page(lang, "privacy", PRIVACY[lang], UI[lang]["privacy"]))
+    write(fname(lang, "contact"), simple_page(lang, "contact", CONTACT[lang], UI[lang]["contact_h"], contact=True))
+    if COLLECTION:
+        write(fname(lang, "collection"), collection_page(lang))
+    if ARTICLES:
+        write(fname(lang, "blog"), blog_page(lang))
+        for a in ARTICLES:
+            write(fname(lang, "article", a["slug"]), article_page(a, lang))
+write("style.css", STYLE_CSS)
+write("config.js", CONFIG_JS)
+
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#3A0F3B"/>'
+           '<path d="M10 56V30a22 22 0 0 1 44 0v26z" fill="none" stroke="#E2B04A" stroke-width="3"/>'
+           '<text x="32" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#E2B04A">V</text></svg>\n')
+
+_nf = {l: UI[l] for l in LANGS}
+NOT_FOUND = f"""<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | The Vedika Edit</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  body {{ margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #3A0F3B; color: #FFF7FA; font-family: "Hanken Grotesk", "Noto Sans Devanagari", system-ui, sans-serif; line-height: 1.7; text-align: center; }}
+  h1 {{ font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 8vw, 3.2rem); margin: 0 0 8px; }}
+  h1 i {{ color: #E2B04A; font-weight: 500; }}
+  p {{ margin: 6px 0; color: #D9BFD0; }}
+  a {{ display: inline-block; margin: 14px 8px 0; padding: 10px 20px; border-radius: 999px; background: #E2B04A; color: #2A0B2B; font-weight: 600; text-decoration: none; }}
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not <i>found</i></h1>
+  <p>This page doesn't exist or has moved.</p>
+  <p lang="hi">यह पेज मौजूद नहीं है या हट गया है।</p>
+  <a href="/">Go to home</a><a href="/hi.html" lang="hi">होम पर जाएँ</a>
+</main>
+</body>
+</html>
+"""
+
+# ---------------------------------------------------------------- sitemap (with hreflang alternates) + robots
+pairs = [("", "hi.html")]  # en home is "/", hi home is hi.html
+pairs += [(g["slug"] + ".html", "hi-" + g["slug"] + ".html") for g in GUIDES]
+pairs += ([("collection.html", "hi-collection.html")] if COLLECTION else [])
+pairs += ([("blog.html", "hi-blog.html")] + [(f"blog-{a['slug']}.html", f"hi-blog-{a['slug']}.html") for a in ARTICLES] if ARTICLES else [])
+pairs += [("about.html", "hi-about.html"), ("privacy.html", "hi-privacy.html"), ("contact.html", "hi-contact.html")]
+
+
+GUIDE_LASTMOD = "2026-11-30"  # matches the "Updated November 2026" line on guide pages; bump together with g_updated in i18n_ui.py
+SITE_LASTMOD = "2026-12-06"  # home/about/privacy/contact: logo + header change
+
+
+def sm_entry(loc, en_url, hi_url, lastmod=None):
+    return (f"  <url><loc>{loc}</loc><lastmod>{lastmod or SITE_LASTMOD}</lastmod>\n"
+            f'    <xhtml:link rel="alternate" hreflang="en" href="{en_url}"/>\n'
+            f'    <xhtml:link rel="alternate" hreflang="hi" href="{hi_url}"/>\n'
+            f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en_url}"/>\n  </url>\n')
+
+
+entries = ""
+for en_f, hi_f in pairs:
+    en_url, hi_url = f"{SITE_URL}/{en_f}", f"{SITE_URL}/{hi_f}"
+    lm = GUIDE_LASTMOD if en_f.removesuffix(".html") in {g["slug"] for g in GUIDES} else SITE_LASTMOD
+    _bs = en_f.removesuffix(".html").removeprefix("blog-")
+    if en_f.startswith("blog-") and _bs in {a["slug"] for a in ARTICLES}:
+        lm = next(a["date"] for a in ARTICLES if a["slug"] == _bs)
+    entries += sm_entry(en_url, en_url, hi_url, lm) + sm_entry(hi_url, en_url, hi_url, lm)
+write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + entries + "</urlset>\n")
+write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+write("favicon.svg", FAVICON)
+shutil.copy(os.path.join(HERE, "assets", "og-image.png"), os.path.join(OUT, "og-image.png"))
+shutil.copytree(os.path.join(HERE,"assets","photos"), os.path.join(OUT,"photos"))
+shutil.copytree(os.path.join(HERE,"assets","fonts"), os.path.join(OUT,"fonts"))
+write("fonts.css", build_fonts_css())
+for _f in ("logo.png","logo-mark.png","apple-touch-icon.png"): shutil.copy(os.path.join(HERE,"assets",_f), os.path.join(OUT,_f))
+write("404.html", NOT_FOUND)
+print("built", len(os.listdir(OUT)), "files in", OUT)

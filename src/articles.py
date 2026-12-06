@@ -1,0 +1,381 @@
+# -*- coding: utf-8 -*-
+# The Vedika Edit: Journal articles (EN + HI). Plain data; build.py turns it into pages.
+#
+# Rules for every article (daily writer must follow):
+#  - Useful, original styling / buying advice. No filler, no padding.
+#  - NO prices, ratings, "best seller" claims. NO fake personal experience ("I wore this").
+#  - NO Amazon product photos. Photo = one of our own assets/photos/*.webp.
+#  - "cat" is one of: kurti saree coord dress jhumka bag jutti jacket (links to Collection filter).
+#  - "links": (EN label, HI label, Amazon search query). Tag is added automatically.
+#  - "related": slugs of other articles (optional). "date": ISO publish date.
+
+ARTICLES = [
+    {
+        "slug": "kurti-neckline-sleeve-guide",
+        "date": "2026-12-06", "cat": "kurti", "photo": "cat-kurti",
+        "links": [("Kurtis with V-neck", "वी-नेक कुर्ती", "v neck kurti for women"),
+                  ("Kurtis with three-quarter sleeves", "थ्री-फोर्थ स्लीव कुर्ती", "three quarter sleeve kurti for women"),
+                  ("Kurtis with a round neck", "राउंड नेक कुर्ती", "round neck kurti for women")],
+        "related": ["fabric-guide-cotton-rayon-georgette", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Kurti necklines and sleeves: what suits you",
+            "label": "Style notes",
+            "desc": "A simple guide to choosing kurti necklines and sleeve lengths for your shoulders, neck and arms, with easy rules and what to check before you buy.",
+            "card": "V-neck, round, collar, boat: which neckline and sleeve works for you.",
+            "intro": [
+                "Two kurtis in the same fabric can look completely different on you, and the reason is usually the neckline and the sleeves, not the colour. Once you know which shapes balance your frame, choosing gets much faster.",
+                "These are general styling rules, not strict ones. If you love a cut, wear it. Use this as a starting point when you are scrolling through hundreds of options.",
+            ],
+            "sections": [
+                {"h": "Necklines, one by one", "bullets": [
+                    "V-neck: Lengthens the neck and softens a broad face or fuller upper body. A good all-rounder for office and daily wear.",
+                    "Round neck: Clean and easy. It suits most people, but a very high round neck can make a short neck look shorter.",
+                    "Boat neck: Sits wide across the collarbone. It looks elegant on narrow shoulders, and can make broad shoulders look broader.",
+                    "Mandarin or collar neck: Gives a polished, structured look. Works well with a long neck, and with office outfits.",
+                    "Square neck: A modern shape that frames the collarbone. Good for a balanced, defined look.",
+                ]},
+                {"h": "Sleeves: length matters", "bullets": [
+                    "Three-quarter sleeves: The safest choice. They suit almost every arm type and look right in an office, at college and at family events.",
+                    "Full sleeves: Good for winter and for anyone who prefers more coverage. Check that the cuff does not feel tight.",
+                    "Short sleeves: Cooler in summer. If you are not comfortable with bare upper arms, pick a slightly longer cap sleeve.",
+                    "Bell or flared sleeves: Stylish, but they can get in the way while working. Better for outings than for a long day of typing.",
+                    "Sleeveless: Best for layering under a jacket or shrug, or for very hot weather.",
+                ]},
+                {"h": "Check these before you buy", "paras": [
+                    "Look at the model photo, but also read the size chart for the shoulder width and the armhole. A neckline that looks perfect on the model can sit very differently on you if the shoulder fit is off.",
+                    "Read the customer photos in the reviews if they are available. They show the real fit and colour in normal light, which the studio photo does not.",
+                ]},
+            ],
+            "faq": [
+                ("Which neckline is the safest for office?", "A V-neck or a mandarin collar. Both look neat and both are comfortable for a full day."),
+                ("Which sleeve length is the most flattering?", "Three-quarter sleeves work for most people and for most occasions, so they are a safe first choice."),
+                ("Does the fabric change how a neckline looks?", "Yes. Stiff fabrics hold the shape of a neckline. Soft fabrics like rayon drape and can make the same neckline look relaxed."),
+            ],
+        },
+        "hi": {
+            "title": "कुर्ती की नेकलाइन और स्लीव्स: आपको क्या सूट करेगा",
+            "label": "स्टाइल नोट्स",
+            "desc": "कंधे, गर्दन और बाजू के हिसाब से कुर्ती की नेकलाइन और स्लीव की लंबाई चुनने की आसान गाइड, और खरीदने से पहले क्या देखें।",
+            "card": "वी-नेक, राउंड, कॉलर, बोट: कौन-सी नेकलाइन और स्लीव आपके लिए ठीक है।",
+            "intro": [
+                "एक ही फैब्रिक की दो कुर्तियाँ आप पर बिल्कुल अलग दिख सकती हैं, और इसकी वजह अक्सर रंग नहीं, नेकलाइन और स्लीव होती है। जब आपको पता हो कि कौन-सी शेप आपके ढाँचे को संतुलित करती है, तो चुनना बहुत आसान हो जाता है।",
+                "ये सामान्य स्टाइलिंग सुझाव हैं, कोई सख़्त नियम नहीं। अगर कोई कट आपको पसंद है तो वही पहनिए। सैकड़ों ऑप्शन स्क्रॉल करते समय इसे बस एक शुरुआती सहारा समझिए।",
+            ],
+            "sections": [
+                {"h": "नेकलाइन एक-एक करके", "bullets": [
+                    "वी-नेक: गर्दन को लंबा दिखाती है और चौड़े चेहरे या भारी ऊपरी हिस्से को हल्का करती है। ऑफिस और रोज़ के लिए अच्छा ऑलराउंडर।",
+                    "राउंड नेक: साफ़-सुथरी और आसान। ज़्यादातर लोगों पर सूट करती है, पर बहुत ऊँची राउंड नेक छोटी गर्दन को और छोटा दिखा सकती है।",
+                    "बोट नेक: कॉलरबोन पर चौड़ी बैठती है। पतले कंधों पर सुंदर लगती है, और चौड़े कंधों को और चौड़ा दिखा सकती है।",
+                    "मैंडरिन या कॉलर नेक: सलीकेदार और स्ट्रक्चर्ड लुक देती है। लंबी गर्दन पर और ऑफिस आउटफिट के साथ अच्छी लगती है।",
+                    "स्क्वेयर नेक: आधुनिक शेप जो कॉलरबोन को फ्रेम करती है। संतुलित, उभरा हुआ लुक देती है।",
+                ]},
+                {"h": "स्लीव्स: लंबाई मायने रखती है", "bullets": [
+                    "थ्री-फोर्थ स्लीव: सबसे सुरक्षित चुनाव। लगभग हर तरह की बाजू पर सूट करती है और ऑफिस, कॉलेज और फैमिली फंक्शन में ठीक लगती है।",
+                    "फुल स्लीव: सर्दी के लिए और जो ज़्यादा कवरेज पसंद करते हैं उनके लिए अच्छी। देख लें कि कफ़ तंग न लगे।",
+                    "शॉर्ट स्लीव: गर्मी में ठंडक देती है। अगर खुली बाँहें आरामदायक नहीं लगतीं तो थोड़ी लंबी कैप स्लीव चुनें।",
+                    "बेल या फ्लेयर्ड स्लीव: स्टाइलिश, पर काम करते समय रास्ते में आ सकती हैं। लंबे टाइपिंग वाले दिन से ज़्यादा आउटिंग के लिए अच्छी।",
+                    "स्लीवलेस: जैकेट या श्रग के नीचे लेयरिंग के लिए, या बहुत गर्म मौसम के लिए सबसे अच्छी।",
+                ]},
+                {"h": "खरीदने से पहले ये देखें", "paras": [
+                    "मॉडल की फोटो देखें, पर साथ में कंधे की चौड़ाई और आर्महोल का साइज़ चार्ट भी पढ़ें। मॉडल पर जो नेकलाइन परफ़ेक्ट दिखती है, कंधे की फिटिंग ग़लत हो तो आप पर बहुत अलग बैठ सकती है।",
+                    "रिव्यू में ग्राहकों की फोटो हों तो ज़रूर देखें। उनमें असली फिट और रंग सामान्य रोशनी में दिखता है, जो स्टूडियो फोटो में नहीं दिखता।",
+                ]},
+            ],
+            "faq": [
+                ("ऑफिस के लिए सबसे सुरक्षित नेकलाइन कौन-सी है?", "वी-नेक या मैंडरिन कॉलर। दोनों साफ़-सुथरी लगती हैं और पूरे दिन आरामदायक रहती हैं।"),
+                ("कौन-सी स्लीव लंबाई सबसे अच्छी लगती है?", "थ्री-फोर्थ स्लीव ज़्यादातर लोगों और ज़्यादातर मौकों पर चलती है, इसलिए पहली बार के लिए सुरक्षित चुनाव है।"),
+                ("क्या फैब्रिक से नेकलाइन का लुक बदलता है?", "हाँ। कड़क फैब्रिक नेकलाइन की शेप को पकड़कर रखते हैं। रेयॉन जैसे मुलायम फैब्रिक लटकते हैं और वही नेकलाइन ढीली-सी दिख सकती है।"),
+            ],
+        },
+    },
+    {
+        "slug": "saree-for-beginners",
+        "date": "2026-12-06", "cat": "saree", "photo": "cat-saree",
+        "links": [("Easy-to-drape sarees", "आसान ड्रेप वाली साड़ी", "easy to drape saree for women"),
+                  ("Ready-to-wear blouses", "रेडी-टू-वियर ब्लाउज़", "readymade saree blouse for women"),
+                  ("Saree petticoats", "साड़ी पेटीकोट", "saree petticoat for women")],
+        "related": ["wedding-guest-lehenga-saree-anarkali", "fabric-guide-cotton-rayon-georgette"],
+        "en": {
+            "title": "Wearing a saree for the first time: a beginner's guide",
+            "label": "Style notes",
+            "desc": "A first-timer's guide to wearing a saree: which fabric is easiest, what you need to buy with it, how to choose a blouse and petticoat, and common mistakes.",
+            "card": "The easiest fabrics, the extras you need, and mistakes to avoid.",
+            "intro": [
+                "A saree looks hard to wear until you do it a couple of times. The good news is that the fabric you pick makes a big difference, and a few small things you buy with it decide whether the day is comfortable or stressful.",
+                "This guide is for anyone wearing a saree for the first time, or wearing one after a long gap.",
+            ],
+            "sections": [
+                {"h": "Start with an easy fabric", "bullets": [
+                    "Cotton and cotton-blend: Holds pleats well and does not slip. A very good first saree for daily and office wear.",
+                    "Georgette and chiffon: Light and flowy, but slippery. Pinning is needed and they take a little practice.",
+                    "Silk and silk-blend: Beautiful for functions, but they are heavy and stiff. Better once you are comfortable.",
+                    "Pre-stitched or ready-to-wear sarees: The quickest way to wear a saree without learning the pleats. Good for a first function.",
+                ]},
+                {"h": "The extras you need", "bullets": [
+                    "Petticoat: It decides how the saree sits. Choose one that matches the saree colour, and one that fits snugly at the waist so the saree does not slide down.",
+                    "Blouse: A well-fitted blouse matters more than the saree. If the saree comes with an unstitched blouse piece, plan time for a tailor.",
+                    "Safety pins: Keep a few. They hold the pleats and the pallu in place.",
+                    "Footwear: Wear the footwear you plan to use, while you pleat the saree, so the length is right.",
+                ]},
+                {"h": "Common first-time mistakes", "paras": [
+                    "Buying the saree and leaving the blouse for the last day is the most common mistake. Tailors get busy before festivals and weddings, so stitch the blouse early.",
+                    "The second is choosing a heavy saree for a long day. If you will be standing, travelling or walking a lot, pick something light that you can carry comfortably.",
+                ]},
+            ],
+            "faq": [
+                ("Which saree is easiest for a beginner?", "A cotton or cotton-blend saree, or a pre-stitched saree. They hold pleats and stay in place."),
+                ("Do I need to buy a petticoat separately?", "Usually yes. Most sarees do not include one, so check the listing and buy one in a matching colour."),
+                ("How early should I stitch the blouse?", "At least one to two weeks before the event, so there is time for any alterations."),
+            ],
+        },
+        "hi": {
+            "title": "पहली बार साड़ी पहन रही हैं? शुरुआती गाइड",
+            "label": "स्टाइल नोट्स",
+            "desc": "पहली बार साड़ी पहनने की गाइड: कौन-सा फैब्रिक सबसे आसान है, साथ में क्या खरीदना है, ब्लाउज़ और पेटीकोट कैसे चुनें, और आम ग़लतियाँ।",
+            "card": "सबसे आसान फैब्रिक, ज़रूरी एक्स्ट्रा चीज़ें और ग़लतियाँ जिनसे बचें।",
+            "intro": [
+                "साड़ी तब तक मुश्किल लगती है जब तक आप उसे दो-तीन बार पहन नहीं लेते। अच्छी बात ये है कि फैब्रिक का चुनाव बहुत फ़र्क डालता है, और साथ में खरीदी गई कुछ छोटी चीज़ें तय करती हैं कि दिन आरामदायक रहेगा या परेशानी भरा।",
+                "ये गाइड उनके लिए है जो पहली बार साड़ी पहन रही हैं, या लंबे अंतराल के बाद पहन रही हैं।",
+            ],
+            "sections": [
+                {"h": "आसान फैब्रिक से शुरू करें", "bullets": [
+                    "कॉटन और कॉटन-ब्लेंड: प्लीट्स अच्छी तरह पकड़ता है और फिसलता नहीं। रोज़ और ऑफिस के लिए पहली साड़ी के तौर पर बहुत अच्छा।",
+                    "जॉर्जेट और शिफॉन: हल्के और लहराते हुए, पर फिसलने वाले। पिन लगानी पड़ती है और थोड़ी प्रैक्टिस चाहिए।",
+                    "सिल्क और सिल्क-ब्लेंड: फंक्शन के लिए सुंदर, पर भारी और कड़क। आराम से पहनना आ जाए तब बेहतर।",
+                    "प्री-स्टिच्ड या रेडी-टू-वियर साड़ी: प्लीट्स सीखे बिना साड़ी पहनने का सबसे तेज़ तरीका। पहले फंक्शन के लिए अच्छी।",
+                ]},
+                {"h": "ज़रूरी एक्स्ट्रा चीज़ें", "bullets": [
+                    "पेटीकोट: साड़ी कैसी बैठेगी ये इसी पर निर्भर है। साड़ी के रंग से मिलता और कमर पर कसकर बैठने वाला चुनें, ताकि साड़ी नीचे न सरके।",
+                    "ब्लाउज़: साड़ी से ज़्यादा मायने सही फिटिंग वाले ब्लाउज़ के हैं। अगर साड़ी के साथ अनस्टिच्ड ब्लाउज़ पीस आता है तो दर्ज़ी के लिए समय रखें।",
+                    "सेफ़्टी पिन: कुछ पिन साथ रखें। ये प्लीट्स और पल्लू को अपनी जगह रखती हैं।",
+                    "फुटवियर: जो फुटवियर पहनना है, उसे पहनकर ही प्लीट्स बनाएँ, ताकि लंबाई सही रहे।",
+                ]},
+                {"h": "पहली बार की आम ग़लतियाँ", "paras": [
+                    "साड़ी खरीदकर ब्लाउज़ को आख़िरी दिन के लिए छोड़ देना सबसे आम ग़लती है। त्योहारों और शादियों से पहले दर्ज़ी बहुत व्यस्त होते हैं, इसलिए ब्लाउज़ पहले ही सिलवा लें।",
+                    "दूसरी ग़लती है लंबे दिन के लिए भारी साड़ी चुनना। अगर आपको खड़े रहना, सफ़र करना या बहुत चलना है, तो कोई हल्की साड़ी चुनें जिसे आराम से संभाल सकें।",
+                ]},
+            ],
+            "faq": [
+                ("शुरुआत करने वाले के लिए कौन-सी साड़ी सबसे आसान है?", "कॉटन या कॉटन-ब्लेंड साड़ी, या प्री-स्टिच्ड साड़ी। ये प्लीट्स पकड़ती हैं और अपनी जगह रहती हैं।"),
+                ("क्या पेटीकोट अलग से खरीदना पड़ता है?", "आमतौर पर हाँ। ज़्यादातर साड़ियों के साथ पेटीकोट नहीं आता, इसलिए लिस्टिंग देखें और मैचिंग रंग का खरीद लें।"),
+                ("ब्लाउज़ कितने दिन पहले सिलवाना चाहिए?", "कार्यक्रम से कम से कम एक-दो हफ़्ते पहले, ताकि अल्टरेशन के लिए समय रहे।"),
+            ],
+        },
+    },
+    {
+        "slug": "wedding-guest-lehenga-saree-anarkali",
+        "date": "2026-12-06", "cat": "saree", "photo": "g-wedding",
+        "links": [("Lehenga choli sets", "लहंगा चोली सेट", "lehenga choli set for women wedding"),
+                  ("Anarkali suits", "अनारकली सूट", "anarkali suit for women party wear"),
+                  ("Party wear sarees", "पार्टी वियर साड़ी", "party wear saree for women")],
+        "related": ["saree-for-beginners", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Lehenga, saree or anarkali: what to wear as a wedding guest",
+            "label": "Wedding guide",
+            "desc": "How to choose between a lehenga, a saree and an anarkali for a wedding you are attending, based on the event, the weather, comfort and your budget.",
+            "card": "A simple way to decide between a lehenga, saree and anarkali.",
+            "intro": [
+                "When you are invited to a wedding, the first question is what to wear. Lehenga, saree and anarkali are all good choices, and the right one depends on the function, the weather and how comfortable you want to be.",
+                "Here is a quick way to decide, without overspending.",
+            ],
+            "sections": [
+                {"h": "Match the outfit to the function", "bullets": [
+                    "Haldi or mehendi: Go light and colourful. A cotton or georgette anarkali or a simple lehenga in yellow, green or pastel works well.",
+                    "Sangeet or cocktail: This is the place for a statement outfit. A sequin saree, a lehenga with a net dupatta, or a heavier anarkali.",
+                    "Wedding ceremony or reception: Richer fabrics and deeper colours. A silk-blend saree or a lehenga with zari work suits it well.",
+                    "Day events: Lighter fabrics and softer colours. Heavy embroidery in bright daylight can look overdone.",
+                ]},
+                {"h": "How to choose between the three", "bullets": [
+                    "Lehenga: Feels the most festive. It can be heavy to carry, so check the weight, and whether it is semi-stitched, which needs tailoring.",
+                    "Saree: Elegant and easy to adjust for size. Needs a petticoat and a well-fitted blouse, and some practice if you are new to it.",
+                    "Anarkali: The most comfortable of the three. Easy to move and sit in, and a good choice if you will be at the venue for many hours.",
+                ]},
+                {"h": "Budget tips", "paras": [
+                    "Spend on the outfit you will wear once at the most important function, and keep the rest of the events simple. You can repeat the same dupatta or jewellery across outfits.",
+                    "Check whether the outfit comes stitched or semi-stitched, and whether the blouse is included. These decide your final cost and time, because tailoring takes days.",
+                ]},
+            ],
+            "faq": [
+                ("Which is the most comfortable for a long wedding?", "An anarkali is usually the most comfortable. A lightweight saree is a close second if you are used to wearing one."),
+                ("What does semi-stitched mean?", "The outfit is partly ready, and you have to get it fitted by a tailor, usually the blouse and the lehenga waist."),
+                ("Can I wear the same outfit to two functions?", "Yes. Change the dupatta, jewellery and footwear to make it look different."),
+            ],
+        },
+        "hi": {
+            "title": "लहंगा, साड़ी या अनारकली: शादी में मेहमान बनकर क्या पहनें",
+            "label": "शादी गाइड",
+            "desc": "जिस शादी में आप मेहमान हैं, उसके लिए लहंगा, साड़ी और अनारकली में से कैसे चुनें: फंक्शन, मौसम, आराम और बजट के हिसाब से।",
+            "card": "लहंगा, साड़ी और अनारकली में से चुनने का आसान तरीका।",
+            "intro": [
+                "शादी का न्योता मिलते ही पहला सवाल यही होता है कि क्या पहनें। लहंगा, साड़ी और अनारकली तीनों अच्छे विकल्प हैं, और सही चुनाव फंक्शन, मौसम और आपके आराम पर निर्भर करता है।",
+                "ज़्यादा खर्च किए बिना तय करने का एक छोटा तरीका ये रहा।",
+            ],
+            "sections": [
+                {"h": "फंक्शन के हिसाब से आउटफिट चुनें", "bullets": [
+                    "हल्दी या मेहंदी: हल्का और रंगीन पहनें। पीले, हरे या पेस्टल रंग में कॉटन या जॉर्जेट अनारकली या सादा लहंगा अच्छा लगता है।",
+                    "संगीत या कॉकटेल: यहाँ स्टेटमेंट आउटफिट पहनने की जगह है। सीक्वेन साड़ी, नेट दुपट्टे वाला लहंगा, या भारी अनारकली।",
+                    "शादी की रस्म या रिसेप्शन: भारी फैब्रिक और गहरे रंग। सिल्क-ब्लेंड साड़ी या ज़री वर्क वाला लहंगा अच्छा लगता है।",
+                    "दिन के कार्यक्रम: हल्के फैब्रिक और नरम रंग। तेज़ धूप में भारी कढ़ाई ज़्यादा लग सकती है।",
+                ]},
+                {"h": "तीनों में से कैसे चुनें", "bullets": [
+                    "लहंगा: सबसे ज़्यादा त्योहारी एहसास देता है। भारी हो सकता है, इसलिए वज़न देखें, और ये भी कि सेमी-स्टिच्ड है या नहीं, क्योंकि उसे सिलवाना पड़ता है।",
+                    "साड़ी: सुंदर और साइज़ के हिसाब से आसानी से एडजस्ट होने वाली। पेटीकोट और अच्छी फिटिंग का ब्लाउज़ चाहिए, और नए हों तो थोड़ी प्रैक्टिस।",
+                    "अनारकली: तीनों में सबसे आरामदायक। चलने-बैठने में आसान, और अगर कई घंटे वेन्यू पर रहना है तो अच्छा चुनाव।",
+                ]},
+                {"h": "बजट के सुझाव", "paras": [
+                    "सबसे ज़रूरी फंक्शन के आउटफिट पर ज़्यादा खर्च करें जिसे आप सिर्फ़ एक बार पहनेंगी, और बाक़ी कार्यक्रम सादे रखें। एक ही दुपट्टा या ज्वेलरी अलग-अलग आउटफिट के साथ दोहराई जा सकती है।",
+                    "देखें कि आउटफिट स्टिच्ड आता है या सेमी-स्टिच्ड, और ब्लाउज़ साथ में है या नहीं। इन्हीं से आपकी अंतिम लागत और समय तय होता है, क्योंकि सिलाई में कई दिन लगते हैं।",
+                ]},
+            ],
+            "faq": [
+                ("लंबी शादी के लिए सबसे आरामदायक क्या है?", "आमतौर पर अनारकली सबसे आरामदायक होती है। साड़ी पहनने की आदत हो तो हल्की साड़ी दूसरे नंबर पर है।"),
+                ("सेमी-स्टिच्ड का क्या मतलब है?", "आउटफिट आधा तैयार होता है, और उसे दर्ज़ी से फिटिंग करवानी पड़ती है, आमतौर पर ब्लाउज़ और लहंगे की कमर।"),
+                ("क्या एक ही आउटफिट दो फंक्शन में पहन सकती हूँ?", "हाँ। दुपट्टा, ज्वेलरी और फुटवियर बदल लें, लुक अलग लगेगा।"),
+            ],
+        },
+    },
+    {
+        "slug": "fabric-guide-cotton-rayon-georgette",
+        "date": "2026-12-06", "cat": "kurti", "photo": "hero2",
+        "links": [("Cotton kurtis", "कॉटन कुर्ती", "cotton kurti for women"),
+                  ("Rayon kurtis", "रेयॉन कुर्ती", "rayon kurti for women"),
+                  ("Georgette kurtis", "जॉर्जेट कुर्ती", "georgette kurti for women")],
+        "related": ["kurti-neckline-sleeve-guide", "saree-for-beginners"],
+        "en": {
+            "title": "Cotton, rayon or georgette: which fabric for Indian weather",
+            "label": "Fabric guide",
+            "desc": "A plain-language guide to cotton, rayon, georgette and polyester for kurtis and sets: how they feel, how they wash, and which season they suit.",
+            "card": "How each fabric feels, washes and wears, season by season.",
+            "intro": [
+                "The fabric decides whether a kurti is comfortable at 40 degrees or feels like a mistake by lunchtime. Listings often use confusing names, so here is what the common ones actually mean for you.",
+            ],
+            "sections": [
+                {"h": "The common fabrics", "bullets": [
+                    "Cotton: Breathable and easy to wash. Best for summer and daily wear. It can wrinkle, and a first wash can shrink it slightly.",
+                    "Rayon: Soft and drapes nicely. It feels cool but it is not as breathable as cotton. It can shrink, so wash it gently and check the care label.",
+                    "Georgette: Light and flowy, good for party and festive wear. It can be slippery to stitch and may need a lining.",
+                    "Polyester and blends: Resist wrinkles and are easy to maintain, but they hold heat. Better for short wear than for a hot day.",
+                    "Linen and linen blends: Very breathable and stylish in summer, but they wrinkle easily.",
+                ]},
+                {"h": "Match the fabric to the season", "bullets": [
+                    "Summer: Cotton and linen first, then rayon. Avoid heavy polyester.",
+                    "Monsoon: Quick-drying rayon and polyester blends are practical, as cotton can take long to dry.",
+                    "Winter: Cotton-blend with a jacket or shrug on top, or a thicker fabric like a woollen blend, for layering.",
+                ]},
+                {"h": "How to read a listing", "paras": [
+                    "Read the fabric line in the description, not just the title. Words like cotton blend, rayon blend and viscose mean a mix, and the percentage affects how it feels.",
+                    "Check the care instructions. A fabric that needs dry cleaning is a poor choice for a kurti you plan to wear every week.",
+                ]},
+            ],
+            "faq": [
+                ("Which fabric is best for daily office wear?", "Cotton or a cotton blend. It is breathable, easy to wash and comfortable through the day."),
+                ("Does cotton shrink?", "It can, especially in the first wash. Size up if you are between sizes, or wash in cold water."),
+                ("Is rayon the same as viscose?", "They are closely related. Viscose is a type of rayon, and the terms are often used interchangeably in listings."),
+            ],
+        },
+        "hi": {
+            "title": "कॉटन, रेयॉन या जॉर्जेट: भारतीय मौसम के लिए कौन-सा फैब्रिक",
+            "label": "फैब्रिक गाइड",
+            "desc": "कुर्ती और सेट के लिए कॉटन, रेयॉन, जॉर्जेट और पॉलिएस्टर की आसान गाइड: ये कैसे लगते हैं, कैसे धुलते हैं, और किस मौसम में सूट करते हैं।",
+            "card": "हर फैब्रिक का एहसास, धुलाई और मौसम के हिसाब से इस्तेमाल।",
+            "intro": [
+                "फैब्रिक ही तय करता है कि 40 डिग्री में कुर्ती आरामदायक रहेगी या दोपहर तक ग़लत फ़ैसला लगेगी। लिस्टिंग में नाम अक्सर उलझाने वाले होते हैं, इसलिए यहाँ देखिए कि आम फैब्रिक का आपके लिए असल में क्या मतलब है।",
+            ],
+            "sections": [
+                {"h": "आम फैब्रिक", "bullets": [
+                    "कॉटन: हवादार और धोने में आसान। गर्मी और रोज़ के लिए सबसे अच्छा। इसमें सिलवटें पड़ सकती हैं, और पहली धुलाई में थोड़ा सिकुड़ सकता है।",
+                    "रेयॉन: मुलायम और अच्छी तरह लटकने वाला। ठंडा लगता है पर कॉटन जितना हवादार नहीं होता। सिकुड़ सकता है, इसलिए हल्के हाथ से धोएँ और केयर लेबल देखें।",
+                    "जॉर्जेट: हल्का और लहराता हुआ, पार्टी और त्योहार के लिए अच्छा। सिलाई में फिसलन वाला होता है और अस्तर की ज़रूरत पड़ सकती है।",
+                    "पॉलिएस्टर और ब्लेंड: सिलवटें कम पड़ती हैं और रखरखाव आसान है, पर गर्मी रोकते हैं। गर्म दिन से ज़्यादा थोड़ी देर पहनने के लिए ठीक।",
+                    "लिनन और लिनन ब्लेंड: बहुत हवादार और गर्मी में स्टाइलिश, पर आसानी से सिलवट पड़ती हैं।",
+                ]},
+                {"h": "मौसम के हिसाब से फैब्रिक", "bullets": [
+                    "गर्मी: पहले कॉटन और लिनन, फिर रेयॉन। भारी पॉलिएस्टर से बचें।",
+                    "बारिश: जल्दी सूखने वाले रेयॉन और पॉलिएस्टर ब्लेंड व्यावहारिक हैं, क्योंकि कॉटन को सूखने में समय लग सकता है।",
+                    "सर्दी: कॉटन-ब्लेंड के ऊपर जैकेट या श्रग, या ऊनी ब्लेंड जैसा मोटा फैब्रिक, लेयरिंग के लिए।",
+                ]},
+                {"h": "लिस्टिंग कैसे पढ़ें", "paras": [
+                    "सिर्फ़ टाइटल नहीं, डिस्क्रिप्शन में फैब्रिक वाली लाइन पढ़ें। कॉटन ब्लेंड, रेयॉन ब्लेंड और विस्कोस जैसे शब्दों का मतलब मिश्रण होता है, और प्रतिशत से एहसास बदल जाता है।",
+                    "केयर इंस्ट्रक्शन देखें। जिस फैब्रिक को ड्राई क्लीनिंग चाहिए, वो उस कुर्ती के लिए ख़राब चुनाव है जिसे आप हर हफ़्ते पहनना चाहती हैं।",
+                ]},
+            ],
+            "faq": [
+                ("रोज़ ऑफिस के लिए सबसे अच्छा फैब्रिक कौन-सा है?", "कॉटन या कॉटन ब्लेंड। ये हवादार है, धोने में आसान और पूरे दिन आरामदायक।"),
+                ("क्या कॉटन सिकुड़ता है?", "हाँ, ख़ासकर पहली धुलाई में। दो साइज़ के बीच हों तो बड़ा साइज़ लें, या ठंडे पानी में धोएँ।"),
+                ("क्या रेयॉन और विस्कोस एक ही हैं?", "दोनों बहुत करीब हैं। विस्कोस रेयॉन का ही एक प्रकार है, और लिस्टिंग में दोनों शब्द अक्सर एक-दूसरे की जगह इस्तेमाल होते हैं।"),
+            ],
+        },
+    },
+    {
+        "slug": "plain-kurta-set-four-ways",
+        "date": "2026-12-06", "cat": "coord", "photo": "cat-coord",
+        "links": [("Plain kurta sets", "सादे कुर्ता सेट", "plain kurta set for women"),
+                  ("Printed dupattas", "प्रिंटेड दुपट्टा", "printed dupatta for women"),
+                  ("Juttis for women", "महिलाओं की जूती", "jutti for women")],
+        "related": ["kurti-neckline-sleeve-guide", "wedding-guest-lehenga-saree-anarkali"],
+        "en": {
+            "title": "One plain kurta set, four looks",
+            "label": "Style notes",
+            "desc": "How to style one plain kurta set four different ways with a dupatta, a jacket, footwear and jewellery, so one outfit works for office, family and festivals.",
+            "card": "Office, family lunch, festival and evening, from one plain set.",
+            "intro": [
+                "A plain kurta set in a solid colour is the most useful thing in a budget wardrobe, because the accessories do the work. Change the dupatta, the footwear and the jewellery, and the same set looks different each time.",
+            ],
+            "sections": [
+                {"h": "Four looks from one set", "bullets": [
+                    "Office: Wear it as it is, with flat sandals or closed flats and small studs. Add a light blazer if the office is cold.",
+                    "Family lunch: Add a printed or contrast dupatta and a pair of juttis. Light, colourful and comfortable.",
+                    "Festival: Add a heavier dupatta with some embroidery, jhumkas and a bindi. Dressed up without a new outfit.",
+                    "Evening outing: Skip the dupatta, add a long jacket or a shrug in a contrast colour and statement earrings.",
+                ]},
+                {"h": "What to buy once, and reuse", "bullets": [
+                    "Two or three dupattas in different colours and weights.",
+                    "A pair of juttis and a pair of flat sandals.",
+                    "One pair of jhumkas and one pair of studs.",
+                    "A long shrug or jacket for layering.",
+                ]},
+                {"h": "Colour tips", "paras": [
+                    "Neutral and solid colours like navy, maroon, bottle green or black pair with most dupattas. If the set already has heavy print or embroidery, keep the dupatta plain.",
+                    "Choose accessories in one or two shades from the set, rather than many colours at once, so the look feels put together.",
+                ]},
+            ],
+            "faq": [
+                ("What colour is the most versatile for a kurta set?", "Deep neutrals like navy, maroon, bottle green or black. They go with most dupattas and jewellery."),
+                ("How many dupattas do I need?", "Two or three is enough. Choose one plain, one printed, and one with embroidery."),
+                ("Can a plain set look festive?", "Yes. A heavier dupatta, jhumkas and juttis can make it festive."),
+            ],
+        },
+        "hi": {
+            "title": "एक सादा कुर्ता सेट, चार लुक",
+            "label": "स्टाइल नोट्स",
+            "desc": "दुपट्टे, जैकेट, फुटवियर और ज्वेलरी के साथ एक सादे कुर्ता सेट को चार अलग तरीकों से कैसे पहनें, ताकि एक आउटफिट ऑफिस, परिवार और त्योहार में चले।",
+            "card": "एक सादे सेट से ऑफिस, फैमिली लंच, त्योहार और शाम के लुक।",
+            "intro": [
+                "एक रंग का सादा कुर्ता सेट बजट वाली अलमारी की सबसे काम की चीज़ है, क्योंकि असली काम एक्सेसरीज़ करती हैं। दुपट्टा, फुटवियर और ज्वेलरी बदलिए, और वही सेट हर बार अलग दिखता है।",
+            ],
+            "sections": [
+                {"h": "एक सेट से चार लुक", "bullets": [
+                    "ऑफिस: जैसा है वैसा पहनें, फ्लैट सैंडल या बंद फ्लैट्स और छोटे स्टड के साथ। ऑफिस ठंडा हो तो हल्का ब्लेज़र जोड़ लें।",
+                    "फैमिली लंच: प्रिंटेड या कंट्रास्ट दुपट्टा और जूती जोड़ें। हल्का, रंगीन और आरामदायक।",
+                    "त्योहार: कढ़ाई वाला भारी दुपट्टा, झुमके और बिंदी जोड़ें। नया आउटफिट लिए बिना सजा हुआ लुक।",
+                    "शाम की आउटिंग: दुपट्टा छोड़ें, कंट्रास्ट रंग का लंबा जैकेट या श्रग और स्टेटमेंट ईयररिंग्स जोड़ें।",
+                ]},
+                {"h": "एक बार खरीदें, बार-बार इस्तेमाल करें", "bullets": [
+                    "अलग-अलग रंग और वज़न के दो-तीन दुपट्टे।",
+                    "एक जोड़ी जूती और एक जोड़ी फ्लैट सैंडल।",
+                    "एक जोड़ी झुमके और एक जोड़ी स्टड।",
+                    "लेयरिंग के लिए एक लंबा श्रग या जैकेट।",
+                ]},
+                {"h": "रंग के सुझाव", "paras": [
+                    "नेवी, मैरून, बोतल हरा या काला जैसे न्यूट्रल और गहरे रंग ज़्यादातर दुपट्टों के साथ जंचते हैं। अगर सेट में पहले से भारी प्रिंट या कढ़ाई है, तो दुपट्टा सादा रखें।",
+                    "एक्सेसरीज़ सेट के एक या दो शेड में चुनें, कई रंग एक साथ नहीं, ताकि लुक सधा हुआ लगे।",
+                ]},
+            ],
+            "faq": [
+                ("कुर्ता सेट के लिए सबसे बहुमुखी रंग कौन-सा है?", "नेवी, मैरून, बोतल हरा या काला जैसे गहरे न्यूट्रल। ये ज़्यादातर दुपट्टों और ज्वेलरी के साथ चलते हैं।"),
+                ("कितने दुपट्टे चाहिए?", "दो-तीन काफ़ी हैं। एक सादा, एक प्रिंटेड और एक कढ़ाई वाला चुनें।"),
+                ("क्या सादा सेट त्योहारी लग सकता है?", "हाँ। भारी दुपट्टा, झुमके और जूती उसे त्योहारी बना देते हैं।"),
+            ],
+        },
+    },
+]
