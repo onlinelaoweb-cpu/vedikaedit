@@ -72,6 +72,18 @@
   .split-bar { display: flex; gap: 3px; height: 14px; border-radius: 999px; overflow: hidden; margin: 6px 0 18px; }
   .split-bar span { min-width: 6px; }
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 10px; vertical-align: baseline; }
+
+  .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; padding-block: 40px 16px; }
+  .ccard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; overflow: hidden; min-width: 0; }
+  .ccard img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  .cbody { display: flex; flex-direction: column; gap: 8px; padding: 16px; flex: 1; }
+  .cbody h2 { font-size: 1.1rem; line-height: 1.25; }
+  .cbody p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
+  .ctag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .cbtn { align-self: flex-start; text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); color: var(--ink); }
+  .cbtn:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .cnote { padding-block: 8px 56px; }
+  @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2 { font-size: 0.98rem; } .cbody p { display: none; } }
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
   .amz { text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); }
   .amz:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
