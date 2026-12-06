@@ -5,7 +5,9 @@ window.VE_CONFIG = {
   // Contact email (About page aur footer mein dikhega). Khali chhodo to nahi dikhega.
   email: "thevedikaedit@gmail.com",
   // Microsoft Clarity project ID (free analytics). Khali chhodo to Clarity band rahega.
-  clarity: "zoi0193k1g"
+  clarity: "zoi0193k1g",
+  // Google Analytics 4 Measurement ID (G-XXXXXXXXXX). Khali chhodo to GA band rahega.
+  ga: "G-4WRLC140NR"
 };
 (function () {
   var cfg = window.VE_CONFIG;
@@ -17,6 +19,17 @@ window.VE_CONFIG = {
       t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
       y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, "clarity", "script", cfg.clarity);
+  }
+
+  // Google Analytics 4 (loads only if an ID is set above).
+  if (cfg.ga && /^G-[A-Z0-9]{6,12}$/.test(cfg.ga)) {
+    var gs = document.createElement("script");
+    gs.async = true; gs.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(cfg.ga);
+    document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", cfg.ga, { anonymize_ip: true });
   }
 
   // Regional languages: open the current page through Google Translate's translate.goog proxy.
