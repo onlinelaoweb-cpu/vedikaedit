@@ -378,4 +378,152 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "jutti-size-fit-break-in",
+        "date": "2026-12-07", "cat": "jutti", "photo": "cat-jutti",
+        "links": [("Juttis for women", "महिलाओं की जूती", "jutti for women"),
+                  ("Cushioned insoles for juttis", "जूती के लिए कुशन इनसोल", "gel insole for women flats"),
+                  ("Soft heel-friendly flats", "आरामदायक फ्लैट्स", "soft flats for women")],
+        "related": ["plain-kurta-set-four-ways", "wedding-guest-lehenga-saree-anarkali"],
+        "en": {
+            "title": "Juttis that fit: sizing and breaking them in",
+            "label": "Style notes",
+            "desc": "How to pick the right jutti size when buying online, what to check in the listing, and simple ways to break new juttis in without painful bites.",
+            "card": "Pick the right size online and avoid sore feet on the first wear.",
+            "intro": [
+                "Juttis go well with kurta sets, sarees and even jeans, but they have a reputation for biting. Most of that comes from a wrong size or from wearing them for a whole function on day one.",
+                "A little care while choosing and a few short wears at home make a big difference.",
+            ],
+            "sections": [
+                {"h": "Choosing the size online", "bullets": [
+                    "Measure your foot length on paper and compare it with the size chart in the listing, not just the size number you wear in other shoes.",
+                    "If your foot is wide or high at the top, go one size up. A jutti has little give across the widest part of the foot.",
+                    "Juttis with a closed back need a snug heel but not a tight one. Open-back or slip-on styles are more forgiving.",
+                    "Between two sizes, the bigger one is usually safer, because you can add a thin insole if it feels loose.",
+                ]},
+                {"h": "Check these in the listing", "bullets": [
+                    "Material of the sole and the inner lining: a soft lining is kinder to the skin.",
+                    "Whether it has a cushioned footbed. Flat, hard soles get tiring on long days.",
+                    "Customer photos and reviews that mention fit, since sizing differs between sellers.",
+                    "The return or exchange policy, in case the size is off.",
+                ]},
+                {"h": "Breaking them in", "paras": [
+                    "Wear the new pair at home for an hour or two over a few days, with socks if the style allows. This slowly softens the stiff parts.",
+                    "Put a small bandage or a gel strip on spots that usually rub, like the back of the heel or the little toe, before a long event. Do not save the first wear for the wedding day.",
+                ]},
+            ],
+            "faq": [
+                ("Should I buy a jutti one size bigger?", "If you are between sizes or have wide feet, yes. Check the foot length in the size chart first."),
+                ("How do I stop juttis from biting?", "Wear them at home for short spells first, and cover rub-prone spots with a soft bandage."),
+                ("Can I wear juttis with western outfits?", "Yes. Plain or lightly embroidered juttis look good with jeans, palazzos and long skirts."),
+            ],
+        },
+        "hi": {
+            "title": "सही नाप की जूती: साइज़ कैसे चुनें और कैसे नरम करें",
+            "label": "स्टाइल नोट्स",
+            "desc": "ऑनलाइन जूती का सही साइज़ कैसे चुनें, लिस्टिंग में क्या देखें, और नई जूती को बिना काटे पहनने लायक बनाने के आसान तरीके।",
+            "card": "ऑनलाइन सही साइज़ चुनें और पहली बार में पैर दर्द से बचें।",
+            "intro": [
+                "जूती कुर्ता सेट, साड़ी और जींस तक के साथ अच्छी लगती है, पर उसकी बदनामी है कि वो काटती है। ज़्यादातर बार वजह ग़लत साइज़ या पहले ही दिन पूरे फंक्शन में पहन लेना होती है।",
+                "चुनते समय थोड़ी सावधानी और घर पर कुछ बार छोटे-छोटे समय के लिए पहनना बड़ा फ़र्क डालता है।",
+            ],
+            "sections": [
+                {"h": "ऑनलाइन साइज़ कैसे चुनें", "bullets": [
+                    "काग़ज़ पर पैर की लंबाई नापें और लिस्टिंग के साइज़ चार्ट से मिलाएँ, सिर्फ़ दूसरे जूतों के नंबर पर भरोसा न करें।",
+                    "पैर चौड़ा हो या ऊपर से ऊँचा हो तो एक साइज़ बड़ा लें। जूती में पैर के सबसे चौड़े हिस्से पर खिंचाव की गुंजाइश कम होती है।",
+                    "बंद एड़ी वाली जूती में एड़ी पर पकड़ चाहिए, पर कसाव नहीं। खुली एड़ी या स्लिप-ऑन स्टाइल ज़्यादा आरामदायक रहते हैं।",
+                    "दो साइज़ के बीच हों तो बड़ा साइज़ ज़्यादातर सुरक्षित है, क्योंकि ढीलापन लगे तो पतला इनसोल लगाया जा सकता है।",
+                ]},
+                {"h": "लिस्टिंग में ये देखें", "bullets": [
+                    "तलवे और अंदर की लाइनिंग का मटीरियल: मुलायम लाइनिंग त्वचा के लिए बेहतर रहती है।",
+                    "कुशन वाला फुटबेड है या नहीं। सपाट और सख़्त तलवा लंबे दिन में थका देता है।",
+                    "ग्राहकों की फोटो और रिव्यू जिनमें फिटिंग का ज़िक्र हो, क्योंकि अलग-अलग विक्रेताओं का साइज़ अलग होता है।",
+                    "रिटर्न या एक्सचेंज की शर्तें, ताकि साइज़ गड़बड़ निकले तो दिक्कत न हो।",
+                ]},
+                {"h": "नई जूती को नरम कैसे करें", "paras": [
+                    "नई जोड़ी को कुछ दिन घर पर एक-दो घंटे पहनें, स्टाइल इजाज़त दे तो मोज़े के साथ। इससे सख़्त हिस्से धीरे-धीरे नरम होते हैं।",
+                    "लंबे कार्यक्रम से पहले एड़ी के पीछे या छोटी उँगली जैसी जगहों पर, जहाँ रगड़ लगती है, छोटी पट्टी या जेल स्ट्रिप लगा लें। पहली बार शादी वाले दिन के लिए न बचाएँ।",
+                ]},
+            ],
+            "faq": [
+                ("क्या जूती एक साइज़ बड़ी लेनी चाहिए?", "अगर आप दो साइज़ के बीच हैं या पैर चौड़ा है तो हाँ। पहले साइज़ चार्ट में पैर की लंबाई ज़रूर देखें।"),
+                ("जूती काटने से कैसे रोकें?", "पहले घर पर थोड़ी-थोड़ी देर पहनें और रगड़ वाली जगहों पर मुलायम पट्टी लगा लें।"),
+                ("क्या जूती वेस्टर्न कपड़ों के साथ पहन सकते हैं?", "हाँ। सादी या हल्की कढ़ाई वाली जूती जींस, पलाज़ो और लंबी स्कर्ट के साथ अच्छी लगती है।"),
+            ],
+        },
+    },
+    {
+        "slug": "wash-store-woollens-at-home",
+        "date": "2026-12-07", "cat": "jacket", "photo": "g-winter",
+        "links": [("Woollen wash detergent", "ऊनी कपड़ों का डिटर्जेंट", "woolwash liquid detergent for woollens"),
+                  ("Garment storage covers", "कपड़े रखने के कवर", "garment storage cover for clothes"),
+                  ("Cardigans for women", "महिलाओं के कार्डिगन", "cardigan for women")],
+        "related": ["fabric-guide-cotton-rayon-georgette", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "How to wash and store woollens at home",
+            "label": "Care guide",
+            "desc": "Simple steps to hand wash sweaters, cardigans and shawls at home, dry them without stretching, and store them so they stay soft until next winter.",
+            "card": "Hand wash, dry flat and store sweaters and shawls the right way.",
+            "intro": [
+                "Woollen clothes are an investment even on a small budget, and most damage comes from hot water, wringing and hanging wet pieces. A gentle routine keeps them soft and in shape for several winters.",
+                "Always read the care label first. If it says dry clean only, follow that.",
+            ],
+            "sections": [
+                {"h": "Washing step by step", "bullets": [
+                    "Use cool or lukewarm water and a mild detergent made for woollens, or a gentle shampoo in a pinch.",
+                    "Turn the garment inside out and press it gently in the water. Do not rub or twist.",
+                    "Soak for ten to fifteen minutes, then rinse in water of the same temperature until the soap is gone.",
+                    "Press out the water with your palms. Do not wring.",
+                ]},
+                {"h": "Drying without stretching", "bullets": [
+                    "Roll the piece in a clean dry towel to absorb extra water.",
+                    "Lay it flat on a dry towel or a mesh rack, shaped to its original size.",
+                    "Dry in shade with air around it. Direct sun can fade colours and harden the fibre.",
+                    "Do not hang a wet sweater, as the weight pulls it out of shape.",
+                ]},
+                {"h": "Storing until next winter", "paras": [
+                    "Make sure each piece is fully dry and clean before storing. Dirt and sweat attract moths.",
+                    "Fold them, do not hang, and keep them in a cloth bag or breathable cover with neem leaves or a moth repellent. Avoid sealing damp pieces in plastic.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wash a sweater in a washing machine?", "Only if the label allows it. Use a wool or delicate cycle, cold water and a mesh bag. Hand washing is safer."),
+                ("Why does my sweater shrink?", "Hot water and rough handling make wool fibres tighten. Cool water and gentle pressing prevent most shrinking."),
+                ("How do I remove pilling?", "Use a fabric shaver or a soft comb made for woollens, and go gently on a flat surface."),
+            ],
+        },
+        "hi": {
+            "title": "ऊनी कपड़े घर पर कैसे धोएँ और रखें",
+            "label": "देखभाल गाइड",
+            "desc": "स्वेटर, कार्डिगन और शॉल को घर पर हाथ से धोने, बिना खिंचे सुखाने और अगली सर्दी तक नरम रखने के आसान तरीके।",
+            "card": "स्वेटर और शॉल को सही तरीके से धोएँ, सुखाएँ और रखें।",
+            "intro": [
+                "छोटे बजट में भी ऊनी कपड़े एक निवेश जैसे होते हैं, और ज़्यादातर नुकसान गरम पानी, निचोड़ने और गीले कपड़े टाँगने से होता है। हल्के हाथ की देखभाल इन्हें कई सर्दियों तक नरम और सही शेप में रखती है।",
+                "सबसे पहले केयर लेबल पढ़ें। अगर उस पर ड्राई क्लीन लिखा है तो वही करें।",
+            ],
+            "sections": [
+                {"h": "धोने का तरीका, कदम-दर-कदम", "bullets": [
+                    "ठंडा या गुनगुना पानी और ऊनी कपड़ों के लिए बना हल्का डिटर्जेंट लें, ज़रूरत पड़े तो हल्का शैम्पू भी चलेगा।",
+                    "कपड़े को उलटा करें और पानी में हल्के से दबाएँ। रगड़ें या मरोड़ें नहीं।",
+                    "दस-पंद्रह मिनट भिगोएँ, फिर उसी तापमान के पानी में साबुन निकलने तक खँगालें।",
+                    "हथेलियों से दबाकर पानी निकालें। निचोड़ें नहीं।",
+                ]},
+                {"h": "बिना खिंचे सुखाना", "bullets": [
+                    "एक साफ़ सूखे तौलिये में लपेटकर बचा हुआ पानी सोख लें।",
+                    "उसे सूखे तौलिये या जाली वाले स्टैंड पर सपाट फैलाएँ और असली नाप में सेट कर दें।",
+                    "छाँव में हवा लगने वाली जगह पर सुखाएँ। सीधी धूप रंग उड़ा सकती है और रेशे को सख़्त कर देती है।",
+                    "गीला स्वेटर टाँगें नहीं, उसका वज़न उसे खींचकर बिगाड़ देता है।",
+                ]},
+                {"h": "अगली सर्दी तक रखना", "paras": [
+                    "रखने से पहले हर कपड़ा पूरी तरह सूखा और साफ़ होना चाहिए। गंदगी और पसीना कीड़ों को बुलाते हैं।",
+                    "उन्हें तह करके रखें, टाँगें नहीं, और कपड़े की थैली या हवादार कवर में नीम की पत्तियों या कीड़ा-रोधी गोली के साथ रखें। नमी वाले कपड़े प्लास्टिक में बंद न करें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या स्वेटर वॉशिंग मशीन में धो सकते हैं?", "सिर्फ़ तब जब लेबल इजाज़त दे। वूल या डेलिकेट साइकल, ठंडा पानी और जाली वाला बैग इस्तेमाल करें। हाथ से धोना ज़्यादा सुरक्षित है।"),
+                ("स्वेटर सिकुड़ क्यों जाता है?", "गरम पानी और रगड़ने से ऊन के रेशे कस जाते हैं। ठंडा पानी और हल्के हाथ से दबाना ज़्यादातर सिकुड़न रोक देता है।"),
+                ("गोलियाँ (पिलिंग) कैसे हटाएँ?", "ऊनी कपड़ों के लिए बना फैब्रिक शेवर या मुलायम कंघी इस्तेमाल करें और कपड़ा सपाट रखकर हल्के हाथ से चलाएँ।"),
+            ],
+        },
+    },
 ]
