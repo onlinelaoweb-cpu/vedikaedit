@@ -528,7 +528,7 @@ ARTICLES = [
     },
     {
         "slug": "winter-party-dress-stay-warm",
-        "date": "2026-12-08", "cat": "dress", "photo": "cat-dress",
+        "date": "2026-12-08", "cat": "dress", "photo": "g-winterparty",
         "links": [("Full-sleeve dresses", "फुल स्लीव ड्रेस", "full sleeve party dress for women"),
                   ("Warm stockings", "गरम स्टॉकिंग्स", "winter stockings for women"),
                   ("Long coats for women", "महिलाओं के लंबे कोट", "long coat for women winter")],
@@ -606,7 +606,7 @@ ARTICLES = [
     },
     {
         "slug": "wedding-bag-potli-clutch-sling",
-        "date": "2026-12-08", "cat": "bag", "photo": "cat-bag",
+        "date": "2026-12-08", "cat": "bag", "photo": "g-clutch",
         "links": [("Potli bags", "पोटली बैग", "potli bag for women wedding"),
                   ("Party clutches", "पार्टी क्लच", "party clutch for women"),
                   ("Small sling bags", "छोटे स्लिंग बैग", "small sling bag for women party")],
