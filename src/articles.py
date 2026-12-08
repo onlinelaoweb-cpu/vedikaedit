@@ -526,4 +526,154 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "winter-party-dress-stay-warm",
+        "date": "2026-12-08", "cat": "dress", "photo": "cat-dress",
+        "links": [("Full-sleeve dresses", "फुल स्लीव ड्रेस", "full sleeve party dress for women"),
+                  ("Warm stockings", "गरम स्टॉकिंग्स", "winter stockings for women"),
+                  ("Long coats for women", "महिलाओं के लंबे कोट", "long coat for women winter")],
+        "related": ["wash-store-woollens-at-home", "fabric-guide-cotton-rayon-georgette"],
+        "en": {
+            "title": "Party dresses in winter: how to look festive and stay warm",
+            "label": "Winter guide",
+            "desc": "How to choose and layer a dress for Christmas, New Year and winter parties: warm fabrics, sleeves, jackets, stockings and footwear that work together.",
+            "card": "Warm fabrics and smart layers for Christmas and New Year parties.",
+            "intro": [
+                "Christmas and New Year parties come right in the middle of the cold season, and a thin dress that looks lovely in the mirror can feel miserable on a terrace at night. You do not have to hide it under a bulky sweater either.",
+                "Plan the dress and the warm layers together, before you order, and the whole look will feel intentional.",
+            ],
+            "sections": [
+                {"h": "Pick a warmer dress to begin with", "bullets": [
+                    "Velvet: Looks festive without much extra work and feels warmer than most light party fabrics.",
+                    "Knit or sweater dress: Comfortable and warm. Add a belt and statement earrings to make it party-ready.",
+                    "Full or long sleeves: They cut down on the layers you need, so the shape of the dress stays visible.",
+                    "Midi length: Covers more of the leg than a short dress and is easy to sit and move in.",
+                    "Sleeveless or satin slip styles: Keep them if you love them, but plan a warm layer that you will not mind wearing all evening.",
+                ]},
+                {"h": "Layers that do not spoil the look", "bullets": [
+                    "Long coat: The simplest option for travel and outdoor parties. A plain black, camel or maroon one goes with most dresses.",
+                    "Cropped jacket or blazer: Works well with a fitted or A-line dress and keeps the waist visible.",
+                    "Stockings or warm tights: Choose a skin-tone or black pair. Check the size chart so they do not slip down.",
+                    "Thin inner: A fitted thermal top can go under a full-sleeve dress, if the neckline is high enough to hide it.",
+                    "Closed footwear: Boots, closed pumps or ballet flats keep your feet warmer than open sandals.",
+                ]},
+                {"h": "Before you order", "paras": [
+                    "Read the fabric and lining details in the description. Two dresses that look alike in photos can be very different in thickness.",
+                    "Order early enough to try the full look at home, with the jacket and footwear on. Sit down, raise your arms and walk around, so there is time to exchange the size if something pulls.",
+                ]},
+            ],
+            "faq": [
+                ("Which dress fabric is good for a winter party?", "Velvet and thicker knits are practical choices. They look dressed up and are warmer than thin satin or chiffon."),
+                ("Can I wear a sleeveless dress in December?", "Yes, with a blazer or long coat. For an outdoor party at night, a full-sleeve dress is more comfortable."),
+                ("What footwear goes with a winter dress?", "Boots or closed pumps work well. If you will be standing or dancing for long, choose a low or flat heel."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दी में पार्टी ड्रेस: सजी भी दिखें और ठंड भी न लगे",
+            "label": "सर्दी गाइड",
+            "desc": "क्रिसमस, न्यू ईयर और सर्दी की पार्टी के लिए ड्रेस कैसे चुनें और लेयर करें: गरम फैब्रिक, स्लीव, जैकेट, स्टॉकिंग्स और फुटवियर।",
+            "card": "क्रिसमस और न्यू ईयर पार्टी के लिए गरम फैब्रिक और समझदार लेयरिंग।",
+            "intro": [
+                "क्रिसमस और न्यू ईयर की पार्टियाँ कड़ाके की सर्दी के बीच आती हैं। शीशे के सामने सुंदर लगने वाली पतली ड्रेस रात में छत पर ठिठुरा सकती है, और उसे मोटे स्वेटर के नीचे छिपाने का भी मन नहीं करता।",
+                "ऑर्डर करने से पहले ही ड्रेस और गरम लेयर साथ में सोच लें, तो पूरा लुक सोचा-समझा लगेगा।",
+            ],
+            "sections": [
+                {"h": "शुरुआत थोड़ी गरम ड्रेस से करें", "bullets": [
+                    "वेलवेट: बिना ज़्यादा मेहनत के त्योहारी लगता है और ज़्यादातर हल्के पार्टी फैब्रिक से गरम रहता है।",
+                    "निट या स्वेटर ड्रेस: आरामदायक और गरम। बेल्ट और स्टेटमेंट ईयररिंग्स जोड़ें, पार्टी लुक तैयार।",
+                    "फुल या लंबी स्लीव: ऊपर से कम लेयर लगती हैं, इसलिए ड्रेस की शेप दिखती रहती है।",
+                    "मिडी लंबाई: छोटी ड्रेस के मुक़ाबले पैर ज़्यादा ढकते हैं, और बैठना-चलना भी आसान रहता है।",
+                    "स्लीवलेस या साटन स्लिप ड्रेस: पसंद है तो ज़रूर पहनें, पर साथ में ऐसी गरम लेयर रखें जिसे पूरी शाम पहने रहने में दिक्कत न हो।",
+                ]},
+                {"h": "ऐसी लेयर जो लुक न बिगाड़े", "bullets": [
+                    "लंबा कोट: सफ़र और खुले में होने वाली पार्टी के लिए सबसे आसान। सादा काला, कैमल या मैरून कोट ज़्यादातर ड्रेस पर जंचता है।",
+                    "क्रॉप जैकेट या ब्लेज़र: फिटेड या ए-लाइन ड्रेस के साथ अच्छा लगता है और कमर की शेप दिखती है।",
+                    "स्टॉकिंग्स या गरम टाइट्स: स्किन टोन या काला रंग चुनें। साइज़ चार्ट देख लें ताकि नीचे न सरकें।",
+                    "पतला इनर: फुल स्लीव ड्रेस के नीचे फिटेड थर्मल टॉप पहन सकती हैं, बशर्ते गला इतना ऊँचा हो कि इनर न दिखे।",
+                    "बंद फुटवियर: बूट, बंद पंप्स या बैले फ्लैट्स खुले सैंडल से ज़्यादा गरम रहते हैं।",
+                ]},
+                {"h": "ऑर्डर करने से पहले", "paras": [
+                    "डिस्क्रिप्शन में फैब्रिक और अस्तर की जानकारी पढ़ें। फोटो में एक जैसी दिखने वाली दो ड्रेस की मोटाई में बड़ा फ़र्क हो सकता है।",
+                    "इतना पहले मँगवाएँ कि घर पर जैकेट और फुटवियर के साथ पूरा लुक पहनकर देख सकें। बैठें, हाथ ऊपर उठाएँ और थोड़ा चलें, ताकि कहीं खिंचाव लगे तो साइज़ बदलने का समय रहे।",
+                ]},
+            ],
+            "faq": [
+                ("सर्दी की पार्टी के लिए कौन-सा फैब्रिक अच्छा है?", "वेलवेट और मोटे निट व्यावहारिक हैं। ये सजे हुए लगते हैं और पतले साटन या शिफॉन से गरम रहते हैं।"),
+                ("क्या दिसंबर में स्लीवलेस ड्रेस पहन सकती हूँ?", "हाँ, ब्लेज़र या लंबे कोट के साथ। रात में खुले में पार्टी हो तो फुल स्लीव ड्रेस ज़्यादा आरामदायक रहेगी।"),
+                ("सर्दी की ड्रेस के साथ कौन-सा फुटवियर पहनें?", "बूट या बंद पंप्स अच्छे लगते हैं। देर तक खड़े रहना या डांस करना हो तो नीची या फ्लैट हील चुनें।"),
+            ],
+        },
+    },
+    {
+        "slug": "wedding-bag-potli-clutch-sling",
+        "date": "2026-12-08", "cat": "bag", "photo": "cat-bag",
+        "links": [("Potli bags", "पोटली बैग", "potli bag for women wedding"),
+                  ("Party clutches", "पार्टी क्लच", "party clutch for women"),
+                  ("Small sling bags", "छोटे स्लिंग बैग", "small sling bag for women party")],
+        "related": ["wedding-guest-lehenga-saree-anarkali", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Potli, clutch or sling: which bag to carry to a wedding",
+            "label": "Wedding guide",
+            "desc": "How to choose a wedding guest bag: when a potli, clutch or sling works best, which colour to pick, what size you need and what to check before buying.",
+            "card": "Choose a wedding bag that holds your phone and matches your outfit.",
+            "intro": [
+                "The bag is usually the last thing anyone thinks about before a wedding, and then the phone does not fit in it. A good choice is small enough to look neat and roomy enough for what you really carry.",
+                "Potli, clutch and sling each suit a different kind of day.",
+            ],
+            "sections": [
+                {"h": "Which one for which day", "bullets": [
+                    "Potli: A drawstring pouch that looks natural with lehengas, sarees and anarkalis. It hangs from the wrist, so keep it light.",
+                    "Clutch: A structured, polished choice for receptions and cocktail evenings. One with a detachable chain is handy when you need both hands.",
+                    "Small sling: The practical pick for long functions, travel between venues and anyone looking after others. Choose a slim chain or an embellished strap so it still looks festive.",
+                ]},
+                {"h": "Colour and style", "bullets": [
+                    "Gold, silver or beige: One bag in these shades can be repeated with many outfits.",
+                    "Match the metal: Pick a gold-toned bag with gold jewellery and zari, and silver with silver work.",
+                    "Contrast: With a plain outfit, a bright embroidered potli adds colour.",
+                    "Keep one thing simple: If the outfit is heavily worked, a plainer bag looks better.",
+                ]},
+                {"h": "Check the size before you buy", "paras": [
+                    "Listing photos can make a bag look bigger than it is. Read the length and height in the description, and mark those measurements on paper next to your phone.",
+                    "Also check the opening, the closure and the strap. A potli with a stiff drawstring or a clutch with a narrow mouth is annoying to use all evening. Pack only the essentials: phone, a little cash or a card, lipstick, safety pins and tissues.",
+                ]},
+            ],
+            "faq": [
+                ("Which bag goes with a lehenga?", "A potli is the most natural match. An embellished clutch also looks good, especially at a reception."),
+                ("Which colour bag is the most versatile for weddings?", "A gold or antique gold bag works with most ethnic outfits. Choose silver if your jewellery is mostly silver-toned."),
+                ("Will my phone fit in a potli or clutch?", "Not always. Compare the listed measurements with your phone, including its cover, before ordering."),
+            ],
+        },
+        "hi": {
+            "title": "पोटली, क्लच या स्लिंग: शादी में कौन-सा बैग लेकर जाएँ",
+            "label": "शादी गाइड",
+            "desc": "शादी में मेहमान के लिए बैग कैसे चुनें: पोटली, क्लच या स्लिंग कब ठीक है, कौन-सा रंग लें, कितना साइज़ चाहिए और खरीदने से पहले क्या देखें।",
+            "card": "ऐसा बैग चुनें जिसमें फोन आए और आउटफिट से मेल भी खाए।",
+            "intro": [
+                "शादी की तैयारी में बैग की बारी सबसे आख़िर में आती है, और फिर पता चलता है कि उसमें फोन ही नहीं आ रहा। सही बैग वो है जो दिखने में सुघड़ हो और जिसमें आपकी ज़रूरत का सामान आ जाए।",
+                "पोटली, क्लच और स्लिंग, तीनों अलग तरह के मौकों के लिए अच्छे हैं।",
+            ],
+            "sections": [
+                {"h": "किस मौके पर कौन-सा", "bullets": [
+                    "पोटली: डोरी वाली थैली जो लहंगे, साड़ी और अनारकली के साथ सहज लगती है। कलाई पर लटकती है, इसलिए हल्की रखें।",
+                    "क्लच: रिसेप्शन और कॉकटेल शाम के लिए सलीकेदार चुनाव। निकलने वाली चेन हो तो दोनों हाथ खाली रखने में आसानी रहती है।",
+                    "छोटा स्लिंग: लंबे फंक्शन, एक वेन्यू से दूसरे वेन्यू के सफ़र और घर वालों को संभालने वालों के लिए सबसे काम का। पतली चेन या सजी हुई पट्टी वाला लें ताकि त्योहारी लगे।",
+                ]},
+                {"h": "रंग और स्टाइल", "bullets": [
+                    "गोल्ड, सिल्वर या बेज: इन रंगों का एक बैग कई आउटफिट के साथ दोहराया जा सकता है।",
+                    "धातु का रंग मिलाएँ: सोने जैसी ज्वेलरी और ज़री के साथ गोल्डन बैग, और चाँदी जैसे काम के साथ सिल्वर।",
+                    "कंट्रास्ट: सादे आउटफिट पर चटक कढ़ाई वाली पोटली रंग भर देती है।",
+                    "एक चीज़ सादी रखें: आउटफिट पर भारी काम हो तो सादा बैग ज़्यादा अच्छा लगता है।",
+                ]},
+                {"h": "खरीदने से पहले साइज़ जाँचें", "paras": [
+                    "फोटो में बैग असल से बड़ा लग सकता है। डिस्क्रिप्शन में लंबाई और ऊँचाई पढ़ें, और काग़ज़ पर वही नाप बनाकर अपने फोन से मिलाएँ।",
+                    "बैग का मुँह, बंद करने का तरीका और पट्टी भी देखें। सख़्त डोरी वाली पोटली या तंग मुँह वाला क्लच पूरी शाम परेशान करता है। साथ में बस ज़रूरी सामान रखें: फोन, थोड़े पैसे या कार्ड, लिपस्टिक, सेफ़्टी पिन और टिश्यू।",
+                ]},
+            ],
+            "faq": [
+                ("लहंगे के साथ कौन-सा बैग अच्छा लगता है?", "पोटली सबसे सहज लगती है। सजा हुआ क्लच भी अच्छा है, ख़ासकर रिसेप्शन में।"),
+                ("शादियों के लिए सबसे ज़्यादा काम आने वाला रंग कौन-सा है?", "गोल्ड या एंटीक गोल्ड ज़्यादातर पारंपरिक कपड़ों के साथ चलता है। ज्वेलरी ज़्यादातर चाँदी जैसी हो तो सिल्वर लें।"),
+                ("क्या पोटली या क्लच में फोन आ जाएगा?", "हर बार नहीं। ऑर्डर से पहले लिस्टिंग का नाप अपने कवर लगे फोन से मिला लें।"),
+            ],
+        },
+    },
 ]
