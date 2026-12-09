@@ -38,7 +38,7 @@ COLLECTION = [
     {
         "url": "https://www.amazon.in/dp/B01MCQLN7X",
         "cat": "jhumka",
-        "photo": "cat-jhumka",
+        "photo": "g-oxidised",
         "en": {"tag": "Jhumka", "name": "Shining Diva pink stone and pearl jhumki, gold-tone",
                "note": "A layered jhumki with pearl detailing and a pink drop, for weddings and festive wear."},
         "hi": {"tag": "झुमका", "name": "शाइनिंग दिवा पिंक स्टोन और पर्ल झुमकी, गोल्ड-टोन",
@@ -47,7 +47,7 @@ COLLECTION = [
     {
         "url": "https://www.amazon.in/dp/B0HJ54CJGT",
         "cat": "kurti",
-        "photo": "cat-kurti",
+        "photo": "g-redkurti",
         "en": {"tag": "Kurti combo", "name": "Pinkmint printed cotton blend short kurtis, pack of 3",
                "note": "Round neck and three-quarter sleeves, an easy set for daily, college and office wear."},
         "hi": {"tag": "कुर्ती कॉम्बो", "name": "पिंकमिंट प्रिंटेड कॉटन ब्लेंड शॉर्ट कुर्ती, 3 का पैक",
