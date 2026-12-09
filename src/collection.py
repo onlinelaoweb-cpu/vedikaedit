@@ -71,4 +71,13 @@ COLLECTION = [
         "hi": {"tag": "सलवार सूट", "name": "अन्नी डिज़ाइनर स्काई ब्लू एम्ब्रॉयडरी कुर्ता, फर्शी सलवार और दुपट्टा सेट",
                "note": "विस्कोस ब्लेंड का तीन-पीस सेट, बेल स्लीव और स्लिट वाला राउंड नेक। हल्की कढ़ाई, ऑफिस, पार्टी और शादी के लिए।"},
     },
+    {
+        "url": "https://www.amazon.in/dp/B0FJG53WD7",
+        "cat": "kurti",
+        "photo": "cat-kurti",
+        "en": {"tag": "Kurta set", "name": "Meera Fab green printed cotton blend straight kurta with palazzo and dupatta",
+               "note": "A knee-length kurta with a V neck and three-quarter sleeves, paired with palazzo and a dupatta. Easy for daily, office and festive wear."},
+        "hi": {"tag": "कुर्ता सेट", "name": "मीरा फैब ग्रीन प्रिंटेड कॉटन ब्लेंड स्ट्रेट कुर्ता, पलाज़ो और दुपट्टा",
+               "note": "वी नेक और थ्री-फोर्थ स्लीव वाला घुटनों तक का कुर्ता, पलाज़ो और दुपट्टे के साथ। रोज़, ऑफिस और त्योहार के लिए।"},
+    },
 ]
