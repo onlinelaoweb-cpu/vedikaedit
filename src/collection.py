@@ -38,7 +38,7 @@ COLLECTION = [
     {
         "url": "https://www.amazon.in/dp/B01MCQLN7X",
         "cat": "jhumka",
-        "photo": "g-oxidised",
+        "photo": "g-goldjhumka",
         "en": {"tag": "Jhumka", "name": "Shining Diva pink stone and pearl jhumki, gold-tone",
                "note": "A layered jhumki with pearl detailing and a pink drop, for weddings and festive wear."},
         "hi": {"tag": "झुमका", "name": "शाइनिंग दिवा पिंक स्टोन और पर्ल झुमकी, गोल्ड-टोन",
