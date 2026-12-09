@@ -35,4 +35,13 @@ COLLECTION = [
         "hi": {"tag": "लहंगा", "name": "ज़री वीव वाला कॉटन सिल्क ब्लेंड लहंगा चोली दुपट्टा सेट",
                "note": "पिस्ता ग्रीन लहंगा, कंट्रास्ट दुपट्टा और ज़री बॉर्डर। अनस्टिच्ड ब्लाउज़ पीस के साथ, फ्री साइज़।"},
     },
+    {
+        "url": "https://www.amazon.in/dp/B01MCQLN7X",
+        "cat": "jhumka",
+        "photo": "cat-jhumka",
+        "en": {"tag": "Jhumka", "name": "Shining Diva pink stone and pearl jhumki, gold-tone",
+               "note": "A layered jhumki with pearl detailing and a pink drop, for weddings and festive wear."},
+        "hi": {"tag": "झुमका", "name": "शाइनिंग दिवा पिंक स्टोन और पर्ल झुमकी, गोल्ड-टोन",
+               "note": "मोतियों के काम और गुलाबी ड्रॉप वाली लेयर्ड झुमकी, शादी और त्योहार के लिए।"},
+    },
 ]
