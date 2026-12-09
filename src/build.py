@@ -185,6 +185,26 @@ def gcard_thumb(slug, alt):
     n = PHOTO_OF.get(slug)
     return f'<span class="gthumb">{photo_img(n, alt)}</span>' if n else ""
 PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash). Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash)। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
+
+PICK_CSS = """
+  .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; padding-block: 24px 16px; }
+  .ccard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; overflow: hidden; min-width: 0; }
+  .ccard img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  .cbody { display: flex; flex-direction: column; gap: 8px; padding: 16px; flex: 1; }
+  .cbody h2, .cbody h3 { font-size: 1.05rem; line-height: 1.25; margin: 0; }
+  .cbody p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
+  .cbody .cwhy { color: var(--ink); font-style: italic; flex: 0; }
+  .ctag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .cbtn { align-self: flex-start; text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); color: var(--ink); }
+  .cbtn:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .ccard .cbtn { align-self: stretch; text-align: center; background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); padding: 12px 16px; }
+  .ccard .cbtn:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  .picks-more { padding-block: 8px; }
+  .inline-pick { max-width: 280px; margin-block: 8px 20px; }
+  .inline-pick .cgrid { display: block; padding-block: 6px; }
+  @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2, .cbody h3 { font-size: 0.95rem; } .cbody p { display: none; } .cbody .cwhy { display: none; } }
+"""
+
 PHOTO_CSS = """
   .guides.collapsed .xtra { display: none !important; }
   .more-btn { text-align: center; margin: 22px 0 0; }
@@ -302,6 +322,7 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
   .faq summary { cursor: pointer; font-weight: 600; }
   .faq p { margin: 8px 0 0; color: var(--muted); }
   .blog-list { padding-block: 40px 56px; }
+  .chips-b { padding-top: 10px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 32px; }
   .chip { text-decoration: none; padding: 7px 14px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 0.88rem; font-weight: 500; color: var(--ink); background: var(--surface); }
   .chip:hover { border-color: var(--accent); }
@@ -392,6 +413,20 @@ window.VE_CONFIG = {
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
     window.gtag("config", cfg.ga, { anonymize_ip: true });
+    // Count every outbound Amazon click: which product / which page block sent it.
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest ? e.target.closest("a[data-pick], a[data-q]") : null;
+      if (!a) return;
+      var pick = a.getAttribute("data-pick");
+      window.gtag("event", "affiliate_click", {
+        item: pick || ("search: " + (a.getAttribute("data-q") || "")).slice(0, 90),
+        kind: pick ? "product" : "search",
+        placement: a.getAttribute("data-where") || "other",
+        category: a.getAttribute("data-cat") || "",
+        page: location.pathname.slice(0, 80),
+        transport_type: "beacon"
+      });
+    }, true);
   }
 
   // Regional languages: open the current page through Google Translate's translate.goog proxy.
@@ -616,13 +651,13 @@ COLL_TXT = {
            "title": "Our Collection: hand-picked Amazon fashion finds",
            "desc": "Hand-picked budget fashion finds from Amazon India, added one by one by the Vedika Edit team.",
            "lede": "Pieces we like, added one at a time. Each button opens the product on Amazon.",
-           "btn": "View on Amazon", "all": "All", "cats_aria": "Filter by category", "empty": "No picks in this category yet. We are adding them one by one. Meanwhile you can browse it on Amazon.",
+           "btn": "Check price on Amazon", "all": "All", "cats_aria": "Filter by category", "bands_aria": "Filter by budget", "picks_h": "Fresh picks", "picks_p": "The newest pieces we added. Tap to see the latest price on Amazon.", "picks_all": "See the full collection", "why": "Our note", "empty": "No picks in this category yet. We are adding them one by one. Meanwhile you can browse it on Amazon.",
            "note": "Price and availability change on Amazon, so check the product page. As an Amazon Associate I earn from qualifying purchases."},
     "hi": {"nav": "कलेक्शन", "h1": "हमारा कलेक्शन", "label": "चुनी हुई पसंद",
            "title": "हमारा कलेक्शन: अमेज़न से चुने हुए फैशन फाइंड्स",
            "desc": "अमेज़न इंडिया से बजट फैशन की चुनी हुई चीज़ें, जो द वेदिका एडिट टीम एक-एक करके जोड़ती है।",
            "lede": "वो चीज़ें जो हमें पसंद हैं, एक-एक करके जोड़ी गई। हर बटन अमेज़न पर प्रोडक्ट खोलता है।",
-           "btn": "अमेज़न पर देखें", "all": "सभी", "cats_aria": "कैटेगरी से फ़िल्टर करें", "empty": "इस कैटेगरी में अभी कोई पसंद नहीं जुड़ी है। हम एक-एक करके जोड़ रहे हैं। तब तक आप इसे अमेज़न पर देख सकते हैं।",
+           "btn": "अमेज़न पर कीमत देखें", "all": "सभी", "cats_aria": "कैटेगरी से फ़िल्टर करें", "bands_aria": "बजट से फ़िल्टर करें", "picks_h": "आज के नए पिक्स", "picks_p": "सबसे नए जोड़े गए प्रोडक्ट। अमेज़न पर ताज़ा कीमत देखने के लिए टैप करें।", "picks_all": "पूरा कलेक्शन देखें", "why": "हमारी राय", "empty": "इस कैटेगरी में अभी कोई पसंद नहीं जुड़ी है। हम एक-एक करके जोड़ रहे हैं। तब तक आप इसे अमेज़न पर देख सकते हैं।",
            "note": "कीमत और उपलब्धता अमेज़न पर बदलती रहती है, इसलिए प्रोडक्ट पेज देख लें। एक अमेज़न एसोसिएट के रूप में मैं योग्य खरीदारी से कमाई करती हूँ।"},
 }
 
@@ -643,6 +678,36 @@ def _coll_href(url):
     return url
 
 
+BAND_TXT = {"budget": ("Budget-friendly", "बजट में"), "mid": ("Mid-range", "मिड-रेंज"), "premium": ("Premium", "प्रीमियम")}
+
+
+def pcard(p, lang, where, h="h3", note=True):
+    """One affiliate product card (photo, tag, name, note, optional own opinion, tracked button)."""
+    import re as _re
+    t = p[lang]
+    m = _re.search(r"/dp/([A-Z0-9]{10})", p["url"])
+    asin = m.group(1) if m else "x"
+    why = p.get("why", {}).get(lang, "")
+    why_html = f'<p class="cwhy">{esc(COLL_TXT[lang]["why"])}: {esc(why)}</p>' if why else ""
+    note_html = f'<p>{esc(t["note"])}</p>' if note else ""
+    band = f' data-band="{p["band"]}"' if p.get("band") else ""
+    return (f'<article class="ccard" data-cat="{p["cat"]}"{band}>{photo_img(p["photo"], t["name"])}'
+            f'<div class="cbody"><span class="ctag">{esc(t["tag"])}</span><{h}>{esc(t["name"])}</{h}>{note_html}{why_html}'
+            f'<a class="cbtn" data-pick="{asin}" data-where="{where}" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(COLL_TXT[lang]["btn"])} &rarr;</a></div></article>')
+
+
+def picks_section(lang, n=4):
+    if not COLLECTION:
+        return ""
+    c = COLL_TXT[lang]
+    items = list(reversed(COLLECTION))[:n]
+    cards = "".join(pcard(p, lang, "home", note=False) for p in items)
+    return (f'<section id="picks" aria-labelledby="picks-h"><div class="section-head"><span class="label">{esc(c["label"])}</span>'
+            f'<h2 id="picks-h">{esc(c["picks_h"])}</h2><p class="now">{esc(c["picks_p"])}</p></div>'
+            f'<div class="cgrid">{cards}</div>'
+            f'<p class="picks-more"><a class="cbtn" href="{fname(lang, "collection")}">{esc(c["picks_all"])} &rarr;</a></p></section>')
+
+
 def collection_page(lang):
     from i18n_ui import CAT_Q
     c = COLL_TXT[lang]
@@ -652,13 +717,14 @@ def collection_page(lang):
     for p in COLLECTION:
         assert p["cat"] in CAT_SLUGS, p["cat"]
         assert os.path.exists(os.path.join(HERE, "assets", "photos", p["photo"] + ".webp")), p["photo"]
-        t = p[lang]
-        cards += (f'<article class="ccard" data-cat="{p["cat"]}">{photo_img(p["photo"], t["name"])}'
-                  f'<div class="cbody"><span class="ctag">{esc(t["tag"])}</span><h2>{esc(t["name"])}</h2><p>{esc(t["note"])}</p>'
-                  f'<a class="cbtn" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(c["btn"])} &rarr;</a></div></article>')
+        cards += pcard(p, lang, "collection", h="h2")
     counts = {s: sum(1 for p in COLLECTION if p["cat"] == s) for s in CAT_SLUGS}
     chips = f'<a class="chip" href="#all" data-f="all">{esc(c["all"])}</a>' + "".join(
         f'<a class="chip" href="#{s}" data-f="{s}">{esc(n)}</a>' for s, n in zip(CAT_SLUGS, names))
+    bands_present = [b for b in ("budget", "mid", "premium") if any(p.get("band") == b for p in COLLECTION)]
+    bi = 0 if lang == "en" else 1
+    bchips = ('<div class="chips chips-b" role="navigation" aria-label="' + escq(c["bands_aria"]) + '">' + "".join(
+        f'<a class="chip" href="#b-{b}" data-f="b-{b}">{esc(BAND_TXT[b][bi])}</a>' for b in bands_present) + "</div>") if bands_present else ""
     empties = "".join(
         f'<div class="cempty" data-empty="{s}" hidden><p>{esc(c["empty"])}</p>'
         f'<a class="cbtn" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(n)} &rarr; Amazon</a></div>'
@@ -669,7 +735,7 @@ def collection_page(lang):
   function show() {
     var f = (location.hash || "#all").slice(1) || "all", n = 0, i;
     if (!document.querySelector('.chip[data-f="' + f + '"]')) f = "all";
-    for (i = 0; i < cards.length; i++) { var on = f === "all" || cards[i].getAttribute("data-cat") === f; cards[i].hidden = !on; if (on) n++; }
+    for (i = 0; i < cards.length; i++) { var on = f === "all" || cards[i].getAttribute("data-cat") === f || "b-" + cards[i].getAttribute("data-band") === f; cards[i].hidden = !on; if (on) n++; }
     for (i = 0; i < empties.length; i++) empties[i].hidden = !(n === 0 && empties[i].getAttribute("data-empty") === f);
     for (i = 0; i < chips.length; i++) { if (chips[i].getAttribute("data-f") === f) chips[i].setAttribute("aria-current", "true"); else chips[i].removeAttribute("aria-current"); }
   }
@@ -692,8 +758,8 @@ def collection_page(lang):
     <p class="updated">{esc(c['lede'])}</p>
   </div>
 </div>
-<main class="inner"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>
-{"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS)}<div class="cgrid">{cards}</div>{empties}
+<main class="inner"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
+{"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS + ["b-" + b for b in bands_present])}<div class="cgrid">{cards}</div>{empties}
 <p class="note-small cnote">{esc(c['note'])}</p></main>
 """ + footer(lang) + js
     return document(lang, c["title"], c["desc"], body, "", "collection")
@@ -770,10 +836,9 @@ def article_page(a, lang):
         parts.append(f"<section><h2>{esc(s['h'])}</h2>{inner}</section>")
     picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
     if picks:
-        cards = "".join(
-            f'<article class="ccard"><div class="cbody"><span class="ctag">{esc(p[lang]["tag"])}</span><h3>{esc(p[lang]["name"])}</h3>'
-            f'<a class="cbtn" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(COLL_TXT[lang]["btn"])} &rarr;</a></div></article>'
-            for p in picks)
+        cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)
+        if len(parts) >= 3:
+            parts.insert(2, f'<aside class="inline-pick"><p class="note-small">{esc(c["coll_h"])}</p><div class="cgrid cgrid-in">{pcard(picks[0], lang, "article-mid-" + a["slug"][:24])}</div></aside>')
         parts.append(f'<section><h2>{esc(c["coll_h"])}</h2><p class="note-small">{esc(c["coll_p"])}</p><div class="cgrid cgrid-in">{cards}</div>'
                      f'<a class="cbtn" href="{fname(lang, "collection")}#{a["cat"]}">{esc(c["coll_all"])} &rarr;</a></section>')
     links = "".join(
@@ -836,7 +901,7 @@ HOME_CSS = rep(HOME_CSS, '--font-display: "Bodoni Moda", "Didot", "Times New Rom
 HOME_CSS = rep(HOME_CSS, '--font-body: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;', f"--font-body: {FONT_BODY};")
 HOME_CSS = rep(HOME_CSS, "  .brand { font-family: var(--font-display);", '  .brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
 HOME_CSS = rep(HOME_CSS, "  .foot-brand { font-family: var(--font-display);", '  .foot-brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
-HOME_CSS = HOME_CSS + GUIDE_CARD_CSS + PHOTO_CSS + LANG_CSS + HI_CSS
+HOME_CSS = HOME_CSS + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS
 HERO_ART = '      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" alt="" loading="lazy"></div></div>\n'
 
 
@@ -1036,6 +1101,7 @@ def home_parts(lang):
 </div>
 
 <main class="inner stack">
+  {picks_section(lang)}
   <section id="finder" aria-labelledby="finder-h">
     <div class="section-head">
       <span class="label">{esc(u['finder_label'])}</span>

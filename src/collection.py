@@ -5,6 +5,8 @@
 #   cat   : kurti | saree | coord | dress | jhumka | bag | jutti | jacket
 #   photo : one of the site's own photos (cat-kurti, cat-saree, cat-dress, cat-coord, cat-jacket,
 #           cat-bag, cat-jhumka, cat-jutti, g-office, g-wedding, g-winter, g-haldi, g-nightwear, ...)
+#   band  : optional soft budget label: budget | mid | premium (never a number; set only if you saw the price)
+#   why   : optional {"en": "...", "hi": "..."} Priyanka's own honest one-line opinion. Only real opinions, never invented.
 #   Do NOT put price / rating / "best seller" here. They change and Amazon rules don't allow
 #   hand-typed prices. Do NOT use Amazon product photos.
 COLLECTION = [
@@ -55,6 +57,7 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HHFNQRYC",
+        "band": "mid",
         "cat": "coord",
         "photo": "cat-coord",
         "en": {"tag": "Co-ord set", "name": "Greenverse winter wool blend dark pink kurta, pant and stole set",
@@ -64,6 +67,7 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HG5HYFLZ",
+        "band": "budget",
         "cat": "kurti",
         "photo": "cat-kurti",
         "en": {"tag": "Salwar suit", "name": "Anni Designer sky blue embroidered kurta, farshi salwar and dupatta set",
@@ -73,6 +77,7 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0FJG53WD7",
+        "band": "budget",
         "cat": "kurti",
         "photo": "cat-kurti",
         "en": {"tag": "Kurta set", "name": "Meera Fab green printed cotton blend straight kurta with palazzo and dupatta",

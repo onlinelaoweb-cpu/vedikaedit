@@ -276,6 +276,23 @@
   .gphoto figcaption { font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
   .foot-photo { opacity: .8; font-size: .78rem; }
 
+  .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; padding-block: 24px 16px; }
+  .ccard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 6px; overflow: hidden; min-width: 0; }
+  .ccard img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  .cbody { display: flex; flex-direction: column; gap: 8px; padding: 16px; flex: 1; }
+  .cbody h2, .cbody h3 { font-size: 1.05rem; line-height: 1.25; margin: 0; }
+  .cbody p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
+  .cbody .cwhy { color: var(--ink); font-style: italic; flex: 0; }
+  .ctag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .cbtn { align-self: flex-start; text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); color: var(--ink); }
+  .cbtn:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .ccard .cbtn { align-self: stretch; text-align: center; background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); padding: 12px 16px; }
+  .ccard .cbtn:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  .picks-more { padding-block: 8px; }
+  .inline-pick { max-width: 280px; margin-block: 8px 20px; }
+  .inline-pick .cgrid { display: block; padding-block: 6px; }
+  @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2, .cbody h3 { font-size: 0.95rem; } .cbody p { display: none; } .cbody .cwhy { display: none; } }
+
   /* language switcher */
   .top { align-items: center; }
   .top-right { display: flex; align-items: center; gap: 12px 22px; flex-wrap: wrap; margin-left: auto; }
@@ -343,6 +360,7 @@
 </div>
 
 <main class="inner stack">
+  <section id="picks" aria-labelledby="picks-h"><div class="section-head"><span class="label">चुनी हुई पसंद</span><h2 id="picks-h">आज के नए पिक्स</h2><p class="now">सबसे नए जोड़े गए प्रोडक्ट। अमेज़न पर ताज़ा कीमत देखने के लिए टैप करें।</p></div><div class="cgrid"><article class="ccard" data-cat="kurti" data-band="budget"><img src="photos/cat-kurti.webp" width="640" height="960" alt="मीरा फैब ग्रीन प्रिंटेड कॉटन ब्लेंड स्ट्रेट कुर्ता, पलाज़ो और दुपट्टा" loading="lazy" decoding="async"><div class="cbody"><span class="ctag">कुर्ता सेट</span><h3>मीरा फैब ग्रीन प्रिंटेड कॉटन ब्लेंड स्ट्रेट कुर्ता, पलाज़ो और दुपट्टा</h3><a class="cbtn" data-pick="B0FJG53WD7" data-where="home" data-cat="kurti" href="https://www.amazon.in/dp/B0FJG53WD7?tag=thevedikaedit-21" target="_blank" rel="noopener noreferrer sponsored nofollow">अमेज़न पर कीमत देखें &rarr;</a></div></article><article class="ccard" data-cat="kurti" data-band="budget"><img src="photos/cat-kurti.webp" width="640" height="960" alt="अन्नी डिज़ाइनर स्काई ब्लू एम्ब्रॉयडरी कुर्ता, फर्शी सलवार और दुपट्टा सेट" loading="lazy" decoding="async"><div class="cbody"><span class="ctag">सलवार सूट</span><h3>अन्नी डिज़ाइनर स्काई ब्लू एम्ब्रॉयडरी कुर्ता, फर्शी सलवार और दुपट्टा सेट</h3><a class="cbtn" data-pick="B0HG5HYFLZ" data-where="home" data-cat="kurti" href="https://www.amazon.in/dp/B0HG5HYFLZ?tag=thevedikaedit-21" target="_blank" rel="noopener noreferrer sponsored nofollow">अमेज़न पर कीमत देखें &rarr;</a></div></article><article class="ccard" data-cat="coord" data-band="mid"><img src="photos/cat-coord.webp" width="640" height="960" alt="ग्रीनवर्स विंटर वूल ब्लेंड डार्क पिंक कुर्ता, पैंट और स्टोल सेट" loading="lazy" decoding="async"><div class="cbody"><span class="ctag">को-ऑर्ड सेट</span><h3>ग्रीनवर्स विंटर वूल ब्लेंड डार्क पिंक कुर्ता, पैंट और स्टोल सेट</h3><a class="cbtn" data-pick="B0HHFNQRYC" data-where="home" data-cat="coord" href="https://www.amazon.in/dp/B0HHFNQRYC?tag=thevedikaedit-21" target="_blank" rel="noopener noreferrer sponsored nofollow">अमेज़न पर कीमत देखें &rarr;</a></div></article><article class="ccard" data-cat="kurti"><img src="photos/g-redkurti.webp" width="900" height="1350" alt="पिंकमिंट प्रिंटेड कॉटन ब्लेंड शॉर्ट कुर्ती, 3 का पैक" loading="lazy" decoding="async"><div class="cbody"><span class="ctag">कुर्ती कॉम्बो</span><h3>पिंकमिंट प्रिंटेड कॉटन ब्लेंड शॉर्ट कुर्ती, 3 का पैक</h3><a class="cbtn" data-pick="B0HJ54CJGT" data-where="home" data-cat="kurti" href="https://www.amazon.in/dp/B0HJ54CJGT?tag=thevedikaedit-21" target="_blank" rel="noopener noreferrer sponsored nofollow">अमेज़न पर कीमत देखें &rarr;</a></div></article></div><p class="picks-more"><a class="cbtn" href="hi-collection.html">पूरा कलेक्शन देखें &rarr;</a></p></section>
   <section id="finder" aria-labelledby="finder-h">
     <div class="section-head">
       <span class="label">आउटफिट फाइंडर</span>

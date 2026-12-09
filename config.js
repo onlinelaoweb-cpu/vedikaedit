@@ -30,6 +30,20 @@ window.VE_CONFIG = {
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
     window.gtag("config", cfg.ga, { anonymize_ip: true });
+    // Count every outbound Amazon click: which product / which page block sent it.
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest ? e.target.closest("a[data-pick], a[data-q]") : null;
+      if (!a) return;
+      var pick = a.getAttribute("data-pick");
+      window.gtag("event", "affiliate_click", {
+        item: pick || ("search: " + (a.getAttribute("data-q") || "")).slice(0, 90),
+        kind: pick ? "product" : "search",
+        placement: a.getAttribute("data-where") || "other",
+        category: a.getAttribute("data-cat") || "",
+        page: location.pathname.slice(0, 80),
+        transport_type: "beacon"
+      });
+    }, true);
   }
 
   // Regional languages: open the current page through Google Translate's translate.goog proxy.
