@@ -7,12 +7,16 @@
 #           cat-bag, cat-jhumka, cat-jutti, g-office, g-wedding, g-winter, g-haldi, g-nightwear, ...)
 #   band  : optional soft budget label: budget | mid | premium (never a number; set only if you saw the price)
 #   facts : optional {"en": [...], "hi": [...]} bullet facts read from the product page (fabric, sleeve, care). Only what the page states.
+#   occ   : optional list: wedding | daily | winter (which "Picks" list page it joins)
+#   faq   : optional {"en": [(q, a)], "hi": [...]} short factual Q&A from the product page only
 #   why   : optional {"en": "...", "hi": "..."} Priyanka's own honest one-line opinion. Only real opinions, never invented.
 #   Do NOT put price / rating / "best seller" here. They change and Amazon rules don't allow
 #   hand-typed prices. Do NOT use Amazon product photos.
 COLLECTION = [
     {
         "url": "https://www.amazon.in/dp/B0HP1P5PSB",
+        "facts": {"en": ['V-neck kurta with bell sleeves', 'White wide-leg palazzo with a matching border', 'Printed floral kurta, two-piece set'], "hi": ['बेल स्लीव वाला वी-नेक कुर्ता', 'मैचिंग बॉर्डर वाला सफ़ेद वाइड-लेग पलाज़ो', 'प्रिंटेड फ्लोरल कुर्ता, दो-पीस सेट']},
+        "occ": ['daily'],
         "cat": "coord",   # kurti saree coord dress jhumka bag jutti jacket
         "photo": "p-pinkpaisley",
         "en": {"tag": "Co-ord set", "name": "Blue floral print kurta with white wide-leg palazzo set",
@@ -22,6 +26,9 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HSNPLKCT",
+        "faq": {"en": [('What does semi-stitched mean?', 'Some parts, usually the blouse, come ready to be stitched to your size. Allow time for a tailor before the event.'), ('Is it free size?', 'The listing says free size. Compare it with the size chart on the Amazon page.')], "hi": [('सेमी-स्टिच्ड का मतलब क्या है?', 'कुछ हिस्से, आम तौर पर ब्लाउज़, आपके साइज़ में सिलवाने के लिए होते हैं। कार्यक्रम से पहले दर्ज़ी के लिए समय रखें।'), ('क्या यह फ्री साइज़ है?', 'लिस्टिंग में फ्री साइज़ लिखा है। अमेज़न पेज के साइज़ चार्ट से मिला लें।')]},
+        "facts": {"en": ['Semi-stitched set', 'Zari and sequin embroidery', 'Net dupatta with lace border', 'Free size'], "hi": ['सेमी-स्टिच्ड सेट', 'ज़री और सीक्वेन कढ़ाई', 'लेस बॉर्डर वाला नेट दुपट्टा', 'फ्री साइज़']},
+        "occ": ['wedding'],
         "cat": "saree",
         "photo": "p-mehndi-bride",
         "en": {"tag": "Lehenga", "name": "Green semi-stitched lehenga choli set with zari and sequin embroidery",
@@ -31,6 +38,9 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0D422GKNF",
+        "faq": {"en": [('Is the blouse stitched?', 'The listing says an unstitched blouse piece comes with it, so you need a tailor.'), ('What fabric is it?', 'The listing says cotton silk blend.')], "hi": [('क्या ब्लाउज़ सिला हुआ है?', 'लिस्टिंग में अनस्टिच्ड ब्लाउज़ पीस लिखा है, इसलिए दर्ज़ी की ज़रूरत होगी।'), ('कपड़ा कौन-सा है?', 'लिस्टिंग में कॉटन सिल्क ब्लेंड लिखा है।')]},
+        "facts": {"en": ['Cotton silk blend', 'Pista green skirt with contrast dupatta', 'Zari border and weave', 'Unstitched blouse piece, free size'], "hi": ['कॉटन सिल्क ब्लेंड', 'पिस्ता ग्रीन लहंगा, कंट्रास्ट दुपट्टा', 'ज़री बॉर्डर और वीव', 'अनस्टिच्ड ब्लाउज़ पीस, फ्री साइज़']},
+        "occ": ['wedding'],
         "cat": "saree",
         "photo": "p-redlehenga",
         "en": {"tag": "Lehenga", "name": "Cotton silk blend lehenga choli dupatta set with zari weave",
@@ -40,6 +50,8 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B01MCQLN7X",
+        "facts": {"en": ['Gold-tone layered jhumki', 'Pearl detailing with a pink stone drop'], "hi": ['गोल्ड-टोन लेयर्ड झुमकी', 'मोतियों का काम और गुलाबी स्टोन ड्रॉप']},
+        "occ": ['wedding'],
         "cat": "jhumka",
         "photo": "g-goldjhumka",
         "en": {"tag": "Jhumka", "name": "Shining Diva pink stone and pearl jhumki, gold-tone",
@@ -49,6 +61,8 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HJ54CJGT",
+        "facts": {"en": ['Pack of 3 short kurtis', 'Printed cotton blend', 'Round neck, three-quarter sleeves'], "hi": ['3 शॉर्ट कुर्ती का पैक', 'प्रिंटेड कॉटन ब्लेंड', 'राउंड नेक, थ्री-फोर्थ स्लीव']},
+        "occ": ['daily'],
         "cat": "kurti",
         "photo": "g-redkurti",
         "en": {"tag": "Kurti combo", "name": "Pinkmint printed cotton blend short kurtis, pack of 3",
@@ -58,6 +72,8 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HHFNQRYC",
+        "faq": {"en": [('Is it hand wash or machine wash?', 'The Amazon page lists hand wash only. Follow the care label on the garment.'), ('Is it a full set?', 'It is listed as a kurta, pant and stole set. Check the Amazon page for the exact pieces included.')], "hi": [('क्या इसे हाथ से धोना है?', 'अमेज़न पेज पर सिर्फ़ हाथ से धोना लिखा है। कपड़े का केयर लेबल ज़रूर देखें।'), ('क्या यह पूरा सेट है?', 'इसे कुर्ता, पैंट और स्टोल सेट के रूप में लिस्ट किया गया है। कौन-कौन से पीस शामिल हैं, यह अमेज़न पेज पर देख लें।')]},
+        "occ": ['winter', 'daily'],
         "facts": {"en": ['Winter wool blend fabric', 'Three pieces: kurta, pant and stole', 'Floral pattern, regular fit', 'Hand wash only'], "hi": ['विंटर वूल ब्लेंड कपड़ा', 'तीन पीस: कुर्ता, पैंट और स्टोल', 'फ्लोरल पैटर्न, रेगुलर फिट', 'सिर्फ़ हाथ से धोएँ']},
         "band": "mid",
         "cat": "coord",
@@ -69,6 +85,8 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HG5HYFLZ",
+        "faq": {"en": [('How should I wash it?', 'The Amazon page says dry clean only, so avoid washing it at home.'), ('Is it embroidered?', 'Yes, the listing describes it as embroidered. Check the photos on the Amazon page for the detail.')], "hi": [('इसे कैसे धोएँ?', 'अमेज़न पेज पर सिर्फ़ ड्राई क्लीन लिखा है, इसलिए घर पर धोने से बचें।'), ('क्या इसमें कढ़ाई है?', 'हाँ, लिस्टिंग में इसे एम्ब्रॉयडरी वाला बताया गया है। डिटेल के लिए अमेज़न पेज की फ़ोटो देखें।')]},
+        "occ": ['wedding', 'daily'],
         "facts": {"en": ['Viscose blend fabric', 'Bell sleeves, round neck with slit', 'Embroidered, straight fit', 'Dry clean only'], "hi": ['विस्कोस ब्लेंड कपड़ा', 'बेल स्लीव, स्लिट वाला राउंड नेक', 'एम्ब्रॉयडरी, स्ट्रेट फिट', 'सिर्फ़ ड्राई क्लीन']},
         "band": "budget",
         "cat": "kurti",
@@ -80,6 +98,8 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0FJG53WD7",
+        "faq": {"en": [('What is included in the set?', "It is sold as a kurta with palazzo and dupatta in the title. Check the 'package contains' line on the Amazon page for exactly what you get."), ('Is the fabric pure cotton?', 'The listing says cotton blend, so it is not pure cotton. Read the fabric line on the page.')], "hi": [('सेट में क्या-क्या मिलता है?', "टाइटल में कुर्ता, पलाज़ो और दुपट्टा लिखा है। असल में क्या मिलेगा, यह अमेज़न पेज की 'package contains' लाइन में देख लें।"), ('क्या कपड़ा पूरा कॉटन है?', 'लिस्टिंग में कॉटन ब्लेंड लिखा है, यानी पूरा कॉटन नहीं है। पेज पर कपड़े की लाइन पढ़ लें।')]},
+        "occ": ['daily'],
         "facts": {"en": ['Cotton blend, printed', 'Knee-length kurta, V neck, three-quarter sleeves', 'Sold with palazzo; check on Amazon exactly what is included'], "hi": ['कॉटन ब्लेंड, प्रिंटेड', 'घुटनों तक का कुर्ता, वी नेक, थ्री-फोर्थ स्लीव', 'पलाज़ो के साथ; क्या-क्या शामिल है, यह अमेज़न पर देख लें']},
         "band": "budget",
         "cat": "kurti",
@@ -89,4 +109,43 @@ COLLECTION = [
         "hi": {"tag": "कुर्ता सेट", "name": "मीरा फैब ग्रीन प्रिंटेड कॉटन ब्लेंड स्ट्रेट कुर्ता, पलाज़ो और दुपट्टा",
                "note": "वी नेक और थ्री-फोर्थ स्लीव वाला घुटनों तक का कुर्ता, पलाज़ो और दुपट्टे के साथ। रोज़, ऑफिस और त्योहार के लिए।"},
     },
+]
+
+
+# "Picks" list pages: one page per occasion; products join through their "occ" field.
+LISTS = [
+    {"slug": "wedding-festive", "occ": "wedding", "cat_articles": ["wedding-guest-lehenga-saree-anarkali", "wedding-bag-potli-clutch-sling"],
+     "en": {"h1": "Wedding and festive picks", "title": "Wedding and festive picks: lehenga, suit and jhumka",
+            "desc": "Hand-picked wedding and festive outfits and jewellery from Amazon India, with simple tips on choosing, fitting and styling.",
+            "intro": ["Dressing for a wedding or festival is easier when you decide three things first: the time of the function, how much work the outfit already has, and what needs stitching.",
+                      "These are the pieces we picked for that kind of occasion. Each button opens the product on Amazon, where you can check the live price, size chart and reviews."],
+            "tips": ["Time of day: lighter and brighter colours suit day functions, deeper tones suit evening ones.",
+                     "Stitching: semi-stitched and unstitched pieces need a tailor. Keep at least a week free before the event.",
+                     "Balance: heavy embroidery goes with simple jewellery, and a plain outfit can carry bigger jhumkas.",
+                     "Before you pay: read the size chart, the return window and recent reviews on the Amazon page."]},
+     "hi": {"h1": "शादी और त्योहार के पिक्स", "title": "शादी और त्योहार के पिक्स: लहंगा, सूट और झुमकी",
+            "desc": "अमेज़न इंडिया से शादी और त्योहार के चुने हुए आउटफ़िट और ज्वेलरी, चुनने, फिटिंग और स्टाइलिंग की आसान टिप्स के साथ।",
+            "intro": ["शादी या त्योहार के लिए तैयार होना आसान हो जाता है जब आप पहले तीन बातें तय कर लें: कार्यक्रम का समय, आउटफ़िट में पहले से कितना काम है, और क्या सिलवाना है।",
+                      "इस तरह के मौकों के लिए हमने ये पीस चुने हैं। हर बटन प्रोडक्ट को अमेज़न पर खोलता है, जहाँ आप ताज़ा कीमत, साइज़ चार्ट और रिव्यू देख सकते हैं।"],
+            "tips": ["समय: दिन के कार्यक्रम में हल्के और खिले रंग जँचते हैं, शाम के लिए गहरे रंग।",
+                     "सिलाई: सेमी-स्टिच्ड और अनस्टिच्ड पीस के लिए दर्ज़ी चाहिए। कार्यक्रम से कम से कम एक हफ़्ता पहले का समय रखें।",
+                     "संतुलन: भारी कढ़ाई के साथ सादी ज्वेलरी, और सादे आउटफ़िट के साथ बड़े झुमके।",
+                     "पैसे देने से पहले: अमेज़न पेज पर साइज़ चार्ट, रिटर्न की अवधि और हाल के रिव्यू पढ़ें।"]}},
+    {"slug": "daily-office", "occ": "daily", "cat_articles": ["plain-kurta-set-four-ways", "fabric-guide-cotton-rayon-georgette"],
+     "en": {"h1": "Everyday and office picks", "title": "Everyday and office picks: kurtis and kurta sets",
+            "desc": "Hand-picked kurtis and kurta sets for daily, college and office wear from Amazon India, with simple tips on fabric and fit.",
+            "intro": ["For daily wear the basics matter more than the print: a fabric that breathes, a length you are comfortable in, and sleeves that suit your day.",
+                      "These are the everyday pieces we picked. Each button opens the product on Amazon, where you can check the live price, size chart and reviews."],
+            "tips": ["Fabric: cotton and cotton blends breathe better for long days; read the fabric line on the page.",
+                     "Length and sleeves: knee-length with three-quarter sleeves works for most offices and is easy to move in.",
+                     "Sets and packs: check exactly what is included, such as pant, dupatta or only kurtis.",
+                     "Before you pay: read the size chart and the return window, and compare with a kurti you already own."]},
+     "hi": {"h1": "रोज़ और ऑफिस के पिक्स", "title": "रोज़ और ऑफिस के पिक्स: कुर्ती और कुर्ता सेट",
+            "desc": "अमेज़न इंडिया से रोज़, कॉलेज और ऑफिस के लिए चुनी हुई कुर्ती और कुर्ता सेट, कपड़े और फिटिंग की आसान टिप्स के साथ।",
+            "intro": ["रोज़ पहनने के लिए प्रिंट से ज़्यादा बुनियादी बातें मायने रखती हैं: साँस लेने वाला कपड़ा, आरामदायक लंबाई, और दिनभर के हिसाब की स्लीव।",
+                      "ये वो रोज़ के पीस हैं जो हमने चुने हैं। हर बटन प्रोडक्ट को अमेज़न पर खोलता है, जहाँ आप ताज़ा कीमत, साइज़ चार्ट और रिव्यू देख सकते हैं।"],
+            "tips": ["कपड़ा: लंबे दिन के लिए कॉटन और कॉटन ब्लेंड बेहतर रहते हैं; पेज पर कपड़े की लाइन पढ़ें।",
+                     "लंबाई और स्लीव: घुटनों तक की लंबाई और थ्री-फोर्थ स्लीव ज़्यादातर ऑफिस में चलती है और चलने-फिरने में आसान है।",
+                     "सेट और पैक: ठीक से देखें कि क्या-क्या शामिल है, जैसे पैंट, दुपट्टा या सिर्फ़ कुर्ती।",
+                     "पैसे देने से पहले: साइज़ चार्ट और रिटर्न की अवधि पढ़ें, और अपनी किसी मौजूदा कुर्ती से मिला लें।"]}},
 ]

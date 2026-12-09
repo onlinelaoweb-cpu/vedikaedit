@@ -40,7 +40,7 @@ def rupee(n):
     return "₹" + str(n)
 
 
-from collection import COLLECTION
+from collection import COLLECTION, LISTS
 from articles import ARTICLES
 CAT_SLUGS = ["kurti","saree","coord","dress","jhumka","bag","jutti","jacket"]
 
@@ -55,6 +55,8 @@ def fname(lang, kind, slug=None):
         return f"{pre}blog-{slug}.html"
     if kind == "product":
         return f"{pre}p-{slug}.html"
+    if kind == "list":
+        return f"{pre}picks-{slug}.html"
     return f"{pre}{kind}.html"  # about / privacy
 
 
@@ -667,13 +669,13 @@ COLL_TXT = {
            "title": "Our Collection: hand-picked Amazon fashion finds",
            "desc": "Hand-picked budget fashion finds from Amazon India, added one by one by the Vedika Edit team.",
            "lede": "Pieces we like, added one at a time. Each button opens the product on Amazon.",
-           "btn": "Check price on Amazon", "details": "Details", "facts_h": "What to know", "before_h": "Before you buy", "before": "Check the size chart, the return window and recent reviews on the Amazon page. Price and stock change, so look at the live page.", "share": "Share", "wa": "WhatsApp", "pin": "Pinterest", "more": "More like this", "back": "Back to the Collection", "search_ph": "Search the collection (kurta, green, lehenga...)", "nomatch": "Nothing matches your search yet.", "ptitle": "%s: details and where to buy",  "all": "All", "cats_aria": "Filter by category", "bands_aria": "Filter by budget", "picks_h": "Fresh picks", "picks_p": "The newest pieces we added. Tap to see the latest price on Amazon.", "picks_all": "See the full collection", "why": "Our note", "empty": "No picks in this category yet. We are adding them one by one. Meanwhile you can browse it on Amazon.",
+           "btn": "Check price on Amazon", "lists_h": "Browse by occasion", "tips_h": "How to choose", "faq_h": "Quick answers", "in_lists": "Also see", "picks_in": "Our picks", "arts_h": "Read next", "details": "Details", "facts_h": "What to know", "before_h": "Before you buy", "before": "Check the size chart, the return window and recent reviews on the Amazon page. Price and stock change, so look at the live page.", "share": "Share", "wa": "WhatsApp", "pin": "Pinterest", "more": "More like this", "back": "Back to the Collection", "search_ph": "Search the collection (kurta, green, lehenga...)", "nomatch": "Nothing matches your search yet.", "ptitle": "%s: details and where to buy",  "all": "All", "cats_aria": "Filter by category", "bands_aria": "Filter by budget", "picks_h": "Fresh picks", "picks_p": "The newest pieces we added. Tap to see the latest price on Amazon.", "picks_all": "See the full collection", "why": "Our note", "empty": "No picks in this category yet. We are adding them one by one. Meanwhile you can browse it on Amazon.",
            "note": "Price and availability change on Amazon, so check the product page. As an Amazon Associate I earn from qualifying purchases."},
     "hi": {"nav": "कलेक्शन", "h1": "हमारा कलेक्शन", "label": "चुनी हुई पसंद",
            "title": "हमारा कलेक्शन: अमेज़न से चुने हुए फैशन फाइंड्स",
            "desc": "अमेज़न इंडिया से बजट फैशन की चुनी हुई चीज़ें, जो द वेदिका एडिट टीम एक-एक करके जोड़ती है।",
            "lede": "वो चीज़ें जो हमें पसंद हैं, एक-एक करके जोड़ी गई। हर बटन अमेज़न पर प्रोडक्ट खोलता है।",
-           "btn": "अमेज़न पर कीमत देखें", "details": "विवरण", "facts_h": "जानने लायक बातें", "before_h": "खरीदने से पहले", "before": "अमेज़न पेज पर साइज़ चार्ट, रिटर्न की अवधि और हाल के रिव्यू ज़रूर देखें। कीमत और स्टॉक बदलते रहते हैं, इसलिए लाइव पेज देखें।", "share": "शेयर करें", "wa": "WhatsApp", "pin": "Pinterest", "more": "ऐसे और पिक्स", "back": "कलेक्शन पर वापस", "search_ph": "कलेक्शन में खोजें (कुर्ता, हरा, लहंगा...)", "nomatch": "आपकी खोज से अभी कुछ नहीं मिला।", "ptitle": "%s: विवरण और कहाँ से खरीदें",  "all": "सभी", "cats_aria": "कैटेगरी से फ़िल्टर करें", "bands_aria": "बजट से फ़िल्टर करें", "picks_h": "आज के नए पिक्स", "picks_p": "सबसे नए जोड़े गए प्रोडक्ट। अमेज़न पर ताज़ा कीमत देखने के लिए टैप करें।", "picks_all": "पूरा कलेक्शन देखें", "why": "हमारी राय", "empty": "इस कैटेगरी में अभी कोई पसंद नहीं जुड़ी है। हम एक-एक करके जोड़ रहे हैं। तब तक आप इसे अमेज़न पर देख सकते हैं।",
+           "btn": "अमेज़न पर कीमत देखें", "lists_h": "मौके के हिसाब से देखें", "tips_h": "कैसे चुनें", "faq_h": "छोटे जवाब", "in_lists": "यह भी देखें", "picks_in": "हमारे पिक्स", "arts_h": "आगे पढ़ें", "details": "विवरण", "facts_h": "जानने लायक बातें", "before_h": "खरीदने से पहले", "before": "अमेज़न पेज पर साइज़ चार्ट, रिटर्न की अवधि और हाल के रिव्यू ज़रूर देखें। कीमत और स्टॉक बदलते रहते हैं, इसलिए लाइव पेज देखें।", "share": "शेयर करें", "wa": "WhatsApp", "pin": "Pinterest", "more": "ऐसे और पिक्स", "back": "कलेक्शन पर वापस", "search_ph": "कलेक्शन में खोजें (कुर्ता, हरा, लहंगा...)", "nomatch": "आपकी खोज से अभी कुछ नहीं मिला।", "ptitle": "%s: विवरण और कहाँ से खरीदें",  "all": "सभी", "cats_aria": "कैटेगरी से फ़िल्टर करें", "bands_aria": "बजट से फ़िल्टर करें", "picks_h": "आज के नए पिक्स", "picks_p": "सबसे नए जोड़े गए प्रोडक्ट। अमेज़न पर ताज़ा कीमत देखने के लिए टैप करें।", "picks_all": "पूरा कलेक्शन देखें", "why": "हमारी राय", "empty": "इस कैटेगरी में अभी कोई पसंद नहीं जुड़ी है। हम एक-एक करके जोड़ रहे हैं। तब तक आप इसे अमेज़न पर देख सकते हैं।",
            "note": "कीमत और उपलब्धता अमेज़न पर बदलती रहती है, इसलिए प्रोडक्ट पेज देख लें। एक अमेज़न एसोसिएट के रूप में मैं योग्य खरीदारी से कमाई करती हूँ।"},
 }
 
@@ -747,19 +749,51 @@ def product_page(p, lang):
     facts_html = (f'<h2>{esc(c["facts_h"])}</h2><ul class="checklist">' + "".join(bullet_html(x) for x in facts) + "</ul>") if facts else ""
     why = p.get("why", {}).get(lang, "")
     why_html = f'<p><em>{esc(c["why"])}: {esc(why)}</em></p>' if why else ""
+    faq = p.get("faq", {}).get(lang, [])
+    faq_html = (f'<h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)) if faq else ""
+    in_lists = [L for L in LISTS if L["occ"] in p.get("occ", [])]
+    lists_html = (f'<p class="note-small">{esc(c["in_lists"])}: ' + " &middot; ".join(f'<a class="clink" href="{fname(lang, "list", L["slug"])}">{esc(L[lang]["h1"])}</a>' for L in in_lists) + "</p>") if in_lists else ""
     others = [q for q in COLLECTION if q["cat"] == p["cat"] and q is not p][:3]
     more = (f'<section><h2>{esc(c["more"])}</h2><div class="cgrid cgrid-in">' + "".join(pcard(q, lang, "product-more", note=False) for q in others) + "</div></section>") if others else ""
     body = (journal_band(lang, "product", asin.lower(), crumbs, t["tag"], t["name"])
             + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True)}</div><div>'
             f'<p>{esc(t["note"])}</p>{why_html}{facts_html}'
-            f'<h2>{esc(c["before_h"])}</h2><p>{esc(c["before"])}</p>'
+            f'{faq_html}<h2>{esc(c["before_h"])}</h2><p>{esc(c["before"])}</p>'
             f'<p><a class="cbtn" data-pick="{asin}" data-where="product" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(c["btn"])} &rarr;</a></p>'
             f'{share_row(lang, fname(lang, "product", asin.lower()), t["name"], p["photo"])}'
-            f'<p class="note-small">{esc(c["note"])}</p></div></div>{more}'
+            f'{lists_html}<p class="note-small">{esc(c["note"])}</p></div></div>{more}'
             f'<p><a class="clink" href="{fname(lang, "collection")}">&larr; {esc(c["back"])}</a></p></main>\n' + footer(lang))
     title = (c["ptitle"] % t["name"])
     desc = (t["note"] if len(t["note"]) <= 170 else t["note"][:167] + "...")
-    return document(lang, title if len(title) <= 70 else t["name"], desc, body, "", "product", asin.lower())
+    extra = ""
+    if faq:
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+        extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    return document(lang, title if len(title) <= 70 else t["name"], desc, body, extra, "product", asin.lower())
+
+
+def list_page(L, lang):
+    c = COLL_TXT[lang]
+    t = L[lang]
+    home = fname(lang, "home")
+    items = [p for p in COLLECTION if L["occ"] in p.get("occ", [])]
+    crumbs = (f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "collection")}">{esc(c["nav"])}</a> &rsaquo; {esc(t["h1"])}')
+    cards = "".join(pcard(p, lang, "list-" + L["slug"], h="h2") for p in items)
+    tips = '<ul class="checklist">' + "".join(bullet_html(x) for x in t["tips"]) + "</ul>"
+    by = {x["slug"]: x for x in ARTICLES}
+    arts = [by[r] for r in L.get("cat_articles", []) if r in by]
+    arts_html = (f'<section><h2>{esc(c["arts_h"])}</h2><div class="guides">' + "".join(article_card(lang, a) for a in arts) + "</div></section>") if arts else ""
+    body = (journal_band(lang, "list", L["slug"], crumbs, c["picks_in"], t["h1"])
+            + '\n<main class="inner"><article class="article">' + "".join(f"<p>{esc(x)}</p>" for x in t["intro"]) + "</article>"
+            + f'<div class="cgrid">{cards}</div>'
+            + f'<article class="article"><section><h2>{esc(c["tips_h"])}</h2>{tips}</section></article>'
+            + arts_html
+            + share_row(lang, fname(lang, "list", L["slug"]), t["h1"], items[0]["photo"] if items else "hero1")
+            + f'<p class="note-small">{esc(c["note"])}</p><p><a class="clink" href="{fname(lang, "collection")}">&larr; {esc(c["back"])}</a></p></main>\n' + footer(lang))
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["h1"], "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": p[lang]["name"], "url": f"{SITE_URL}/{fname(lang, 'product', re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower())}"} for i, p in enumerate(items)]}
+    extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    return document(lang, t["title"], t["desc"], body, extra, "list", L["slug"])
 
 
 def collection_page(lang):
@@ -775,6 +809,7 @@ def collection_page(lang):
     counts = {s: sum(1 for p in COLLECTION if p["cat"] == s) for s in CAT_SLUGS}
     chips = f'<a class="chip" href="#all" data-f="all">{esc(c["all"])}</a>' + "".join(
         f'<a class="chip" href="#{s}" data-f="{s}">{esc(n)}</a>' for s, n in zip(CAT_SLUGS, names))
+    lists_row = ('<p class="note-small">' + esc(c["lists_h"]) + ": " + " &middot; ".join(f'<a class="clink" href="{fname(lang, "list", L["slug"])}">{esc(L[lang]["h1"])}</a>' for L in LISTS) + "</p>") if LISTS else ""
     bands_present = [b for b in ("budget", "mid", "premium") if any(p.get("band") == b for p in COLLECTION)]
     bi = 0 if lang == "en" else 1
     bchips = ('<div class="chips chips-b" role="navigation" aria-label="' + escq(c["bands_aria"]) + '">' + "".join(
@@ -814,7 +849,7 @@ def collection_page(lang):
     <p class="updated">{esc(c['lede'])}</p>
   </div>
 </div>
-<main class="inner"><input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
+<main class="inner">{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
 {"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS + ["b-" + b for b in bands_present])}<div class="cgrid">{cards}</div>{empties}
 <div class="cempty" id="cnomatch" hidden><p>{esc(c['nomatch'])}</p></div><p class="note-small cnote">{esc(c['note'])}</p></main>
 """ + footer(lang) + js
@@ -1244,6 +1279,8 @@ for lang in LANGS:
         for _p in COLLECTION:
             _a = re.search(r"/dp/([A-Z0-9]{10})", _p["url"]).group(1).lower()
             write(fname(lang, "product", _a), product_page(_p, lang))
+        for _L in LISTS:
+            write(fname(lang, "list", _L["slug"]), list_page(_L, lang))
     if ARTICLES:
         write(fname(lang, "blog"), blog_page(lang))
         for a in ARTICLES:
@@ -1287,6 +1324,7 @@ NOT_FOUND = f"""<!doctype html>
 pairs = [("", "hi.html")]  # en home is "/", hi home is hi.html
 pairs += [(g["slug"] + ".html", "hi-" + g["slug"] + ".html") for g in GUIDES]
 pairs += ([("collection.html", "hi-collection.html")] if COLLECTION else [])
+pairs += [(f"picks-{L['slug']}.html", f"hi-picks-{L['slug']}.html") for L in LISTS]
 pairs += [(f"p-{re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower()}.html", f"hi-p-{re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower()}.html") for p in COLLECTION]
 pairs += ([("blog.html", "hi-blog.html")] + [(f"blog-{a['slug']}.html", f"hi-blog-{a['slug']}.html") for a in ARTICLES] if ARTICLES else [])
 pairs += [("about.html", "hi-about.html"), ("privacy.html", "hi-privacy.html"), ("contact.html", "hi-contact.html")]
