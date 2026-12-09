@@ -676,4 +676,160 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "velvet-kurta-set-buying-care",
+        "date": "2026-12-09", "cat": "kurti", "photo": "cat-kurti",
+        "links": [("Velvet kurta sets", "वेलवेट कुर्ता सेट", "velvet kurta set with dupatta for women"),
+                  ("Straight velvet kurtis", "स्ट्रेट वेलवेट कुर्ती", "straight velvet kurti for women"),
+                  ("Velvet dupattas and stoles", "वेलवेट दुपट्टा और स्टोल", "velvet dupatta for women")],
+        "related": ["winter-party-dress-stay-warm", "fabric-guide-cotton-rayon-georgette"],
+        "en": {
+            "title": "Velvet kurta sets: how to choose, style and care",
+            "label": "Winter edit",
+            "desc": "Buying a velvet kurta set for a winter wedding or party? How to check the fabric and fit, style it without looking heavy, and care for it so the pile stays soft.",
+            "card": "What to check before buying velvet, and how to keep it looking rich.",
+            "intro": [
+                "Velvet is a winter favourite for a reason: it looks festive even with very little work on it, and it feels warmer than most party fabrics. It can also look bulky or lose its soft finish if you pick or handle it carelessly.",
+                "Here is what to check before you order, how to style it and how to look after it.",
+            ],
+            "sections": [
+                {"h": "What to check in the listing", "bullets": [
+                    "Fabric blend: Names such as micro velvet or viscose velvet tell you more than the word velvet alone. Read the fabric details, because thickness and drape differ a lot.",
+                    "Lining: A lined kurta usually sits more smoothly and clings less to leggings or tights.",
+                    "Work: Embroidery on the neckline and cuffs is enough for most functions. Heavy work all over adds weight.",
+                    "Size: Velvet may not stretch much. Compare bust, hip and armhole with the size chart, and leave room for a thin warm layer inside.",
+                    "Customer photos: Velvet reflects light, so the colour can look different in studio pictures and in a normal room.",
+                ]},
+                {"h": "Style it without looking heavy", "bullets": [
+                    "Straight cuts are the easiest to carry. A very flared velvet kurta adds more volume.",
+                    "Pair a velvet kurta with silk-blend or plain trousers so that the whole outfit is not equally thick.",
+                    "If the kurta is heavily worked, keep the dupatta light. If the kurta is plain, a bordered or embroidered dupatta can be the highlight.",
+                    "Deep shades such as maroon, bottle green and navy are classic choices. For a daytime function, try a softer shade with less work.",
+                    "One strong accessory is enough: statement earrings or a heavy necklace, not both.",
+                ]},
+                {"h": "Care so the pile stays soft", "paras": [
+                    "Follow the care label first. Many embroidered velvet pieces are marked dry clean only. If gentle hand washing is allowed, use cold water and mild detergent, and do not wring or scrub.",
+                    "Do not press a hot iron on the front, as it can flatten the pile and leave shiny marks. Steam it, or iron on the reverse on low heat with a soft towel underneath, only if the label allows.",
+                    "Store it on a broad hanger or loosely folded in a cotton cover. Heavy things stacked on top can leave creases that are hard to remove.",
+                ]},
+            ],
+            "faq": [
+                ("Is velvet suitable for a daytime wedding?", "Yes, if you choose a lighter shade and little work. Heavy dark velvet usually looks and feels better at evening functions."),
+                ("Will a velvet kurta keep me warm enough?", "It is warmer than georgette or chiffon, but on a cold night you may still want a thermal inner or a shawl."),
+                ("Can I wash a velvet kurta at home?", "Only if the care label allows it. When it says dry clean, or the piece has delicate embroidery, do not wash it at home."),
+            ],
+        },
+        "hi": {
+            "title": "वेलवेट कुर्ता सेट: कैसे चुनें, पहनें और सँभालें",
+            "label": "विंटर एडिट",
+            "desc": "सर्दी की शादी या पार्टी के लिए वेलवेट कुर्ता सेट ले रही हैं? फैब्रिक और फिट कैसे जाँचें, भारी दिखे बिना कैसे पहनें और उसकी नरमी कैसे बचाएँ।",
+            "card": "वेलवेट खरीदने से पहले क्या देखें और उसकी रौनक कैसे बनाए रखें।",
+            "intro": [
+                "सर्दियों में वेलवेट यूँ ही पसंद नहीं किया जाता: थोड़े-से काम के साथ भी यह त्योहार वाला लुक देता है और ज़्यादातर पार्टी फैब्रिक से गर्म लगता है। लेकिन ग़लत चुनाव या लापरवाही से यह भारी दिख सकता है या इसकी मुलायम चमक बिगड़ सकती है।",
+                "ऑर्डर करने से पहले क्या देखें, इसे कैसे पहनें और कैसे सँभालें, सब यहाँ है।",
+            ],
+            "sections": [
+                {"h": "लिस्टिंग में क्या देखें", "bullets": [
+                    "फैब्रिक का प्रकार: सिर्फ़ वेलवेट लिखा होना काफ़ी नहीं। माइक्रो वेलवेट या विस्कोस वेलवेट जैसे नाम और पूरी डिटेल पढ़ें, क्योंकि मोटाई और गिरावट में काफ़ी फ़र्क़ होता है।",
+                    "लाइनिंग: अस्तर वाली कुर्ती आमतौर पर साफ़ बैठती है और लेगिंग से कम चिपकती है।",
+                    "काम: ज़्यादातर फंक्शन के लिए गले और बाजू पर कढ़ाई काफ़ी है। पूरे कपड़े पर भारी काम वज़न बढ़ाता है।",
+                    "साइज़: वेलवेट ज़्यादा खिंचे, यह ज़रूरी नहीं। बस्ट, हिप और आर्महोल को साइज़ चार्ट से मिलाएँ और अंदर पतली गर्म लेयर की जगह रखें।",
+                    "ग्राहकों की फोटो: वेलवेट रोशनी को पलटता है, इसलिए स्टूडियो और आम कमरे में रंग अलग लग सकता है।",
+                ]},
+                {"h": "भारी दिखे बिना कैसे पहनें", "bullets": [
+                    "स्ट्रेट कट सँभालना सबसे आसान है। बहुत घेरदार वेलवेट कुर्ती और भरा-भरा दिखाती है।",
+                    "कुर्ती के साथ सिल्क ब्लेंड या सादा ट्राउज़र लें, ताकि पूरा आउटफिट एक जैसा मोटा न लगे।",
+                    "कुर्ती पर भारी काम हो तो दुपट्टा हल्का रखें। कुर्ती सादी हो तो बॉर्डर या कढ़ाई वाला दुपट्टा जान डाल देता है।",
+                    "मैरून, बॉटल ग्रीन और नेवी जैसे गहरे रंग सदाबहार हैं। दिन के फंक्शन के लिए हल्का शेड और कम काम चुनें।",
+                    "एक ही चीज़ को उभारें: या तो बड़े झुमके, या भारी हार।",
+                ]},
+                {"h": "नरमी बनाए रखने के लिए देखभाल", "paras": [
+                    "सबसे पहले केयर लेबल मानें। कढ़ाई वाले कई वेलवेट कपड़ों पर सिर्फ़ ड्राई क्लीन लिखा होता है। हाथ से धोने की इजाज़त हो तो ठंडा पानी और हल्का डिटर्जेंट लें, न निचोड़ें और न रगड़ें।",
+                    "सामने की तरफ़ गर्म प्रेस न रखें, इससे रोएँ दब जाते हैं और चमकीले निशान पड़ सकते हैं। लेबल इजाज़त दे तो भाप दें, या नीचे मुलायम तौलिया बिछाकर उल्टी तरफ़ से हल्की आँच पर प्रेस करें।",
+                    "इसे चौड़े हैंगर पर टाँगें या सूती कवर में ढीला तह करके रखें। ऊपर भारी कपड़े रखने से ऐसी सिलवटें पड़ती हैं जो आसानी से नहीं जातीं।",
+                ]},
+            ],
+            "faq": [
+                ("क्या दिन की शादी में वेलवेट पहन सकते हैं?", "हाँ, हल्का शेड और कम काम चुनें। गहरे रंग का भारी वेलवेट आमतौर पर शाम के फंक्शन में बेहतर लगता और महसूस होता है।"),
+                ("क्या वेलवेट कुर्ती से ठंड रुक जाएगी?", "यह जॉर्जेट या शिफ़ॉन से गर्म है, पर ठंडी रात में थर्मल इनर या शॉल की ज़रूरत पड़ सकती है।"),
+                ("क्या वेलवेट कुर्ती घर पर धो सकते हैं?", "तभी जब केयर लेबल इजाज़त दे। ड्राई क्लीन लिखा हो या कढ़ाई नाज़ुक हो तो घर पर न धोएँ।"),
+            ],
+        },
+    },
+    {
+        "slug": "wear-heavy-earrings-comfortably",
+        "date": "2026-12-09", "cat": "jhumka", "photo": "hero3",
+        "links": [("Lightweight jhumkas", "हल्के झुमके", "lightweight jhumka earrings for women"),
+                  ("Earring support chains", "कान चेन (सहारा)", "ear chain support for heavy earrings"),
+                  ("Earring support patches", "ईयरलोब सपोर्ट पैच", "earlobe support patches for heavy earrings")],
+        "related": ["wedding-guest-lehenga-saree-anarkali", "wedding-bag-potli-clutch-sling"],
+        "en": {
+            "title": "How to wear heavy earrings without sore ears",
+            "label": "Jewellery notes",
+            "desc": "Heavy jhumkas hurting your ears at weddings? Simple ways to share the weight with ear chains, patches and better backs, and when to take the earrings off.",
+            "card": "Ear chains, support patches and timing: comfort for a long function.",
+            "intro": [
+                "Big jhumkas and chandbalis look lovely in photos, but after a few hours the earlobe can start to ache and the earring begins to droop. The fix is mostly about sharing the weight and not wearing them longer than needed.",
+                "These tips are for healthy piercings. Do not hang heavy earrings on a torn, swollen or infected earlobe.",
+            ],
+            "sections": [
+                {"h": "Choose a lighter pair that looks big", "bullets": [
+                    "Check the weight and length in the listing, not only the photo.",
+                    "Hollow, filigree or cut-work designs can look large while weighing less than solid ones.",
+                    "A wide stud top spreads the pressure better than a thin hook.",
+                    "Fewer hanging beads and layers usually means less pull.",
+                ]},
+                {"h": "Share the weight", "bullets": [
+                    "Ear chain or sahara: It hooks from the earring into your hair and takes some of the load. Match its colour to the earring.",
+                    "Support patches: Small clear stickers on the back of the earlobe. Test one on your skin first, and skip them if they cause irritation.",
+                    "Larger backs: A wide silicone or disc back keeps the earring upright instead of tipping forward.",
+                    "Firm screw or push backs: Make sure they are secure but not pressing tight.",
+                ]},
+                {"h": "Plan the day", "paras": [
+                    "Wear the pair at home for a short while before the function. If it already hurts, it will not get better after three hours.",
+                    "Put the heavy pair on just before the main ritual or photos, and carry light studs in your bag to change into later.",
+                    "Take them off at once if you feel sharp pain, burning or see redness or bleeding. If it does not settle, or the piercing hole looks stretched or torn, see a doctor.",
+                ]},
+            ],
+            "faq": [
+                ("Do ear chains really help?", "They can take some weight off the earlobe when fixed firmly into the hair. A loose chain only hangs there and does not help much."),
+                ("My earrings tilt forward. What should I do?", "Try a wider back or a support patch. A very heavy hanging part with a tiny top will tilt more easily."),
+                ("Can I sleep in my jhumkas?", "It is better not to. They can snag on the pillow or hair and pull the earlobe."),
+            ],
+        },
+        "hi": {
+            "title": "भारी झुमके पहनें, वो भी कान दुखाए बिना",
+            "label": "ज्वेलरी नोट्स",
+            "desc": "शादी में भारी झुमकों से कान दुखते हैं? कान चेन, सपोर्ट पैच और अच्छे पेंच से वज़न बाँटने के आसान तरीके, और झुमके कब उतार देने चाहिए।",
+            "card": "कान चेन, सपोर्ट पैच और सही टाइमिंग: लंबे फंक्शन में भी आराम।",
+            "intro": [
+                "बड़े झुमके और चाँदबालियाँ फोटो में कमाल लगती हैं, पर कुछ घंटों बाद कान की लौ दुखने लगती है और झुमका लटक जाता है। हल यही है कि वज़न बाँटा जाए और उन्हें ज़रूरत से ज़्यादा देर न पहना जाए।",
+                "ये सुझाव स्वस्थ छेद वाले कानों के लिए हैं। कटी, सूजी या पकी हुई लौ में भारी झुमके न पहनें।",
+            ],
+            "sections": [
+                {"h": "ऐसी जोड़ी चुनें जो बड़ी दिखे पर हल्की हो", "bullets": [
+                    "सिर्फ़ फोटो नहीं, लिस्टिंग में वज़न और लंबाई भी देखें।",
+                    "खोखले, जालीदार या कट-वर्क डिज़ाइन बड़े दिखते हैं पर ठोस झुमकों से हल्के हो सकते हैं।",
+                    "पतले हुक की जगह चौड़ा टॉप दबाव को बेहतर बाँटता है।",
+                    "लटकन और परतें जितनी कम, खिंचाव आमतौर पर उतना कम।",
+                ]},
+                {"h": "वज़न बाँटें", "bullets": [
+                    "कान चेन या सहारा: झुमके से बालों में अटकती है और कुछ भार सँभाल लेती है। रंग झुमके से मिलता हुआ लें।",
+                    "सपोर्ट पैच: कान की लौ के पीछे लगने वाले छोटे पारदर्शी स्टिकर। पहले त्वचा पर आज़माएँ, जलन हो तो न लगाएँ।",
+                    "बड़े पेंच: चौड़ा सिलिकॉन या गोल पेंच झुमके को आगे झुकने से रोकता है।",
+                    "पेंच कसा हुआ हो ताकि झुमका गिरे नहीं, पर इतना भी नहीं कि लौ दबे।",
+                ]},
+                {"h": "दिन की योजना बनाएँ", "paras": [
+                    "फंक्शन से पहले घर पर थोड़ी देर पहनकर देखें। अगर तभी दुख रहा है तो तीन घंटे बाद आराम नहीं मिलने वाला।",
+                    "भारी जोड़ी मुख्य रस्म या फोटो से ठीक पहले पहनें, और बाद में बदलने के लिए बैग में हल्के टॉप्स रखें।",
+                    "तेज़ दर्द, जलन, लाली या ख़ून दिखे तो तुरंत उतार दें। आराम न आए, या छेद खिंचा या कटा लगे, तो डॉक्टर को दिखाएँ।",
+                ]},
+            ],
+            "faq": [
+                ("क्या कान चेन से सच में फ़र्क़ पड़ता है?", "बालों में अच्छी तरह अटकी हो तो लौ का कुछ वज़न कम कर सकती है। ढीली चेन बस लटकती रहती है और ख़ास मदद नहीं करती।"),
+                ("मेरे झुमके आगे झुक जाते हैं, क्या करूँ?", "चौड़ा पेंच या सपोर्ट पैच आज़माएँ। छोटे टॉप के साथ बहुत भारी लटकन जल्दी झुकती है।"),
+                ("क्या झुमके पहनकर सो सकते हैं?", "न सोएँ तो बेहतर है। वे तकिए या बालों में फँसकर लौ को खींच सकते हैं।"),
+            ],
+        },
+    },
 ]
