@@ -6,6 +6,9 @@
 #  - NO prices, ratings, "best seller" claims. NO fake personal experience ("I wore this").
 #  - NO Amazon product photos. Photo = one of our own assets/photos/*.webp.
 #  - "cat" is one of: kurti saree coord dress jhumka bag jutti jacket (links to Collection filter).
+#  - PHOTOS: always prefer a photo NOT yet used by another article/product (grep "photo" in articles.py + collection.py).
+#    Unused, ready: p-mehndi-group, p-mehndi-bride (also used by a product), p-mehndi-hands, p-mehndi-friends
+#    (mehndi/haldi/sangeet topics), p-redlehenga (also a product), p-floralshirt (also a product). Never reuse the same photo for two articles.
 #  - "links": (EN label, HI label, Amazon search query). Tag is added automatically.
 #  - "related": slugs of other articles (optional). "date": ISO publish date.
 
@@ -90,7 +93,7 @@ ARTICLES = [
     },
     {
         "slug": "saree-for-beginners",
-        "date": "2026-12-06", "cat": "saree", "photo": "cat-saree",
+        "date": "2026-12-06", "cat": "saree", "photo": "p-colorsaree",
         "links": [("Easy-to-drape sarees", "आसान ड्रेप वाली साड़ी", "easy to drape saree for women"),
                   ("Ready-to-wear blouses", "रेडी-टू-वियर ब्लाउज़", "readymade saree blouse for women"),
                   ("Saree petticoats", "साड़ी पेटीकोट", "saree petticoat for women")],
@@ -164,7 +167,7 @@ ARTICLES = [
     },
     {
         "slug": "wedding-guest-lehenga-saree-anarkali",
-        "date": "2026-12-06", "cat": "saree", "photo": "g-wedding",
+        "date": "2026-12-06", "cat": "saree", "photo": "p-anarkali",
         "links": [("Lehenga choli sets", "लहंगा चोली सेट", "lehenga choli set for women wedding"),
                   ("Anarkali suits", "अनारकली सूट", "anarkali suit for women party wear"),
                   ("Party wear sarees", "पार्टी वियर साड़ी", "party wear saree for women")],
@@ -236,7 +239,7 @@ ARTICLES = [
     },
     {
         "slug": "fabric-guide-cotton-rayon-georgette",
-        "date": "2026-12-06", "cat": "kurti", "photo": "hero2",
+        "date": "2026-12-06", "cat": "kurti", "photo": "p-pinksuit",
         "links": [("Cotton kurtis", "कॉटन कुर्ती", "cotton kurti for women"),
                   ("Rayon kurtis", "रेयॉन कुर्ती", "rayon kurti for women"),
                   ("Georgette kurtis", "जॉर्जेट कुर्ती", "georgette kurti for women")],
@@ -678,7 +681,7 @@ ARTICLES = [
     },
     {
         "slug": "velvet-kurta-set-buying-care",
-        "date": "2026-12-09", "cat": "kurti", "photo": "cat-kurti",
+        "date": "2026-12-09", "cat": "kurti", "photo": "p-beigesharara",
         "links": [("Velvet kurta sets", "वेलवेट कुर्ता सेट", "velvet kurta set with dupatta for women"),
                   ("Straight velvet kurtis", "स्ट्रेट वेलवेट कुर्ती", "straight velvet kurti for women"),
                   ("Velvet dupattas and stoles", "वेलवेट दुपट्टा और स्टोल", "velvet dupatta for women")],
