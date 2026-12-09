@@ -62,4 +62,13 @@ COLLECTION = [
         "hi": {"tag": "को-ऑर्ड सेट", "name": "ग्रीनवर्स विंटर वूल ब्लेंड डार्क पिंक कुर्ता, पैंट और स्टोल सेट",
                "note": "प्रिंटेड कुर्ता, मैचिंग पैंट और स्टोल वाला गर्म तीन-पीस सेट। सर्दियों की शादी और रोज़ के लिए।"},
     },
+    {
+        "url": "https://www.amazon.in/dp/B0HG5HYFLZ",
+        "cat": "kurti",
+        "photo": "cat-kurti",
+        "en": {"tag": "Salwar suit", "name": "Anni Designer sky blue embroidered kurta, farshi salwar and dupatta set",
+               "note": "A viscose blend three-piece set with bell sleeves and a round neck with slit. Light embroidery that works for office, parties and weddings."},
+        "hi": {"tag": "सलवार सूट", "name": "अन्नी डिज़ाइनर स्काई ब्लू एम्ब्रॉयडरी कुर्ता, फर्शी सलवार और दुपट्टा सेट",
+               "note": "विस्कोस ब्लेंड का तीन-पीस सेट, बेल स्लीव और स्लिट वाला राउंड नेक। हल्की कढ़ाई, ऑफिस, पार्टी और शादी के लिए।"},
+    },
 ]
