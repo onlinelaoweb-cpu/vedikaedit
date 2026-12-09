@@ -239,7 +239,7 @@ ARTICLES = [
     },
     {
         "slug": "fabric-guide-cotton-rayon-georgette",
-        "date": "2026-12-06", "cat": "kurti", "photo": "p-pinkpaisley",
+        "date": "2026-12-06", "cat": "kurti", "photo": "hero2",
         "links": [("Cotton kurtis", "कॉटन कुर्ती", "cotton kurti for women"),
                   ("Rayon kurtis", "रेयॉन कुर्ती", "rayon kurti for women"),
                   ("Georgette kurtis", "जॉर्जेट कुर्ती", "georgette kurti for women")],
