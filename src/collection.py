@@ -53,4 +53,13 @@ COLLECTION = [
         "hi": {"tag": "कुर्ती कॉम्बो", "name": "पिंकमिंट प्रिंटेड कॉटन ब्लेंड शॉर्ट कुर्ती, 3 का पैक",
                "note": "राउंड नेक और थ्री-फोर्थ स्लीव, रोज़, कॉलेज और ऑफिस के लिए आसान सेट।"},
     },
+    {
+        "url": "https://www.amazon.in/dp/B0HHFNQRYC",
+        "cat": "coord",
+        "photo": "cat-coord",
+        "en": {"tag": "Co-ord set", "name": "Greenverse winter wool blend dark pink kurta, pant and stole set",
+               "note": "A warm three-piece set with a printed kurta, matching pants and a stole. A cosy pick for winter weddings and casual wear."},
+        "hi": {"tag": "को-ऑर्ड सेट", "name": "ग्रीनवर्स विंटर वूल ब्लेंड डार्क पिंक कुर्ता, पैंट और स्टोल सेट",
+               "note": "प्रिंटेड कुर्ता, मैचिंग पैंट और स्टोल वाला गर्म तीन-पीस सेट। सर्दियों की शादी और रोज़ के लिए।"},
+    },
 ]
