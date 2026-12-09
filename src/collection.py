@@ -44,4 +44,13 @@ COLLECTION = [
         "hi": {"tag": "झुमका", "name": "शाइनिंग दिवा पिंक स्टोन और पर्ल झुमकी, गोल्ड-टोन",
                "note": "मोतियों के काम और गुलाबी ड्रॉप वाली लेयर्ड झुमकी, शादी और त्योहार के लिए।"},
     },
+    {
+        "url": "https://www.amazon.in/dp/B0HJ54CJGT",
+        "cat": "kurti",
+        "photo": "cat-kurti",
+        "en": {"tag": "Kurti combo", "name": "Pinkmint printed cotton blend short kurtis, pack of 3",
+               "note": "Round neck and three-quarter sleeves, an easy set for daily, college and office wear."},
+        "hi": {"tag": "कुर्ती कॉम्बो", "name": "पिंकमिंट प्रिंटेड कॉटन ब्लेंड शॉर्ट कुर्ती, 3 का पैक",
+               "note": "राउंड नेक और थ्री-फोर्थ स्लीव, रोज़, कॉलेज और ऑफिस के लिए आसान सेट।"},
+    },
 ]
