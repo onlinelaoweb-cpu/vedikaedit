@@ -6,6 +6,7 @@
 #   photo : one of the site's own photos (cat-kurti, cat-saree, cat-dress, cat-coord, cat-jacket,
 #           cat-bag, cat-jhumka, cat-jutti, g-office, g-wedding, g-winter, g-haldi, g-nightwear, ...)
 #   band  : optional soft budget label: budget | mid | premium (never a number; set only if you saw the price)
+#   facts : optional {"en": [...], "hi": [...]} bullet facts read from the product page (fabric, sleeve, care). Only what the page states.
 #   why   : optional {"en": "...", "hi": "..."} Priyanka's own honest one-line opinion. Only real opinions, never invented.
 #   Do NOT put price / rating / "best seller" here. They change and Amazon rules don't allow
 #   hand-typed prices. Do NOT use Amazon product photos.
@@ -57,6 +58,7 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HHFNQRYC",
+        "facts": {"en": ['Winter wool blend fabric', 'Three pieces: kurta, pant and stole', 'Floral pattern, regular fit', 'Hand wash only'], "hi": ['विंटर वूल ब्लेंड कपड़ा', 'तीन पीस: कुर्ता, पैंट और स्टोल', 'फ्लोरल पैटर्न, रेगुलर फिट', 'सिर्फ़ हाथ से धोएँ']},
         "band": "mid",
         "cat": "coord",
         "photo": "p-pinksuit",
@@ -67,6 +69,7 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0HG5HYFLZ",
+        "facts": {"en": ['Viscose blend fabric', 'Bell sleeves, round neck with slit', 'Embroidered, straight fit', 'Dry clean only'], "hi": ['विस्कोस ब्लेंड कपड़ा', 'बेल स्लीव, स्लिट वाला राउंड नेक', 'एम्ब्रॉयडरी, स्ट्रेट फिट', 'सिर्फ़ ड्राई क्लीन']},
         "band": "budget",
         "cat": "kurti",
         "photo": "p-pinkkurta",
@@ -77,6 +80,7 @@ COLLECTION = [
     },
     {
         "url": "https://www.amazon.in/dp/B0FJG53WD7",
+        "facts": {"en": ['Cotton blend, printed', 'Knee-length kurta, V neck, three-quarter sleeves', 'Sold with palazzo; check on Amazon exactly what is included'], "hi": ['कॉटन ब्लेंड, प्रिंटेड', 'घुटनों तक का कुर्ता, वी नेक, थ्री-फोर्थ स्लीव', 'पलाज़ो के साथ; क्या-क्या शामिल है, यह अमेज़न पर देख लें']},
         "band": "budget",
         "cat": "kurti",
         "photo": "p-floralshirt",
