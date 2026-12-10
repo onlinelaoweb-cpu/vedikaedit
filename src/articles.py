@@ -835,4 +835,152 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "mehndi-function-outfit-guide",
+        "date": "2026-12-10", "cat": "coord", "photo": "p-mehndi-group",
+        "links": [("Sharara sets", "शरारा सेट", "sharara set for women mehndi function"),
+                  ("Sleeveless kurta sets", "स्लीवलेस कुर्ता सेट", "sleeveless kurta palazzo set for women"),
+                  ("Printed co-ord sets", "प्रिंटेड को-ऑर्ड सेट", "printed ethnic co ord set for women")],
+        "related": ["wedding-guest-lehenga-saree-anarkali", "wear-heavy-earrings-comfortably"],
+        "en": {
+            "title": "What to wear to a mehndi function",
+            "label": "Wedding guide",
+            "desc": "Choosing a mehndi function outfit: sleeves that stay clear of wet henna, easy bottoms, colours that forgive stains, and what to wear in a winter wedding season.",
+            "card": "Sleeves, colours and comfort for the day your hands are busy.",
+            "intro": [
+                "A mehndi function is different from the rest of a wedding. You may sit for a long time with wet henna on both hands, unable to fix a dupatta or pull up a sleeve.",
+                "So the best outfit is the one that looks cheerful and needs almost no adjusting once the cone comes out.",
+            ],
+            "sections": [
+                {"h": "Start with the sleeves", "bullets": [
+                    "Sleeveless, short or elbow sleeves keep fabric away from the henna. If you plan mehndi up the arm, check where the sleeve ends.",
+                    "Avoid bell sleeves, long loose cuffs and dangling tassels near the wrist. They can drag through wet paste.",
+                    "If you want full sleeves for warmth, choose a jacket or shawl that someone can easily put on or take off for you.",
+                    "Remove tight bangles and rings before the application starts.",
+                ]},
+                {"h": "Choose an outfit you can sit in", "bullets": [
+                    "Sharara or palazzo set: Roomy, festive and easy to sit in on a low seat or floor cushion.",
+                    "Co-ord set or short kurta with wide trousers: Light to manage, with little fabric to hold up.",
+                    "Anarkali or long dress: Comfortable, but check that the hem does not trail where you walk.",
+                    "Dupatta: Pin it at the shoulder before you start, so it does not slide onto your hands.",
+                ]},
+                {"h": "Colours, stains and footwear", "paras": [
+                    "Green, yellow, orange and bright pink are popular for mehndi. Prints and deeper shades hide a small henna mark better than plain white or pale pastel. Keep your most delicate outfit for another function.",
+                    "Wear footwear you can slip on without using your hands. In December, an evening or open-air function can turn cold, so keep a warm layer ready before your hands are covered.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear a saree to a mehndi function?", "Yes, if you are comfortable in one. Pin the pleats and pallu firmly before the henna is applied, because you will not be able to fix them for a while."),
+                ("Which colour is safest if I am worried about stains?", "A deeper green, mustard, rust or a busy print. Small marks show much less on these than on light plain fabric."),
+                ("Should I wear jewellery to a mehndi?", "Light earrings and a maang tikka are enough. Leave hand jewellery off until the henna is dry and removed."),
+            ],
+        },
+        "hi": {
+            "title": "मेहंदी की रस्म में क्या पहनें",
+            "label": "शादी गाइड",
+            "desc": "मेहंदी फंक्शन का आउटफिट कैसे चुनें: गीली मेहंदी से बची रहने वाली स्लीव, आरामदायक बॉटम, दाग छिपाने वाले रंग और सर्दी के लिए सुझाव।",
+            "card": "जब दोनों हाथ मेहंदी में हों, तब काम आने वाली स्लीव, रंग और आराम।",
+            "intro": [
+                "मेहंदी की रस्म शादी के बाक़ी फंक्शन से अलग होती है। हो सकता है आप देर तक दोनों हाथों में गीली मेहंदी लगाकर बैठी रहें, और न दुपट्टा ठीक कर पाएँ, न आस्तीन ऊपर चढ़ा पाएँ।",
+                "इसलिए सबसे अच्छा आउटफिट वही है जो खिला-खिला दिखे और कोन चलने के बाद जिसे सँभालना न पड़े।",
+            ],
+            "sections": [
+                {"h": "सबसे पहले आस्तीन देखें", "bullets": [
+                    "स्लीवलेस, छोटी या कोहनी तक की स्लीव मेहंदी से दूर रहती है। बाँह तक मेहंदी लगवानी हो तो देख लें कि आस्तीन कहाँ ख़त्म होती है।",
+                    "कलाई के पास बेल स्लीव, ढीले कफ़ और लटकन वाले डिज़ाइन से बचें। ये गीली मेहंदी में लग सकते हैं।",
+                    "गर्मी के लिए फुल कवरेज चाहिए तो ऐसी जैकेट या शॉल रखें जिसे कोई और आसानी से पहना या उतार सके।",
+                    "मेहंदी शुरू होने से पहले कसी हुई चूड़ियाँ और अंगूठियाँ उतार दें।",
+                ]},
+                {"h": "ऐसा आउटफिट जिसमें आराम से बैठ सकें", "bullets": [
+                    "शरारा या पलाज़ो सेट: खुला-खुला, त्योहारी और नीची गद्दी पर बैठने में आसान।",
+                    "को-ऑर्ड सेट या छोटी कुर्ती के साथ चौड़ी पैंट: हल्का, और उठाकर सँभालने लायक कपड़ा बहुत कम।",
+                    "अनारकली या लंबी ड्रेस: आरामदायक, बस देख लें कि घेर ज़मीन पर न घिसटे।",
+                    "दुपट्टा: शुरू में ही कंधे पर पिन कर लें, ताकि सरककर हाथों पर न आए।",
+                ]},
+                {"h": "रंग, दाग और फुटवियर", "paras": [
+                    "मेहंदी में हरा, पीला, नारंगी और चटक गुलाबी खूब पहने जाते हैं। प्रिंट और गहरे शेड पर मेहंदी का छोटा निशान सादे सफ़ेद या हल्के पेस्टल के मुक़ाबले कम दिखता है। अपना सबसे नाज़ुक कपड़ा किसी और फंक्शन के लिए रखें।",
+                    "ऐसा फुटवियर पहनें जो बिना हाथ लगाए पैर में आ जाए। दिसंबर में शाम या खुले में होने वाला फंक्शन ठंडा हो सकता है, इसलिए हाथों पर मेहंदी लगने से पहले गरम लेयर पास रख लें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या मेहंदी फंक्शन में साड़ी पहन सकते हैं?", "हाँ, अगर आपको साड़ी में आराम रहता है। मेहंदी लगने से पहले प्लीट्स और पल्लू अच्छी तरह पिन कर लें, क्योंकि कुछ देर तक आप उन्हें ठीक नहीं कर पाएँगी।"),
+                ("दाग का डर हो तो कौन-सा रंग पहनें?", "गहरा हरा, मस्टर्ड, रस्ट या घना प्रिंट। हल्के सादे कपड़े के मुक़ाबले इन पर छोटे निशान बहुत कम दिखते हैं।"),
+                ("मेहंदी में कौन-सी ज्वेलरी पहनें?", "हल्के झुमके और माँग टीका काफ़ी हैं। हाथ के गहने मेहंदी सूखकर उतर जाने के बाद ही पहनें।"),
+            ],
+        },
+    },
+    {
+        "slug": "warm-saree-winter-wedding",
+        "date": "2026-12-10", "cat": "saree", "photo": "cat-saree",
+        "links": [("Silk blend sarees", "सिल्क ब्लेंड साड़ी", "silk blend saree for women wedding"),
+                  ("Full sleeve blouses", "फुल स्लीव ब्लाउज़", "full sleeve readymade blouse for women"),
+                  ("Shawls for sarees", "साड़ी के लिए शॉल", "embroidered shawl for women saree")],
+        "related": ["saree-for-beginners", "wash-store-woollens-at-home"],
+        "en": {
+            "title": "How to stay warm in a saree at a winter wedding",
+            "label": "Winter guide",
+            "desc": "Warm ways to wear a saree at a December or January wedding: fabric choice, full-sleeve blouses, hidden layers, shawl draping and safe footwear.",
+            "card": "Warmer fabrics, blouses, hidden layers and neat shawl styling.",
+            "intro": [
+                "Winter weddings often run late into the night, on lawns and terraces. A saree can leave your arms, back and feet cold, and a bulky sweater thrown on top hides the whole look.",
+                "A few choices made in advance keep you warm without covering up the saree.",
+            ],
+            "sections": [
+                {"h": "Pick the saree and blouse for the weather", "bullets": [
+                    "Silk and silk-blend sarees usually feel warmer than thin chiffon or georgette.",
+                    "Velvet borders or a velvet blouse add a winter feel, with warmth where you need it.",
+                    "Choose a full-sleeve or three-quarter sleeve blouse with a closed or higher back.",
+                    "Ask the tailor for a lined blouse, and try it with your inner layer so it is not stitched too tight.",
+                ]},
+                {"h": "Layers that stay hidden", "bullets": [
+                    "A fitted thermal top works under a blouse only if its neckline and sleeves do not show. Check with the actual blouse on.",
+                    "Warm leggings can replace or go under the petticoat. If you tuck into leggings, test that the waistband holds the weight of the saree.",
+                    "Thin socks work with closed footwear and keep your feet from getting chilled.",
+                    "Closed juttis, pumps or low block heels are warmer and steadier than thin open sandals.",
+                ]},
+                {"h": "Style the shawl or jacket", "paras": [
+                    "Drape a shawl over one shoulder, opposite the pallu, or across both shoulders like a cape and fasten it with a brooch. A plain shawl suits a heavily worked saree, while an embroidered one can lift a simple saree.",
+                    "A short or long ethnic jacket is another option, especially if you want both hands free. Wear the full set at home, sit down and walk around, so you know nothing slips before the function.",
+                ]},
+            ],
+            "faq": [
+                ("Which saree fabric is warm for winter weddings?", "Silk, silk blends and heavier weaves are practical. Very thin chiffon and georgette need more layering."),
+                ("Can I wear a thermal inside a saree blouse?", "Yes, if the blouse neckline and sleeves hide it and the blouse is not tight. Try both together before the day."),
+                ("How do I wear a shawl without hiding my saree?", "Carry it on one shoulder or over both arms at the elbows, so the front pleats and border stay visible."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दी की शादी में साड़ी पहनकर गरम कैसे रहें",
+            "label": "सर्दी गाइड",
+            "desc": "दिसंबर-जनवरी की शादी में साड़ी के साथ गरम रहने के तरीके: फैब्रिक, फुल स्लीव ब्लाउज़, अंदर की लेयर, शॉल ड्रेप और सही फुटवियर।",
+            "card": "गरम फैब्रिक, ब्लाउज़, अंदर की लेयर और सलीके से शॉल।",
+            "intro": [
+                "सर्दी की शादियाँ अक्सर लॉन या छत पर देर रात तक चलती हैं। साड़ी में बाँहें, पीठ और पैर ठंडे पड़ सकते हैं, और ऊपर से मोटा स्वेटर डाल लें तो पूरा लुक छिप जाता है।",
+                "पहले से लिए गए कुछ छोटे फ़ैसले आपको गरम रखते हैं और साड़ी भी दिखती रहती है।",
+            ],
+            "sections": [
+                {"h": "मौसम के हिसाब से साड़ी और ब्लाउज़", "bullets": [
+                    "सिल्क और सिल्क-ब्लेंड साड़ी आमतौर पर पतले शिफॉन या जॉर्जेट से गरम लगती हैं।",
+                    "वेलवेट बॉर्डर या वेलवेट ब्लाउज़ सर्दी वाला लुक देता है और ज़रूरत की जगह गर्माहट भी।",
+                    "फुल या थ्री-फोर्थ स्लीव ब्लाउज़ चुनें, जिसकी पीठ बंद या ऊँची हो।",
+                    "दर्ज़ी से अस्तर वाला ब्लाउज़ बनवाएँ, और अंदर की लेयर के साथ पहनकर देखें ताकि तंग न सिले।",
+                ]},
+                {"h": "ऐसी लेयर जो दिखे नहीं", "bullets": [
+                    "फिटेड थर्मल टॉप तभी पहनें जब उसका गला और आस्तीन ब्लाउज़ से बाहर न झाँके। असली ब्लाउज़ पहनकर जाँचें।",
+                    "गरम लेगिंग पेटीकोट के नीचे या उसकी जगह पहनी जा सकती है। साड़ी लेगिंग में खोंसनी हो तो पहले देख लें कि इलास्टिक साड़ी का वज़न सँभाल पाती है।",
+                    "बंद फुटवियर के साथ पतले मोज़े पैरों को ठंडा होने से बचाते हैं।",
+                    "बंद जूती, पंप्स या नीची ब्लॉक हील पतले खुले सैंडल से ज़्यादा गरम और स्थिर रहती हैं।",
+                ]},
+                {"h": "शॉल या जैकेट कैसे पहनें", "paras": [
+                    "शॉल को पल्लू के उलटे कंधे पर डालें, या दोनों कंधों पर केप की तरह ओढ़कर ब्रोच लगा लें। भारी काम वाली साड़ी पर सादी शॉल जँचती है, और सादी साड़ी को कढ़ाई वाली शॉल निखार देती है।",
+                    "छोटी या लंबी एथनिक जैकेट भी अच्छा विकल्प है, ख़ासकर जब दोनों हाथ खाली चाहिए। पूरा लुक घर पर पहनकर बैठें और चलें, ताकि फंक्शन से पहले पता रहे कि कुछ सरक तो नहीं रहा।",
+                ]},
+            ],
+            "faq": [
+                ("सर्दी की शादी के लिए कौन-सा साड़ी फैब्रिक गरम है?", "सिल्क, सिल्क ब्लेंड और भारी बुनाई वाली साड़ियाँ काम की हैं। बहुत पतले शिफॉन और जॉर्जेट के साथ ज़्यादा लेयर चाहिए।"),
+                ("क्या साड़ी के ब्लाउज़ के अंदर थर्मल पहन सकते हैं?", "हाँ, अगर ब्लाउज़ का गला और आस्तीन उसे छिपा लें और ब्लाउज़ तंग न हो। फंक्शन से पहले दोनों साथ पहनकर देखें।"),
+                ("शॉल ऐसे कैसे लें कि साड़ी न छिपे?", "उसे एक कंधे पर या कोहनियों पर टिकाकर रखें, ताकि सामने की प्लीट्स और बॉर्डर दिखते रहें।"),
+            ],
+        },
+    },
 ]
