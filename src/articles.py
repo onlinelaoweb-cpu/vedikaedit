@@ -983,4 +983,152 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "artificial-jewellery-care-storage",
+        "date": "2026-12-11", "cat": "jhumka", "photo": "cat-jhumka",
+        "links": [("Jewellery organiser boxes", "ज्वेलरी ऑर्गनाइज़र बॉक्स", "jewellery organiser box for earrings and necklace"),
+                  ("Zip pouches for jewellery", "ज्वेलरी के ज़िप पाउच", "small zip lock pouches for jewellery storage"),
+                  ("Jhumka earrings", "झुमके", "jhumka earrings for women")],
+        "related": ["wear-heavy-earrings-comfortably", "wedding-bag-potli-clutch-sling"],
+        "en": {
+            "title": "How to stop artificial jewellery from turning black",
+            "label": "Care guide",
+            "desc": "Easy habits to keep artificial jhumkas, necklaces and bangles from darkening: when to wear them, how to wipe them after a function and how to store them.",
+            "card": "Wipe, dry and store imitation jewellery so it stays bright longer.",
+            "intro": [
+                "Artificial jewellery often looks tired after a few weddings: the gold tone dulls, silver tones darken and stones lose their shine. Sweat, moisture, perfume and rough storage are the usual reasons.",
+                "No routine keeps a plated piece new forever, but a few small habits slow the damage.",
+            ],
+            "sections": [
+                {"h": "While getting ready", "bullets": [
+                    "Put your jewellery on last, after lotion, makeup, perfume and hair spray have settled.",
+                    "Take it off before washing your hands thoroughly, bathing or applying haldi.",
+                    "Remove it before sleeping, so sweat does not stay on it all night and parts do not bend.",
+                    "If a metal makes your skin itch or turn red, stop wearing that piece.",
+                ]},
+                {"h": "Clean it gently after the function", "bullets": [
+                    "Wipe each piece with a soft dry cotton cloth to remove sweat and makeup.",
+                    "Use a soft dry brush to clear powder from the gaps in jhumkas and necklaces.",
+                    "Avoid soaking in water, soap, toothpaste or lemon. These can damage plating and loosen glued stones.",
+                    "Let the piece sit in a dry, airy spot for a little while before you pack it.",
+                ]},
+                {"h": "Store each piece separately", "paras": [
+                    "Keep every set in its own zip pouch or box compartment, with as little air inside the pouch as you can. This also stops chains from tangling and stones from getting scratched.",
+                    "Wrap delicate pieces in soft cotton or tissue and keep the box away from the bathroom and damp cupboards. A small silica gel sachet in the box helps to take up moisture; keep sachets and small parts away from children and pets.",
+                ]},
+            ],
+            "faq": [
+                ("Why does artificial jewellery turn black?", "The base metal or coating reacts with air, moisture, sweat and chemicals such as perfume. Once the plating wears off, it darkens faster."),
+                ("Can blackened jewellery be made new again?", "Often not fully at home. Wipe it gently first. If the plating has worn off, rubbing harder only removes more, so ask a jeweller or polisher whether it can be replated."),
+                ("Should I apply nail polish on jewellery?", "Some people put clear polish on the side that touches the skin. It can wear off or leave a patchy look, so test a hidden spot first and keep it off stones and the front."),
+            ],
+        },
+        "hi": {
+            "title": "आर्टिफिशियल ज्वेलरी को काला पड़ने से कैसे बचाएँ",
+            "label": "देखभाल गाइड",
+            "desc": "झुमके, हार और चूड़ियों को काला पड़ने से बचाने की आसान आदतें: कब पहनें, फंक्शन के बाद कैसे पोंछें और कैसे सँभालकर रखें।",
+            "card": "पोंछें, सुखाएँ और सही तरह रखें, ताकि चमक ज़्यादा दिन टिके।",
+            "intro": [
+                "दो-चार शादियों के बाद ही नकली गहने फीके लगने लगते हैं: सुनहरी चमक उतरती है, सिल्वर पर कालापन आता है और नग धुँधले पड़ जाते हैं। आम वजहें हैं पसीना, नमी, परफ्यूम और बेतरतीब रखना।",
+                "पॉलिश वाली चीज़ हमेशा नई नहीं रह सकती, पर कुछ छोटी आदतें नुकसान को धीमा कर देती हैं।",
+            ],
+            "sections": [
+                {"h": "तैयार होते समय", "bullets": [
+                    "गहने सबसे आख़िर में पहनें, जब लोशन, मेकअप, परफ्यूम और हेयर स्प्रे लग चुके हों।",
+                    "अच्छी तरह हाथ धोने, नहाने या हल्दी लगाने से पहले उतार दें।",
+                    "सोने से पहले निकाल दें, ताकि रात भर पसीना न लगे और कोई हिस्सा मुड़े नहीं।",
+                    "किसी धातु से खुजली या लाली हो तो वह गहना पहनना बंद कर दें।",
+                ]},
+                {"h": "फंक्शन के बाद हल्के हाथ से सफ़ाई", "bullets": [
+                    "हर गहने को मुलायम सूखे सूती कपड़े से पोंछें, ताकि पसीना और मेकअप हट जाए।",
+                    "झुमकों और हार की दरारों से पाउडर निकालने के लिए सूखा मुलायम ब्रश लें।",
+                    "पानी, साबुन, टूथपेस्ट या नींबू में भिगोने से बचें। इनसे पॉलिश ख़राब हो सकती है और चिपके नग ढीले पड़ सकते हैं।",
+                    "डिब्बे में रखने से पहले थोड़ी देर सूखी, हवादार जगह पर रहने दें।",
+                ]},
+                {"h": "हर सेट को अलग रखें", "paras": [
+                    "हर सेट को अलग ज़िप पाउच या डिब्बे के अलग खाने में रखें, और पाउच से जितनी हो सके हवा निकाल दें। इससे चेन उलझती नहीं और नगों पर खरोंच भी नहीं पड़ती।",
+                    "नाज़ुक गहनों को मुलायम सूती कपड़े या टिश्यू में लपेटें और डिब्बे को बाथरूम और सीलन वाली अलमारी से दूर रखें। डिब्बे में सिलिका जेल की छोटी पुड़िया नमी सोखने में मदद करती है; ऐसी पुड़िया और छोटे हिस्से बच्चों और पालतू जानवरों की पहुँच से दूर रखें।",
+                ]},
+            ],
+            "faq": [
+                ("नकली गहने काले क्यों पड़ जाते हैं?", "अंदर की धातु या ऊपर की परत हवा, नमी, पसीने और परफ्यूम जैसे केमिकल से रिएक्ट करती है। पॉलिश घिस जाए तो कालापन और जल्दी आता है।"),
+                ("क्या काले पड़े गहने फिर नए हो सकते हैं?", "घर पर अक्सर पूरी तरह नहीं। पहले हल्के से पोंछकर देखें। पॉलिश उतर चुकी हो तो ज़ोर से रगड़ने पर और उतरेगी, इसलिए सुनार या पॉलिश वाले से दोबारा पॉलिश के बारे में पूछें।"),
+                ("क्या गहनों पर नेल पॉलिश लगानी चाहिए?", "कुछ लोग त्वचा से लगने वाली तरफ़ पारदर्शी नेल पॉलिश लगाते हैं। वह उखड़ सकती है या धब्बेदार दिख सकती है, इसलिए पहले छिपे हिस्से पर आज़माएँ और नगों व सामने की तरफ़ न लगाएँ।"),
+            ],
+        },
+    },
+    {
+        "slug": "office-college-tote-bag-guide",
+        "date": "2026-12-11", "cat": "bag", "photo": "cat-bag",
+        "links": [("Tote bags with zip", "ज़िप वाले टोट बैग", "tote bag with zip for women office"),
+                  ("Laptop tote bags", "लैपटॉप टोट बैग", "laptop tote bag for women"),
+                  ("Bag organiser inserts", "बैग ऑर्गनाइज़र", "handbag organiser insert for tote bag")],
+        "related": ["wedding-bag-potli-clutch-sling", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Choosing a tote bag for office or college",
+            "label": "Buying guide",
+            "desc": "What to check before buying a daily tote bag online: size for your laptop or files, strap comfort, zip, pockets, material, stitching and easy care.",
+            "card": "Size, straps, zip and pockets: what makes a daily bag work.",
+            "intro": [
+                "A tote is the bag many of us carry every day, so it has to do more than look nice. The common problems are a laptop that does not fit, straps that dig into the shoulder and keys that vanish at the bottom.",
+                "A few minutes with the listing details can prevent most of them.",
+            ],
+            "sections": [
+                {"h": "Get the size right", "bullets": [
+                    "List what you carry on a normal day: laptop or notebooks, lunch box, bottle, charger and pouch.",
+                    "Compare your laptop's actual width and height with the bag's inside measurements. A screen size in the title is not enough.",
+                    "Check the depth of the bag. A slim tote may hold files but not a lunch box.",
+                    "If you are petite, check the bag's height and the strap drop so it does not hang too low.",
+                ]},
+                {"h": "Comfort and safety", "bullets": [
+                    "Wider straps are usually easier on the shoulder than thin ones when the bag is full.",
+                    "The strap should be long enough to go over a winter jacket or sweater.",
+                    "For buses and metros, choose a top zip rather than a single button or an open mouth.",
+                    "One inner zip pocket for cash and keys and one slot for the phone save a lot of searching.",
+                ]},
+                {"h": "Material and care", "paras": [
+                    "Canvas is light and casual, which suits college. Faux leather looks neater for office and wipes clean, though it can crack or peel with time. Nylon is light and handy in light rain, but check whether the listing actually calls it water resistant.",
+                    "Look at customer photos for the shape of the filled bag and the stitching where the straps join. Do not overload it, keep the water bottle tightly closed and upright, and empty the bag once a week to wipe it out.",
+                ]},
+            ],
+            "faq": [
+                ("Which colour tote goes with most outfits?", "Black, tan, brown or navy work with both kurtas and western wear, and they show marks less than very light shades."),
+                ("Can I carry my laptop in a tote bag?", "Yes, if it fits the inside measurements. A padded sleeve or compartment is better, because an ordinary tote gives little protection from knocks."),
+                ("Tote or backpack for college?", "A tote is easy to open and looks smart. If you carry heavy books or walk a lot, a backpack spreads the weight over both shoulders."),
+            ],
+        },
+        "hi": {
+            "title": "ऑफिस या कॉलेज के लिए टोट बैग कैसे चुनें",
+            "label": "खरीद गाइड",
+            "desc": "रोज़ का टोट बैग ऑनलाइन लेने से पहले क्या देखें: लैपटॉप या फ़ाइल के हिसाब से साइज़, पट्टी का आराम, ज़िप, पॉकेट, मटीरियल और सिलाई।",
+            "card": "साइज़, पट्टी, ज़िप और पॉकेट: रोज़ के बैग में क्या ज़रूरी है।",
+            "intro": [
+                "टोट वह बैग है जो हममें से कई रोज़ लेकर निकलती हैं, इसलिए सिर्फ़ सुंदर होना काफ़ी नहीं। आम दिक्कतें हैं लैपटॉप का न आना, कंधे में चुभती पट्टी और बैग की तली में गुम होती चाबियाँ।",
+                "लिस्टिंग की डिटेल पर दो-चार मिनट लगाएँ तो इनमें से ज़्यादातर से बचा जा सकता है।",
+            ],
+            "sections": [
+                {"h": "सही साइज़ चुनें", "bullets": [
+                    "आम दिन का सामान गिन लें: लैपटॉप या कॉपियाँ, टिफ़िन, बोतल, चार्जर और पाउच।",
+                    "अपने लैपटॉप की असली चौड़ाई और ऊँचाई को बैग के अंदर के नाप से मिलाएँ। टाइटल में लिखा स्क्रीन साइज़ काफ़ी नहीं है।",
+                    "बैग की गहराई भी देखें। पतले टोट में फ़ाइल तो आ जाती है, टिफ़िन शायद न आए।",
+                    "कद छोटा हो तो बैग की ऊँचाई और पट्टी की लटकन देखें, ताकि बैग बहुत नीचे न झूले।",
+                ]},
+                {"h": "आराम और सुरक्षा", "bullets": [
+                    "भरे हुए बैग में पतली पट्टी के मुक़ाबले चौड़ी पट्टी आमतौर पर कंधे पर कम चुभती है।",
+                    "पट्टी इतनी लंबी हो कि सर्दी की जैकेट या स्वेटर के ऊपर भी कंधे पर आ जाए।",
+                    "बस और मेट्रो के सफ़र के लिए सिर्फ़ बटन या खुले मुँह की जगह ऊपर ज़िप वाला बैग लें।",
+                    "पैसे और चाबी के लिए अंदर एक ज़िप पॉकेट और फोन के लिए अलग खाना हो तो बार-बार टटोलना नहीं पड़ता।",
+                ]},
+                {"h": "मटीरियल और देखभाल", "paras": [
+                    "कैनवस हल्का और कैज़ुअल होता है, कॉलेज के लिए अच्छा। फ़ॉक्स लेदर ऑफिस में सलीकेदार लगता है और पोंछकर साफ़ हो जाता है, पर समय के साथ उखड़ या चटक सकता है। नायलॉन हल्का है और हल्की बारिश में काम का, पर देख लें कि लिस्टिंग में उसे वाटर रेज़िस्टेंट लिखा है या नहीं।",
+                    "ग्राहकों की फोटो में भरे बैग की शेप और पट्टी के जोड़ की सिलाई देखें। बैग में ज़रूरत से ज़्यादा वज़न न भरें, बोतल कसकर बंद करके सीधी रखें, और हफ़्ते में एक बार खाली करके अंदर से पोंछ लें।",
+                ]},
+            ],
+            "faq": [
+                ("किस रंग का टोट ज़्यादातर कपड़ों के साथ चलता है?", "काला, टैन, भूरा या नेवी। ये कुर्ता और वेस्टर्न दोनों के साथ जँचते हैं और बहुत हल्के रंगों के मुक़ाबले इन पर दाग कम दिखते हैं।"),
+                ("क्या टोट बैग में लैपटॉप ले जा सकते हैं?", "हाँ, अगर अंदर के नाप में आ जाए। गद्देदार खाना या स्लीव हो तो बेहतर, क्योंकि सादा टोट टक्कर से ख़ास बचाव नहीं करता।"),
+                ("कॉलेज के लिए टोट लें या बैकपैक?", "टोट खोलने में आसान और स्मार्ट लगता है। भारी किताबें हों या बहुत चलना पड़े तो बैकपैक वज़न दोनों कंधों पर बाँट देता है।"),
+            ],
+        },
+    },
 ]
