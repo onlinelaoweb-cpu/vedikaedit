@@ -109,6 +109,30 @@ COLLECTION = [
         "hi": {"tag": "कुर्ता सेट", "name": "मीरा फैब ग्रीन प्रिंटेड कॉटन ब्लेंड स्ट्रेट कुर्ता, पलाज़ो और दुपट्टा",
                "note": "वी नेक और थ्री-फोर्थ स्लीव वाला घुटनों तक का कुर्ता, पलाज़ो और दुपट्टे के साथ। रोज़, ऑफिस और त्योहार के लिए।"},
     },
+    {
+        "url": "https://www.amazon.in/dp/B0F75MKS36",
+        "occ": ['daily'],
+        "facts": {"en": ['Short kurti / tunic top with Kashmiri-style embroidery', 'V neck, three-quarter sleeves', 'Floral design, styled to wear with jeans'], "hi": ['कश्मीरी स्टाइल कढ़ाई वाली शॉर्ट कुर्ती / ट्यूनिक टॉप', 'वी नेक, थ्री-फोर्थ स्लीव', 'फ्लोरल डिज़ाइन, जींस के साथ पहनने के लिए']},
+        "band": "budget",
+        "cat": "kurti",
+        "photo": "hero2",
+        "en": {"tag": "Short kurti", "name": "LIBOZA embroidered Kashmiri tunic top, V-neck short kurti",
+               "note": "A short kurti with floral embroidery, a V neck and three-quarter sleeves. Easy to wear with jeans for daily, college or casual outings."},
+        "hi": {"tag": "शॉर्ट कुर्ती", "name": "लिबोज़ा एम्ब्रॉयडरी कश्मीरी ट्यूनिक टॉप, वी-नेक शॉर्ट कुर्ती",
+               "note": "फ्लोरल कढ़ाई, वी नेक और थ्री-फोर्थ स्लीव वाली शॉर्ट कुर्ती। रोज़, कॉलेज या घूमने के लिए जींस के साथ आसान।"},
+    },
+    {
+        "url": "https://www.amazon.in/dp/B0BG68XRY1",
+        "occ": ['winter', 'daily'],
+        "facts": {"en": ['Woollen, embroidered winter set', 'Two pieces: kurta and palazzo', 'Full sleeves, regular fit', 'Side pockets in the palazzo'], "hi": ['ऊनी, कढ़ाई वाला विंटर सेट', 'दो पीस: कुर्ता और पलाज़ो', 'फुल स्लीव, रेगुलर फिट', 'पलाज़ो में साइड पॉकेट']},
+        "band": "mid",
+        "cat": "coord",
+        "photo": "cat-kurti",
+        "en": {"tag": "Winter set", "name": "Rosary woollen embroidered winter kurta palazzo set",
+               "note": "A two-piece woollen set with a full-sleeve embroidered kurta and palazzo with side pockets. For cold days at work, home or family visits."},
+        "hi": {"tag": "विंटर सेट", "name": "रोज़री ऊनी एम्ब्रॉयडरी विंटर कुर्ता पलाज़ो सेट",
+               "note": "फुल स्लीव कढ़ाई वाला कुर्ता और साइड पॉकेट वाला पलाज़ो, दो-पीस ऊनी सेट। ठंड में ऑफिस, घर या मिलने-जुलने के लिए।"},
+    },
 ]
 
 
