@@ -211,13 +211,14 @@ PICK_CSS = """
   .share span { font-size: 0.85rem; color: var(--muted); }
   .share a { text-decoration: none; padding: 8px 14px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 0.88rem; font-weight: 600; color: var(--ink); background: var(--surface); }
   .share a:hover { border-color: var(--accent); }
-  .pdp { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 32px; padding-block: 36px 16px; align-items: start; }
+  .pdp { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; padding-block: 36px 16px; align-items: start; }
   .pdp img { width: 100%; height: auto; border-radius: 6px; display: block; }
   .pdp .cbtn { display: inline-block; background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); padding: 13px 22px; }
   .pdp .cbtn:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
   .pdp h2 { font-size: 1.15rem; margin: 22px 0 6px; }
   .csearch { width: 100%; max-width: 420px; margin-top: 14px; padding: 11px 16px; border: 1.5px solid var(--line); border-radius: 999px; font: inherit; background: var(--surface); color: var(--ink); }
-  @media (max-width: 700px) { .pdp { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .pdp { grid-template-columns: minmax(0, 1fr); } }
+  .pdp-note { font-size: 0.8rem; color: var(--muted); margin: 6px 0 0; }
   .inline-pick { max-width: 280px; margin-block: 8px 20px; }
   .inline-pick .cgrid { display: block; padding-block: 6px; }
   @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2, .cbody h3 { font-size: 0.95rem; } .cbody p { display: none; } .cbody .cwhy { display: none; } }
@@ -370,7 +371,7 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
   .band-foot p { margin: 0; max-width: 70ch; }
   .foot-brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif; font-weight: 700; font-size: 1.2rem; color: var(--hero-fg); }
   .foot-brand i { color: var(--gold); font-weight: 500; }
-""" + GUIDE_CARD_CSS + PHOTO_CSS + LANG_CSS + HI_CSS + HI_GUIDE_CSS
+""" + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS + HI_GUIDE_CSS
 
 FONT_CSS_FILES = []  # filled by build_fonts_css()
 def build_fonts_css():
@@ -536,7 +537,7 @@ def footer(lang):
 
 
 def amazon_href(q):
-    return "https://www.amazon.in/s?k=" + urllib.parse.quote_plus(q)
+    return "https://www.amazon.in/s?k=" + urllib.parse.quote_plus(q) + "&tag=thevedikaedit-21"
 
 
 def bullet_html(text):
@@ -731,11 +732,13 @@ def share_row(lang, page_file, text, photo):
     c = COLL_TXT[lang]
     page = f"{SITE_URL}/{page_file}"
     wa = "https://wa.me/?text=" + urllib.parse.quote(f"{text} {page}")
-    pin = ("https://pinterest.com/pin/create/button/?url=" + urllib.parse.quote(page, safe="") + "&media=" +
-           urllib.parse.quote(f"{SITE_URL}/photos/{photo}.webp", safe="") + "&description=" + urllib.parse.quote(text))
     return (f'<div class="share"><span>{esc(c["share"])}:</span>'
             f'<a href="{escq(wa)}" target="_blank" rel="noopener noreferrer">{esc(c["wa"])}</a>'
-            f'<a href="{escq(pin)}" target="_blank" rel="noopener noreferrer">{esc(c["pin"])}</a></div>')
+            '</div>')
+
+
+PDP_PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash), not this product. See the real photos on Amazon.",
+                  "hi": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash), यह प्रोडक्ट नहीं। असली फ़ोटो Amazon पर देखें।"}
 
 
 def product_page(p, lang):
@@ -756,7 +759,7 @@ def product_page(p, lang):
     others = [q for q in COLLECTION if q["cat"] == p["cat"] and q is not p][:3]
     more = (f'<section><h2>{esc(c["more"])}</h2><div class="cgrid cgrid-in">' + "".join(pcard(q, lang, "product-more", note=False) for q in others) + "</div></section>") if others else ""
     body = (journal_band(lang, "product", asin.lower(), crumbs, t["tag"], t["name"])
-            + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True)}</div><div>'
+            + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True)}<p class="pdp-note">{PDP_PHOTO_NOTE[lang]}</p></div><div>'
             f'<p>{esc(t["note"])}</p>{why_html}{facts_html}'
             f'{faq_html}<h2>{esc(c["before_h"])}</h2><p>{esc(c["before"])}</p>'
             f'<p><a class="cbtn" data-pick="{asin}" data-where="product" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(c["btn"])} &rarr;</a></p>'
