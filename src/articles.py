@@ -11,6 +11,14 @@
 #    (mehndi/haldi/sangeet topics), p-redlehenga (also a product), p-floralshirt (also a product). Never reuse the same photo for two articles.
 #  - "links": (EN label, HI label, Amazon search query). Tag is added automatically.
 #  - "related": slugs of other articles (optional). "date": ISO publish date.
+#
+# PINTEREST COMMUNITY GUIDELINES (vedikaedit.in is blocked there; keep the whole site within them):
+#  - Original content that adds real value. No thin, repetitive or filler pages.
+#  - No surprises: titles, photos and link labels must match where the link actually goes
+#    (no price promises such as "under Rs X" on links that open a search).
+#  - No deceptive redirects, cloaking, link shorteners to hide destinations, or alternate domains to get round a block.
+#  - Keep the affiliate and AI-assistance disclosures accurate.
+#  Source: https://policy.pinterest.com/en-gb/community-guidelines
 
 ARTICLES = [
     {
