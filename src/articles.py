@@ -1131,4 +1131,156 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "winter-jacket-buying-guide-women",
+        "date": "2026-12-12", "cat": "jacket", "photo": "cat-jacket",
+        "links": [("Puffer jackets", "पफ़र जैकेट", "puffer jacket for women"),
+                  ("Fleece jackets", "फ्लीस जैकेट", "fleece jacket for women"),
+                  ("Long coats", "लॉन्ग कोट", "long coat for women winter")],
+        "related": ["wash-store-woollens-at-home", "winter-party-dress-stay-warm"],
+        "en": {
+            "title": "How to choose a winter jacket: warmth, length and fit",
+            "label": "Buying guide",
+            "desc": "What to check before buying a women's winter jacket online: puffer, fleece or wool, the right length, size over sweaters, zip, pockets and easy washing.",
+            "card": "Puffer, fleece or wool, and how to get the size right.",
+            "intro": [
+                "A winter jacket is something you wear again and again for weeks, so a poor choice bothers you every morning. The photo tells you the style, but not how warm or how comfortable it will be.",
+                "Think first about your day: how cold it gets where you live, how you travel and what you usually wear underneath.",
+            ],
+            "sections": [
+                {"h": "Pick the type by your weather", "bullets": [
+                    "Puffer or quilted jacket: Warm without much weight. Good for cold mornings and two-wheeler rides, though it can look bulky.",
+                    "Fleece jacket: Soft and light. Enough for mild winters and indoors, but wind passes through it easily.",
+                    "Wool or wool-blend coat: Looks neat for office and functions. It is heavier and needs gentler care.",
+                    "Denim or short casual jacket: Good for style and a slight chill, not for real cold.",
+                ]},
+                {"h": "Length and fit", "bullets": [
+                    "Waist length: Easy with jeans and trousers, and does not get in the way while sitting.",
+                    "Hip length: Covers more and is a practical everyday choice.",
+                    "Knee length: The warmest option, and it covers most of a kurta. Check that you can walk and climb stairs easily in it.",
+                    "Measure your chest over the sweater you normally wear, then compare it with the size chart.",
+                    "When you try it, raise your arms and hug yourself. The back and armholes should not pull.",
+                ]},
+                {"h": "Small details that matter", "paras": [
+                    "Look for a zip that closes high up, cuffs that sit close at the wrist and at least one pocket with a zip. A hood is useful in fog and wind, and a detachable one gives you both options.",
+                    "Read the fabric and filling details and the care label. If it says dry clean only, add that to your decision. Check the return policy, and try the jacket at home with tags on before wearing it out.",
+                ]},
+            ],
+            "faq": [
+                ("Which jacket is best for riding a scooter?", "One with a wind-resistant outer layer, a high zip and close cuffs. A puffer or quilted jacket often works, but check the listing details."),
+                ("Which colour is the most useful?", "Black, navy, olive, brown or maroon go with most clothes and show marks less than very light colours."),
+                ("Can I wear a jacket over a kurta?", "Yes. A short jacket works with a straight kurta and trousers, while a long coat covers the kurta neatly. Make sure the kurta does not bunch up inside."),
+            ],
+        },
+        "hi": {
+            "title": "विंटर जैकेट कैसे चुनें: गर्माहट, लंबाई और फिटिंग",
+            "label": "खरीद गाइड",
+            "desc": "महिलाओं की विंटर जैकेट ऑनलाइन लेने से पहले क्या देखें: पफ़र, फ्लीस या ऊनी, सही लंबाई, स्वेटर के ऊपर का साइज़, ज़िप, पॉकेट और धुलाई।",
+            "card": "पफ़र, फ्लीस या ऊनी, और सही साइज़ कैसे लें।",
+            "intro": [
+                "विंटर जैकेट हफ़्तों तक बार-बार पहनी जाती है, इसलिए ग़लत चुनाव हर सुबह खटकता है। फोटो से स्टाइल तो पता चलता है, पर ये नहीं कि वह कितनी गर्म और आरामदायक होगी।",
+                "पहले अपना दिन सोचें: आपके यहाँ ठंड कितनी पड़ती है, आप आती-जाती कैसे हैं और अंदर आमतौर पर क्या पहनती हैं।",
+            ],
+            "sections": [
+                {"h": "मौसम के हिसाब से जैकेट चुनें", "bullets": [
+                    "पफ़र या क्विल्टेड जैकेट: कम वज़न में अच्छी गर्माहट। ठंडी सुबह और स्कूटी के सफ़र के लिए अच्छी, हालाँकि थोड़ी फूली हुई दिख सकती है।",
+                    "फ्लीस जैकेट: मुलायम और हल्की। हल्की सर्दी और घर के अंदर के लिए काफ़ी, पर हवा इसमें से आसानी से निकल जाती है।",
+                    "ऊनी या वूल-ब्लेंड कोट: ऑफिस और फंक्शन में सलीकेदार लगता है। भारी होता है और देखभाल भी ध्यान से करनी पड़ती है।",
+                    "डेनिम या छोटी कैज़ुअल जैकेट: स्टाइल और हल्की ठंड के लिए अच्छी, कड़ाके की सर्दी के लिए नहीं।",
+                ]},
+                {"h": "लंबाई और फिटिंग", "bullets": [
+                    "कमर तक: जींस और ट्राउज़र के साथ आसान, और बैठते समय अटकती नहीं।",
+                    "हिप तक: ज़्यादा ढकती है और रोज़ के लिए व्यावहारिक चुनाव है।",
+                    "घुटने तक: सबसे गर्म, और कुर्ता लगभग पूरा ढक जाता है। देख लें कि चलने और सीढ़ी चढ़ने में दिक्कत न हो।",
+                    "जो स्वेटर आमतौर पर पहनती हैं, उसे पहनकर सीने का नाप लें और साइज़ चार्ट से मिलाएँ।",
+                    "पहनकर देखते समय हाथ ऊपर उठाएँ और खुद को बाँहों में भरें। पीठ और आर्महोल पर खिंचाव नहीं होना चाहिए।",
+                ]},
+                {"h": "छोटी चीज़ें जो काम आती हैं", "paras": [
+                    "ऊपर तक बंद होने वाली ज़िप, कलाई पर कसे कफ़ और कम से कम एक ज़िप वाली पॉकेट देखें। कोहरे और हवा में हुड काम आता है, और निकलने वाला हुड हो तो दोनों विकल्प रहते हैं।",
+                    "फैब्रिक, अंदर की भराई और केयर लेबल की जानकारी पढ़ें। अगर सिर्फ़ ड्राई क्लीन लिखा है, तो खरीदने से पहले ये भी सोच लें। रिटर्न पॉलिसी देखें, और बाहर पहनने से पहले टैग लगे रहने पर घर में पहनकर जाँच लें।",
+                ]},
+            ],
+            "faq": [
+                ("स्कूटी चलाने के लिए कौन-सी जैकेट ठीक है?", "जिसकी बाहरी परत हवा रोकती हो, ज़िप ऊपर तक आए और कफ़ कसे हों। पफ़र या क्विल्टेड जैकेट अक्सर अच्छी रहती है, पर लिस्टिंग की डिटेल ज़रूर देखें।"),
+                ("कौन-सा रंग सबसे ज़्यादा काम आता है?", "काला, नेवी, ऑलिव, भूरा या मैरून। ये ज़्यादातर कपड़ों के साथ चलते हैं और बहुत हल्के रंगों के मुक़ाबले इन पर दाग कम दिखते हैं।"),
+                ("क्या कुर्ते के ऊपर जैकेट पहन सकती हैं?", "हाँ। सीधे कुर्ते और ट्राउज़र के साथ छोटी जैकेट अच्छी लगती है, और लॉन्ग कोट कुर्ते को सलीके से ढक लेता है। बस अंदर कुर्ता सिमटकर इकट्ठा न हो।"),
+            ],
+        },
+    },
+    {
+        "slug": "winter-co-ord-set-guide",
+        "date": "2026-12-12", "cat": "coord", "photo": "p-floralshirt",
+        "links": [("Winter co-ord sets", "विंटर को-ऑर्ड सेट", "winter co ord set for women"),
+                  ("Woollen co-ord sets", "ऊनी को-ऑर्ड सेट", "woollen co ord set for women"),
+                  ("Velvet co-ord sets", "वेलवेट को-ऑर्ड सेट", "velvet co ord set for women")],
+        "related": ["velvet-kurta-set-buying-care", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Winter co-ord sets: which fabric to pick and how to wear it",
+            "label": "Buying guide",
+            "desc": "How to choose a winter co-ord set: wool knit, velvet, fleece or corduroy, what to check for fit and comfort, and easy ways to style it at home and outside.",
+            "card": "Fabrics, fit checks and easy ways to wear one set.",
+            "intro": [
+                "A co-ord set solves the morning question of what goes with what: the top and bottom already match. In winter the fabric matters much more than the print, because a thin set will leave you reaching for extra layers.",
+                "Decide where you will wear it most, at home, at work or on outings, and choose from there.",
+            ],
+            "sections": [
+                {"h": "Winter fabrics to look for", "bullets": [
+                    "Wool-blend or acrylic knit: Warm and stretchy, comfortable for long hours. Some knits form small fuzz balls over time or feel itchy.",
+                    "Velvet: Rich look for evenings and family functions. Check that it is lined or soft against the skin.",
+                    "Fleece: Cosy for home and travel, with a casual look.",
+                    "Corduroy: Structured and smart for college or casual office days. Less stretchy, so check the size carefully.",
+                ]},
+                {"h": "Check before you buy", "bullets": [
+                    "Read the size chart for both pieces. The top may fit while the pant is tight or long.",
+                    "Look at the waistband: elastic with a drawstring is the most forgiving.",
+                    "Leave a little room if you plan to wear a warm inner underneath.",
+                    "Check the fabric composition in the listing, as the word winter in a title does not guarantee warmth.",
+                    "Pockets and a neckline that does not sag make a set much more useful.",
+                ]},
+                {"h": "Wear it more than one way", "paras": [
+                    "For work, add closed shoes, small earrings and a structured bag. For an outing, try a long coat or short jacket over it with sneakers or boots. At home, warm socks and the set are enough.",
+                    "Use the pieces separately too: the top with jeans, and the pant with a plain sweater. Wash both pieces together each time, even if you wore only one, so their colour stays matched.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear a co-ord set to the office?", "Yes, if the colour is calm, the fit is neat and your office dress code allows it. Skip very loose or lounge-style fleece sets."),
+                ("Are winter co-ord sets warm enough on their own?", "In mild cold, often yes. In colder places you will need a thermal inner or a jacket."),
+                ("How do I wash a knit or velvet set?", "Follow the care label. Usually a gentle wash in cold water with a mild detergent, inside out, and drying in shade. Do not wring knits hard."),
+            ],
+        },
+        "hi": {
+            "title": "विंटर को-ऑर्ड सेट: कौन-सा फैब्रिक लें और कैसे पहनें",
+            "label": "खरीद गाइड",
+            "desc": "सर्दी का को-ऑर्ड सेट कैसे चुनें: ऊनी निट, वेलवेट, फ्लीस या कॉरडरॉय, फिटिंग और आराम में क्या देखें, और घर व बाहर पहनने के आसान तरीके।",
+            "card": "फैब्रिक, फिटिंग की जाँच और एक सेट पहनने के कई तरीके।",
+            "intro": [
+                "को-ऑर्ड सेट सुबह का सबसे आम सवाल हल कर देता है कि किसके साथ क्या पहनें, क्योंकि टॉप और बॉटम पहले से मैच होते हैं। सर्दी में प्रिंट से ज़्यादा फैब्रिक मायने रखता है, पतला सेट लिया तो ऊपर से कई परतें डालनी पड़ेंगी।",
+                "पहले तय करें कि इसे सबसे ज़्यादा कहाँ पहनेंगी, घर में, काम पर या बाहर, और उसी हिसाब से चुनें।",
+            ],
+            "sections": [
+                {"h": "सर्दी के फैब्रिक", "bullets": [
+                    "वूल-ब्लेंड या ऐक्रेलिक निट: गर्म और खिंचने वाला, लंबे समय तक आरामदायक। कुछ निट पर समय के साथ रोएँ की गोलियाँ बन जाती हैं या त्वचा पर चुभन होती है।",
+                    "वेलवेट: शाम के कार्यक्रम और फैमिली फंक्शन के लिए रिच लुक। देखें कि अस्तर हो या त्वचा पर मुलायम लगे।",
+                    "फ्लीस: घर और सफ़र के लिए आरामदेह, लुक कैज़ुअल रहता है।",
+                    "कॉरडरॉय: कॉलेज या कैज़ुअल ऑफिस के लिए सधा हुआ लुक। कम खिंचता है, इसलिए साइज़ ध्यान से चुनें।",
+                ]},
+                {"h": "खरीदने से पहले देखें", "bullets": [
+                    "टॉप और पैंट दोनों का साइज़ चार्ट पढ़ें। हो सकता है टॉप ठीक आए पर पैंट तंग या लंबी निकले।",
+                    "कमर की पट्टी देखें: इलास्टिक के साथ डोरी वाली सबसे आसानी से फिट होती है।",
+                    "अंदर गर्म इनर पहनना हो तो थोड़ी गुंजाइश रखें।",
+                    "लिस्टिंग में फैब्रिक की जानकारी पढ़ें, सिर्फ़ टाइटल में विंटर लिखा होने से कपड़ा गर्म नहीं हो जाता।",
+                    "पॉकेट हों और गला ढीला होकर न लटके, तो सेट ज़्यादा काम का रहता है।",
+                ]},
+                {"h": "एक सेट, कई तरीके", "paras": [
+                    "काम पर बंद जूते, छोटे इयररिंग और सधा हुआ बैग जोड़ें। बाहर जाना हो तो ऊपर लॉन्ग कोट या छोटी जैकेट और साथ में स्नीकर्स या बूट पहनें। घर पर सेट के साथ गर्म मोज़े ही काफ़ी हैं।",
+                    "दोनों पीस अलग-अलग भी पहनें: टॉप जींस के साथ और पैंट सादे स्वेटर के साथ। एक ही पीस पहना हो तब भी दोनों को साथ धोएँ, ताकि रंग एक जैसा बना रहे।",
+                ]},
+            ],
+            "faq": [
+                ("क्या को-ऑर्ड सेट ऑफिस में पहन सकती हैं?", "हाँ, अगर रंग शांत हो, फिटिंग सधी हो और ऑफिस के ड्रेस कोड में चलता हो। बहुत ढीले या घर जैसे दिखने वाले फ्लीस सेट से बचें।"),
+                ("क्या विंटर को-ऑर्ड सेट अकेले काफ़ी गर्म होता है?", "हल्की ठंड में अक्सर हाँ। ज़्यादा ठंडी जगहों पर थर्मल इनर या जैकेट चाहिए होगी।"),
+                ("निट या वेलवेट सेट कैसे धोएँ?", "केयर लेबल के हिसाब से। आमतौर पर ठंडे पानी में हल्के डिटर्जेंट से, उलटा करके धीरे धोएँ और छाँव में सुखाएँ। निट को ज़ोर से न निचोड़ें।"),
+            ],
+        },
+    },
 ]
