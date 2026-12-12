@@ -11,10 +11,10 @@ GUIDES3 = [
                "saree for wedding guest women", "sharara set for women party wear"],
         "amounts": [2500, 500, 700, 300], "total": 4000,
         "en": {
-            "h1": "Wedding Guest Outfit Under ₹3,000: Lehenga, Anarkali, Saree or Sharara",
-            "desc": "How to pick a wedding guest outfit under ₹3,000: compare lehenga, anarkali, saree and sharara, check fabric, fit and what's included, and plan the full look.",
+            "h1": "Wedding Guest Outfit on a Budget: Lehenga, Anarkali, Saree or Sharara",
+            "desc": "How to pick a wedding guest outfit on a budget: compare lehenga, anarkali, saree and sharara, check fabric, fit and what's included, and plan the full look.",
             "label": "Wedding guide",
-            "card": "Lehenga, anarkali, saree or sharara: how to choose within ₹3,000.",
+            "card": "Lehenga, anarkali, saree or sharara: how to choose on a budget.",
             "intro": [
                 "Wedding season means several functions and not much time to shop. Under ₹3,000 you have four sensible choices: a light lehenga, an anarkali set, a saree or a sharara set.",
                 "This guide helps you pick one for your comfort level and the kind of function, and shows what to check before you order.",
@@ -43,7 +43,7 @@ GUIDES3 = [
                 "Choosing by the model's photo and ignoring the size chart.",
                 "Ignoring weight. A very heavy outfit becomes a burden after two hours.",
             ],
-            "links": ["Lehenga choli under ₹3,000", "Anarkali set with dupatta", "Saree for wedding guest", "Sharara set party wear"],
+            "links": ["Lehenga choli", "Anarkali set with dupatta", "Saree for wedding guest", "Sharara set party wear"],
             "faq": [
                 ("Can I get a good wedding outfit under ₹3,000?", "Yes. Look at fabric, what's included and reviews with customer photos. Skip listings that only have studio photos."),
                 ("Which is easiest if I'm not sure about size?", "A saree or a loose anarkali is more forgiving than a fitted lehenga blouse."),
@@ -51,10 +51,10 @@ GUIDES3 = [
             ],
         },
         "hi": {
-            "h1": "शादी में मेहमान के लिए ₹3,000 के अंदर आउटफिट: लहंगा, अनारकली, साड़ी या शरारा",
-            "desc": "₹3,000 के अंदर शादी के मेहमान का आउटफिट कैसे चुनें: लहंगा, अनारकली, साड़ी और शरारा की तुलना, फैब्रिक, फिट, सेट में क्या है और पूरा लुक।",
+            "h1": "शादी में मेहमान के लिए बजट आउटफिट: लहंगा, अनारकली, साड़ी या शरारा",
+            "desc": "बजट में शादी के मेहमान का आउटफिट कैसे चुनें: लहंगा, अनारकली, साड़ी और शरारा की तुलना, फैब्रिक, फिट, सेट में क्या है और पूरा लुक।",
             "label": "शादी गाइड",
-            "card": "लहंगा, अनारकली, साड़ी या शरारा: ₹3,000 में कैसे चुनें।",
+            "card": "लहंगा, अनारकली, साड़ी या शरारा: बजट में कैसे चुनें।",
             "intro": [
                 "शादी का सीज़न यानी कई फंक्शन और खरीदारी का कम समय। ₹3,000 के अंदर चार समझदार विकल्प हैं: हल्का लहंगा, अनारकली सेट, साड़ी या शरारा सेट।",
                 "यह गाइड आपके आराम और फंक्शन के हिसाब से चुनने में मदद करती है, और बताती है कि ऑर्डर से पहले क्या देखना है।",
@@ -83,7 +83,7 @@ GUIDES3 = [
                 "मॉडल की फोटो देखकर खरीदना और साइज़ चार्ट को अनदेखा करना।",
                 "वज़न पर ध्यान न देना। बहुत भारी आउटफिट दो घंटे बाद बोझ लगने लगता है।",
             ],
-            "links": ["लहंगा चोली ₹3,000 के अंदर", "दुपट्टे के साथ अनारकली सेट", "शादी के मेहमान के लिए साड़ी", "शरारा सेट पार्टी वियर"],
+            "links": ["लहंगा चोली", "दुपट्टे के साथ अनारकली सेट", "शादी के मेहमान के लिए साड़ी", "शरारा सेट पार्टी वियर"],
             "faq": [
                 ("क्या ₹3,000 में शादी का अच्छा आउटफिट मिल सकता है?", "हाँ। फैब्रिक, सेट में क्या शामिल है और कस्टमर फोटो वाले रिव्यू देखें। जिन लिस्टिंग में सिर्फ़ स्टूडियो फोटो हों, उन्हें छोड़ दें।"),
                 ("साइज़ को लेकर पक्का न हूँ तो सबसे आसान क्या है?", "साड़ी या ढीली अनारकली, फिटेड लहंगा-ब्लाउज़ से ज़्यादा माफ़ करने वाली होती है।"),
@@ -99,10 +99,10 @@ GUIDES3 = [
                "long shrug for women winter", "thermal inner wear for women"],
         "amounts": [900, 500, 300, 300], "total": 2000,
         "en": {
-            "h1": "Winter Cardigan and Sweater Under ₹1,000: What to Check",
-            "desc": "How to buy a women's cardigan or sweater under ₹1,000: wool vs acrylic, fit, itch, washing and a simple layering budget for winter.",
+            "h1": "Budget Winter Cardigan and Sweater: What to Check",
+            "desc": "How to buy a women's cardigan or sweater on a budget: wool vs acrylic, fit, itch, washing and a simple layering budget for winter.",
             "label": "Winter guide",
-            "card": "Wool or acrylic, fit, itch and a ₹2,000 winter set.",
+            "card": "Wool or acrylic, fit, itch and a winter set.",
             "intro": [
                 "A good cardigan is the most used winter piece: it goes over kurtis, tops and dresses. Under ₹1,000 you can find warm ones, but the label on the listing needs careful reading.",
                 "Here is what to check so the sweater is warm, doesn't itch and doesn't lose shape after the first wash.",
@@ -130,7 +130,7 @@ GUIDES3 = [
                 "Skipping the size chart and then finding the sleeves too short.",
                 "Washing in hot water or wringing it out, which shrinks and stretches the sweater.",
             ],
-            "links": ["Woollen cardigan for women", "Women's sweater under ₹1,000", "Long winter shrug", "Thermal wear for women"],
+            "links": ["Woollen cardigan for women", "Women's sweater", "Long winter shrug", "Thermal wear for women"],
             "faq": [
                 ("Is a ₹1,000 cardigan warm enough?", "For mild to moderate winters, yes. In very cold weather, wear a thermal underneath instead of buying a thicker, heavier sweater."),
                 ("Wool or acrylic?", "Wool blend is warmer and softer. Acrylic is cheaper and easier to wash. Check reviews for pilling either way."),
@@ -138,10 +138,10 @@ GUIDES3 = [
             ],
         },
         "hi": {
-            "h1": "₹1,000 के अंदर विंटर कार्डिगन और स्वेटर: क्या देखें",
-            "desc": "₹1,000 के अंदर महिलाओं का कार्डिगन या स्वेटर कैसे खरीदें: वूल बनाम एक्रेलिक, फिट, खुजली, धुलाई और सर्दी के लिए सरल लेयरिंग बजट।",
+            "h1": "बजट विंटर कार्डिगन और स्वेटर: क्या देखें",
+            "desc": "बजट में महिलाओं का कार्डिगन या स्वेटर कैसे खरीदें: वूल बनाम एक्रेलिक, फिट, खुजली, धुलाई और सर्दी के लिए सरल लेयरिंग बजट।",
             "label": "सर्दी गाइड",
-            "card": "वूल या एक्रेलिक, फिट, खुजली और ₹2,000 का विंटर सेट।",
+            "card": "वूल या एक्रेलिक, फिट, खुजली और विंटर सेट।",
             "intro": [
                 "एक अच्छा कार्डिगन सर्दी में सबसे ज़्यादा पहना जाने वाला कपड़ा है: यह कुर्ती, टॉप और ड्रेस, सबके ऊपर चलता है। ₹1,000 के अंदर गर्म कार्डिगन मिल जाते हैं, पर लिस्टिंग का लेबल ध्यान से पढ़ना पड़ता है।",
                 "यहाँ वही बातें हैं जिनसे स्वेटर गर्म रहे, खुजली न करे और पहली धुलाई के बाद शेप न खोए।",
@@ -169,7 +169,7 @@ GUIDES3 = [
                 "साइज़ चार्ट छोड़ देना और फिर बाजू छोटी निकलना।",
                 "गर्म पानी में धोना या निचोड़ना, जिससे स्वेटर सिकुड़ता या खिंचता है।",
             ],
-            "links": ["महिलाओं का वूलन कार्डिगन", "महिलाओं का स्वेटर ₹1,000 के अंदर", "लंबा विंटर श्रग", "महिलाओं का थर्मल वियर"],
+            "links": ["महिलाओं का वूलन कार्डिगन", "महिलाओं का स्वेटर", "लंबा विंटर श्रग", "महिलाओं का थर्मल वियर"],
             "faq": [
                 ("क्या ₹1,000 का कार्डिगन काफ़ी गर्म होता है?", "हल्की से मध्यम सर्दी के लिए हाँ। बहुत ठंड में मोटा, भारी स्वेटर लेने की जगह अंदर थर्मल पहनें।"),
                 ("वूल या एक्रेलिक?", "वूल ब्लेंड ज़्यादा गर्म और नरम होता है। एक्रेलिक सस्ता है और धोने में आसान। दोनों में पिलिंग के लिए रिव्यू देखें।"),
@@ -185,8 +185,8 @@ GUIDES3 = [
                "smart watch for women under 2000", "watch strap for women"],
         "amounts": None, "total": None,
         "en": {
-            "h1": "Women's Watches Under ₹2,000: Analog or Smart, What to Check",
-            "desc": "How to choose a women's watch under ₹2,000: analog vs smartwatch, dial size, strap, water resistance and what reviews really tell you.",
+            "h1": "Budget Watches for Women: Analog or Smart, What to Check",
+            "desc": "How to choose a women's watch on a budget: analog vs smartwatch, dial size, strap, water resistance and what reviews really tell you.",
             "label": "Accessory guide",
             "card": "Analog or smart, dial size, strap and reviews to trust.",
             "intro": [
@@ -215,7 +215,7 @@ GUIDES3 = [
                 "Trusting a smartwatch's health numbers as accurate. They are estimates.",
                 "Ignoring the strap material, which is often the first thing to wear out.",
             ],
-            "links": ["Analog watch for women", "Women's watch under ₹2,000", "Smartwatch for women under ₹2,000", "Replacement watch strap"],
+            "links": ["Analog watch for women", "Women's watch", "Smartwatch for women", "Replacement watch strap"],
             "faq": [
                 ("Is a smartwatch under ₹2,000 worth it?", "For notifications and basic step counting, yes. For accurate health tracking, no. Expect approximate readings and a screen that is hard to see in bright sun."),
                 ("What dial size suits a small wrist?", "Generally 28-34 mm for analog. Check the product specs for the exact size."),
@@ -223,8 +223,8 @@ GUIDES3 = [
             ],
         },
         "hi": {
-            "h1": "₹2,000 के अंदर महिलाओं की घड़ी: एनालॉग या स्मार्ट, क्या देखें",
-            "desc": "₹2,000 के अंदर महिलाओं की घड़ी कैसे चुनें: एनालॉग बनाम स्मार्टवॉच, डायल साइज़, स्ट्रैप, वॉटर रेज़िस्टेंस और रिव्यू से क्या पता चलता है।",
+            "h1": "महिलाओं की बजट घड़ी: एनालॉग या स्मार्ट, क्या देखें",
+            "desc": "बजट में महिलाओं की घड़ी कैसे चुनें: एनालॉग बनाम स्मार्टवॉच, डायल साइज़, स्ट्रैप, वॉटर रेज़िस्टेंस और रिव्यू से क्या पता चलता है।",
             "label": "एक्सेसरी गाइड",
             "card": "एनालॉग या स्मार्ट, डायल साइज़, स्ट्रैप और भरोसेमंद रिव्यू।",
             "intro": [
@@ -253,7 +253,7 @@ GUIDES3 = [
                 "स्मार्टवॉच के हेल्थ आँकड़ों को सटीक मान लेना। वे अंदाज़े हैं।",
                 "स्ट्रैप के मटेरियल को अनदेखा करना, जो अक्सर सबसे पहले घिसता है।",
             ],
-            "links": ["महिलाओं की एनालॉग घड़ी", "महिलाओं की घड़ी ₹2,000 के अंदर", "महिलाओं की स्मार्टवॉच ₹2,000 के अंदर", "घड़ी का रिप्लेसमेंट स्ट्रैप"],
+            "links": ["महिलाओं की एनालॉग घड़ी", "महिलाओं की घड़ी", "महिलाओं की स्मार्टवॉच", "घड़ी का रिप्लेसमेंट स्ट्रैप"],
             "faq": [
                 ("क्या ₹2,000 के अंदर स्मार्टवॉच लेना ठीक है?", "नोटिफ़िकेशन और स्टेप गिनने के लिए हाँ। सटीक हेल्थ ट्रैकिंग के लिए नहीं। अंदाज़न रीडिंग और तेज़ धूप में मुश्किल से दिखने वाली स्क्रीन की उम्मीद रखें।"),
                 ("छोटी कलाई पर कितना डायल सही रहता है?", "आम तौर पर एनालॉग के लिए 28-34 mm। सही साइज़ के लिए प्रोडक्ट स्पेसिफ़िकेशन देखें।"),
@@ -269,10 +269,10 @@ GUIDES3 = [
                "ready to wear saree for women", "readymade saree blouse for women"],
         "amounts": [1100, 250, 150], "total": 1500,
         "en": {
-            "h1": "Daily Wear Cotton Saree Under ₹1,500: How to Choose",
-            "desc": "How to choose a daily wear cotton saree under ₹1,500: cotton types, weave, blouse piece, care and a simple budget with blouse and petticoat.",
+            "h1": "Daily Wear Cotton Saree on a Budget: How to Choose",
+            "desc": "How to choose a daily wear cotton saree on a budget: cotton types, weave, blouse piece, care and a simple budget with blouse and petticoat.",
             "label": "Saree guide",
-            "card": "Cotton types, weave, blouse piece and a ₹1,500 budget.",
+            "card": "Cotton types, weave, blouse piece and a budget.",
             "intro": [
                 "A good cotton saree is comfortable, breathable and gets better with washing. Under ₹1,500 you can find solid choices, but 'cotton' on a listing can mean very different things.",
                 "This guide explains what to look for so the saree you receive matches what you expected.",
@@ -309,10 +309,10 @@ GUIDES3 = [
             ],
         },
         "hi": {
-            "h1": "रोज़ पहनने के लिए ₹1,500 के अंदर कॉटन साड़ी: कैसे चुनें",
-            "desc": "₹1,500 के अंदर रोज़ पहनने की कॉटन साड़ी कैसे चुनें: कॉटन के प्रकार, बुनाई, ब्लाउज़ पीस, देखभाल और ब्लाउज़ व पेटीकोट के साथ सरल बजट।",
+            "h1": "रोज़ पहनने की बजट कॉटन साड़ी: कैसे चुनें",
+            "desc": "बजट में रोज़ पहनने की कॉटन साड़ी कैसे चुनें: कॉटन के प्रकार, बुनाई, ब्लाउज़ पीस, देखभाल और ब्लाउज़ व पेटीकोट के साथ सरल बजट।",
             "label": "साड़ी गाइड",
-            "card": "कॉटन के प्रकार, बुनाई, ब्लाउज़ पीस और ₹1,500 का बजट।",
+            "card": "कॉटन के प्रकार, बुनाई, ब्लाउज़ पीस और बजट।",
             "intro": [
                 "अच्छी कॉटन साड़ी आरामदायक, हवादार होती है और धोने के साथ और बेहतर होती जाती है। ₹1,500 के अंदर अच्छे विकल्प मिलते हैं, पर लिस्टिंग में 'कॉटन' लिखे होने के कई मतलब हो सकते हैं।",
                 "यह गाइड बताती है कि क्या देखें, ताकि जो साड़ी आए वह आपकी उम्मीद जैसी हो।",
@@ -357,8 +357,8 @@ GUIDES3 = [
                "ballet flats for women", "women slippers soft sole"],
         "amounts": None, "total": None,
         "en": {
-            "h1": "Daily Wear Flats and Sandals Under ₹800: What to Check",
-            "desc": "How to choose comfortable flats and sandals for women under ₹800: sole, fit, straps, material, and when to size up.",
+            "h1": "Budget Daily Wear Flats and Sandals: What to Check",
+            "desc": "How to choose comfortable flats and sandals for women on a budget: sole, fit, straps, material, and when to size up.",
             "label": "Footwear guide",
             "card": "Sole, fit, straps and material for all-day comfort.",
             "intro": [
@@ -394,8 +394,8 @@ GUIDES3 = [
             ],
         },
         "hi": {
-            "h1": "रोज़ पहनने के लिए ₹800 के अंदर फ्लैट्स और सैंडल: क्या देखें",
-            "desc": "₹800 के अंदर महिलाओं के आरामदायक फ्लैट्स और सैंडल कैसे चुनें: सोल, फिट, स्ट्रैप, मटेरियल और कब बड़ा साइज़ लें।",
+            "h1": "रोज़ के बजट फ्लैट्स और सैंडल: क्या देखें",
+            "desc": "बजट में महिलाओं के आरामदायक फ्लैट्स और सैंडल कैसे चुनें: सोल, फिट, स्ट्रैप, मटेरियल और कब बड़ा साइज़ लें।",
             "label": "फुटवियर गाइड",
             "card": "पूरे दिन के आराम के लिए सोल, फिट, स्ट्रैप और मटेरियल।",
             "intro": [
@@ -439,8 +439,8 @@ GUIDES3 = [
                "kurta palazzo dupatta set women under 1500", "printed kurta set for women"],
         "amounts": [1300, 200], "total": 1500,
         "en": {
-            "h1": "Kurta Set With Dupatta Under ₹1,500: College, Office and Festive",
-            "desc": "How to choose a kurta set with dupatta under ₹1,500 for college, office or small festive functions: fabric, fit, what's included and how to style it.",
+            "h1": "Budget Kurta Set With Dupatta: College, Office and Festive",
+            "desc": "How to choose a kurta set with dupatta on a budget for college, office or small festive functions: fabric, fit, what's included and how to style it.",
             "label": "Everyday ethnic",
             "card": "One set for college, office and small functions.",
             "intro": [
@@ -478,8 +478,8 @@ GUIDES3 = [
             ],
         },
         "hi": {
-            "h1": "₹1,500 के अंदर दुपट्टे के साथ कुर्ता सेट: कॉलेज, ऑफ़िस और फेस्टिव",
-            "desc": "कॉलेज, ऑफ़िस या छोटे फंक्शन के लिए ₹1,500 के अंदर दुपट्टे वाला कुर्ता सेट कैसे चुनें: फैब्रिक, फिट, सेट में क्या है और स्टाइलिंग।",
+            "h1": "दुपट्टे के साथ बजट कुर्ता सेट: कॉलेज, ऑफ़िस और फेस्टिव",
+            "desc": "कॉलेज, ऑफ़िस या छोटे फंक्शन के लिए बजट में दुपट्टे वाला कुर्ता सेट कैसे चुनें: फैब्रिक, फिट, सेट में क्या है और स्टाइलिंग।",
             "label": "रोज़ का एथनिक",
             "card": "कॉलेज, ऑफ़िस और छोटे फंक्शन के लिए एक ही सेट।",
             "intro": [

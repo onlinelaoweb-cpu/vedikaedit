@@ -82,10 +82,10 @@ GUIDES2 = [
                "clutch bag for women party"],
         "amounts": [900, 300, 300], "total": 1500,
         "en": {
-            "h1": "Party Dress Under ₹1,500: How to Choose",
-            "desc": "How to choose a party dress under ₹1,500: fabric, lining, fit, length, colours, and how to finish the look with heels and a clutch within budget.",
+            "h1": "Budget Party Dress: How to Choose",
+            "desc": "How to choose a party dress on a budget: fabric, lining, fit, length, colours, and how to finish the look with heels and a clutch within budget.",
             "label": "Party guide",
-            "card": "Fabric, fit, colours and a full ₹1,500 look.",
+            "card": "Fabric, fit, colours and a full look.",
             "intro": ["A good party dress doesn't need a big budget, but at ₹1,500 the details matter: fabric, fit and what the photos don't show."],
             "sections": [
                 S("What to check", bullets=[
@@ -102,7 +102,7 @@ GUIDES2 = [
                 "Choosing a dress with no lining.",
                 "Ignoring comfort, when you may be wearing it for hours.",
             ],
-            "links": ["Party dress under ₹1,500", "Bodycon dress", "Block heels", "Clutch bag"],
+            "links": ["Party dress", "Bodycon dress", "Block heels", "Clutch bag"],
             "faq": [
                 ("Can I get a good party dress for ₹1,500?", "Yes, if you check fabric, lining and reviews with customer photos. Skip listings with no real photos."),
                 ("What shoes go with a party dress?", "Block heels are more comfortable than pencil heels and work with most dresses."),
@@ -110,10 +110,10 @@ GUIDES2 = [
             ],
         },
         "hi": {
-            "h1": "₹1,500 के अंदर पार्टी ड्रेस: कैसे चुनें",
-            "desc": "₹1,500 के अंदर पार्टी ड्रेस चुनने की गाइड: फैब्रिक, लाइनिंग, फिट, रंग, और हील्स व क्लच के साथ बजट में पूरा लुक।",
+            "h1": "बजट पार्टी ड्रेस: कैसे चुनें",
+            "desc": "बजट में पार्टी ड्रेस चुनने की गाइड: फैब्रिक, लाइनिंग, फिट, रंग, और हील्स व क्लच के साथ बजट में पूरा लुक।",
             "label": "पार्टी गाइड",
-            "card": "फैब्रिक, फिट, रंग और ₹1,500 का पूरा लुक।",
+            "card": "फैब्रिक, फिट, रंग और पूरा लुक।",
             "intro": ["अच्छी पार्टी ड्रेस के लिए बड़ा बजट ज़रूरी नहीं, पर ₹1,500 में छोटी बातें मायने रखती हैं: फैब्रिक, फिट और वह जो फोटो में नहीं दिखता।"],
             "sections": [
                 S("क्या देखें", bullets=[
@@ -130,7 +130,7 @@ GUIDES2 = [
                 "बिना लाइनिंग वाली ड्रेस चुनना।",
                 "आराम को अनदेखा करना, जबकि ड्रेस कई घंटे पहननी पड़ सकती है।",
             ],
-            "links": ["पार्टी ड्रेस ₹1,500 के अंदर", "बॉडीकॉन ड्रेस", "ब्लॉक हील्स", "क्लच बैग"],
+            "links": ["पार्टी ड्रेस", "बॉडीकॉन ड्रेस", "ब्लॉक हील्स", "क्लच बैग"],
             "faq": [
                 ("क्या ₹1,500 में अच्छी पार्टी ड्रेस मिल सकती है?", "हाँ, अगर आप फैब्रिक, लाइनिंग और ग्राहकों की फोटो वाले रिव्यू देखें। जिन लिस्टिंग में असली फोटो न हों उन्हें छोड़ दें।"),
                 ("पार्टी ड्रेस के साथ कौन से जूते चलते हैं?", "ब्लॉक हील्स पेंसिल हील से ज़्यादा आरामदायक होती हैं और ज़्यादातर ड्रेस के साथ चलती हैं।"),

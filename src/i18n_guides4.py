@@ -11,8 +11,8 @@ GUIDES4 = [
                "cotton palazzo suit set for women", "floral jewellery set for haldi"],
         "amounts": [1200, 200, 100], "total": 1500,
         "en": {
-            "h1": "Haldi and Mehendi Outfit Under ₹1,500: Colours and Fabrics",
-            "desc": "How to choose a haldi or mehendi outfit under ₹1,500: colours that work, light fabrics, what to avoid because of stains, and simple accessories.",
+            "h1": "Haldi and Mehendi Outfit on a Budget: Colours and Fabrics",
+            "desc": "How to choose a haldi or mehendi outfit on a budget: colours that work, light fabrics, what to avoid because of stains, and simple accessories.",
             "label": "Wedding guide",
             "card": "Bright colours, light fabrics and what to avoid at haldi.",
             "intro": [
@@ -49,8 +49,8 @@ GUIDES4 = [
             ],
         },
         "hi": {
-            "h1": "₹1,500 के अंदर हल्दी और मेहंदी का आउटफिट: रंग और फैब्रिक",
-            "desc": "₹1,500 के अंदर हल्दी या मेहंदी का आउटफिट कैसे चुनें: कौन से रंग चलते हैं, हल्के फैब्रिक, दाग के कारण क्या न लें और सरल एक्सेसरीज़।",
+            "h1": "बजट में हल्दी और मेहंदी का आउटफिट: रंग और फैब्रिक",
+            "desc": "बजट में हल्दी या मेहंदी का आउटफिट कैसे चुनें: कौन से रंग चलते हैं, हल्के फैब्रिक, दाग के कारण क्या न लें और सरल एक्सेसरीज़।",
             "label": "शादी गाइड",
             "card": "चटक रंग, हल्के फैब्रिक और हल्दी में क्या न पहनें।",
             "intro": [
@@ -95,8 +95,8 @@ GUIDES4 = [
                "3xl kurti for women", "plus size palazzo for women"],
         "amounts": None, "total": None,
         "en": {
-            "h1": "Plus-Size Kurti Under ₹1,000: Fit, Fabric and What to Check",
-            "desc": "How to buy a plus-size kurti under ₹1,000: reading size charts, garment measurements, fabric stretch, cuts that are comfortable and returns.",
+            "h1": "Budget Plus-Size Kurti: Fit, Fabric and What to Check",
+            "desc": "How to buy a plus-size kurti on a budget: reading size charts, garment measurements, fabric stretch, cuts that are comfortable and returns.",
             "label": "Size guide",
             "card": "Size charts, fabric and cuts that fit comfortably.",
             "intro": [
@@ -133,8 +133,8 @@ GUIDES4 = [
             ],
         },
         "hi": {
-            "h1": "₹1,000 के अंदर प्लस-साइज़ कुर्ती: फिट, फैब्रिक और क्या देखें",
-            "desc": "₹1,000 के अंदर प्लस-साइज़ कुर्ती कैसे खरीदें: साइज़ चार्ट पढ़ना, गारमेंट के नाप, फैब्रिक का स्ट्रेच, आरामदायक कट और रिटर्न।",
+            "h1": "बजट प्लस-साइज़ कुर्ती: फिट, फैब्रिक और क्या देखें",
+            "desc": "बजट में प्लस-साइज़ कुर्ती कैसे खरीदें: साइज़ चार्ट पढ़ना, गारमेंट के नाप, फैब्रिक का स्ट्रेच, आरामदायक कट और रिटर्न।",
             "label": "साइज़ गाइड",
             "card": "साइज़ चार्ट, फैब्रिक और आराम से फिट होने वाले कट।",
             "intro": [
@@ -179,8 +179,8 @@ GUIDES4 = [
                "woolen shawl for women", "pashmina style stole for women"],
         "amounts": [900, 400, 200], "total": 1500,
         "en": {
-            "h1": "Winter Jacket and Shawl Under ₹1,500: Which One to Buy",
-            "desc": "How to choose between a winter jacket and a shawl under ₹1,500: warmth, weight, fabric, how they pair with ethnic and western wear.",
+            "h1": "Winter Jacket or Shawl on a Budget: Which One to Buy",
+            "desc": "How to choose between a winter jacket and a shawl on a budget: warmth, weight, fabric, how they pair with ethnic and western wear.",
             "label": "Winter guide",
             "card": "Jacket or shawl: warmth, weight and what suits your outfits.",
             "intro": [
@@ -218,8 +218,8 @@ GUIDES4 = [
             ],
         },
         "hi": {
-            "h1": "₹1,500 के अंदर विंटर जैकेट और शॉल: कौन सा लें",
-            "desc": "₹1,500 के अंदर विंटर जैकेट और शॉल में कैसे चुनें: गर्माहट, वज़न, फैब्रिक, और एथनिक व वेस्टर्न के साथ मेल।",
+            "h1": "बजट में विंटर जैकेट या शॉल: कौन सा लें",
+            "desc": "बजट में विंटर जैकेट और शॉल में कैसे चुनें: गर्माहट, वज़न, फैब्रिक, और एथनिक व वेस्टर्न के साथ मेल।",
             "label": "सर्दी गाइड",
             "card": "जैकेट या शॉल: गर्माहट, वज़न और आपके कपड़ों के हिसाब से।",
             "intro": [
@@ -265,8 +265,8 @@ GUIDES4 = [
                "cotton nighty for women", "women pyjama set winter"],
         "amounts": None, "total": None,
         "en": {
-            "h1": "Cotton Night Suit Under ₹700: Fabric, Fit and Comfort",
-            "desc": "How to choose a women's night suit under ₹700: cotton vs blends, GSM, fit, waistband, shrinkage and washing.",
+            "h1": "Budget Cotton Night Suit: Fabric, Fit and Comfort",
+            "desc": "How to choose a women's night suit on a budget: cotton vs blends, GSM, fit, waistband, shrinkage and washing.",
             "label": "Everyday guide",
             "card": "Cotton, fit, waistband and shrinkage: what to check.",
             "intro": [
@@ -303,8 +303,8 @@ GUIDES4 = [
             ],
         },
         "hi": {
-            "h1": "₹700 के अंदर कॉटन नाइट सूट: फैब्रिक, फिट और आराम",
-            "desc": "₹700 के अंदर महिलाओं का नाइट सूट कैसे चुनें: कॉटन बनाम ब्लेंड, GSM, फिट, वेस्टबैंड, सिकुड़न और धुलाई।",
+            "h1": "बजट कॉटन नाइट सूट: फैब्रिक, फिट और आराम",
+            "desc": "बजट में महिलाओं का नाइट सूट कैसे चुनें: कॉटन बनाम ब्लेंड, GSM, फिट, वेस्टबैंड, सिकुड़न और धुलाई।",
             "label": "रोज़ की गाइड",
             "card": "कॉटन, फिट, वेस्टबैंड और सिकुड़न: क्या देखें।",
             "intro": [
@@ -437,8 +437,8 @@ GUIDES4 = [
                "oxidised necklace for women", "jewellery organiser box"],
         "amounts": [250, 150, 100], "total": 500,
         "en": {
-            "h1": "Oxidised Jewellery Under ₹500: What to Buy and How to Care",
-            "desc": "How to buy oxidised jewellery under ₹500: what to check in the listing, skin sensitivity, how to pair it with outfits, and how to store and clean it.",
+            "h1": "Budget Oxidised Jewellery: What to Buy and How to Care",
+            "desc": "How to buy oxidised jewellery on a budget: what to check in the listing, skin sensitivity, how to pair it with outfits, and how to store and clean it.",
             "label": "Accessory guide",
             "card": "What to check, how to pair and how to make it last.",
             "intro": [
@@ -477,8 +477,8 @@ GUIDES4 = [
             ],
         },
         "hi": {
-            "h1": "₹500 के अंदर ऑक्सीडाइज़्ड ज्वेलरी: क्या खरीदें और देखभाल कैसे करें",
-            "desc": "₹500 के अंदर ऑक्सीडाइज़्ड ज्वेलरी कैसे खरीदें: लिस्टिंग में क्या देखें, त्वचा की संवेदनशीलता, आउटफिट के साथ मेल, और रखने व साफ़ करने का तरीका।",
+            "h1": "बजट ऑक्सीडाइज़्ड ज्वेलरी: क्या खरीदें और देखभाल कैसे करें",
+            "desc": "बजट में ऑक्सीडाइज़्ड ज्वेलरी कैसे खरीदें: लिस्टिंग में क्या देखें, त्वचा की संवेदनशीलता, आउटफिट के साथ मेल, और रखने व साफ़ करने का तरीका।",
             "label": "एक्सेसरी गाइड",
             "card": "क्या देखें, कैसे पहनें और कैसे टिकाऊ बनाएँ।",
             "intro": [

@@ -20,10 +20,10 @@ GUIDES = [
                "chanderi kurta set for women", "silk blend kurta set women"],
         "amounts": [2000, 500, 700, 300], "total": 3500,
         "en": {
-            "h1": "Wedding Kurta Set Under ₹2,000: How to Choose",
-            "desc": "How to choose a wedding kurta set under ₹2,000: fabric, size chart, colours, what the set should include and how to split your budget.",
+            "h1": "Wedding Kurta Set on a Budget: How to Choose",
+            "desc": "How to choose a wedding kurta set on a budget: fabric, size chart, colours, what the set should include and how to split your spend.",
             "label": "Wedding guide",
-            "card": "Fabric, size chart, colours and a full ₹3,500 look.",
+            "card": "Fabric, size chart, colours and a full look.",
             "intro": [
                 "Going to a wedding as a guest but don't want to spend a lot on your outfit? You can get a good kurta set for ₹2,000, as long as you check a few things carefully.",
                 "Below is the checklist that avoids most size and quality mistakes if you read it before ordering.",
@@ -47,7 +47,7 @@ GUIDES = [
                 "Not reading whether the dupatta is included.",
                 "Ordering only 2-3 days before the wedding. If there's a delivery or size problem, there's no time left. Order at least a week ahead.",
             ],
-            "links": ["Party wear kurta set, under ₹2,000", "Kurta set with dupatta", "Chanderi style kurta set", "Silk blend kurta set"],
+            "links": ["Party wear kurta set", "Kurta set with dupatta", "Chanderi style kurta set", "Silk blend kurta set"],
             "faq": [
                 ("Can you get a good kurta set for ₹2,000?", "Yes. Choose by fabric, what's included in the set and reviews (especially about fit). If reviews keep complaining about size, skip that set."),
                 ("How early should I order for a wedding?", "At least a week ahead, so there's time to exchange if the size is wrong."),
@@ -55,10 +55,10 @@ GUIDES = [
             ],
         },
         "hi": {
-            "h1": "शादी के लिए ₹2,000 के अंदर कुर्ता सेट: कैसे चुनें",
-            "desc": "₹2,000 के अंदर शादी के लिए कुर्ता सेट चुनने की गाइड: फैब्रिक, साइज़ चार्ट, रंग, सेट में क्या होना चाहिए और बजट कैसे बाँटें।",
+            "h1": "बजट में शादी के लिए कुर्ता सेट: कैसे चुनें",
+            "desc": "शादी के लिए बजट में कुर्ता सेट चुनने की गाइड: फैब्रिक, साइज़ चार्ट, रंग, सेट में क्या होना चाहिए और बजट कैसे बाँटें।",
             "label": "शादी गाइड",
-            "card": "फैब्रिक, साइज़ चार्ट, रंग और ₹3,500 का पूरा लुक।",
+            "card": "फैब्रिक, साइज़ चार्ट, रंग और पूरा लुक।",
             "intro": [
                 "शादी में मेहमान बनकर जाना है, पर आउटफिट पर ज़्यादा पैसा नहीं लगाना? ₹2,000 में अच्छा कुर्ता सेट मिल जाता है, बस कुछ चीज़ें ध्यान से देखनी पड़ती हैं।",
                 "नीचे वही चेकलिस्ट है, जो ऑर्डर से पहले मिल जाए तो साइज़ और क्वालिटी की ज़्यादातर गलतियाँ बच जाती हैं।",
@@ -82,7 +82,7 @@ GUIDES = [
                 "दुपट्टा शामिल है या नहीं, यह न पढ़ना।",
                 "शादी से सिर्फ़ 2-3 दिन पहले ऑर्डर करना। डिलीवरी या साइज़ की दिक्कत हो तो समय नहीं बचता। कम से कम एक हफ़्ते पहले मँगाएँ।",
             ],
-            "links": ["पार्टी वियर कुर्ता सेट, ₹2,000 के अंदर", "दुपट्टे के साथ कुर्ता सेट", "चंदेरी स्टाइल कुर्ता सेट", "सिल्क ब्लेंड कुर्ता सेट"],
+            "links": ["पार्टी वियर कुर्ता सेट", "दुपट्टे के साथ कुर्ता सेट", "चंदेरी स्टाइल कुर्ता सेट", "सिल्क ब्लेंड कुर्ता सेट"],
             "faq": [
                 ("क्या ₹2,000 में अच्छा कुर्ता सेट मिल सकता है?", "हाँ। फैब्रिक, सेट में क्या-क्या शामिल है और रिव्यू (खासकर फिटिंग के बारे में) देखकर चुनें। रिव्यू में बार-बार साइज़ की शिकायत हो तो वह सेट छोड़ दें।"),
                 ("शादी के लिए कितना पहले ऑर्डर करें?", "कम से कम एक हफ़्ता पहले, ताकि साइज़ बदलना पड़े तो समय रहे।"),
@@ -98,8 +98,8 @@ GUIDES = [
                "kurti for college girls", "printed kurti for women under 499"],
         "amounts": [1350, 150], "total": 1500,
         "en": {
-            "h1": "Kurti Under ₹500 for College: What to Look For",
-            "desc": "Kurti under ₹500 for college: tips on fabric, size, colour fading and styling, plus 3 ways to wear one kurti.",
+            "h1": "Budget Kurtis for College: What to Look For",
+            "desc": "Budget kurtis for college: tips on fabric, size, colour fading and styling, plus 3 ways to wear one kurti.",
             "label": "College guide",
             "card": "Fabric, size, colour fading and 3 looks from one kurti.",
             "intro": [
@@ -127,7 +127,7 @@ GUIDES = [
                 "Picking a very cheap 'combo' with no track record on quality. Check the seller's rating and reviews first.",
                 "Ignoring the size chart. Every brand's sizing is different.",
             ],
-            "links": ["Cotton kurti, under ₹500", "Straight kurti", "Kurti for college", "Printed kurti"],
+            "links": ["Cotton kurti", "Straight kurti", "Kurti for college", "Printed kurti"],
             "faq": [
                 ("What is the quality of a ₹500 kurti like?", "Mostly simple cotton or rayon. You can only judge stitching and colour fastness from reviews, so do read them."),
                 ("Which fabric is right for daily wear?", "Cotton, because it's breathable and easy to wash."),
@@ -135,8 +135,8 @@ GUIDES = [
             ],
         },
         "hi": {
-            "h1": "कॉलेज के लिए ₹500 के अंदर कुर्ती: क्या देखें",
-            "desc": "₹500 के अंदर कॉलेज के लिए कुर्ती: फैब्रिक, साइज़, रंग निकलने और स्टाइलिंग के टिप्स, और एक कुर्ती को 3 तरह से पहनने के तरीके।",
+            "h1": "कॉलेज के लिए बजट कुर्ती: क्या देखें",
+            "desc": "कॉलेज के लिए बजट कुर्ती: फैब्रिक, साइज़, रंग निकलने और स्टाइलिंग के टिप्स, और एक कुर्ती को 3 तरह से पहनने के तरीके।",
             "label": "कॉलेज गाइड",
             "card": "फैब्रिक, साइज़, रंग निकलना और एक कुर्ती के 3 लुक।",
             "intro": [
@@ -164,7 +164,7 @@ GUIDES = [
                 "बहुत सस्ता 'कॉम्बो' लेना, जिसकी क्वालिटी का कोई रिकॉर्ड नहीं। पहले सेलर की रेटिंग और रिव्यू देखें।",
                 "साइज़ चार्ट को अनदेखा करना। हर ब्रांड का साइज़ अलग होता है।",
             ],
-            "links": ["कॉटन कुर्ती, ₹500 के अंदर", "स्ट्रेट कुर्ती", "कॉलेज के लिए कुर्ती", "प्रिंटेड कुर्ती"],
+            "links": ["कॉटन कुर्ती", "स्ट्रेट कुर्ती", "कॉलेज के लिए कुर्ती", "प्रिंटेड कुर्ती"],
             "faq": [
                 ("₹500 में कुर्ती की क्वालिटी कैसी होती है?", "ज़्यादातर सिंपल कॉटन या रेयॉन की होती है। सिलाई और रंग टिकने का अंदाज़ा रिव्यू से ही लगता है, तो उन्हें ज़रूर पढ़ें।"),
                 ("रोज़ के लिए कौन सा फैब्रिक सही है?", "कॉटन, क्योंकि यह हवादार है और धोने में आसान है।"),
@@ -180,8 +180,8 @@ GUIDES = [
                "handbag for women office", "flats for women formal"],
         "amounts": [1800, 900, 800, 500], "total": 4000,
         "en": {
-            "h1": "5 Office Days, 5 Looks: In ₹4,000",
-            "desc": "5 office looks for 5 days in ₹4,000: how many kurtis, bottoms, bags and flats you need, and how to mix and match them.",
+            "h1": "5 Office Days, 5 Looks on a Budget",
+            "desc": "5 office looks for 5 days on a budget: how many kurtis, bottoms, bags and flats you need, and how to mix and match them.",
             "label": "Office guide",
             "card": "3 kurtis, 2 bottoms, 1 bag: a 5-day plan.",
             "intro": [
@@ -215,8 +215,8 @@ GUIDES = [
             ],
         },
         "hi": {
-            "h1": "ऑफ़िस के 5 दिन, 5 लुक: ₹4,000 में",
-            "desc": "₹4,000 में ऑफ़िस के लिए 5 दिन के 5 लुक: कितनी कुर्तियाँ, बॉटम, बैग और फ्लैट्स चाहिए, और उन्हें मिक्स-मैच कैसे करें।",
+            "h1": "ऑफ़िस के 5 दिन, 5 लुक: बजट में",
+            "desc": "बजट में ऑफ़िस के लिए 5 दिन के 5 लुक: कितनी कुर्तियाँ, बॉटम, बैग और फ्लैट्स चाहिए, और उन्हें मिक्स-मैच कैसे करें।",
             "label": "ऑफ़िस गाइड",
             "card": "3 कुर्तियाँ, 2 बॉटम, 1 बैग: 5 दिन का प्लान।",
             "intro": [
@@ -258,9 +258,9 @@ GUIDES = [
         "amounts": [900, 700, 400, 500], "total": 2500,
         "en": {
             "h1": "Winter Layering: Looks with a Shrug, Sweater and Stole",
-            "desc": "How to wear a shrug, sweater and stole over a kurta or dress in winter: 4 easy ways, fabric notes and a ₹2,500 budget.",
+            "desc": "How to wear a shrug, sweater and stole over a kurta or dress in winter: 4 easy ways, fabric notes and budget tips.",
             "label": "Winter guide",
-            "card": "4 ways with a shrug, sweater and stole, in ₹2,500.",
+            "card": "4 ways with a shrug, sweater and stole.",
             "intro": [
                 "In a place like Delhi-NCR, just wearing a jacket isn't enough in winter. Layering keeps you warm and looks good too.",
             ],
@@ -293,9 +293,9 @@ GUIDES = [
         },
         "hi": {
             "h1": "सर्दी में लेयरिंग: श्रग, स्वेटर और स्टोल से लुक",
-            "desc": "सर्दी में कुर्ते या ड्रेस के ऊपर श्रग, स्वेटर और स्टोल कैसे पहनें: 4 आसान तरीके, फैब्रिक की जानकारी और ₹2,500 का बजट।",
+            "desc": "सर्दी में कुर्ते या ड्रेस के ऊपर श्रग, स्वेटर और स्टोल कैसे पहनें: 4 आसान तरीके, फैब्रिक की जानकारी और बजट टिप्स।",
             "label": "सर्दी गाइड",
-            "card": "श्रग, स्वेटर और स्टोल के 4 तरीके, ₹2,500 में।",
+            "card": "श्रग, स्वेटर और स्टोल के 4 तरीके।",
             "intro": [
                 "दिल्ली-NCR जैसी जगह में सर्दी में सिर्फ़ जैकेट पहनना काफ़ी नहीं होता। लेयरिंग से आप गर्म भी रहती हैं और लुक भी अच्छा लगता है।",
             ],
@@ -421,8 +421,8 @@ GUIDES = [
                "saree with blouse piece for women"],
         "amounts": [1000, 300, 200], "total": 1500,
         "en": {
-            "h1": "How to Choose a Saree Under ₹1,000",
-            "desc": "How to choose a saree under ₹1,000: identifying fabrics, blouse piece, ready-to-wear options and tips for first-time saree wearers.",
+            "h1": "How to Choose a Budget Saree",
+            "desc": "How to choose a saree on a budget: identifying fabrics, blouse piece, ready-to-wear options and tips for first-time saree wearers.",
             "label": "Saree guide",
             "card": "Identifying fabrics, blouse piece and ready-to-wear.",
             "intro": [
@@ -458,8 +458,8 @@ GUIDES = [
             ],
         },
         "hi": {
-            "h1": "₹1,000 के अंदर साड़ी कैसे चुनें",
-            "desc": "₹1,000 के अंदर साड़ी चुनने की गाइड: फैब्रिक की पहचान, ब्लाउज़ पीस, रेडी-टू-वियर विकल्प और पहली बार साड़ी पहनने वालों के टिप्स।",
+            "h1": "बजट साड़ी कैसे चुनें",
+            "desc": "बजट में साड़ी चुनने की गाइड: फैब्रिक की पहचान, ब्लाउज़ पीस, रेडी-टू-वियर विकल्प और पहली बार साड़ी पहनने वालों के टिप्स।",
             "label": "साड़ी गाइड",
             "card": "फैब्रिक की पहचान, ब्लाउज़ पीस और रेडी-टू-वियर।",
             "intro": [
@@ -726,8 +726,8 @@ GUIDES = [
                "bangles set for women"],
         "amounts": [800, 300, 250, 150], "total": 1500,
         "en": {
-            "h1": "A Festive Look in ₹1,500: Diwali and Family Functions",
-            "desc": "A full festive look in ₹1,500: how to choose a kurti or kurta set, jhumkas and dupatta, a colour plan and how to split the budget.",
+            "h1": "A Festive Look on a Budget: Diwali and Family Functions",
+            "desc": "A full festive look on a budget: how to choose a kurti or kurta set, jhumkas and dupatta, a colour plan and how to split your spend.",
             "label": "Festive guide",
             "card": "Kurti, jhumkas and dupatta in one palette.",
             "intro": [
@@ -750,7 +750,7 @@ GUIDES = [
                 "Ordering right before the festival, when delivery can run late.",
                 "Wearing too many colours at once.",
             ],
-            "links": ["Festive kurta set, under ₹1,500", "Jhumkas", "Dupatta", "Bangles set"],
+            "links": ["Festive kurta set", "Jhumkas", "Dupatta", "Bangles set"],
             "faq": [
                 ("Can I put together a festive look in ₹1,500?", "Yes, a good kurti or kurta set, jhumkas and a dupatta can fit in ₹1,500."),
                 ("How much jewellery should I wear?", "Small if the outfit is heavy, one statement piece if it's simple."),
@@ -758,8 +758,8 @@ GUIDES = [
             ],
         },
         "hi": {
-            "h1": "त्योहार का लुक ₹1,500 में: दिवाली और फैमिली फंक्शन",
-            "desc": "₹1,500 में त्योहार का पूरा लुक: कुर्ती या कुर्ता सेट, झुमके और दुपट्टा कैसे चुनें, रंग का प्लान और बजट बाँटने का तरीका।",
+            "h1": "बजट में त्योहार का लुक: दिवाली और फैमिली फंक्शन",
+            "desc": "बजट में त्योहार का पूरा लुक: कुर्ती या कुर्ता सेट, झुमके और दुपट्टा कैसे चुनें, रंग का प्लान और बजट बाँटने का तरीका।",
             "label": "त्योहार गाइड",
             "card": "कुर्ती, झुमके और दुपट्टा एक ही पैलेट में।",
             "intro": [
@@ -782,7 +782,7 @@ GUIDES = [
                 "त्योहार के बिल्कुल पास ऑर्डर करना, जब डिलीवरी में देर हो सकती है।",
                 "बहुत सारे रंग एक साथ पहनना।",
             ],
-            "links": ["फेस्टिव कुर्ता सेट, ₹1,500 के अंदर", "झुमके", "दुपट्टा", "चूड़ियों का सेट"],
+            "links": ["फेस्टिव कुर्ता सेट", "झुमके", "दुपट्टा", "चूड़ियों का सेट"],
             "faq": [
                 ("₹1,500 में फेस्टिव लुक बन सकता है?", "हाँ, एक अच्छी कुर्ती या कुर्ता सेट, झुमके और दुपट्टा ₹1,500 में आ सकते हैं।"),
                 ("ज्वेलरी कितनी रखें?", "आउटफिट भारी हो तो छोटी, सिंपल हो तो एक स्टेटमेंट पीस।"),
