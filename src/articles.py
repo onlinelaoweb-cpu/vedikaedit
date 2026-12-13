@@ -1291,4 +1291,154 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "woollen-kurti-buying-guide",
+        "date": "2026-12-13", "cat": "kurti", "photo": "g-shopping",
+        "links": [("Woollen kurtis", "ऊनी कुर्ती", "woollen kurti for women winter"),
+                  ("Woollen kurta sets", "ऊनी कुर्ता सेट", "woollen kurta set for women"),
+                  ("Thermal inners", "थर्मल इनर", "thermal inner wear for women")],
+        "related": ["wash-store-woollens-at-home", "kurti-neckline-sleeve-guide", "winter-jacket-buying-guide-women"],
+        "en": {
+            "title": "Woollen kurtis: how to pick one that is warm and not itchy",
+            "label": "Buying guide",
+            "desc": "How to choose a woollen kurti: what the fabric label means, avoiding itch, checking thickness and fit, what to wear under it and how to care for it.",
+            "card": "Read the fabric label, avoid the itch and get the fit right.",
+            "intro": [
+                "A woollen kurti keeps the ease of everyday ethnic wear and adds warmth. But listings use words like woollen and winter loosely, and two kurtis that look alike in photos can feel very different on a cold morning.",
+                "Before comparing colours and prints, spend a minute on the fabric details, the size chart and the care instructions.",
+            ],
+            "sections": [
+                {"h": "What the fabric label tells you", "bullets": [
+                    "Pure wool: Warm, but it can feel scratchy on sensitive skin and needs careful washing.",
+                    "Wool blend: Wool mixed with other fibres. Often softer and easier to manage. Check how much wool is actually listed.",
+                    "Acrylic: Light, soft to start with and easy to find. It can develop small fuzz balls with rubbing.",
+                    "Woollen-feel or pashmina-style: These names describe the look or touch, not necessarily the fibre. Read the composition line.",
+                ]},
+                {"h": "Fit and comfort checks", "bullets": [
+                    "Keep enough room at the armhole and upper arm for a thermal inner.",
+                    "Check the neckline. If a high or tight neck bothers you, choose a V-neck or a notch neck and wear an inner that does not show.",
+                    "Look for side slits if you walk a lot or ride a two-wheeler.",
+                    "Check the length against your bottom wear: straight pants, churidar or warm leggings.",
+                    "Look at customer photos to judge thickness. Studio light can make a thin knit look dense.",
+                ]},
+                {"h": "Styling and care", "paras": [
+                    "A plain woollen kurti works for the office with straight pants and small studs. For a family get-together, add a printed stole or shawl and juttis. If the kurti has a busy print, keep the bottom and stole plain.",
+                    "Follow the care label first. Where hand washing is allowed, use cold water and a mild detergent, press out water gently and dry flat in shade. Fold it for storage, as a heavy knit can stretch on a hanger.",
+                ]},
+            ],
+            "faq": [
+                ("Why does my woollen kurti itch?", "The fibre may not suit your skin. A thin cotton or thermal inner with full sleeves usually helps, and softer blends are worth trying next time."),
+                ("Are woollen kurtis good for office wear?", "Yes. Solid colours and small patterns look neat. Check that the room is not so warm that a thick knit becomes uncomfortable."),
+                ("What can I wear under a woollen kurti?", "A slim thermal or a fitted cotton full-sleeve top with a neckline lower than the kurti's, so it stays hidden."),
+            ],
+        },
+        "hi": {
+            "title": "ऊनी कुर्ती: गर्म और बिना चुभन वाली कैसे चुनें",
+            "label": "खरीद गाइड",
+            "desc": "ऊनी कुर्ती कैसे चुनें: फैब्रिक लेबल का मतलब, चुभन से बचाव, मोटाई और फिटिंग की जाँच, अंदर क्या पहनें और देखभाल कैसे करें।",
+            "card": "फैब्रिक लेबल पढ़ें, चुभन से बचें और सही फिट चुनें।",
+            "intro": [
+                "ऊनी कुर्ती में रोज़ के एथनिक पहनावे का आराम भी मिलता है और गर्माहट भी। पर लिस्टिंग में ऊनी और विंटर जैसे शब्द काफ़ी खुले मन से लिखे जाते हैं, और फोटो में एक जैसी दिखने वाली दो कुर्तियाँ ठंडी सुबह में बिल्कुल अलग महसूस हो सकती हैं।",
+                "रंग और प्रिंट की तुलना से पहले एक मिनट फैब्रिक की जानकारी, साइज़ चार्ट और धोने के निर्देश पर दें।",
+            ],
+            "sections": [
+                {"h": "फैब्रिक लेबल क्या बताता है", "bullets": [
+                    "प्योर वूल: गर्म रहती है, पर संवेदनशील त्वचा पर चुभ सकती है और धुलाई में ध्यान माँगती है।",
+                    "वूल ब्लेंड: ऊन के साथ दूसरे रेशे मिले होते हैं। अक्सर मुलायम और संभालने में आसान। देखें कि असल में कितनी ऊन लिखी है।",
+                    "ऐक्रेलिक: हल्का, शुरू में मुलायम और आसानी से मिलने वाला। रगड़ से इस पर रोएँ की गोलियाँ बन सकती हैं।",
+                    "वूलन-फील या पश्मीना-स्टाइल: ये नाम लुक या छूने का एहसास बताते हैं, ज़रूरी नहीं कि रेशा भी वही हो। कम्पोज़िशन वाली लाइन पढ़ें।",
+                ]},
+                {"h": "फिटिंग और आराम की जाँच", "bullets": [
+                    "आर्महोल और बाजू में इतनी जगह रखें कि अंदर थर्मल इनर आ जाए।",
+                    "गला देखें। ऊँचा या तंग गला परेशान करता हो तो वी-नेक या नॉच नेक लें और अंदर ऐसा इनर पहनें जो दिखे नहीं।",
+                    "ज़्यादा पैदल चलती हैं या स्कूटी चलाती हैं तो साइड स्लिट वाली कुर्ती देखें।",
+                    "लंबाई को अपने बॉटम के साथ सोचें: स्ट्रेट पैंट, चूड़ीदार या गर्म लेगिंग।",
+                    "मोटाई का अंदाज़ा लगाने के लिए ग्राहकों की फोटो देखें। स्टूडियो की रोशनी में पतली निट भी घनी दिख सकती है।",
+                ]},
+                {"h": "स्टाइलिंग और देखभाल", "paras": [
+                    "ऑफिस के लिए सादी ऊनी कुर्ती, स्ट्रेट पैंट और छोटे स्टड काफ़ी हैं। घर-परिवार के मिलने-जुलने में प्रिंटेड स्टोल या शॉल और जूती जोड़ें। कुर्ती का प्रिंट भारी हो तो बॉटम और स्टोल सादे रखें।",
+                    "सबसे पहले केयर लेबल मानें। जहाँ हाथ से धोने की इजाज़त हो, वहाँ ठंडे पानी और हल्के डिटर्जेंट से धोएँ, पानी धीरे से दबाकर निकालें और छाँव में समतल सुखाएँ। भारी निट हैंगर पर खिंच सकती है, इसलिए तह करके रखें।",
+                ]},
+            ],
+            "faq": [
+                ("मेरी ऊनी कुर्ती चुभती क्यों है?", "हो सकता है वह रेशा आपकी त्वचा को सूट न करता हो। अंदर पूरी बाजू का पतला सूती या थर्मल इनर पहनने से आमतौर पर आराम मिलता है, और अगली बार मुलायम ब्लेंड आज़माएँ।"),
+                ("क्या ऊनी कुर्ती ऑफिस के लिए ठीक है?", "हाँ। सॉलिड रंग और छोटे पैटर्न सलीकेदार लगते हैं। बस ध्यान रखें कि अंदर का कमरा इतना गर्म न हो कि मोटी निट भारी लगने लगे।"),
+                ("ऊनी कुर्ती के नीचे क्या पहनें?", "पतला थर्मल या फिट सूती फुल-स्लीव टॉप, जिसका गला कुर्ती से नीचा हो ताकि वह छिपा रहे।"),
+            ],
+        },
+    },
+    {
+        "slug": "dress-length-guide-mini-midi-maxi",
+        "date": "2026-12-13", "cat": "dress", "photo": "cat-dress",
+        "links": [("Midi dresses", "मिडी ड्रेस", "midi dress for women"),
+                  ("Maxi dresses", "मैक्सी ड्रेस", "maxi dress for women"),
+                  ("A-line dresses", "ए-लाइन ड्रेस", "a line dress for women")],
+        "related": ["winter-party-dress-stay-warm", "fabric-guide-cotton-rayon-georgette"],
+        "en": {
+            "title": "Mini, midi or maxi: how to choose the right dress length",
+            "label": "Style notes",
+            "desc": "Mini, midi and maxi dress lengths explained: how to check where a dress will fall on you, which suits each occasion, and what to check before ordering.",
+            "card": "Check where the hem will fall before you order.",
+            "intro": [
+                "The same dress can be knee length on one person and mid-calf on another. That is why a model photo alone is not enough when you shop online, especially with New Year plans coming up and little time for an exchange.",
+                "A measuring tape and two minutes will tell you more than the word midi in a title.",
+            ],
+            "sections": [
+                {"h": "Check where it will fall", "bullets": [
+                    "Stand straight and measure from the top of your shoulder, near the neck, down over the bust to the point where you want the hem.",
+                    "Compare that number with the dress length in the size chart.",
+                    "Note the model's height if the listing gives it. If you are shorter than the model, the dress will fall lower on you.",
+                    "Allow for your footwear: heels change how a long dress hangs.",
+                ]},
+                {"h": "Which length for which day", "bullets": [
+                    "Mini or above the knee: Good for parties and holidays. In winter, pair with warm stockings and boots.",
+                    "Knee length: A tidy, easy choice for office events and lunches.",
+                    "Midi: Falls between knee and ankle. Very versatile. A hem at the narrower part of the leg usually looks neater than one at the widest part of the calf.",
+                    "Maxi: Comfortable and dressy for evenings. It should clear the floor enough that you can climb stairs without stepping on it.",
+                ]},
+                {"h": "If you are petite or tall", "paras": [
+                    "Petite frames often find a defined waist, a V-neck and a side slit help a long dress look less heavy. A midi labelled for an average height may turn into an almost-maxi, so check the number.",
+                    "If you are tall, a midi may sit closer to knee length. Look for listings that give the full length and, where available, a tall fit. A hem can be shortened by a tailor, but adding length is rarely possible.",
+                ]},
+            ],
+            "faq": [
+                ("Which dress length is the most versatile?", "A midi is a safe choice. It can look relaxed with sneakers and dressy with heels."),
+                ("Can petite women wear maxi dresses?", "Yes. Choose a fitted or defined waist, a smaller print and a length that does not drag, or have it shortened."),
+                ("How do I know the length before ordering?", "Read the length in the size chart and compare it with your own shoulder-to-hem measurement."),
+            ],
+        },
+        "hi": {
+            "title": "मिनी, मिडी या मैक्सी: ड्रेस की सही लंबाई कैसे चुनें",
+            "label": "स्टाइल नोट्स",
+            "desc": "मिनी, मिडी और मैक्सी ड्रेस की लंबाई समझें: ड्रेस आप पर कहाँ तक आएगी, किस मौके के लिए कौन-सी ठीक है और ऑर्डर से पहले क्या जाँचें।",
+            "card": "ऑर्डर से पहले जानें कि ड्रेस का घेरा कहाँ तक आएगा।",
+            "intro": [
+                "एक ही ड्रेस किसी पर घुटने तक आती है तो किसी पर पिंडली तक। इसलिए ऑनलाइन खरीदते समय सिर्फ़ मॉडल की फोटो काफ़ी नहीं है, ख़ासकर जब न्यू ईयर पास हो और एक्सचेंज का समय कम हो।",
+                "टाइटल में लिखे मिडी शब्द से ज़्यादा भरोसेमंद जानकारी आपको एक इंची टेप और दो मिनट दे देंगे।",
+            ],
+            "sections": [
+                {"h": "कैसे पता करें कि ड्रेस कहाँ तक आएगी", "bullets": [
+                    "सीधी खड़ी हों और गर्दन के पास कंधे से, सीने के ऊपर से होते हुए, वहाँ तक नापें जहाँ तक ड्रेस चाहिए।",
+                    "इस नाप को साइज़ चार्ट में लिखी ड्रेस की लंबाई से मिलाएँ।",
+                    "लिस्टिंग में मॉडल की हाइट लिखी हो तो देखें। आप उससे छोटी हैं तो ड्रेस आप पर और नीचे तक आएगी।",
+                    "फुटवियर का भी ध्यान रखें: हील से लंबी ड्रेस का गिरना बदल जाता है।",
+                ]},
+                {"h": "किस दिन कौन-सी लंबाई", "bullets": [
+                    "मिनी या घुटने से ऊपर: पार्टी और छुट्टियों के लिए अच्छी। सर्दी में गर्म स्टॉकिंग और बूट के साथ पहनें।",
+                    "घुटने तक: ऑफिस के कार्यक्रम और लंच के लिए सधा हुआ, आसान विकल्प।",
+                    "मिडी: घुटने और टखने के बीच तक। हर तरह से पहनी जा सकती है। पिंडली के सबसे चौड़े हिस्से के बजाय पतले हिस्से पर ख़त्म होने वाली ड्रेस अक्सर ज़्यादा सलीकेदार लगती है।",
+                    "मैक्सी: शाम के लिए आरामदायक और सजी हुई। फ़र्श से इतनी ऊपर हो कि सीढ़ी चढ़ते समय पैर के नीचे न आए।",
+                ]},
+                {"h": "हाइट कम या ज़्यादा हो तो", "paras": [
+                    "कम हाइट पर साफ़ दिखती कमर, वी-नेक और साइड स्लिट लंबी ड्रेस को भारी लगने से बचाते हैं। औसत हाइट के हिसाब से बनी मिडी आप पर लगभग मैक्सी बन सकती है, इसलिए नाप ज़रूर देखें।",
+                    "हाइट ज़्यादा है तो मिडी घुटने के पास तक ही आ सकती है। पूरी लंबाई बताने वाली लिस्टिंग देखें और हो सके तो टॉल फिट लें। दर्ज़ी से लंबाई कम कराई जा सकती है, पर बढ़ाना शायद ही हो पाता है।",
+                ]},
+            ],
+            "faq": [
+                ("कौन-सी ड्रेस लंबाई सबसे ज़्यादा काम आती है?", "मिडी एक सुरक्षित चुनाव है। स्नीकर्स के साथ कैज़ुअल और हील के साथ सजी हुई लग सकती है।"),
+                ("क्या कम हाइट वाली महिलाएँ मैक्सी ड्रेस पहन सकती हैं?", "हाँ। फिट या साफ़ कमर वाली, छोटे प्रिंट की और ऐसी लंबाई चुनें जो ज़मीन पर न घिसटे, या छोटी करा लें।"),
+                ("ऑर्डर से पहले लंबाई कैसे पता करें?", "साइज़ चार्ट में ड्रेस की लंबाई पढ़ें और उसे अपने कंधे से घेरे तक के नाप से मिलाएँ।"),
+            ],
+        },
+    },
 ]
