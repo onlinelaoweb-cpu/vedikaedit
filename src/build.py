@@ -209,8 +209,9 @@ PICK_CSS = """
   .clink:hover { text-decoration: underline; }
   .share { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-block: 18px; }
   .share span { font-size: 0.85rem; color: var(--muted); }
-  .share a { text-decoration: none; padding: 8px 14px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 0.88rem; font-weight: 600; color: var(--ink); background: var(--surface); }
+  .share a { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid var(--line); border-radius: 50%; background: var(--surface); }
   .share a:hover { border-color: var(--accent); }
+  .share img { width: 24px; height: 24px; }
   .pdp { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; padding-block: 36px 16px; align-items: start; }
   .pdp img { width: 100%; height: auto; border-radius: 6px; display: block; }
   .pdp .cbtn { display: inline-block; background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); padding: 13px 22px; }
@@ -731,10 +732,18 @@ def picks_section(lang, n=4):
 def share_row(lang, page_file, text, photo):
     c = COLL_TXT[lang]
     page = f"{SITE_URL}/{page_file}"
-    wa = "https://wa.me/?text=" + urllib.parse.quote(f"{text} {page}")
-    return (f'<div class="share"><span>{esc(c["share"])}:</span>'
-            f'<a href="{escq(wa)}" target="_blank" rel="noopener noreferrer">{esc(c["wa"])}</a>'
-            '</div>')
+    q = lambda v: urllib.parse.quote(v, safe="")
+    links = [("WhatsApp", "whatsapp", "https://wa.me/?text=" + q(f"{text} {page}")),
+             ("Facebook", "facebook", "https://www.facebook.com/sharer/sharer.php?u=" + q(page)),
+             ("X", "x", f"https://twitter.com/intent/tweet?text={q(text)}&url={q(page)}"),
+             ("Telegram", "telegram", f"https://t.me/share/url?url={q(page)}&text={q(text)}")]
+    out = []
+    for name, icon, url in links:
+        img = f'<img src="share/{icon}.png" alt="" width="24" height="24" loading="lazy">'
+        if icon == "x":  # black logo on light theme, white logo on dark theme
+            img = f'<picture><source srcset="share/x-white.png" media="(prefers-color-scheme: dark)">{img}</picture>'
+        out.append(f'<a href="{escq(url)}" target="_blank" rel="noopener noreferrer" aria-label="{esc(c["share"])}: {name}" title="{name}">{img}</a>')
+    return f'<div class="share"><span>{esc(c["share"])}:</span>{"".join(out)}</div>'
 
 
 PDP_PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash), not this product. See the real photos on Amazon.",
@@ -1358,6 +1367,7 @@ write("favicon.svg", FAVICON)
 shutil.copy(os.path.join(HERE, "assets", "og-image.png"), os.path.join(OUT, "og-image.png"))
 shutil.copytree(os.path.join(HERE,"assets","photos"), os.path.join(OUT,"photos"))
 shutil.copytree(os.path.join(HERE,"assets","fonts"), os.path.join(OUT,"fonts"))
+shutil.copytree(os.path.join(HERE,"assets","share"), os.path.join(OUT,"share"))
 write("fonts.css", build_fonts_css())
 for _f in ("logo.png","logo-mark.png","apple-touch-icon.png"): shutil.copy(os.path.join(HERE,"assets",_f), os.path.join(OUT,_f))
 write("404.html", NOT_FOUND)
