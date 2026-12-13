@@ -219,6 +219,22 @@
   .lang-hint { margin: 4px 10px 6px; font-size: 0.78rem; color: var(--accent); }
   @media (max-width: 640px) { .top-right { width: 100%; justify-content: space-between; } }
 
+  /* header stays on screen while scrolling */
+  .site-head { position: sticky; top: 0; z-index: 40; background: var(--hero-bg); color: var(--hero-fg);
+    padding-block: max(10px, env(safe-area-inset-top, 0px)) 10px; border-bottom: 1px solid var(--gold-line); }
+  .site-head .top { padding-bottom: 0; align-items: center; }
+  html { scroll-padding-top: 96px; }
+  @media (max-width: 640px) {
+    .site-head .top { row-gap: 8px; column-gap: 10px; }
+    .site-head .top-right { display: contents; }
+    .site-head details.lang { order: 2; margin-left: auto; }
+    .site-head .top nav { order: 3; width: 100%; flex-wrap: nowrap; gap: 18px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+    .site-head .top nav::-webkit-scrollbar { display: none; }
+    .site-head nav a[href="#shop"], .site-head nav a[href="#notes"] { display: none; }
+    html { scroll-padding-top: 116px; }
+  }
+  @media (max-height: 460px) { .site-head { position: static; } html { scroll-padding-top: 0; } }
+
   /* Hindi: Devanagari needs more line-height, no letter-spacing, and Tiro has a single weight */
   :root:lang(hi) body { line-height: 1.8; }
   :root:lang(hi) h1, :root:lang(hi) h2, :root:lang(hi) h3 { font-weight: 400; line-height: 1.3; letter-spacing: 0; }

@@ -152,6 +152,22 @@ LANG_CSS = """
   .lang-sep { margin: 8px 0 2px; padding: 10px 10px 4px; border-top: 1px solid var(--line); font-size: 0.72rem; color: var(--muted); }
   .lang-hint { margin: 4px 10px 6px; font-size: 0.78rem; color: var(--accent); }
   @media (max-width: 640px) { .top-right { width: 100%; justify-content: space-between; } }
+
+  /* header stays on screen while scrolling */
+  .site-head { position: sticky; top: 0; z-index: 40; background: var(--hero-bg); color: var(--hero-fg);
+    padding-block: max(10px, env(safe-area-inset-top, 0px)) 10px; border-bottom: 1px solid var(--gold-line); }
+  .site-head .top { padding-bottom: 0; align-items: center; }
+  html { scroll-padding-top: 96px; }
+  @media (max-width: 640px) {
+    .site-head .top { row-gap: 8px; column-gap: 10px; }
+    .site-head .top-right { display: contents; }
+    .site-head details.lang { order: 2; margin-left: auto; }
+    .site-head .top nav { order: 3; width: 100%; flex-wrap: nowrap; gap: 18px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+    .site-head .top nav::-webkit-scrollbar { display: none; }
+    .site-head nav a[href="#shop"], .site-head nav a[href="#notes"] { display: none; }
+    html { scroll-padding-top: 116px; }
+  }
+  @media (max-height: 460px) { .site-head { position: static; } html { scroll-padding-top: 0; } }
 """
 
 HI_CSS = """
@@ -991,7 +1007,16 @@ def simple_page(lang, kind, data, label, contact=False):
     return document(lang, data["title"], data["desc"], body, "", kind)
 
 
+_HEADER_RE = re.compile(r'<div class="band-hero">(\s*<div class="inner">)\s*(<header class="top">.*?</header>)', re.S)
+
+def sticky_header(content):
+    """Move the header out of the hero band so it stays on screen while scrolling."""
+    return _HEADER_RE.sub(lambda m: f'<div class="site-head"><div class="inner">{m.group(2)}</div></div>\n<div class="band-hero">{m.group(1)}', content, count=1)
+
+
 def write(name, content):
+    if name.endswith(".html"):
+        content = sticky_header(content)
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         f.write(content)
 
