@@ -160,6 +160,9 @@ LANG_CSS = """
   html { scroll-padding-top: 96px; }
   @media (max-width: 640px) {
     .site-head .top { row-gap: 8px; column-gap: 10px; }
+    .site-head .brand { font-size: 1.2rem; gap: 8px; }
+    .site-head .brand-mark { height: 30px; }
+    .site-head .lang summary { padding: 4px 11px; }
     .site-head .top-right { display: contents; }
     .site-head details.lang { order: 2; margin-left: auto; }
     .site-head .top nav { order: 3; width: 100%; flex-wrap: nowrap; gap: 18px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
@@ -1007,6 +1010,7 @@ def simple_page(lang, kind, data, label, contact=False):
     return document(lang, data["title"], data["desc"], body, "", kind)
 
 
+import hashlib
 _HEADER_RE = re.compile(r'<div class="band-hero">(\s*<div class="inner">)\s*(<header class="top">.*?</header>)', re.S)
 
 def sticky_header(content):
@@ -1017,6 +1021,9 @@ def sticky_header(content):
 def write(name, content):
     if name.endswith(".html"):
         content = sticky_header(content)
+        # new address whenever the CSS changes, so phones don't keep the old cached stylesheet
+        ver = hashlib.md5(STYLE_CSS.encode("utf-8")).hexdigest()[:8]
+        content = content.replace('href="style.css"', f'href="style.css?v={ver}"')
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         f.write(content)
 
