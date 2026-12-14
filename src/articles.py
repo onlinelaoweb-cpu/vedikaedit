@@ -1441,4 +1441,160 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "saree-blouse-fit-neck-sleeve-guide",
+        "date": "2026-12-14", "cat": "saree", "photo": "hero1",
+        "links": [("Readymade saree blouses", "रेडीमेड साड़ी ब्लाउज़", "readymade saree blouse for women"),
+                  ("Elbow-sleeve blouses", "कोहनी तक आस्तीन वाले ब्लाउज़", "elbow sleeve saree blouse for women"),
+                  ("Padded saree blouses", "पैडेड साड़ी ब्लाउज़", "padded saree blouse for women")],
+        "related": ["saree-for-beginners", "warm-saree-winter-wedding"],
+        "en": {
+            "title": "Saree blouse fit: measurements, necklines and sleeves",
+            "label": "Buying guide",
+            "desc": "How to get a saree blouse that fits: the measurements to take, neckline and sleeve choices, and what to check in a readymade blouse before the wedding day.",
+            "card": "Measure first, then pick the neckline and sleeve.",
+            "intro": [
+                "A saree can be draped beautifully and still feel wrong if the blouse pinches at the arms or gapes at the neck. The blouse is the one stitched part of the look, so fit matters more here than anywhere else.",
+                "Whether you buy readymade or give a blouse piece to a tailor, a few measurements and two or three decisions made early will save a last-minute rush in wedding season.",
+            ],
+            "sections": [
+                {"h": "Take these measurements", "bullets": [
+                    "Bust: Around the fullest part, wearing the bra you plan to wear with the blouse. Keep the tape level and not tight.",
+                    "Underbust: Around the ribs just below the bust, which is usually where the blouse band sits.",
+                    "Shoulder: Across the back, from one shoulder edge to the other.",
+                    "Upper arm: Around the fullest part with the arm relaxed. This is where tight sleeves cause the most trouble.",
+                    "Blouse length: From the top of the shoulder down to where you want the hem to end.",
+                ]},
+                {"h": "Neckline and sleeve choices", "bullets": [
+                    "Round or U neck: Easy to wear, works with most sarees and suits a simple necklace.",
+                    "Sweetheart or V neck: Draws the eye down and leaves room for a short necklace.",
+                    "High or collar neck: Elegant and warmer. Heavy earrings are usually enough with it.",
+                    "Deep back: Check that the straps of your bra will not show, and that the shoulders will not slip. Tie-up strings help hold it.",
+                    "Elbow or full sleeves: A good choice for winter evenings. Make sure you can bend your arm and lift it comfortably.",
+                ]},
+                {"h": "Buying readymade or stitching", "paras": [
+                    "In a readymade blouse, read the size chart and do not rely on your usual letter size. Look for margin, the extra fabric inside the side seams, because it lets a tailor loosen or tighten the fit. Stretch fabrics are more forgiving than stiff brocade.",
+                    "If you are stitching the blouse piece that came with the saree, give it to the tailor well before the function. Carry a blouse that already fits you as a sample, and ask for margin on both sides. Try the finished blouse with the saree, sit down and raise your arms before the day.",
+                ]},
+            ],
+            "faq": [
+                ("How much before a wedding should I give a blouse for stitching?", "Give it as early as you can, ideally a few weeks ahead. Tailors are busy in wedding season, and you need time for one round of alteration."),
+                ("Can a readymade blouse be altered?", "Often yes, if it has enough inner margin. Loosening is limited by that extra fabric, so it is safer to choose a slightly roomy size than a tight one."),
+                ("Should I choose a padded blouse?", "It is a matter of comfort. Padding can give a smooth shape and may let you skip a bra with some designs, but check the cup fit, because a poor one shows."),
+            ],
+        },
+        "hi": {
+            "title": "साड़ी ब्लाउज़ की फिटिंग: सही नाप, गला और आस्तीन",
+            "label": "ख़रीद गाइड",
+            "desc": "साड़ी का ब्लाउज़ फिट कैसे हो: कौन-से नाप लें, गला और आस्तीन कैसे चुनें और रेडीमेड ब्लाउज़ ख़रीदने से पहले क्या-क्या ज़रूर जाँचें।",
+            "card": "पहले नाप लें, फिर गला और आस्तीन चुनें।",
+            "intro": [
+                "साड़ी कितनी भी सुंदर बँधी हो, ब्लाउज़ बाँह पर कसे या गले से लटके तो पूरा लुक अटपटा लगता है। साड़ी के साथ यही एक सिला हुआ हिस्सा है, इसलिए इसकी फिटिंग सबसे ज़्यादा मायने रखती है।",
+                "रेडीमेड लें या दर्ज़ी से सिलवाएँ, कुछ नाप और दो-तीन फ़ैसले पहले कर लेने से शादी के मौसम की आख़िरी भागदौड़ बच जाती है।",
+            ],
+            "sections": [
+                {"h": "ये नाप ज़रूर लें", "bullets": [
+                    "बस्ट: सबसे भरे हिस्से पर, वही ब्रा पहनकर जो ब्लाउज़ के साथ पहननी है। टेप सीधी रखें, कसें नहीं।",
+                    "अंडरबस्ट: सीने के ठीक नीचे, जहाँ अक्सर ब्लाउज़ की पट्टी बैठती है।",
+                    "कंधा: पीठ की तरफ़ से एक कंधे के किनारे से दूसरे तक।",
+                    "बाँह: ढीला हाथ रखकर सबसे भरे हिस्से पर। कसी आस्तीन की दिक्कत सबसे ज़्यादा यहीं होती है।",
+                    "ब्लाउज़ की लंबाई: कंधे के ऊपर से वहाँ तक जहाँ ब्लाउज़ ख़त्म होना चाहिए।",
+                ]},
+                {"h": "गला और आस्तीन कैसे चुनें", "bullets": [
+                    "गोल या यू गला: पहनने में आसान, ज़्यादातर साड़ियों के साथ जँचता है और सादा हार अच्छा लगता है।",
+                    "स्वीटहार्ट या वी गला: लंबाई का आभास देता है और छोटे हार के लिए जगह छोड़ता है।",
+                    "ऊँचा या कॉलर गला: सलीकेदार और थोड़ा गर्म। इसके साथ अक्सर भारी झुमके ही काफ़ी हैं।",
+                    "गहरी पीठ: देख लें कि ब्रा की पट्टी न दिखे और कंधे न सरकें। डोरी से पकड़ बनी रहती है।",
+                    "कोहनी तक या पूरी आस्तीन: सर्दियों की शाम के लिए अच्छी। हाथ मोड़ने और उठाने में आराम होना चाहिए।",
+                ]},
+                {"h": "रेडीमेड लें या सिलवाएँ", "paras": [
+                    "रेडीमेड ब्लाउज़ में अपने आम साइज़ पर भरोसा करने के बजाय साइज़ चार्ट पढ़ें। अंदर की सिलाई में अतिरिक्त कपड़ा (मार्जिन) हो तो दर्ज़ी ढीला या टाइट कर सकता है। सख़्त ब्रोकेड के मुक़ाबले स्ट्रेच वाला कपड़ा फिटिंग में ज़्यादा आसान रहता है।",
+                    "साड़ी के साथ आया ब्लाउज़ पीस सिलवाना है तो कार्यक्रम से काफ़ी पहले दे दें। नमूने के लिए अपना कोई फिट ब्लाउज़ साथ ले जाएँ और दोनों तरफ़ मार्जिन रखने को कहें। सिलने के बाद साड़ी के साथ पहनकर बैठें और हाथ उठाकर देखें।",
+                ]},
+            ],
+            "faq": [
+                ("शादी से कितने पहले ब्लाउज़ सिलने दें?", "जितना जल्दी हो सके, बेहतर है कुछ हफ़्ते पहले। शादी के मौसम में दर्ज़ी व्यस्त रहते हैं और एक बार ठीक कराने का समय भी चाहिए।"),
+                ("क्या रेडीमेड ब्लाउज़ ठीक कराया जा सकता है?", "अक्सर हाँ, अगर अंदर मार्जिन हो। ढीला उतना ही हो सकता है जितना अतिरिक्त कपड़ा है, इसलिए कसे साइज़ के बजाय थोड़ा खुला साइज़ लेना सुरक्षित है।"),
+                ("क्या पैडेड ब्लाउज़ लेना चाहिए?", "यह आराम पर निर्भर है। पैड से आकार साफ़ दिखता है और कुछ डिज़ाइन में ब्रा की ज़रूरत नहीं पड़ती, पर कप की फिटिंग जाँच लें, ग़लत हो तो साफ़ दिखती है।"),
+            ],
+        },
+    },
+    {
+        "slug": "jewellery-according-to-neckline",
+        "date": "2026-12-14", "cat": "jhumka", "photo": "g-jewellery",
+        "links": [("Choker necklace sets", "चोकर सेट", "choker necklace set for women"),
+                  ("Long necklace sets", "लंबा हार सेट", "long necklace set for women"),
+                  ("Statement earrings", "स्टेटमेंट ईयररिंग्स", "statement earrings for women ethnic")],
+        "related": ["wear-heavy-earrings-comfortably", "artificial-jewellery-care-storage"],
+        "en": {
+            "title": "Which jewellery to wear with which neckline",
+            "label": "Style notes",
+            "desc": "Choose necklaces and earrings by neckline: round, V, boat, high collar, sweetheart and square necks, plus easy rules so your jewellery does not look crowded.",
+            "card": "Choker, long haar or only jhumkas? Let the neckline decide.",
+            "intro": [
+                "Jewellery often looks wrong not because of the piece itself but because it fights the neckline: a necklace that sits on the edge of the fabric, or a heavy set on top of heavy embroidery.",
+                "Look at the neckline first. It tells you whether you need a necklace at all, how long it should be and how big the earrings can go.",
+            ],
+            "sections": [
+                {"h": "Match the neckline", "bullets": [
+                    "Round neck: A short necklace that sits clearly above the neckline, or a long one that falls well below it.",
+                    "V neck: A pendant or a layered chain that follows the V shape.",
+                    "Deep or sweetheart neck: There is room for a choker or a fuller short set.",
+                    "Boat neck: Skip the short necklace. Try statement earrings, or a long chain over a plain fabric.",
+                    "High or collar neck: Earrings do the work. A long haar can be added if the front is plain.",
+                    "Square neck: A short necklace with a curved or squared shape sits neatly inside it.",
+                ]},
+                {"h": "Pick one hero piece", "paras": [
+                    "Decide what should be noticed first. With a heavy choker, keep the earrings lighter. With large jhumkas or chandbalis, keep the neck simple or bare. A maang tikka, a full set and stacked bangles together can quickly look crowded.",
+                    "Heavy work around the neckline already acts like jewellery. On such outfits, earrings and bangles are usually enough.",
+                ]},
+                {"h": "Metal, colour and comfort", "bullets": [
+                    "Gold-tone pieces sit well with warm colours such as red, mustard, maroon and green.",
+                    "Silver-tone and oxidised pieces pair nicely with black, white, indigo and cotton outfits.",
+                    "Try the full look together at home, with your hair done the way you will wear it.",
+                    "Check that hooks and dori do not scratch, and that a new metal does not irritate your skin.",
+                ]},
+            ],
+            "faq": [
+                ("Should I wear a necklace with a high neck blouse?", "Usually it is not needed. Good earrings are enough. If the front is plain, one long necklace can work."),
+                ("Can I mix gold and silver tones?", "You can, if it looks planned, for example when both tones appear in the outfit. When unsure, keep to one tone."),
+                ("Do earrings and necklace have to be a matching set?", "No. They look good together when the tone and style are similar and only one of them is the main piece."),
+            ],
+        },
+        "hi": {
+            "title": "किस गले के साथ कौन-सी ज्वेलरी पहनें",
+            "label": "स्टाइल नोट्स",
+            "desc": "गले के डिज़ाइन से हार और झुमके चुनें: गोल, वी, बोट, कॉलर, स्वीटहार्ट और चौकोर गला, साथ में आसान नियम ताकि गहने भरे-भरे न लगें।",
+            "card": "चोकर, लंबा हार या सिर्फ़ झुमके? गला देखकर तय करें।",
+            "intro": [
+                "कई बार गहना सुंदर होता है, फिर भी जँचता नहीं, क्योंकि वह गले के डिज़ाइन से टकराता है: हार ठीक कपड़े के किनारे पर अटक जाता है या भारी कढ़ाई के ऊपर भारी सेट आ जाता है।",
+                "सबसे पहले गला देखें। उसी से पता चलता है कि हार चाहिए भी या नहीं, कितना लंबा हो और झुमके कितने बड़े रखें।",
+            ],
+            "sections": [
+                {"h": "गले के हिसाब से गहने", "bullets": [
+                    "गोल गला: ऐसा छोटा हार जो गले की लाइन से साफ़ ऊपर रहे, या ऐसा लंबा हार जो काफ़ी नीचे तक आए।",
+                    "वी गला: पेंडेंट या परतदार चेन जो वी के आकार के साथ चले।",
+                    "गहरा या स्वीटहार्ट गला: चोकर या थोड़ा भरा हुआ छोटा सेट पहनने की अच्छी जगह है।",
+                    "बोट नेक: छोटा हार छोड़ दें। बड़े झुमके या सादे कपड़े पर लंबी चेन आज़माएँ।",
+                    "ऊँचा या कॉलर गला: झुमके ही काफ़ी हैं। आगे का हिस्सा सादा हो तो लंबा हार जोड़ सकती हैं।",
+                    "चौकोर गला: गोलाई या चौकोर आकार वाला छोटा हार इसमें साफ़ बैठता है।",
+                ]},
+                {"h": "एक ही चीज़ को ख़ास रखें", "paras": [
+                    "पहले तय करें कि नज़र सबसे पहले किस पर जाए। भारी चोकर हो तो झुमके हल्के रखें। बड़े झुमके या चाँदबाली हों तो गला सादा या खाली रखें। माँग टीका, पूरा सेट और ढेर सारी चूड़ियाँ एक साथ जल्दी भीड़-सी लगने लगती हैं।",
+                    "गले पर भारी काम हो तो वही गहने जैसा दिखता है। ऐसे कपड़ों के साथ अक्सर झुमके और चूड़ियाँ काफ़ी होती हैं।",
+                ]},
+                {"h": "रंग और आराम", "bullets": [
+                    "सुनहरे गहने लाल, मस्टर्ड, मैरून और हरे जैसे गर्म रंगों पर अच्छे लगते हैं।",
+                    "सिल्वर और ऑक्सीडाइज़्ड गहने काले, सफ़ेद, इंडिगो और सूती कपड़ों के साथ खिलते हैं।",
+                    "घर पर पूरा लुक एक बार पहनकर देखें, बाल भी वैसे ही बनाकर जैसे उस दिन रखेंगी।",
+                    "देख लें कि हुक या डोरी चुभे नहीं और नई धातु से त्वचा में जलन न हो।",
+                ]},
+            ],
+            "faq": [
+                ("क्या ऊँचे गले के ब्लाउज़ के साथ हार पहनना चाहिए?", "अक्सर ज़रूरत नहीं पड़ती, अच्छे झुमके काफ़ी हैं। आगे का हिस्सा सादा हो तो एक लंबा हार जँच सकता है।"),
+                ("क्या सुनहरे और सिल्वर गहने साथ पहन सकती हैं?", "पहन सकती हैं, अगर सोच-समझकर लगे, जैसे कपड़े में दोनों रंग हों। शक हो तो एक ही रंग रखें।"),
+                ("क्या झुमके और हार का एक ही सेट होना ज़रूरी है?", "नहीं। रंग और स्टाइल मिलते-जुलते हों और दोनों में से एक ही मुख्य हो तो साथ अच्छे लगते हैं।"),
+            ],
+        },
+    },
 ]
