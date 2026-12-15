@@ -1597,4 +1597,158 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "haldi-function-outfit-guide",
+        "date": "2026-12-15", "cat": "kurti", "photo": "p-mehndi-friends",
+        "links": [("Yellow kurta sets", "पीले कुर्ता सेट", "yellow kurta set with dupatta for women haldi"),
+                  ("Yellow sharara sets", "पीले शरारा सेट", "yellow sharara set for women haldi"),
+                  ("Floral jewellery sets", "फ्लोरल ज्वेलरी सेट", "floral jewellery set for haldi")],
+        "related": ["mehndi-function-outfit-guide", "velvet-kurta-set-buying-care"],
+        "en": {
+            "title": "What to wear to a haldi function",
+            "label": "Occasion guide",
+            "desc": "Choose a haldi outfit that handles stains, sitting and winter mornings: colours, fabrics, easy silhouettes, jewellery and footwear.",
+            "card": "Yellow or not? Fabrics, shapes and what to do about stains.",
+            "intro": [
+                "A haldi function is bright, informal and messy. Turmeric paste travels from hands to sleeves to dupattas, so the outfit has to look cheerful in photos and still be something you do not mind staining.",
+                "In the wedding season it often happens on a cool morning, sometimes in the open. Plan for comfort first, then colour.",
+            ],
+            "sections": [
+                {"h": "Colour: yellow and its neighbours", "bullets": [
+                    "Yellow and mustard are the usual choice, and light stains hardly show on them.",
+                    "Orange, coral, peach, parrot green and rani pink also look lively if you do not want to match everyone else.",
+                    "Keep white and very pale pastels for another day, unless the family has asked for them.",
+                    "If there is a dress code, ask which shade of yellow. Lemon and mustard look quite different side by side.",
+                ]},
+                {"h": "Shapes and fabrics that cope", "bullets": [
+                    "A kurta set with straight pants or a sharara is easy to sit, bend and walk in.",
+                    "Cotton and cotton blends are comfortable and usually the easiest to wash.",
+                    "Georgette and rayon move nicely, but check the care label before you assume they can take scrubbing.",
+                    "Avoid long trailing hems and dupattas. Pin the dupatta on one shoulder so both hands stay free.",
+                    "On a chilly morning, add a fitted warm inner or a light jacket you can remove once the sun is up.",
+                ]},
+                {"h": "Stains, jewellery and footwear", "paras": [
+                    "Turmeric stains are stubborn and may not wash out fully, so do not wear anything precious or borrowed. Change soon after the function, rinse with cold water, wash as the care label allows and dry in shade or sun as the fabric permits. Do not iron over a stain.",
+                    "Floral or light artificial jewellery suits the mood. Leave delicate pieces and favourite silver at home, because paste gets into fine work. Flat juttis or sandals that wipe clean are safer than new heels on a wet floor.",
+                ]},
+            ],
+            "faq": [
+                ("Do I have to wear yellow to a haldi?", "Not unless the family has set a dress code. Other warm, bright colours usually fit in well."),
+                ("Is a saree a good idea for haldi?", "It can be, if you are comfortable in one. Choose a light, washable saree and pin it well. A kurta set is easier if you will be helping."),
+                ("Will turmeric stains come out?", "Sometimes only partly, depending on the fabric. Treat it as an outfit that may keep a mark."),
+            ],
+        },
+        "hi": {
+            "title": "हल्दी की रस्म में क्या पहनें",
+            "label": "ओकेज़न गाइड",
+            "desc": "हल्दी के लिए ऐसा आउटफिट चुनें जो दाग, उठने-बैठने और सर्दी की सुबह को झेल सके: रंग, फैब्रिक, आसान कट, गहने और फ़ुटवियर।",
+            "card": "पीला ही ज़रूरी है? फैब्रिक, कट और दाग की तैयारी।",
+            "intro": [
+                "हल्दी की रस्म रंगीन, घरेलू और थोड़ी गीली-गंदी होती है। उबटन हाथों से आस्तीन और दुपट्टे तक पहुँच ही जाता है, इसलिए कपड़े ऐसे हों जो फ़ोटो में खिलें और जिन पर दाग लगे तो दिल न दुखे।",
+                "शादी के मौसम में यह रस्म अक्सर ठंडी सुबह होती है, कई बार खुले में। इसलिए पहले आराम देखें, फिर रंग।",
+            ],
+            "sections": [
+                {"h": "रंग: पीला और उसके साथी", "bullets": [
+                    "पीला और मस्टर्ड सबसे आम पसंद हैं, और इन पर हल्के दाग कम दिखते हैं।",
+                    "सबसे अलग दिखना हो तो नारंगी, कोरल, पीच, तोतई हरा या रानी पिंक भी खिलते हैं।",
+                    "सफ़ेद और बहुत हल्के पेस्टल किसी और दिन के लिए रखें, जब तक घरवालों ने यही रंग न कहा हो।",
+                    "ड्रेस कोड हो तो पीले का शेड पूछ लें। नींबू पीला और मस्टर्ड साथ में काफ़ी अलग दिखते हैं।",
+                ]},
+                {"h": "कट और फैब्रिक जो साथ निभाएँ", "bullets": [
+                    "सीधी पैंट या शरारा वाला कुर्ता सेट पहनकर बैठना, झुकना और चलना आसान रहता है।",
+                    "कॉटन और कॉटन ब्लेंड आरामदायक हैं और आम तौर पर धोने में भी आसान।",
+                    "जॉर्जेट और रेयॉन अच्छे लहराते हैं, पर रगड़कर धोने से पहले केयर लेबल ज़रूर देखें।",
+                    "ज़मीन छूता घेरा और लंबा दुपट्टा न रखें। दुपट्टा एक कंधे पर पिन करें ताकि दोनों हाथ खाली रहें।",
+                    "ठंडी सुबह के लिए फ़िटिंग वाला गर्म इनर या हल्की जैकेट रखें, जिसे धूप निकलने पर उतार सकें।",
+                ]},
+                {"h": "दाग, गहने और फ़ुटवियर", "paras": [
+                    "हल्दी का दाग ज़िद्दी होता है और कई बार पूरा नहीं निकलता, इसलिए कोई क़ीमती या माँगा हुआ कपड़ा न पहनें। रस्म के बाद जल्दी बदलें, ठंडे पानी से खंगालें, केयर लेबल के हिसाब से धोएँ और दाग पर प्रेस न करें।",
+                    "फूलों वाले या हल्के आर्टिफ़िशियल गहने इस माहौल में अच्छे लगते हैं। बारीक काम वाले गहने घर पर छोड़ें, क्योंकि उबटन उनमें भर जाता है। गीले फ़र्श पर नई हील्स के बजाय पोंछकर साफ़ होने वाली जूती या सैंडल बेहतर हैं।",
+                ]},
+            ],
+            "faq": [
+                ("क्या हल्दी में पीला पहनना ज़रूरी है?", "नहीं, जब तक परिवार ने ड्रेस कोड न रखा हो। दूसरे चटक, गर्म रंग भी अच्छे लगते हैं।"),
+                ("क्या हल्दी में साड़ी पहन सकती हैं?", "पहन सकती हैं, अगर आप उसमें सहज हैं। हल्की, धुलने वाली साड़ी चुनें और अच्छे से पिन करें। काम में हाथ बँटाना हो तो कुर्ता सेट आसान रहता है।"),
+                ("क्या हल्दी का दाग निकल जाता है?", "फैब्रिक के हिसाब से कई बार थोड़ा ही निकलता है। मानकर चलें कि निशान रह सकता है।"),
+            ],
+        },
+    },
+    {
+        "slug": "winter-night-suit-fabric-guide",
+        "date": "2026-12-15", "cat": "coord", "photo": "g-nightwear",
+        "links": [("Flannel night suits", "फ़्लैनल नाइट सूट", "flannel night suit for women winter"),
+                  ("Full sleeve cotton night suits", "फ़ुल स्लीव कॉटन नाइट सूट", "full sleeve cotton night suit for women"),
+                  ("Fleece night suits", "फ़्लीस नाइट सूट", "fleece night suit for women")],
+        "related": ["winter-co-ord-set-guide", "wash-store-woollens-at-home"],
+        "en": {
+            "title": "Winter night suits: cotton, flannel or fleece?",
+            "label": "Buying guide",
+            "desc": "How to choose a warm, comfortable winter night suit: cotton hosiery, flannel, fleece and velvet compared, with fit and washing checks.",
+            "card": "Warm enough to sleep in, not so warm that you wake up sweating.",
+            "intro": [
+                "A winter night suit has a harder job than it looks. It should feel warm when you get into a cold bed, stay comfortable under a quilt and survive frequent washing.",
+                "The right choice depends on how cold your room gets and whether you usually feel cold or hot at night.",
+            ],
+            "sections": [
+                {"h": "Fabrics compared", "bullets": [
+                    "Cotton hosiery: Soft, stretchy and breathable. Good for mild winters and for anyone who sleeps warm.",
+                    "Cotton flannel: Brushed on the surface, so it feels cosy while still letting the skin breathe. A sensible middle choice.",
+                    "Fleece: Very warm and quick to dry, usually polyester. It can feel stuffy under a heavy quilt.",
+                    "Velvet or velour: Looks dressy and feels warm, but the pile can flatten with rough washing.",
+                    "Wool blends: Warm, but some feel itchy against the skin. A thin cotton layer underneath helps.",
+                ]},
+                {"h": "Fit for sleeping", "bullets": [
+                    "Pick a relaxed fit. You should be able to turn over and raise your arms without the top pulling.",
+                    "Check the rise and thigh measurement of the pyjama, not only the waist.",
+                    "An elastic waist with a drawstring is easier to adjust than elastic alone.",
+                    "Ribbed cuffs at the wrist and ankle stop sleeves and legs riding up.",
+                    "A button-front top is handy if you like to open it when you feel warm.",
+                ]},
+                {"h": "Before you order and after", "paras": [
+                    "Listings often call many fabrics warm or winter wear. Read the fabric composition and the size chart, and look at buyer photos for thickness if they are available.",
+                    "Wash new night suits before wearing. Follow the care label, turn them inside out and dry them fully before folding. Fleece and flannel generally prefer a gentle wash and low or no ironing.",
+                ]},
+            ],
+            "faq": [
+                ("Which fabric is best for a very cold room?", "Fleece or a thick flannel. If you get hot under a quilt, flannel is usually the more comfortable of the two."),
+                ("Is it fine to sleep in woollens?", "Many people prefer not to, as thick wool can feel itchy or too hot. A warm bed layer with a lighter night suit is often easier."),
+                ("How many night suits are enough?", "Two or three lets you rotate while one is in the wash. Keep one extra if clothes dry slowly where you live."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दियों का नाइट सूट: कॉटन, फ़्लैनल या फ़्लीस?",
+            "label": "ख़रीद गाइड",
+            "desc": "सर्दी के लिए गर्म और आरामदायक नाइट सूट कैसे चुनें: कॉटन होज़री, फ़्लैनल, फ़्लीस और वेलवेट का फ़र्क़, साथ में फ़िट और धुलाई।",
+            "card": "इतना गर्म कि ठंड न लगे, इतना भी नहीं कि पसीना आ जाए।",
+            "intro": [
+                "सर्दियों के नाइट सूट का काम जितना आसान दिखता है, उतना है नहीं। ठंडे बिस्तर में घुसते समय गर्माहट दे, रज़ाई के अंदर आराम रहे और बार-बार की धुलाई भी सह ले।",
+                "सही चुनाव इस पर टिका है कि आपका कमरा कितना ठंडा होता है और रात में आपको ज़्यादा ठंड लगती है या गर्मी।",
+            ],
+            "sections": [
+                {"h": "कौन-सा फैब्रिक कैसा", "bullets": [
+                    "कॉटन होज़री: मुलायम, खिंचने वाला और हवादार। हल्की सर्दी और जिन्हें सोते समय गर्मी लगती है, उनके लिए ठीक।",
+                    "कॉटन फ़्लैनल: ऊपर से रोएँदार होता है, इसलिए गर्म लगता है और त्वचा को साँस भी लेने देता है। बीच का समझदार विकल्प।",
+                    "फ़्लीस: काफ़ी गर्म और जल्दी सूखने वाला, आम तौर पर पॉलिएस्टर। भारी रज़ाई के नीचे घुटन-सी लग सकती है।",
+                    "वेलवेट या वेलोर: दिखने में सजीला और गर्म, पर रगड़कर धोने से रोएँ दब सकते हैं।",
+                    "वूल ब्लेंड: गर्म, पर कुछ त्वचा पर चुभते हैं। नीचे पतली कॉटन लेयर से मदद मिलती है।",
+                ]},
+                {"h": "सोने के लिए सही फ़िट", "bullets": [
+                    "ढीला-आरामदायक फ़िट लें। करवट बदलने और हाथ ऊपर करने पर टॉप खिंचे नहीं।",
+                    "पजामे में सिर्फ़ कमर नहीं, आसन की लंबाई और जाँघ का नाप भी देखें।",
+                    "सिर्फ़ इलास्टिक से बेहतर है इलास्टिक के साथ डोरी वाली कमर।",
+                    "कलाई और टखने पर रिब वाले कफ़ आस्तीन और पायँचे ऊपर चढ़ने से रोकते हैं।",
+                    "आगे बटन वाला टॉप काम का है, गर्मी लगे तो थोड़ा खोल सकती हैं।",
+                ]},
+                {"h": "ऑर्डर से पहले और बाद में", "paras": [
+                    "लिस्टिंग में कई तरह के कपड़ों को विंटर वियर लिखा होता है। फैब्रिक की जानकारी और साइज़ चार्ट पढ़ें, और मोटाई समझने के लिए ख़रीदारों की फ़ोटो हों तो देखें।",
+                    "नया नाइट सूट धोकर पहनें। केयर लेबल मानें, उलटा करके धोएँ और पूरी तरह सूखने पर ही तह करें। फ़्लीस और फ़्लैनल को आम तौर पर हल्की धुलाई पसंद है और प्रेस बहुत हल्की या बिल्कुल नहीं।",
+                ]},
+            ],
+            "faq": [
+                ("बहुत ठंडे कमरे के लिए कौन-सा फैब्रिक अच्छा है?", "फ़्लीस या मोटा फ़्लैनल। रज़ाई में गर्मी लगती हो तो फ़्लैनल आम तौर पर ज़्यादा आरामदायक रहता है।"),
+                ("क्या ऊनी कपड़े पहनकर सोना ठीक है?", "बहुत लोग ऐसा पसंद नहीं करते, क्योंकि मोटा ऊन चुभ सकता है या ज़्यादा गर्म लगता है। हल्के नाइट सूट के साथ बिस्तर में गर्म परत रखना अक्सर आसान होता है।"),
+                ("कितने नाइट सूट काफ़ी हैं?", "दो-तीन हों तो एक धुलने पर दूसरा पहन सकती हैं। जहाँ कपड़े धीरे सूखते हों, वहाँ एक अतिरिक्त रखें।"),
+            ],
+        },
+    },
 ]
