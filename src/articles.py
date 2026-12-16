@@ -29,9 +29,9 @@ ARTICLES = [
                   ("Kurtis with a round neck", "राउंड नेक कुर्ती", "round neck kurti for women")],
         "related": ["fabric-guide-cotton-rayon-georgette", "plain-kurta-set-four-ways"],
         "en": {
-            "title": "Kurti necklines and sleeves: what suits you",
+            "title": "Kurti neck designs and sleeves: which suits you?",
             "label": "Style notes",
-            "desc": "A simple guide to choosing kurti necklines and sleeve lengths for your shoulders, neck and arms, with easy rules and what to check before you buy.",
+            "desc": "V-neck, round, boat, collar or square? Pick the kurti neck design and sleeve length that suit your neck, shoulders and arms, plus what to check before buying.",
             "card": "V-neck, round, collar, boat: which neckline and sleeve works for you.",
             "intro": [
                 "Two kurtis in the same fabric can look completely different on you, and the reason is usually the neckline and the sleeves, not the colour. Once you know which shapes balance your frame, choosing gets much faster.",
@@ -775,9 +775,9 @@ ARTICLES = [
                   ("Earring support patches", "ईयरलोब सपोर्ट पैच", "earlobe support patches for heavy earrings")],
         "related": ["wedding-guest-lehenga-saree-anarkali", "wedding-bag-potli-clutch-sling"],
         "en": {
-            "title": "How to wear heavy earrings without sore ears",
+            "title": "How to wear heavy earrings without ear pain",
             "label": "Jewellery notes",
-            "desc": "Heavy jhumkas hurting your ears at weddings? Simple ways to share the weight with ear chains, patches and better backs, and when to take the earrings off.",
+            "desc": "Jhumkas hurting your ears? Wear heavy earrings with less pain: share the weight with ear chains, support patches and wider backs, and know when to take them off.",
             "card": "Ear chains, support patches and timing: comfort for a long function.",
             "intro": [
                 "Big jhumkas and chandbalis look lovely in photos, but after a few hours the earlobe can start to ache and the earring begins to droop. The fix is mostly about sharing the weight and not wearing them longer than needed.",
