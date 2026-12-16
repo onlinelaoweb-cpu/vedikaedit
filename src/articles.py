@@ -1751,4 +1751,154 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "winter-office-outfit-layering-women",
+        "date": "2026-12-16", "cat": "jacket", "photo": "g-office",
+        "links": [("Cardigans for office", "ऑफ़िस के लिए कार्डिगन", "women cardigan for office wear"),
+                  ("Winter blazers", "विंटर ब्लेज़र", "women winter blazer for office"),
+                  ("Thermal inners", "थर्मल इनर", "women thermal inner wear top")],
+        "related": ["winter-jacket-buying-guide-women", "woollen-kurti-buying-guide", "wash-store-woollens-at-home"],
+        "en": {
+            "title": "Winter office outfits: warm layers that still look neat",
+            "label": "Style notes",
+            "desc": "How to dress for office in winter with thin layers, cardigans and blazers, for both Indian and western wear, without looking bulky.",
+            "card": "Thin layers, one smart outer piece and a plan for a warm afternoon.",
+            "intro": [
+                "A winter office day can start in fog, turn warm by lunch and end cold again on the way home. One very heavy sweater cannot handle all three.",
+                "Two or three lighter layers are easier. You can remove one at your desk and still look put together.",
+            ],
+            "sections": [
+                {"h": "Build it in three layers", "bullets": [
+                    "Base: A thin, close-fitting thermal or full-sleeve cotton inner. Check that it stays hidden at the neckline and cuffs.",
+                    "Middle: Your shirt, top or kurta. Pick one that does not pull once there is an inner underneath.",
+                    "Outer: A cardigan, blazer or short jacket that you can open or take off indoors.",
+                    "Extras: Warm socks and a stole for the commute. Both are easy to adjust through the day.",
+                ]},
+                {"h": "Easy combinations", "bullets": [
+                    "Cardigan with a plain top and straight trousers: Simple and comfortable for long hours at a desk.",
+                    "Blazer with a high-neck top and dark jeans or trousers: Good for meetings and presentations.",
+                    "Long cardigan over a kurta and pants: Keeps the hips warm and looks neat with ethnic wear.",
+                    "Stole over a woollen kurta: Drape it on one shoulder or loosely around the neck so it stays out of your way.",
+                ]},
+                {"h": "Keeping it neat", "paras": [
+                    "Keep one layer printed or bright and the rest plain. Neutral outer pieces such as black, navy, maroon, beige and grey go with most of a wardrobe, so you need fewer of them.",
+                    "Before ordering, check the shoulder and sleeve measurements with your inner layers in mind. Also read the fabric composition, because a thick-looking knit is not always a warm one.",
+                ]},
+            ],
+            "faq": [
+                ("Cardigan or blazer: which is better for office?", "A cardigan is softer and easier for sitting all day. A blazer looks more formal. If your office is casual, start with a cardigan."),
+                ("How do I avoid looking bulky?", "Keep the inner layers thin and close-fitting, and add only one thick piece on the outside."),
+                ("What should I wear if the office is warm but the commute is cold?", "Dress lightly for indoors and add a jacket or large stole for the journey, which you can keep at your seat."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दियों में ऑफ़िस आउटफ़िट: गर्म भी, सलीकेदार भी",
+            "label": "स्टाइल नोट्स",
+            "desc": "पतली लेयर, कार्डिगन और ब्लेज़र से सर्दी में ऑफ़िस के लिए कैसे तैयार हों, इंडियन और वेस्टर्न दोनों के साथ, बिना भारी दिखे।",
+            "card": "पतली लेयर, एक अच्छा बाहरी पीस और गुनगुनी दोपहर का भी इंतज़ाम।",
+            "intro": [
+                "सर्दी में ऑफ़िस का दिन कोहरे से शुरू होता है, दोपहर तक हल्का गर्म हो जाता है और लौटते समय फिर ठंड। एक भारी स्वेटर इन तीनों में साथ नहीं दे पाता।",
+                "दो-तीन हल्की लेयर ज़्यादा काम की हैं। डेस्क पर एक उतार भी दें तो लुक सँवरा रहता है।",
+            ],
+            "sections": [
+                {"h": "तीन लेयर में तैयार हों", "bullets": [
+                    "सबसे अंदर: पतला, बदन से सटा थर्मल या फ़ुल स्लीव कॉटन इनर। देख लें कि गले और कलाई से झाँके नहीं।",
+                    "बीच में: शर्ट, टॉप या कुर्ता, जो इनर पहनने के बाद भी खिंचे नहीं।",
+                    "बाहर: कार्डिगन, ब्लेज़र या छोटी जैकेट, जिसे अंदर आकर खोल या उतार सकें।",
+                    "साथ में: गर्म मोज़े और रास्ते के लिए स्टोल। दोनों दिन भर में आसानी से घटा-बढ़ा सकती हैं।",
+                ]},
+                {"h": "आसान कॉम्बिनेशन", "bullets": [
+                    "प्लेन टॉप और स्ट्रेट ट्राउज़र के साथ कार्डिगन: देर तक बैठकर काम करने में आरामदायक।",
+                    "हाई नेक टॉप और गहरे रंग की जीन्स या ट्राउज़र के साथ ब्लेज़र: मीटिंग और प्रेज़ेंटेशन के लिए बढ़िया।",
+                    "कुर्ता-पैंट के ऊपर लॉन्ग कार्डिगन: कूल्हों तक गर्माहट और एथनिक के साथ साफ़-सुथरा लुक।",
+                    "वूलन कुर्ते पर स्टोल: एक कंधे पर डालें या गले में ढीला लपेटें, ताकि काम में अड़चन न हो।",
+                ]},
+                {"h": "लुक को सलीकेदार कैसे रखें", "paras": [
+                    "एक ही चीज़ प्रिंटेड या चटख रखें, बाक़ी सादा। काला, नेवी, मरून, बेज और ग्रे जैसे बाहरी पीस ज़्यादातर कपड़ों के साथ चल जाते हैं, इसलिए कम में काम हो जाता है।",
+                    "ऑर्डर से पहले इनर को ध्यान में रखकर कंधे और आस्तीन का नाप देखें। फैब्रिक की जानकारी भी पढ़ें, क्योंकि मोटा दिखने वाला हर निट गर्म नहीं होता।",
+                ]},
+            ],
+            "faq": [
+                ("ऑफ़िस के लिए कार्डिगन बेहतर है या ब्लेज़र?", "कार्डिगन मुलायम होता है और दिन भर बैठने में आसान। ब्लेज़र ज़्यादा फ़ॉर्मल लगता है। ऑफ़िस कैज़ुअल हो तो कार्डिगन से शुरू करें।"),
+                ("भारी दिखने से कैसे बचें?", "अंदर की लेयर पतली और फ़िटिंग वाली रखें, और मोटा पीस सिर्फ़ एक, सबसे बाहर पहनें।"),
+                ("ऑफ़िस गर्म हो पर रास्ते में ठंड लगे तो?", "अंदर के हिसाब से हल्के कपड़े पहनें और रास्ते के लिए जैकेट या बड़ा स्टोल रखें, जिसे सीट पर रख सकें।"),
+            ],
+        },
+    },
+    {
+        "slug": "christmas-new-year-red-outfit-ideas",
+        "date": "2026-12-16", "cat": "dress", "photo": "g-redkurti",
+        "links": [("Red dresses", "रेड ड्रेस", "red dress for women party wear"),
+                  ("Red kurtis", "लाल कुर्ती", "red kurti for women"),
+                  ("Red sarees", "लाल साड़ी", "red saree for women party wear")],
+        "related": ["winter-party-dress-stay-warm", "jewellery-according-to-neckline"],
+        "en": {
+            "title": "Christmas and New Year: easy ways to wear red",
+            "label": "Occasion guide",
+            "desc": "Red outfit ideas for Christmas and New Year get-togethers: dresses, kurtis and sarees, what to pair them with and how to stay warm.",
+            "card": "A red dress, kurti or saree, styled simply for year-end plans.",
+            "intro": [
+                "Year-end plans are often a mix: a lunch with family, an office celebration, a dinner with friends. Red feels festive at all of them, and it does not need much added to it.",
+                "You also do not have to wear it head to toe. One red piece with calm colours around it is enough.",
+            ],
+            "sections": [
+                {"h": "Pick the outfit by the plan", "bullets": [
+                    "Office celebration: A red kurti with black or cream pants, or a red top under a blazer.",
+                    "Family lunch: A red printed kurta set or a soft saree that is comfortable to sit and eat in.",
+                    "Dinner or party: A red midi dress in a warmer fabric such as velvet or a thick knit.",
+                    "Easygoing evening at home: A red sweater or cardigan with jeans.",
+                ]},
+                {"h": "What goes with red", "bullets": [
+                    "Black: Sharp and easy for evening plans.",
+                    "White or cream: Fresh and good for daytime.",
+                    "Denim blue: Relaxes the look.",
+                    "Gold jewellery: Adds festive warmth. Silver or pearls look quieter.",
+                    "Footwear and bag: Keep them in black, nude or gold so the outfit stays the focus.",
+                ]},
+                {"h": "Warmth and colour checks", "paras": [
+                    "For evenings, plan the warm layer with the outfit. A black long coat, a short jacket or a plain shawl works, and thermals in a skin-friendly fit can sit under many outfits.",
+                    "Red can look orange or maroon on different screens, so check buyer photos if they are available. Wash a new dark red piece separately the first few times, following the care label, in case the colour bleeds.",
+                ]},
+            ],
+            "faq": [
+                ("I feel too bright in all red. What can I do?", "Use red in one piece, such as a stole, a kurti or a bag, and keep the rest neutral. A deeper shade like maroon is also softer."),
+                ("Which jewellery suits a red outfit?", "Gold-tone studs or small jhumkas with ethnic wear, and a simple chain or hoops with dresses. One highlight piece is usually enough."),
+                ("Can I wear the same outfit for Christmas and New Year?", "Yes. Change the layer, earrings and footwear and it will look noticeably different."),
+            ],
+        },
+        "hi": {
+            "title": "क्रिसमस और न्यू ईयर: लाल रंग पहनने के आसान तरीके",
+            "label": "अवसर गाइड",
+            "desc": "क्रिसमस और न्यू ईयर के लिए लाल आउटफ़िट आइडिया: ड्रेस, कुर्ती और साड़ी, उनके साथ क्या पहनें और ठंड से कैसे बचें।",
+            "card": "साल के आख़िरी जश्न के लिए लाल ड्रेस, कुर्ती या साड़ी, सादे अंदाज़ में।",
+            "intro": [
+                "साल के आख़िर में प्लान कई तरह के होते हैं: घरवालों के साथ लंच, ऑफ़िस का जश्न, दोस्तों के साथ डिनर। लाल रंग हर जगह त्योहार वाला एहसास देता है, और इसके साथ ज़्यादा कुछ जोड़ना भी नहीं पड़ता।",
+                "सिर से पैर तक लाल पहनना ज़रूरी नहीं। एक लाल चीज़ और बाक़ी शांत रंग, इतना काफ़ी है।",
+            ],
+            "sections": [
+                {"h": "प्लान के हिसाब से आउटफ़िट", "bullets": [
+                    "ऑफ़िस का जश्न: काली या क्रीम पैंट के साथ लाल कुर्ती, या ब्लेज़र के अंदर लाल टॉप।",
+                    "फ़ैमिली लंच: लाल प्रिंटेड कुर्ता सेट या हल्की साड़ी, जिसमें आराम से बैठ और खा सकें।",
+                    "डिनर या पार्टी: वेलवेट या मोटे निट जैसे गर्म फैब्रिक की लाल मिडी ड्रेस।",
+                    "घर की सादी शाम: जीन्स के साथ लाल स्वेटर या कार्डिगन।",
+                ]},
+                {"h": "लाल के साथ क्या जँचता है", "bullets": [
+                    "काला: शाम के लिए स्मार्ट और आसान।",
+                    "सफ़ेद या क्रीम: ताज़ा लुक, दिन के लिए अच्छा।",
+                    "डेनिम ब्लू: लुक को कैज़ुअल बनाता है।",
+                    "गोल्डन ज्वेलरी: त्योहार वाली रौनक। सिल्वर या मोती ज़्यादा सादगी देते हैं।",
+                    "फ़ुटवियर और बैग: काले, न्यूड या गोल्डन रखें, ताकि नज़र आउटफ़िट पर रहे।",
+                ]},
+                {"h": "गर्माहट और रंग की जाँच", "paras": [
+                    "शाम के लिए गर्म लेयर भी आउटफ़िट के साथ ही तय करें। काला लॉन्ग कोट, छोटी जैकेट या प्लेन शॉल अच्छे विकल्प हैं, और कई कपड़ों के अंदर पतला थर्मल भी पहना जा सकता है।",
+                    "अलग-अलग स्क्रीन पर लाल रंग नारंगी या मरून लग सकता है, इसलिए ख़रीदारों की फ़ोटो हों तो देखें। नया गहरा लाल कपड़ा शुरू में केयर लेबल के हिसाब से अलग धोएँ, रंग निकल सकता है।",
+                ]},
+            ],
+            "faq": [
+                ("पूरा लाल बहुत चटख लगता है, क्या करें?", "लाल को एक ही चीज़ में रखें, जैसे स्टोल, कुर्ती या बैग, और बाक़ी न्यूट्रल। मरून जैसा गहरा शेड भी हल्का असर देता है।"),
+                ("लाल आउटफ़िट के साथ कौन-सी ज्वेलरी अच्छी लगेगी?", "एथनिक के साथ गोल्डन स्टड या छोटे झुमके, और ड्रेस के साथ पतली चेन या हूप्स। एक ख़ास पीस अक्सर काफ़ी होता है।"),
+                ("क्या क्रिसमस और न्यू ईयर पर एक ही आउटफ़िट पहन सकती हूँ?", "हाँ। लेयर, ईयररिंग और फ़ुटवियर बदल दें तो लुक काफ़ी अलग लगेगा।"),
+            ],
+        },
+    },
 ]
