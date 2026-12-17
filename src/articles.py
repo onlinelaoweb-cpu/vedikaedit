@@ -1901,4 +1901,154 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "winter-sangeet-outfit-easy-to-dance",
+        "date": "2026-12-17", "cat": "kurti", "photo": "p-redlehenga",
+        "links": [("Sharara suit sets", "शरारा सूट सेट", "sharara suit set for women party wear"),
+                  ("Anarkali suit sets", "अनारकली सूट सेट", "anarkali suit set with dupatta for women"),
+                  ("Lightweight lehengas", "हल्के लहंगे", "lightweight lehenga choli for women")],
+        "related": ["mehndi-function-outfit-guide", "warm-saree-winter-wedding"],
+        "en": {
+            "title": "Winter sangeet outfits you can actually dance in",
+            "label": "Occasion guide",
+            "desc": "Sharara, anarkali or light lehenga? How to pick a winter sangeet outfit that lets you dance, stays in place and keeps you warm through the evening.",
+            "card": "Sharara, anarkali or a light lehenga that moves with you and keeps you warm.",
+            "intro": [
+                "A sangeet is the one function where your outfit has to work hard. You may be sitting through performances for an hour and then dancing for the next two.",
+                "So look at movement, weight and fit first, and sparkle second. A simpler outfit you can move in usually looks better than a heavy one you keep adjusting.",
+            ],
+            "sections": [
+                {"h": "Pick a shape that moves", "bullets": [
+                    "Sharara or gharara set: Festive and easy to step in, as long as the hem does not trail on the floor.",
+                    "Anarkali: The flare looks lovely while dancing. Choose ankle length so you do not step on it.",
+                    "Light lehenga: Pick one with fewer layers of heavy work, and a waist that ties or fastens firmly.",
+                    "Indo-western set: A short jacket or cape with flared pants is comfortable if you dislike managing a dupatta.",
+                ]},
+                {"h": "Warmth without bulk", "paras": [
+                    "Velvet, silk blends and lined fabrics feel warmer than thin georgette or net. You will warm up while dancing, so keep one layer you can easily remove, such as a short jacket or a shawl.",
+                    "If the function is outdoors, thin thermal leggings under a sharara or lehenga help a lot and stay hidden.",
+                ]},
+                {"h": "Do a two-minute dance check at home", "bullets": [
+                    "Raise both arms: The blouse or kurta should not ride up or pull at the underarms.",
+                    "Sit and stand: The waist should stay in place.",
+                    "Turn and step back: Note if the hem catches under your footwear.",
+                    "Dupatta: Pin it at the shoulder, with a small piece of fabric behind the pin to protect delicate cloth.",
+                    "Footwear: Block heels, wedges or cushioned juttis are steadier than thin heels. Wear them at home before the day.",
+                ]},
+            ],
+            "faq": [
+                ("Which is better for dancing, sharara or lehenga?", "A sharara is usually easier because your legs move freely. A lehenga also works if it is light, well fitted at the waist and slightly above the floor."),
+                ("What jewellery should I wear to dance?", "Earrings that feel secure and not too heavy, and fewer long chains that swing or catch on embroidery."),
+                ("What should I keep in my bag?", "Safety pins, a few hair pins, band-aids and a pair of flat footwear if you can leave it in the car or room."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दियों का संगीत: ऐसे आउटफ़िट जिनमें खुलकर डांस कर सकें",
+            "label": "अवसर गाइड",
+            "desc": "शरारा, अनारकली या हल्का लहंगा? सर्दियों के संगीत के लिए ऐसा आउटफ़िट चुनें जिसमें डांस आसान हो, कपड़े जगह पर रहें और ठंड न लगे।",
+            "card": "शरारा, अनारकली या हल्का लहंगा: साथ थिरके भी और गर्म भी रखे।",
+            "intro": [
+                "संगीत वह फ़ंक्शन है जहाँ आउटफ़िट की असली परीक्षा होती है। पहले घंटे भर बैठकर परफ़ॉर्मेंस देखनी होती है, फिर देर तक नाचना।",
+                "इसलिए पहले यह देखें कि कपड़ा कितना भारी है और उसमें चलना-घूमना कितना आसान है, चमक-दमक बाद में। बार-बार संभालने वाले भारी कपड़े से सादा पर आरामदायक आउटफ़िट बेहतर लगता है।",
+            ],
+            "sections": [
+                {"h": "ऐसा कट चुनें जो साथ चले", "bullets": [
+                    "शरारा या गरारा सेट: त्योहार वाला लुक और कदम रखना आसान, बस निचला किनारा ज़मीन पर न घिसटे।",
+                    "अनारकली: घूमते समय घेर बहुत सुंदर लगता है। टख़ने तक की लंबाई लें ताकि पैर में न फँसे।",
+                    "हल्का लहंगा: भारी काम की कम परतों वाला लें, और कमर पर डोरी या हुक मज़बूत हो।",
+                    "इंडो-वेस्टर्न सेट: दुपट्टा संभालना पसंद न हो तो फ़्लेयर पैंट के साथ छोटी जैकेट या केप आरामदायक है।",
+                ]},
+                {"h": "बिना भारीपन के गर्माहट", "paras": [
+                    "वेलवेट, सिल्क ब्लेंड और अस्तर वाले कपड़े पतले जॉर्जेट या नेट से ज़्यादा गर्म रहते हैं। नाचते हुए गर्मी लगेगी, इसलिए एक ऐसी परत रखें जो आसानी से उतर सके, जैसे छोटी जैकेट या शॉल।",
+                    "कार्यक्रम खुले में हो तो शरारा या लहंगे के नीचे पतली थर्मल लेगिंग काफ़ी राहत देती है और दिखती भी नहीं।",
+                ]},
+                {"h": "घर पर दो मिनट का डांस टेस्ट", "bullets": [
+                    "दोनों हाथ ऊपर उठाएँ: ब्लाउज़ या कुर्ता ऊपर न चढ़े और बग़ल में न खिंचे।",
+                    "बैठकर उठें: कमर अपनी जगह पर रहनी चाहिए।",
+                    "घूमें और एक कदम पीछे लें: देखें कि किनारा जूते के नीचे तो नहीं आता।",
+                    "दुपट्टा: कंधे पर पिन करें, नाज़ुक कपड़े को बचाने के लिए पिन के पीछे कपड़े का छोटा टुकड़ा लगाएँ।",
+                    "फ़ुटवियर: पतली हील से ब्लॉक हील, वेज या गद्देदार जूती ज़्यादा स्थिर रहती है। फ़ंक्शन से पहले घर पर पहनकर देखें।",
+                ]},
+            ],
+            "faq": [
+                ("डांस के लिए शरारा बेहतर है या लहंगा?", "शरारा में पैर आसानी से चलते हैं, इसलिए अक्सर वह आसान रहता है। लहंगा हल्का हो, कमर पर ठीक बैठे और ज़मीन से थोड़ा ऊपर रहे तो वह भी अच्छा है।"),
+                ("डांस करते समय कैसी ज्वेलरी पहनें?", "ऐसे ईयररिंग जो टिके रहें और बहुत भारी न हों। लंबी चेन कम पहनें, वे झूलती हैं या कढ़ाई में अटकती हैं।"),
+                ("बैग में क्या रखें?", "सेफ़्टी पिन, कुछ हेयर पिन, बैंड-एड और हो सके तो गाड़ी या कमरे में एक जोड़ी फ़्लैट फ़ुटवियर।"),
+            ],
+        },
+    },
+    {
+        "slug": "how-to-style-shawl-with-suit-saree",
+        "date": "2026-12-17", "cat": "jacket", "photo": "g-winter",
+        "links": [("Woollen shawls", "ऊनी शॉल", "woollen shawl for women"),
+                  ("Embroidered shawls", "कढ़ाई वाली शॉल", "embroidered shawl for women"),
+                  ("Stoles for winter", "सर्दियों के स्टोल", "winter stole for women")],
+        "related": ["warm-saree-winter-wedding", "winter-office-outfit-layering-women"],
+        "en": {
+            "title": "How to drape a shawl with suits, sarees and jeans",
+            "label": "Style notes",
+            "desc": "Simple shawl draping styles for suits, sarees and jeans, how to stop it slipping, and what to check for in size and fabric before you buy.",
+            "card": "Easy shawl drapes for suits, sarees and jeans that stay in place.",
+            "intro": [
+                "A shawl is often the last thing picked and the first thing seen. Draped well, it makes a plain suit look put together and keeps you warm too.",
+                "You do not need complicated folds. A few simple drapes cover most days and functions.",
+            ],
+            "sections": [
+                {"h": "Drapes to try", "bullets": [
+                    "One shoulder: Fold lengthwise and let it fall from one shoulder. Neat with a kurta set, and it shows the front of your outfit.",
+                    "Both shoulders: Open it over the shoulders and let the ends hang in front. The warmest and easiest choice.",
+                    "Belted: Wear it over both shoulders and hold the front with a slim belt. Your hands stay free.",
+                    "Saree style: Pin it on the left shoulder and bring the other end over the right arm, so the pallu can still be seen.",
+                    "With jeans: Fold it into a long strip and wrap it once around the neck like a large scarf.",
+                ]},
+                {"h": "Matching it with your outfit", "bullets": [
+                    "Printed suit or saree: Choose a plain shawl in one colour taken from the print.",
+                    "Plain outfit: A woven or embroidered border adds the detail.",
+                    "Neutrals: Black, beige, maroon and navy go with many outfits, so one of these is a useful first buy.",
+                ]},
+                {"h": "Before you buy, and after", "paras": [
+                    "Check the length and width in the listing. A small stole looks light and neat, but it will not cover your arms and back like a full shawl.",
+                    "Read the fabric line carefully. Wool, wool blends and acrylic differ in warmth and feel, so look at buyer photos and comments about itching and shedding. Wash as the care label says and store it folded, fully dry.",
+                ]},
+            ],
+            "faq": [
+                ("How do I stop my shawl from slipping?", "Pin it at the shoulder from the inside, with a small piece of fabric behind the pin so delicate threads do not pull. A belted drape also helps."),
+                ("Can a shawl be worn with a western dress?", "Yes. A plain shawl over both shoulders works well with a solid midi or maxi dress."),
+                ("Which colour shawl goes with everything?", "No single one suits every outfit, but black and beige are easy to pair with most."),
+            ],
+        },
+        "hi": {
+            "title": "सूट, साड़ी और जीन्स के साथ शॉल कैसे ओढ़ें",
+            "label": "स्टाइल टिप्स",
+            "desc": "सूट, साड़ी और जीन्स के साथ शॉल ओढ़ने के आसान तरीके, उसे फिसलने से कैसे रोकें और ख़रीदने से पहले साइज़ व कपड़े में क्या देखें।",
+            "card": "सूट, साड़ी और जीन्स के लिए शॉल के आसान तरीके जो टिके रहें।",
+            "intro": [
+                "शॉल अक्सर सबसे आख़िर में चुनी जाती है, पर सबसे पहले नज़र उसी पर जाती है। ठीक से ओढ़ी जाए तो सादा सूट भी सलीकेदार लगता है और ठंड से बचाव भी होता है।",
+                "इसके लिए मुश्किल तहें ज़रूरी नहीं। कुछ आसान तरीके रोज़ के दिन और फ़ंक्शन, दोनों में काम आ जाते हैं।",
+            ],
+            "sections": [
+                {"h": "ओढ़ने के तरीके", "bullets": [
+                    "एक कंधे पर: लंबाई में मोड़कर एक कंधे से गिरने दें। कुर्ता सेट के साथ साफ़-सुथरा लगता है और आगे का डिज़ाइन दिखता है।",
+                    "दोनों कंधों पर: खोलकर ओढ़ें और सिरे आगे लटकने दें। सबसे गर्म और आसान तरीका।",
+                    "बेल्ट के साथ: दोनों कंधों पर डालकर आगे पतली बेल्ट बाँधें। हाथ खाली रहते हैं।",
+                    "साड़ी के साथ: बाएँ कंधे पर पिन करें और दूसरा सिरा दाईं बाँह पर लाएँ, ताकि पल्लू भी दिखे।",
+                    "जीन्स के साथ: लंबी पट्टी की तरह मोड़कर बड़े स्कार्फ़ जैसा गले में एक बार लपेटें।",
+                ]},
+                {"h": "आउटफ़िट से मेल", "bullets": [
+                    "प्रिंटेड सूट या साड़ी: प्रिंट के ही किसी एक रंग की प्लेन शॉल लें।",
+                    "प्लेन आउटफ़िट: बुने या कढ़ाई वाले बॉर्डर की शॉल से लुक में निखार आता है।",
+                    "न्यूट्रल रंग: काला, बेज, मरून और नेवी कई कपड़ों पर चलते हैं, इसलिए पहली शॉल इनमें से लेना समझदारी है।",
+                ]},
+                {"h": "ख़रीदने से पहले और बाद में", "paras": [
+                    "लिस्टिंग में लंबाई और चौड़ाई ज़रूर देखें। छोटा स्टोल हल्का और साफ़ लगता है, पर पूरी शॉल की तरह बाँहें और पीठ नहीं ढकता।",
+                    "कपड़े की जानकारी ध्यान से पढ़ें। ऊन, ऊन ब्लेंड और ऐक्रेलिक की गर्माहट और एहसास अलग होते हैं, इसलिए ख़रीदारों की फ़ोटो और चुभने या रोएँ झड़ने वाली टिप्पणियाँ देखें। केयर लेबल के हिसाब से धोएँ और पूरी तरह सूखने पर तह करके रखें।",
+                ]},
+            ],
+            "faq": [
+                ("शॉल बार-बार फिसलती है, क्या करें?", "कंधे पर अंदर की तरफ़ से पिन लगाएँ और पिन के पीछे कपड़े का छोटा टुकड़ा रखें ताकि धागे न खिंचें। बेल्ट वाला तरीका भी मदद करता है।"),
+                ("क्या वेस्टर्न ड्रेस के साथ शॉल पहन सकते हैं?", "हाँ। सादी मिडी या मैक्सी ड्रेस पर दोनों कंधों पर प्लेन शॉल अच्छी लगती है।"),
+                ("कौन-से रंग की शॉल सब पर चलती है?", "कोई एक रंग हर आउटफ़िट पर नहीं जँचता, पर काला और बेज ज़्यादातर के साथ आसानी से मिल जाते हैं।"),
+            ],
+        },
+    },
 ]
