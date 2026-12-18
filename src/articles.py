@@ -2051,4 +2051,152 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "winter-footwear-with-ethnic-wear",
+        "date": "2026-12-18", "cat": "jutti", "photo": "cat-jutti",
+        "links": [("Juttis for women", "महिलाओं की जूतियाँ", "jutti for women"),
+                  ("Ankle boots for women", "महिलाओं के एंकल बूट", "ankle boots for women"),
+                  ("Woollen socks for women", "महिलाओं के ऊनी मोज़े", "woollen socks for women")],
+        "related": ["jutti-size-fit-break-in", "winter-sangeet-outfit-easy-to-dance"],
+        "en": {
+            "title": "Winter footwear with ethnic wear: juttis, boots and socks",
+            "label": "Style notes",
+            "desc": "Cold feet at a winter wedding? How to wear socks with juttis, which closed footwear goes with kurtas, sarees and lehengas, and what to check before you buy.",
+            "card": "Keep your feet warm at winter functions without ruining the outfit.",
+            "intro": [
+                "In December, open sandals and thin ballet flats make a long evening feel much colder than it needs to. The footwear is often the last thing chosen, but cold feet can spoil a whole function.",
+                "Here are simple ways to keep your feet warm and still match your ethnic outfit.",
+            ],
+            "sections": [
+                {"h": "Ways to keep feet warm", "bullets": [
+                    "Juttis with thin socks: Choose a plain sock in a skin tone or a matching colour, and try the pair together before the day. Check that the jutti still fits with the sock on.",
+                    "Closed juttis and mojaris: A closed front covers more of the foot than a sandal does, so it is warmer even without socks.",
+                    "Ankle boots with a long kurta or palazzo: Plain boots in black, tan or brown go well when the hem covers most of the boot.",
+                    "Flat closed shoes under a saree: The saree hem hides most of the shoe, so you can pick comfort over show.",
+                ]},
+                {"h": "Matching footwear to the outfit", "bullets": [
+                    "Kurta with straight pants: Juttis, closed flats or ankle boots all work.",
+                    "Lehenga or anarkali: Embroidered juttis or low block heels. Keep the heel steady if you will be dancing.",
+                    "Saree: Closed flats or low heels. Wear them while pleating the saree so the length is right.",
+                    "Jeans with a short kurti: Boots or clean sneakers look easy and stay warm.",
+                ]},
+                {"h": "Check before you buy", "paras": [
+                    "Buy the size that fits with the socks you plan to wear, not your bare-foot size. A tight pair gets uncomfortable and also makes your feet colder because the blood flow reduces.",
+                    "Look at the sole and the inside lining in the listing photos. A thin sole on a cold floor does not help, and a soft lining makes a new pair easier to break in.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear socks with juttis?", "Yes. Thin plain socks work, as long as the jutti still fits comfortably with them on. Try the pair at home first."),
+                ("Which footwear is warmest for a winter wedding?", "Closed footwear such as boots, closed flats or closed juttis. They cover more of the foot than open sandals."),
+                ("Do boots look odd with ethnic wear?", "Not if they are plain and the outfit is long enough to cover part of them. Ankle boots with a kurta and straight pants or palazzo are a good starting point."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दियों में एथनिक आउटफ़िट के साथ फुटवियर: जूती, बूट और मोज़े",
+            "label": "स्टाइल नोट्स",
+            "desc": "सर्दी की शादी में पैर ठंडे? जूती के साथ मोज़े कैसे पहनें, कुर्ता, साड़ी और लहंगे के साथ कौन-सा बंद फुटवियर चलेगा, और खरीदने से पहले क्या देखें।",
+            "card": "सर्दी के फंक्शन में पैर गर्म रखें और आउटफ़िट का लुक भी न बिगड़े।",
+            "intro": [
+                "दिसंबर में खुली सैंडल और पतली बैली लंबी शाम को ज़रूरत से ज़्यादा ठंडा बना देती हैं। फुटवियर अक्सर सबसे आख़िर में चुना जाता है, पर ठंडे पैर पूरा फंक्शन खराब कर सकते हैं।",
+                "यहाँ कुछ आसान तरीके हैं जिनसे पैर गर्म रहें और आउटफ़िट से मैच भी हो जाए।",
+            ],
+            "sections": [
+                {"h": "पैर गर्म रखने के तरीके", "bullets": [
+                    "जूती के साथ पतले मोज़े: स्किन टोन या आउटफ़िट से मिलते रंग के सादे मोज़े चुनें, और फंक्शन से पहले दोनों को साथ पहनकर देख लें। देखें कि मोज़े के साथ भी जूती ठीक आती है।",
+                    "बंद जूती और मोजड़ी: आगे से बंद होने की वजह से सैंडल के मुकाबले ज़्यादा पैर ढकती है, इसलिए बिना मोज़े के भी थोड़ी गर्म रहती है।",
+                    "लंबी कुर्ती या पलाज़ो के साथ एंकल बूट: काले, टैन या ब्राउन रंग के सादे बूट तब अच्छे लगते हैं जब हेम बूट का ज़्यादातर हिस्सा ढक ले।",
+                    "साड़ी के नीचे बंद फ्लैट शूज़: साड़ी का हेम ज़्यादातर जूता छुपा देता है, इसलिए यहाँ दिखावे से ज़्यादा आराम चुनें।",
+                ]},
+                {"h": "आउटफ़िट के हिसाब से फुटवियर", "bullets": [
+                    "कुर्ता और स्ट्रेट पैंट: जूती, बंद फ्लैट या एंकल बूट, तीनों चलते हैं।",
+                    "लहंगा या अनारकली: कढ़ाई वाली जूती या नीची ब्लॉक हील। अगर डांस करना है तो हील स्थिर रखें।",
+                    "साड़ी: बंद फ्लैट या नीची हील। साड़ी की प्लीट बनाते समय यही फुटवियर पहनें ताकि लंबाई सही रहे।",
+                    "जींस के साथ छोटी कुर्ती: बूट या साफ़-सुथरे स्नीकर्स आसान लगते हैं और गर्म भी रहते हैं।",
+                ]},
+                {"h": "खरीदने से पहले देखें", "paras": [
+                    "वही साइज़ लें जो आप जो मोज़े पहनेंगी उनके साथ फिट आए, नंगे पैर वाला साइज़ नहीं। तंग जोड़ी जल्दी चुभने लगती है और पैर और ठंडे भी लगते हैं क्योंकि खून का बहाव कम हो जाता है।",
+                    "लिस्टिंग की फोटो में सोल और अंदर की लाइनिंग देखें। ठंडी ज़मीन पर पतला सोल मदद नहीं करता, और नरम लाइनिंग नई जोड़ी को पहनने में आसान बनाती है।",
+                ]},
+            ],
+            "faq": [
+                ("क्या जूती के साथ मोज़े पहन सकते हैं?", "हाँ। पतले सादे मोज़े चल जाते हैं, बस जूती उनके साथ भी आराम से फिट आनी चाहिए। पहले घर पर पहनकर देख लें।"),
+                ("सर्दी की शादी के लिए सबसे गर्म फुटवियर कौन-सा है?", "बंद फुटवियर, जैसे बूट, बंद फ्लैट या बंद जूती। ये खुली सैंडल के मुकाबले पैर ज़्यादा ढकते हैं।"),
+                ("क्या एथनिक कपड़ों के साथ बूट अजीब लगते हैं?", "नहीं, अगर बूट सादे हों और आउटफ़िट इतना लंबा हो कि उन्हें थोड़ा ढक ले। कुर्ता और स्ट्रेट पैंट या पलाज़ो के साथ एंकल बूट अच्छी शुरुआत है।"),
+            ],
+        },
+    },
+    {
+        "slug": "saree-comfort-all-day-wedding",
+        "date": "2026-12-18", "cat": "saree", "photo": "p-mehndi-hands",
+        "links": [("Saree shapewear", "साड़ी शेपवियर", "saree shapewear for women"),
+                  ("Saree pins", "साड़ी पिन", "saree safety pins"),
+                  ("Easy-to-drape sarees", "आसान ड्रेप वाली साड़ी", "lightweight saree for women")],
+        "related": ["saree-for-beginners", "warm-saree-winter-wedding", "saree-blouse-fit-neck-sleeve-guide"],
+        "en": {
+            "title": "How to stay comfortable in a saree all day at a wedding",
+            "label": "Style notes",
+            "desc": "Practical tips to wear a saree for 8 to 10 hours: pinning, petticoat and waist comfort, using the washroom, sitting, walking and keeping the pallu in place.",
+            "card": "Pinning, sitting, washroom and pallu: tips for a saree that lasts all day.",
+            "intro": [
+                "A saree that looks good at 10 am can feel like a problem by 4 pm. The pleats loosen, the waist digs in and you keep adjusting the pallu instead of enjoying the function.",
+                "A few small steps before you leave home make the whole day easier.",
+            ],
+            "sections": [
+                {"h": "Before you leave home", "bullets": [
+                    "Wear a petticoat with a drawstring or a comfortable elastic, and tie it firmly but not tight. If it digs in when you sit, loosen it before pleating.",
+                    "Pleat the saree with your footwear on so the hem just touches the top of the shoe.",
+                    "Pin the pleats at the waist, the pallu at the shoulder and the pleats near the hem. Use pins that match the saree colour.",
+                    "Do a trial walk, a sit-down and a stair climb at home. If something moves, fix it now.",
+                ]},
+                {"h": "During the function", "bullets": [
+                    "Sitting: Gather the front pleats lightly in one hand and sit slowly. Do not sit on the pleats.",
+                    "Washroom: Take a friend, lift the pleats together and hold the pallu in your other hand. Carry two extra pins.",
+                    "Walking and stairs: Lift the front hem a little with one hand instead of letting it drag.",
+                    "Eating: Throw the pallu over the shoulder, or pin it so it does not touch the plate.",
+                ]},
+                {"h": "Choose fabric and weight wisely", "paras": [
+                    "Light fabrics such as cotton-blend, georgette and crepe are easier on a long day than heavy silk or a lot of embroidery work. If you want something heavy, keep the pallu lighter and the blouse comfortable.",
+                    "Also carry a small pouch with safety pins, a hair clip and a small mirror. These take almost no space in a bag and fix most problems.",
+                ]},
+            ],
+            "faq": [
+                ("How many pins do I need for a saree?", "Usually three to five: one at the shoulder, one or two at the waist and one or two for the pleats. Carry a few spare ones in your bag."),
+                ("How do I stop the saree from slipping at the waist?", "Wear a petticoat that fits firmly at the waist and tuck the saree in over it. A fitted petticoat helps more than tying it very tight."),
+                ("Can I wear a saree for a long day without discomfort?", "Yes, if the fabric is light, the blouse fits well and you have tested sitting and walking beforehand."),
+            ],
+        },
+        "hi": {
+            "title": "शादी में पूरे दिन साड़ी में आराम से कैसे रहें",
+            "label": "स्टाइल नोट्स",
+            "desc": "8 से 10 घंटे साड़ी पहनने के आसान सुझाव: पिन लगाना, पेटीकोट और कमर का आराम, वॉशरूम, बैठना-चलना और पल्लू को सही जगह रखना।",
+            "card": "पिन, बैठना, वॉशरूम और पल्लू: दिन भर टिकने वाली साड़ी के सुझाव।",
+            "intro": [
+                "सुबह 10 बजे अच्छी लगने वाली साड़ी शाम 4 बजे तक परेशानी बन सकती है। प्लीट्स ढीली हो जाती हैं, कमर पर चुभन होती है और आप फंक्शन का मज़ा लेने की जगह बार-बार पल्लू ठीक करती रहती हैं।",
+                "घर से निकलने से पहले कुछ छोटे कदम पूरे दिन को आसान बना देते हैं।",
+            ],
+            "sections": [
+                {"h": "घर से निकलने से पहले", "bullets": [
+                    "ऐसा पेटीकोट पहनें जिसमें नाड़ा या आरामदायक इलास्टिक हो, और उसे मज़बूती से बाँधें पर बहुत कसकर नहीं। बैठने पर चुभे तो प्लीट बनाने से पहले ढीला कर लें।",
+                    "जो फुटवियर पहनेंगी वही पहनकर साड़ी की प्लीट बनाएँ, ताकि हेम बस जूते के ऊपर तक रहे।",
+                    "कमर पर प्लीट्स, कंधे पर पल्लू और नीचे हेम के पास प्लीट्स में पिन लगाएँ। साड़ी के रंग से मिलती पिन लें।",
+                    "घर पर ही थोड़ा चलकर, बैठकर और सीढ़ी चढ़कर देख लें। कुछ खिसके तो अभी ठीक कर लें।",
+                ]},
+                {"h": "फंक्शन के दौरान", "bullets": [
+                    "बैठना: आगे की प्लीट्स को हल्के से एक हाथ में पकड़ें और धीरे बैठें। प्लीट्स के ऊपर न बैठें।",
+                    "वॉशरूम: किसी सहेली को साथ ले जाएँ, प्लीट्स मिलकर उठाएँ और दूसरे हाथ से पल्लू पकड़ें। दो एक्स्ट्रा पिन साथ रखें।",
+                    "चलना और सीढ़ियाँ: आगे का हेम एक हाथ से थोड़ा उठा लें, उसे घिसटने न दें।",
+                    "खाना: पल्लू को कंधे के ऊपर से पीछे डाल लें, या पिन कर लें ताकि प्लेट से न लगे।",
+                ]},
+                {"h": "फैब्रिक और वज़न सोच-समझकर चुनें", "paras": [
+                    "लंबे दिन के लिए कॉटन-ब्लेंड, जॉर्जेट और क्रेप जैसे हल्के फैब्रिक भारी सिल्क या ज़्यादा कढ़ाई वाली साड़ी के मुकाबले आसान रहते हैं। अगर भारी साड़ी पहननी है तो पल्लू हल्का रखें और ब्लाउज़ आरामदायक चुनें।",
+                    "साथ में एक छोटा पाउच रखें जिसमें सेफ्टी पिन, हेयर क्लिप और छोटा शीशा हो। ये बैग में लगभग जगह नहीं लेते और ज़्यादातर परेशानियाँ ठीक कर देते हैं।",
+                ]},
+            ],
+            "faq": [
+                ("साड़ी में कितनी पिन चाहिए होती हैं?", "आमतौर पर तीन से पाँच: एक कंधे पर, एक-दो कमर पर और एक-दो प्लीट्स के लिए। कुछ एक्स्ट्रा पिन बैग में रखें।"),
+                ("साड़ी कमर से खिसके नहीं, इसके लिए क्या करें?", "कमर पर मज़बूती से फिट होने वाला पेटीकोट पहनें और साड़ी को उसके ऊपर अच्छे से खोंसें। बहुत कसकर बाँधने से ज़्यादा फिट पेटीकोट मदद करता है।"),
+                ("क्या पूरे दिन साड़ी बिना परेशानी के पहनी जा सकती है?", "हाँ, अगर फैब्रिक हल्का हो, ब्लाउज़ सही फिट हो और आपने पहले से बैठकर और चलकर देख लिया हो।"),
+            ],
+        },
+    },
 ]
