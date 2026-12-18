@@ -29,9 +29,9 @@ ARTICLES = [
                   ("Kurtis with a round neck", "राउंड नेक कुर्ती", "round neck kurti for women")],
         "related": ["fabric-guide-cotton-rayon-georgette", "plain-kurta-set-four-ways"],
         "en": {
-            "title": "Kurti neck designs and sleeves: which suits you?",
+            "title": "Kurti neckline and sleeve guide: which design suits you?",
             "label": "Style notes",
-            "desc": "V-neck, round, boat, collar or square? Pick the kurti neck design and sleeve length that suit your neck, shoulders and arms, plus what to check before buying.",
+            "desc": "Kurti neck designs and sleeve lengths explained: V-neck, round, boat, collar and square, which suits your shoulders and arms, and what to check before you buy.",
             "card": "V-neck, round, collar, boat: which neckline and sleeve works for you.",
             "intro": [
                 "Two kurtis in the same fabric can look completely different on you, and the reason is usually the neckline and the sleeves, not the colour. Once you know which shapes balance your frame, choosing gets much faster.",
@@ -64,7 +64,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "कुर्ती की नेकलाइन और स्लीव्स: आपको क्या सूट करेगा",
+            "title": "कुर्ती नेकलाइन और स्लीव गाइड: कौन-सा डिज़ाइन आप पर सूट करेगा",
             "label": "स्टाइल नोट्स",
             "desc": "कंधे, गर्दन और बाजू के हिसाब से कुर्ती की नेकलाइन और स्लीव की लंबाई चुनने की आसान गाइड, और खरीदने से पहले क्या देखें।",
             "card": "वी-नेक, राउंड, कॉलर, बोट: कौन-सी नेकलाइन और स्लीव आपके लिए ठीक है।",
@@ -775,9 +775,9 @@ ARTICLES = [
                   ("Earring support patches", "ईयरलोब सपोर्ट पैच", "earlobe support patches for heavy earrings")],
         "related": ["wedding-guest-lehenga-saree-anarkali", "wedding-bag-potli-clutch-sling"],
         "en": {
-            "title": "How to wear heavy earrings without ear pain",
+            "title": "How to wear heavy earrings without ear pain: ear chains, patches and tips",
             "label": "Jewellery notes",
-            "desc": "Jhumkas hurting your ears? Wear heavy earrings with less pain: share the weight with ear chains, support patches and wider backs, and know when to take them off.",
+            "desc": "How to wear heavy earrings and jhumkas without pain: ear chains, earlobe support patches, wider backs, and how to plan a long wedding day comfortably.",
             "card": "Ear chains, support patches and timing: comfort for a long function.",
             "intro": [
                 "Big jhumkas and chandbalis look lovely in photos, but after a few hours the earlobe can start to ache and the earring begins to droop. The fix is mostly about sharing the weight and not wearing them longer than needed.",
@@ -809,7 +809,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "भारी झुमके पहनें, वो भी कान दुखाए बिना",
+            "title": "भारी झुमके बिना कान दर्द के कैसे पहनें: कान चेन, पैच और आसान टिप्स",
             "label": "ज्वेलरी नोट्स",
             "desc": "शादी में भारी झुमकों से कान दुखते हैं? कान चेन, सपोर्ट पैच और अच्छे पेंच से वज़न बाँटने के आसान तरीके, और झुमके कब उतार देने चाहिए।",
             "card": "कान चेन, सपोर्ट पैच और सही टाइमिंग: लंबे फंक्शन में भी आराम।",
@@ -2196,6 +2196,156 @@ ARTICLES = [
                 ("साड़ी में कितनी पिन चाहिए होती हैं?", "आमतौर पर तीन से पाँच: एक कंधे पर, एक-दो कमर पर और एक-दो प्लीट्स के लिए। कुछ एक्स्ट्रा पिन बैग में रखें।"),
                 ("साड़ी कमर से खिसके नहीं, इसके लिए क्या करें?", "कमर पर मज़बूती से फिट होने वाला पेटीकोट पहनें और साड़ी को उसके ऊपर अच्छे से खोंसें। बहुत कसकर बाँधने से ज़्यादा फिट पेटीकोट मदद करता है।"),
                 ("क्या पूरे दिन साड़ी बिना परेशानी के पहनी जा सकती है?", "हाँ, अगर फैब्रिक हल्का हो, ब्लाउज़ सही फिट हो और आपने पहले से बैठकर और चलकर देख लिया हो।"),
+            ],
+        },
+    },
+    {
+        "slug": "jhumka-without-piercing",
+        "date": "2026-12-18", "cat": "jhumka", "photo": "g-oxidised",
+        "links": [("Clip-on jhumkas", "क्लिप-ऑन झुमके", "clip on jhumka earrings for women"),
+                  ("Screw-back earrings", "स्क्रू-बैक इयररिंग्स", "screw back earrings for women"),
+                  ("Ear cuffs", "ईयर कफ़", "ear cuff for women")],
+        "related": ["wear-heavy-earrings-comfortably", "jewellery-according-to-neckline"],
+        "en": {
+            "title": "How to wear jhumkas without ear piercing",
+            "label": "Style notes",
+            "desc": "No ear piercing? Wear jhumkas with clip-on and screw-back earrings or ear cuffs. How each works, what to check before buying and how to keep them comfortable.",
+            "card": "Clip-on, screw-back and ear cuffs: jhumka looks without a piercing.",
+            "intro": [
+                "Not everyone has pierced ears, and some people have piercings that have closed. You can still wear jhumkas for a wedding or festival with the right fitting.",
+                "Here are the main options, how they work and what to look at before you order.",
+            ],
+            "sections": [
+                {"h": "Options without a piercing", "bullets": [
+                    "Clip-on jhumkas: A small clip holds the earring on the earlobe. They are the closest to a regular jhumka and are easy to put on.",
+                    "Screw-back or press-fit earrings: These press the earring against the lobe with a screw. They hold more firmly, so check that the pressure feels comfortable.",
+                    "Ear cuffs: These wrap around the edge of the ear, so they do not need the lobe at all. They suit a smaller, lighter look.",
+                    "Jhumkas with a sahara or ear chain: A chain goes over the ear and shares the weight. Useful with heavier designs.",
+                ]},
+                {"h": "Keep them comfortable", "bullets": [
+                    "Start with lightweight designs. A clip holds a light pair much better than a heavy one.",
+                    "Try them for 20 to 30 minutes at home before the function.",
+                    "Check the clip pad. Soft padding on the back is gentler on the earlobe.",
+                    "Take them off for a break if the lobe feels sore, and do not sleep with them on.",
+                ]},
+                {"h": "Check before you buy", "paras": [
+                    "Read the listing for the type of fitting, the earring weight if given and the material of the clip. If you have sensitive skin, look for a listing that states the metal used.",
+                    "Look at the customer photos in reviews to see how the earring sits and how big it looks in real life.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear heavy jhumkas with clip-on fittings?", "It is better to choose lighter designs. Heavy earrings can slip or press on the lobe, so add an ear chain for support."),
+                ("Do clip-on earrings hurt?", "A well-padded clip on a light pair is usually comfortable for a few hours. If it feels painful, loosen or remove it."),
+                ("Which option looks closest to a normal jhumka?", "Clip-on jhumkas, because the design hangs from the lobe in the same way."),
+            ],
+        },
+        "hi": {
+            "title": "बिना कान छिदवाए झुमके कैसे पहनें",
+            "label": "स्टाइल नोट्स",
+            "desc": "कान नहीं छिदे? क्लिप-ऑन, स्क्रू-बैक इयररिंग्स या ईयर कफ़ से झुमके पहनें। हर विकल्प कैसे काम करता है, खरीदने से पहले क्या देखें और आराम कैसे रखें।",
+            "card": "क्लिप-ऑन, स्क्रू-बैक और ईयर कफ़: बिना छेद के झुमके वाला लुक।",
+            "intro": [
+                "हर किसी के कान छिदे नहीं होते, और कुछ लोगों के छेद बंद हो जाते हैं। फिर भी सही फिटिंग के साथ आप शादी या त्योहार में झुमके पहन सकती हैं।",
+                "यहाँ मुख्य विकल्प हैं, वे कैसे काम करते हैं और ऑर्डर से पहले क्या देखना है।",
+            ],
+            "sections": [
+                {"h": "बिना छेद के विकल्प", "bullets": [
+                    "क्लिप-ऑन झुमके: एक छोटी क्लिप इयररिंग को कान की लौ पर पकड़ती है। ये आम झुमकों के सबसे करीब हैं और पहनना आसान है।",
+                    "स्क्रू-बैक या प्रेस-फिट इयररिंग्स: इनमें स्क्रू से इयररिंग लौ पर दबाकर टिकाई जाती है। पकड़ ज़्यादा मज़बूत होती है, इसलिए देखें कि दबाव आरामदायक लगे।",
+                    "ईयर कफ़: ये कान के किनारे पर लिपटते हैं, इसलिए लौ की ज़रूरत ही नहीं पड़ती। छोटे और हल्के लुक के लिए अच्छे हैं।",
+                    "सहारा या कान चेन वाले झुमके: चेन कान के ऊपर से जाती है और वज़न बाँटती है। भारी डिज़ाइन के साथ काम की है।",
+                ]},
+                {"h": "आराम बनाए रखें", "bullets": [
+                    "हल्के डिज़ाइन से शुरुआत करें। क्लिप हल्की जोड़ी को भारी जोड़ी के मुकाबले कहीं बेहतर पकड़ती है।",
+                    "फंक्शन से पहले घर पर 20 से 30 मिनट पहनकर देखें।",
+                    "क्लिप के पैड को जाँचें। पीछे नरम पैडिंग कान की लौ पर हल्की रहती है।",
+                    "लौ में दर्द लगे तो बीच में उतारकर आराम दें, और इन्हें पहनकर सोएँ नहीं।",
+                ]},
+                {"h": "खरीदने से पहले देखें", "paras": [
+                    "लिस्टिंग में फिटिंग का प्रकार, इयररिंग का वज़न (अगर दिया हो) और क्लिप का मटेरियल पढ़ें। संवेदनशील त्वचा हो तो ऐसी लिस्टिंग चुनें जिसमें धातु का नाम लिखा हो।",
+                    "रिव्यू में ग्राहकों की फोटो देखें, ताकि पता चले कि इयररिंग असल में कैसी बैठती है और कितनी बड़ी दिखती है।",
+                ]},
+            ],
+            "faq": [
+                ("क्या क्लिप-ऑन फिटिंग में भारी झुमके पहन सकते हैं?", "हल्के डिज़ाइन चुनना बेहतर है। भारी इयररिंग खिसक सकती है या लौ पर दबाव डाल सकती है, इसलिए सहारे के लिए कान चेन जोड़ें।"),
+                ("क्या क्लिप-ऑन इयररिंग्स से दर्द होता है?", "हल्की जोड़ी पर अच्छी पैडिंग वाली क्लिप आमतौर पर कुछ घंटे आरामदायक रहती है। दर्द हो तो ढीला करें या उतार दें।"),
+                ("कौन-सा विकल्प आम झुमके जैसा दिखता है?", "क्लिप-ऑन झुमके, क्योंकि डिज़ाइन लौ से उसी तरह लटकता है।"),
+            ],
+        },
+    },
+    {
+        "slug": "winter-party-wear-dress-designs",
+        "date": "2026-12-18", "cat": "dress", "photo": "g-winterparty",
+        "links": [("Velvet dresses for women", "महिलाओं की वेलवेट ड्रेस", "velvet dress for women"),
+                  ("Full sleeve party dresses", "फुल स्लीव पार्टी ड्रेस", "full sleeve party wear dress for women"),
+                  ("Sweater dresses", "स्वेटर ड्रेस", "sweater dress for women")],
+        "related": ["winter-party-dress-stay-warm", "christmas-new-year-red-outfit-ideas", "dress-length-guide-mini-midi-maxi"],
+        "en": {
+            "title": "Winter party wear dress designs: which style to choose",
+            "label": "Style notes",
+            "desc": "Velvet, wrap, A-line, sweater and satin dresses for winter parties: how each design looks, which body shapes it suits and what to check before ordering.",
+            "card": "Velvet, wrap, A-line, sweater: pick a winter party dress design that works for you.",
+            "intro": [
+                "Winter party dresses are not only about colour. The design decides how warm you stay, how easy it is to move and how well it layers with a jacket or shrug.",
+                "Here are the designs people most often look for, and what each one is good at.",
+            ],
+            "sections": [
+                {"h": "Designs to look at", "bullets": [
+                    "Velvet dress: Rich and warm to look at, and it suits evening parties. Pick a stretch blend for easy movement.",
+                    "Wrap dress: The tie at the waist lets you adjust the fit. A flattering shape for many body types.",
+                    "A-line dress: Skims the body and flares from the waist. Comfortable for eating, sitting and dancing.",
+                    "Sweater dress: Knitted and warm, good for casual get-togethers and daytime parties.",
+                    "Satin or sequin dress: Dressy but thin, so plan to layer it with a jacket, stockings or a stole.",
+                ]},
+                {"h": "Pick by comfort", "bullets": [
+                    "Full or three-quarter sleeves keep you warmer and work better with a jacket than a sleeveless dress.",
+                    "A midi or knee-length hem is easier in cold weather than a very short one.",
+                    "Check the neckline, because a high or boat neck is warmer than a deep one.",
+                    "Look for a lining in the listing if the fabric is sheer or thin.",
+                ]},
+                {"h": "Before you order", "paras": [
+                    "Read the size chart for bust, waist and hip measurements and compare them with your own, since party dresses are often cut close to the body.",
+                    "Check the fabric details and customer photos. A dress can look different in studio light than it does in a normal room.",
+                ]},
+            ],
+            "faq": [
+                ("Which dress design is warmest for winter parties?", "Full-sleeve velvet or knitted designs, usually with a lining. Add a jacket for outdoor events."),
+                ("Which design is easiest to dance in?", "An A-line or wrap dress, since both have room around the hips and legs."),
+                ("Can I wear a satin dress in winter?", "Yes, if you layer it with a jacket or shrug and wear stockings underneath. The dress alone is thin."),
+            ],
+        },
+        "hi": {
+            "title": "विंटर पार्टी वियर ड्रेस डिज़ाइन: कौन-सी स्टाइल चुनें",
+            "label": "स्टाइल नोट्स",
+            "desc": "सर्दी की पार्टी के लिए वेलवेट, रैप, ए-लाइन, स्वेटर और सैटिन ड्रेस: हर डिज़ाइन कैसा दिखता है, किस शेप पर जँचता है और ऑर्डर से पहले क्या देखें।",
+            "card": "वेलवेट, रैप, ए-लाइन, स्वेटर: अपने लिए सही विंटर पार्टी ड्रेस डिज़ाइन चुनें।",
+            "intro": [
+                "विंटर पार्टी ड्रेस सिर्फ़ रंग की बात नहीं है। डिज़ाइन तय करता है कि आपको कितनी गर्मी मिलेगी, चलना-फिरना कितना आसान होगा और जैकेट या श्रग के साथ लेयरिंग कैसी लगेगी।",
+                "यहाँ वे डिज़ाइन हैं जो लोग सबसे ज़्यादा खोजते हैं, और हर एक किस चीज़ में अच्छा है।",
+            ],
+            "sections": [
+                {"h": "देखने लायक डिज़ाइन", "bullets": [
+                    "वेलवेट ड्रेस: देखने में रिच और गरम लगती है, शाम की पार्टी के लिए अच्छी। आसान मूवमेंट के लिए स्ट्रेच वाला ब्लेंड चुनें।",
+                    "रैप ड्रेस: कमर पर बँधी गाँठ से फिटिंग एडजस्ट हो जाती है। कई तरह की बॉडी पर अच्छी लगने वाली शेप।",
+                    "ए-लाइन ड्रेस: शरीर के पास रहती है और कमर से नीचे फैलती है। खाने, बैठने और डांस के लिए आरामदायक।",
+                    "स्वेटर ड्रेस: बुनी हुई और गरम, कैज़ुअल गेट-टुगेदर और दिन की पार्टी के लिए अच्छी।",
+                    "सैटिन या सीक्वेन ड्रेस: ड्रेसी लुक देती है पर पतली होती है, इसलिए जैकेट, स्टॉकिंग्स या स्टोल के साथ लेयर करने की योजना रखें।",
+                ]},
+                {"h": "आराम के हिसाब से चुनें", "bullets": [
+                    "फुल या थ्री-फोर्थ स्लीव ज़्यादा गर्म रखती हैं और स्लीवलेस के मुकाबले जैकेट के साथ बेहतर लगती हैं।",
+                    "ठंड में बहुत छोटी ड्रेस के मुकाबले मिडी या घुटने तक की लंबाई आसान रहती है।",
+                    "नेकलाइन देखें, क्योंकि ऊँची या बोट नेक डीप नेक से ज़्यादा गर्म होती है।",
+                    "अगर फैब्रिक पतला या पारदर्शी हो तो लिस्टिंग में लाइनिंग देखें।",
+                ]},
+                {"h": "ऑर्डर से पहले", "paras": [
+                    "बस्ट, वेस्ट और हिप का साइज़ चार्ट पढ़कर अपने नाप से मिलाएँ, क्योंकि पार्टी ड्रेस अक्सर शरीर के क़रीब सिली होती हैं।",
+                    "फैब्रिक की जानकारी और ग्राहकों की फोटो देखें। स्टूडियो की रोशनी में ड्रेस कमरे की आम रोशनी से अलग दिख सकती है।",
+                ]},
+            ],
+            "faq": [
+                ("सर्दी की पार्टी के लिए सबसे गरम ड्रेस डिज़ाइन कौन-सा है?", "फुल स्लीव वेलवेट या बुने हुए डिज़ाइन, आमतौर पर लाइनिंग के साथ। बाहर के इवेंट में ऊपर से जैकेट पहनें।"),
+                ("किस डिज़ाइन में डांस करना सबसे आसान है?", "ए-लाइन या रैप ड्रेस, क्योंकि दोनों में कूल्हों और पैरों के आसपास जगह रहती है।"),
+                ("क्या सर्दी में सैटिन ड्रेस पहन सकते हैं?", "हाँ, अगर जैकेट या श्रग से लेयर करें और नीचे स्टॉकिंग्स पहनें। अकेली ड्रेस पतली होती है।"),
             ],
         },
     },
