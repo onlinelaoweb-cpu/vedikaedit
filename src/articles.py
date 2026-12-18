@@ -2349,4 +2349,80 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "saree-history-ancient-to-modern",
+        "date": "2026-12-18", "cat": "saree", "photo": "cat-saree",
+        "links": [("Handloom sarees", "हैंडलूम साड़ी", "handloom saree for women"),
+                  ("Cotton sarees", "कॉटन साड़ी", "cotton saree for women"),
+                  ("Ready-to-wear sarees", "रेडी-टू-वियर साड़ी", "ready to wear saree for women")],
+        "related": ["saree-for-beginners", "warm-saree-winter-wedding", "saree-blouse-fit-neck-sleeve-guide"],
+        "en": {
+            "title": "The history of the saree: from ancient cloth to modern drapes",
+            "label": "Fashion history",
+            "desc": "How the saree travelled from early Indian textiles and ancient sculptures to regional drapes and today's ready-to-wear styles, with what history means for choosing one.",
+            "card": "From ancient draped cloth to today's pre-stitched sarees, in simple steps.",
+            "intro": [
+                "The saree is one of the oldest ways of dressing still worn every day. The word itself comes from Sanskrit and means a strip of cloth, which is a good description of the garment.",
+                "Historians do not agree on every date, so this guide keeps to what museums, government sources and writers on textiles broadly agree on.",
+            ],
+            "sections": [
+                {"h": "Early cloth and ancient sculptures", "bullets": [
+                    "Indus Valley sites such as Mohenjo-Daro have given us dye vats and fragments of dyed cotton, showing that cotton cloth was woven and coloured very early.",
+                    "Early Vedic texts speak of a lower garment (vasa) and an upper garment (adhivasa), which already shows the idea of an unstitched, draped outfit.",
+                    "Sculptures from the Mauryan period onward, such as the Didarganj Yakshi, show a neatly folded lower garment.",
+                    "Sculptures from about the 1st to the 6th century show draped garments in many styles, and some show fine, almost see-through muslin.",
+                ]},
+                {"h": "Regional drapes", "bullets": [
+                    "Over time, different regions developed their own ways of wearing it. Writers on textiles note that there are well over a hundred ways to drape one.",
+                    "The most common today is the nivi drape: pleats tucked at the waist and the pallu over the left shoulder.",
+                    "Some rural drapes wrap the cloth between the legs so it is easy for work and movement.",
+                    "Regions are also known for their weaves, such as Banarasi silk for brides or the white and gold sarees of Kerala.",
+                ]},
+                {"h": "The saree today", "paras": [
+                    "Today most sarees are made on machine looms, but many weavers still work on handlooms, and hand-woven sarees are valued for their texture and craft.",
+                    "A saree is still sold as a length of cloth and worn with a blouse and a petticoat. Alongside that, ready-to-wear and pre-stitched sarees have appeared for people who want the look without learning the pleats.",
+                    "Knowing this history helps when you buy: a plain cotton saree, a heavy silk saree and a pre-stitched saree are all part of the same long tradition, and the right one depends on the occasion and how comfortable you want to be.",
+                ]},
+            ],
+            "faq": [
+                ("What does the word saree mean?", "It comes from a Sanskrit word meaning a strip of cloth."),
+                ("Is the saree really stitched together?", "A traditional saree is an unstitched length of cloth. Only the blouse and petticoat are stitched, though pre-stitched sarees now exist."),
+                ("Why are there so many ways to wear a saree?", "Different regions, climates and kinds of work led to different drapes, so the same cloth can be worn in many ways."),
+            ],
+        },
+        "hi": {
+            "title": "साड़ी का इतिहास: प्राचीन कपड़े से आज के ड्रेप तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "भारत के शुरुआती वस्त्रों और प्राचीन मूर्तियों से लेकर क्षेत्रीय ड्रेप और आज की रेडी-टू-वियर साड़ी तक का सफ़र, और खरीदते समय इससे क्या सीख मिलती है।",
+            "card": "प्राचीन लिपटे कपड़े से आज की प्री-स्टिच्ड साड़ी तक, आसान भाषा में।",
+            "intro": [
+                "साड़ी उन गिने-चुने पहनावों में से है जो सबसे पुराने हैं और आज भी रोज़ पहने जाते हैं। शब्द 'साड़ी' संस्कृत से आया है और इसका मतलब कपड़े की पट्टी है, जो इस पहनावे का सही वर्णन है।",
+                "इतिहासकार हर तारीख़ पर एकमत नहीं हैं, इसलिए यहाँ वही बातें हैं जिन पर संग्रहालय, सरकारी स्रोत और वस्त्र विषय पर लिखने वाले आमतौर पर सहमत हैं।",
+            ],
+            "sections": [
+                {"h": "शुरुआती कपड़ा और प्राचीन मूर्तियाँ", "bullets": [
+                    "मोहनजोदड़ो जैसे सिंधु घाटी स्थलों से रंगाई के कुंड और रंगे हुए सूती कपड़े के टुकड़े मिले हैं, जो बताते हैं कि सूती कपड़ा बहुत पहले बुना और रंगा जाता था।",
+                    "शुरुआती वैदिक ग्रंथों में निचले वस्त्र (वास) और ऊपरी वस्त्र (अधिवास) का ज़िक्र है, यानी बिना सिले, लपेटकर पहनने के पहनावे का विचार तब भी था।",
+                    "मौर्य काल की मूर्तियों में, जैसे दीदारगंज की यक्षी, करीने से तह किया हुआ निचला वस्त्र दिखता है।",
+                    "लगभग पहली से छठी सदी की मूर्तियों में लिपटे हुए वस्त्र कई शैलियों में दिखते हैं, और कुछ में बारीक, लगभग पारदर्शी मलमल भी दिखता है।",
+                ]},
+                {"h": "क्षेत्रीय ड्रेप", "bullets": [
+                    "समय के साथ हर इलाके ने इसे पहनने का अपना तरीका बनाया। वस्त्र विषय पर लिखने वाले बताते हैं कि साड़ी पहनने के सौ से भी ज़्यादा तरीके हैं।",
+                    "आज सबसे आम निवी ड्रेप है: कमर पर खोंसी हुई प्लीट्स और बाएँ कंधे पर पल्लू।",
+                    "कुछ ग्रामीण ड्रेप में कपड़ा पैरों के बीच से लपेटा जाता है, ताकि काम और चलना-फिरना आसान रहे।",
+                    "अलग-अलग इलाके अपनी बुनाई के लिए भी जाने जाते हैं, जैसे दुल्हन के लिए बनारसी सिल्क या केरल की सफ़ेद और सुनहरी साड़ियाँ।",
+                ]},
+                {"h": "आज की साड़ी", "paras": [
+                    "आज ज़्यादातर साड़ियाँ मशीन करघे पर बनती हैं, पर कई बुनकर अब भी हथकरघे पर काम करते हैं, और हाथ से बुनी साड़ी की बनावट और कारीगरी की कद्र की जाती है।",
+                    "साड़ी आज भी कपड़े के एक थान के रूप में बिकती है और ब्लाउज़ और पेटीकोट के साथ पहनी जाती है। इसके साथ अब रेडी-टू-वियर और प्री-स्टिच्ड साड़ियाँ भी आ गई हैं, उनके लिए जो प्लीट्स सीखे बिना वही लुक चाहते हैं।",
+                    "ये इतिहास जानना खरीदते समय काम आता है: सादी कॉटन साड़ी, भारी सिल्क साड़ी और प्री-स्टिच्ड साड़ी, सब उसी लंबी परंपरा का हिस्सा हैं, और सही चुनाव मौके और आपके आराम पर निर्भर करता है।",
+                ]},
+            ],
+            "faq": [
+                ("साड़ी शब्द का क्या मतलब है?", "ये एक संस्कृत शब्द से आया है जिसका मतलब कपड़े की पट्टी है।"),
+                ("क्या साड़ी सिली हुई होती है?", "पारंपरिक साड़ी बिना सिले कपड़े का थान होती है। सिर्फ़ ब्लाउज़ और पेटीकोट सिले जाते हैं, हालाँकि अब प्री-स्टिच्ड साड़ियाँ भी मिलती हैं।"),
+                ("साड़ी पहनने के इतने तरीके क्यों हैं?", "अलग इलाकों, मौसम और काम के हिसाब से अलग ड्रेप बने, इसलिए एक ही कपड़ा कई तरह से पहना जाता है।"),
+            ],
+        },
+    },
 ]
