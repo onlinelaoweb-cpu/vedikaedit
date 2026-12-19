@@ -2425,4 +2425,170 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "lehenga-history-ancient-to-modern",
+        "date": "2026-12-19", "cat": "saree", "photo": "p-redlehenga",
+        "links": [("Lehenga choli sets", "लहंगा चोली सेट", "lehenga choli set for women"),
+                  ("Cotton and printed lehengas", "कॉटन और प्रिंटेड लहंगा", "cotton printed lehenga for women"),
+                  ("Lehenga dupattas", "लहंगे के दुपट्टे", "dupatta for lehenga women")],
+        "related": ["saree-history-ancient-to-modern", "wedding-guest-lehenga-saree-anarkali", "winter-sangeet-outfit-easy-to-dance"],
+        "en": {
+            "title": "History of the lehenga: from regional skirts to wedding favourite",
+            "label": "Fashion history",
+            "desc": "How the lehenga grew out of long gathered skirts worn across India, how Gujarat, Rajasthan and Awadh styles differ, and what this means when you buy one today.",
+            "card": "Gujarat, Rajasthan, Awadh: how the lehenga took shape, and what it means for you.",
+            "intro": [
+                "Today the lehenga is almost the first outfit people think of for a wedding. But it did not begin as a bridal outfit. It grew out of long, gathered skirts worn in many regions, each with its own cut, fabric and embroidery.",
+                "A little history makes shopping easier, because many of the choices you see online, such as flare, border and fabric, come from these regional styles.",
+            ],
+            "sections": [
+                {"h": "A long skirt with many regional versions", "paras": [
+                    "A lehenga is, at its simplest, a long skirt gathered at the waist. It is worn with a choli or blouse and a dupatta. Textile writers connect it with older draped and wrapped lower garments of the subcontinent, and the same skirt is known by different names in different places, such as ghagra and chaniya.",
+                    "Sources do not agree on a clear starting date, so we do not give one here. What they do agree on is that the skirt belongs to many regions, with Rajasthan and Gujarat especially associated with it.",
+                ]},
+                {"h": "How the regions differ", "bullets": [
+                    "Rajasthan: The kalidar style is made from panels, which gives a wide flare at the hem. Mirror work and embroidery are part of the regional tradition.",
+                    "Gujarat: Textile histories describe Gujarat lehengas as straight-cut and gathered at the waist with a drawstring. Surat was known for brocade, embroidered silk and zardozi work.",
+                    "Awadh (Lucknow region): Straight-cut skirts stitched to a narrow belt. Twentieth-century examples are described in Banarasi silk brocade, silk or satin, usually with a gota or zardozi border above the hem.",
+                ]},
+                {"h": "Fabric and embroidery that kept coming back", "paras": [
+                    "Silk, brocade, satin and cotton appear again and again in historical descriptions, along with zari, gota, zardozi and mirror work. Royal courts used richer metal thread and stones, while everyday versions used printed or dyed cotton.",
+                    "In the twentieth century the choli gradually gave way to the blouse and short kurta in many places, and the dupatta was draped in a half-saree style. Over time the lehenga also became a common choice for weddings, and that is the form most of us now know.",
+                ]},
+                {"h": "What this means when you buy one", "bullets": [
+                    "Choose the flare for the event: a wide kalidar-style flare suits dancing at a sangeet, while a straighter cut is easier for a long sit-down wedding.",
+                    "Heavy zardozi or gota borders look rich but add weight. Check the product description for the border and the lining, and think about carrying it for hours.",
+                    "Cotton or lightly printed lehengas are a sensible choice for day functions and for repeat wear. Save the brocade and silk for the main events.",
+                    "Check the waist: a drawstring waist is forgiving on size, while a fixed waistband needs accurate measurements from the size chart.",
+                ]},
+            ],
+            "faq": [
+                ("Is a lehenga the same as a ghagra?", "They are closely related long, gathered skirts. The names change with region and with the way the skirt is cut, and shops often use them loosely."),
+                ("Which lehenga style is easiest to dance in?", "A wide-flare, panelled (kalidar) style gives you room to move. Check that the lining is soft and not too heavy."),
+                ("Can I wear a lehenga more than once?", "Yes. A plainer lehenga in cotton or silk-blend can be paired with different blouses and dupattas, which makes it easy to repeat."),
+            ],
+        },
+        "hi": {
+            "title": "लहंगे का इतिहास: इलाकाई घाघरे से शादी की पसंद तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "लहंगा कैसे देश भर में पहने जाने वाले लंबे घेरदार घाघरे से बना, गुजरात, राजस्थान और अवध के स्टाइल में क्या फ़र्क है, और आज खरीदते समय ये क्यों काम आता है।",
+            "card": "गुजरात, राजस्थान, अवध: लहंगा कैसे बना, और खरीदते समय इसका क्या मतलब है।",
+            "intro": [
+                "आज शादी का नाम आते ही सबसे पहले लहंगा याद आता है। पर लहंगा शुरू से दुल्हन का पहनावा नहीं था। ये अलग-अलग इलाकों में पहने जाने वाले लंबे, घेरदार घाघरों से निकला है, जिनका अपना कट, कपड़ा और कढ़ाई होती थी।",
+                "थोड़ा इतिहास जानने से खरीदारी आसान हो जाती है, क्योंकि ऑनलाइन दिखने वाली कई चीज़ें, जैसे घेर, बॉर्डर और कपड़ा, इन्हीं इलाकाई स्टाइल से आती हैं।",
+            ],
+            "sections": [
+                {"h": "एक लंबा घाघरा, कई इलाकाई रूप", "paras": [
+                    "लहंगा सीधे शब्दों में कमर पर चुन्नट डाला हुआ लंबा घाघरा है, जिसके साथ चोली या ब्लाउज़ और दुपट्टा पहना जाता है। कपड़ों के जानकार इसे उपमहाद्वीप के पुराने लपेटकर पहने जाने वाले निचले वस्त्रों से जोड़ते हैं, और अलग जगहों पर इसे घाघरा, चनिया जैसे अलग नामों से जाना जाता है।",
+                    "इसकी शुरुआत की पक्की तारीख़ पर स्रोत एकमत नहीं हैं, इसलिए हम यहाँ कोई तारीख़ नहीं दे रहे। जिस बात पर वे सहमत हैं वो ये है कि ये घाघरा कई इलाकों का पहनावा रहा है, और राजस्थान और गुजरात से इसका खास नाता है।",
+                ]},
+                {"h": "इलाकों के हिसाब से फ़र्क", "bullets": [
+                    "राजस्थान: कलीदार स्टाइल कलियों को जोड़कर बनता है, जिससे नीचे चौड़ा घेर आता है। शीशे का काम और कढ़ाई यहाँ की परंपरा का हिस्सा हैं।",
+                    "गुजरात: कपड़ा-इतिहास में गुजरात के लहंगों को सीधे कट का बताया गया है, जो कमर पर नाड़े से कसा जाता है। सूरत ब्रोकेड, कढ़ाई वाले रेशम और ज़रदोज़ी के काम के लिए जाना जाता था।",
+                    "अवध (लखनऊ इलाका): सीधे कट का घाघरा जो पतली पट्टी पर सिला जाता है। बीसवीं सदी के उदाहरणों में बनारसी सिल्क ब्रोकेड, रेशम या साटन और हेम के ऊपर गोटा या ज़रदोज़ी का बॉर्डर बताया गया है।",
+                ]},
+                {"h": "कपड़े और कढ़ाई जो बार-बार लौटे", "paras": [
+                    "पुराने विवरणों में रेशम, ब्रोकेड, साटन और सूती कपड़े के साथ ज़री, गोटा, ज़रदोज़ी और शीशे का काम बार-बार आता है। राज-दरबारों में ज़्यादा सोने-चाँदी के धागे और रत्न लगते थे, जबकि रोज़ के घाघरे छपे या रंगे हुए सूती कपड़े के होते थे।",
+                    "बीसवीं सदी में कई जगह चोली की जगह ब्लाउज़ और छोटी कुर्ती आ गई, और दुपट्टा आधी साड़ी की तरह ओढ़ा जाने लगा। धीरे-धीरे लहंगा शादियों का आम पहनावा भी बन गया, और यही रूप आज हम सबसे ज़्यादा जानते हैं।",
+                ]},
+                {"h": "खरीदते समय इसका क्या मतलब है", "bullets": [
+                    "मौके के हिसाब से घेर चुनें: संगीत में नाचने के लिए चौड़ा कलीदार घेर ठीक रहता है, जबकि लंबी बैठक वाली शादी में सीधा कट आसान रहता है।",
+                    "भारी ज़रदोज़ी या गोटे का बॉर्डर रिच दिखता है पर वज़न बढ़ाता है। बॉर्डर और अस्तर के बारे में प्रोडक्ट डिस्क्रिप्शन पढ़ें, और सोचें कि इसे घंटों संभालना पड़ेगा।",
+                    "दिन के फंक्शन और बार-बार पहनने के लिए कॉटन या हल्का प्रिंटेड लहंगा समझदारी का चुनाव है। ब्रोकेड और सिल्क मुख्य मौकों के लिए रखें।",
+                    "कमर देखें: नाड़े वाली कमर साइज़ में थोड़ी छूट देती है, जबकि फिक्स्ड बैंड के लिए साइज़ चार्ट से सही नाप लेना ज़रूरी है।",
+                ]},
+            ],
+            "faq": [
+                ("क्या लहंगा और घाघरा एक ही हैं?", "दोनों करीबी रिश्तेदार हैं, यानी लंबे घेरदार घाघरे। इलाके और कट के हिसाब से नाम बदलते हैं, और दुकानें अक्सर दोनों नाम ढीले-ढाले ढंग से इस्तेमाल करती हैं।"),
+                ("किस स्टाइल का लहंगा पहनकर नाचना आसान है?", "चौड़े घेर वाला कलीदार स्टाइल चलने-नाचने की जगह देता है। देख लें कि अस्तर मुलायम हो और बहुत भारी न हो।"),
+                ("क्या लहंगा एक से ज़्यादा बार पहन सकते हैं?", "हाँ। कॉटन या सिल्क-ब्लेंड का सादा लहंगा अलग ब्लाउज़ और दुपट्टे के साथ पहना जा सकता है, जिससे उसे दोहराना आसान हो जाता है।"),
+            ],
+        },
+    },
+    {
+        "slug": "get-the-look-bollywood-chiffon-saree",
+        "date": "2026-12-19", "cat": "saree", "photo": "cat-saree",
+        "links": [("Chiffon sarees", "शिफॉन साड़ी", "chiffon saree for women"),
+                  ("Matching saree blouses", "मैचिंग साड़ी ब्लाउज़", "readymade saree blouse for women"),
+                  ("Saree shapewear and petticoats", "साड़ी पेटीकोट और शेपवियर", "saree shapewear petticoat for women")],
+        "related": ["saree-for-beginners", "saree-comfort-all-day-wedding", "saree-blouse-fit-neck-sleeve-guide", "fabric-guide-cotton-rayon-georgette"],
+        "en": {
+            "title": "Get the look: the classic Hindi-film chiffon saree, on a budget",
+            "label": "Get the look",
+            "desc": "Recreate the flowing chiffon saree look from classic Hindi films: tone-on-tone colour, easy draping, the right blouse and jewellery, and how to stay comfortable in the cold.",
+            "card": "Flowing chiffon, one colour, simple styling: how to recreate the film-saree look.",
+            "intro": [
+                "Chiffon sarees have a long place in Hindi cinema. Writers on film costume point to the 1980s and 1990s, with films such as Mr. India (1987) and Chandni (1989), as the time when flowing chiffon sarees became a big part of the screen look.",
+                "You do not need a film budget to get this feeling. It comes down to a light fabric, one clear colour and simple styling. Here is how to recreate it for a function or a party, with our tips on keeping it practical in winter.",
+            ],
+            "sections": [
+                {"h": "What makes the look", "bullets": [
+                    "Fabric: A light, flowing chiffon that moves when you walk. Georgette gives a similar drape and is a little easier to handle.",
+                    "Colour: Tone on tone. A museum write-up on the 1987 film describes a blue saree worn with a matching blue blouse and bindi, and that single-colour idea is the easiest part to copy.",
+                    "Blouse: Keep it simple and fitted, in the same colour or a close shade. A well-fitting plain blouse lets the saree do the talking.",
+                    "Jewellery: Small studs or light jhumkas, and a bindi in a matching colour. Skip heavy sets, because the look is about softness.",
+                ]},
+                {"h": "How to wear it so it stays in place", "bullets": [
+                    "Chiffon is slippery. Wear a snug petticoat in a matching colour, and use safety pins at the shoulder, the waist tuck and along the pleats.",
+                    "Do the pleats a little smaller than you would for cotton, and pin each one lightly so they do not spread.",
+                    "Let the pallu fall loose over one shoulder for the flowing look, but pin it at the shoulder so it stays put when you move.",
+                    "Wear the shoes you plan to use while draping, so the hem does not drag on the floor.",
+                ]},
+                {"h": "Making it work in winter", "paras": [
+                    "Chiffon is thin, so for a cold evening add layers that do not spoil the line: a fitted full-sleeve blouse, a plain or embroidered shawl in a matching colour, or a thin thermal worn under the blouse. Keep the colours close so the single-colour look is not broken.",
+                    "Our shawl and saree styling guide has more ideas for draping a shawl with a saree.",
+                ]},
+                {"h": "A simple shopping list", "bullets": [
+                    "One chiffon or georgette saree in a solid colour you like, with a matching blouse piece or a ready-made blouse.",
+                    "A petticoat in the same shade, and shapewear if you want a smooth line.",
+                    "A pack of safety pins and a pair of small earrings.",
+                    "A shawl or wrap in a matching or neutral colour for winter evenings.",
+                ]},
+            ],
+            "faq": [
+                ("Is chiffon or georgette easier for a first-timer?", "Georgette is a bit heavier and holds pleats better, so many beginners find it easier. Chiffon is lighter and more flowing but needs more pinning."),
+                ("Which colour is best for this look?", "Any single colour works, as long as the blouse and saree are in the same or a very close shade. Pick the colour that suits your skin tone and the event."),
+                ("Can I wear a chiffon saree in winter?", "Yes, with layers: a full-sleeve blouse, a thermal underneath and a shawl in a matching colour keep you warm without losing the look."),
+            ],
+        },
+        "hi": {
+            "title": "गेट द लुक: हिंदी फ़िल्मों वाली क्लासिक शिफॉन साड़ी, कम बजट में",
+            "label": "गेट द लुक",
+            "desc": "हिंदी फ़िल्मों की बहती हुई शिफॉन साड़ी का लुक कैसे बनाएँ: एक रंग, आसान ड्रेप, सही ब्लाउज़ और ज्वेलरी, और सर्दी में आराम कैसे रखें।",
+            "card": "बहता शिफॉन, एक रंग, सादी स्टाइलिंग: फ़िल्मी साड़ी का लुक कैसे बनाएँ।",
+            "intro": [
+                "हिंदी सिनेमा में शिफॉन साड़ी की अपनी जगह रही है। फ़िल्म कॉस्ट्यूम पर लिखने वाले 1980 और 1990 के दशक को, और मिस्टर इंडिया (1987) और चाँदनी (1989) जैसी फ़िल्मों को, वो दौर बताते हैं जब बहती शिफॉन साड़ी स्क्रीन के लुक का बड़ा हिस्सा बनी।",
+                "ये एहसास पाने के लिए फ़िल्मी बजट नहीं चाहिए। बात बस हल्के कपड़े, एक साफ़ रंग और सादी स्टाइलिंग की है। यहाँ बताया है कि किसी फंक्शन या पार्टी के लिए इसे कैसे बनाएँ, और सर्दी में इसे आरामदायक कैसे रखें।",
+            ],
+            "sections": [
+                {"h": "लुक किससे बनता है", "bullets": [
+                    "कपड़ा: हल्का, बहता हुआ शिफॉन जो चलने पर लहराए। जॉर्जेट भी ऐसा ही ड्रेप देता है और संभालना थोड़ा आसान है।",
+                    "रंग: टोन-ऑन-टोन। 1987 की फ़िल्म पर एक म्यूज़ियम लेख में नीली साड़ी के साथ मैचिंग नीले ब्लाउज़ और बिंदी का ज़िक्र है, और एक ही रंग का ये आइडिया कॉपी करना सबसे आसान है।",
+                    "ब्लाउज़: सादा और फिटेड रखें, उसी रंग या बहुत मिलते शेड में। अच्छी फिटिंग वाला सादा ब्लाउज़ साड़ी को चमकने देता है।",
+                    "ज्वेलरी: छोटे स्टड या हल्के झुमके, और मैचिंग रंग की बिंदी। भारी सेट छोड़ दें, क्योंकि ये लुक कोमलता का है।",
+                ]},
+                {"h": "ऐसे पहनें कि टिकी रहे", "bullets": [
+                    "शिफॉन फिसलता है। मैचिंग रंग का कसा हुआ पेटीकोट पहनें, और कंधे, कमर के खोंसे हुए हिस्से और प्लीट्स पर सेफ़्टी पिन लगाएँ।",
+                    "प्लीट्स कॉटन के मुक़ाबले थोड़ी छोटी बनाएँ, और हर प्लीट में हल्की-सी पिन लगा दें ताकि वो फैले नहीं।",
+                    "बहते लुक के लिए पल्लू एक कंधे पर खुला छोड़ें, पर कंधे पर पिन ज़रूर लगाएँ ताकि चलने में न खिसके।",
+                    "ड्रेप करते समय वही फुटवियर पहनें जो पहनने वाली हैं, ताकि हेम ज़मीन पर न घिसे।",
+                ]},
+                {"h": "सर्दी में कैसे निभाएँ", "paras": [
+                    "शिफॉन पतला होता है, इसलिए ठंडी शाम के लिए ऐसी लेयर जोड़ें जो लाइन न बिगाड़े: फिटेड फुल-स्लीव ब्लाउज़, मैचिंग रंग की सादी या कढ़ाई वाली शॉल, या ब्लाउज़ के नीचे पतला थर्मल। रंग पास-पास रखें ताकि एक रंग वाला लुक न टूटे।",
+                    "साड़ी के साथ शॉल कैसे ओढ़ें, इसके और आइडिया हमारी शॉल और साड़ी स्टाइलिंग गाइड में हैं।",
+                ]},
+                {"h": "खरीदारी की सरल सूची", "bullets": [
+                    "पसंद के सॉलिड रंग में एक शिफॉन या जॉर्जेट साड़ी, मैचिंग ब्लाउज़ पीस या रेडीमेड ब्लाउज़ के साथ।",
+                    "उसी शेड का पेटीकोट, और चिकनी लाइन चाहिए तो शेपवियर।",
+                    "सेफ़्टी पिन का पैक और छोटे झुमके की एक जोड़ी।",
+                    "सर्दी की शामों के लिए मैचिंग या न्यूट्रल रंग की शॉल।",
+                ]},
+            ],
+            "faq": [
+                ("पहली बार के लिए शिफॉन आसान है या जॉर्जेट?", "जॉर्जेट थोड़ा भारी होता है और प्लीट्स बेहतर पकड़ता है, इसलिए कई शुरुआती लोगों को आसान लगता है। शिफॉन हल्का और ज़्यादा बहता है पर उसमें ज़्यादा पिन लगानी पड़ती हैं।"),
+                ("इस लुक के लिए कौन-सा रंग सबसे अच्छा है?", "कोई भी एक रंग चलता है, बशर्ते ब्लाउज़ और साड़ी एक ही या बहुत मिलते शेड में हों। वो रंग चुनें जो आपकी स्किन टोन और मौके पर सूट करे।"),
+                ("क्या सर्दी में शिफॉन साड़ी पहन सकते हैं?", "हाँ, लेयर के साथ: फुल-स्लीव ब्लाउज़, नीचे थर्मल और मैचिंग रंग की शॉल से गर्माहट भी रहती है और लुक भी।"),
+            ],
+        },
+    },
 ]
