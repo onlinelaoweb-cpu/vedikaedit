@@ -2591,4 +2591,170 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "jutti-mojari-history-ancient-to-modern",
+        "date": "2026-12-20", "cat": "jutti", "photo": "cat-jutti",
+        "links": [("Embroidered juttis for women", "कढ़ाई वाली जूती", "embroidered jutti for women"),
+                  ("Rajasthani mojari for women", "राजस्थानी मोजड़ी", "mojari for women"),
+                  ("Juttis to wear with kurta sets", "कुर्ता सेट के साथ जूती", "jutti for women ethnic wear")],
+        "related": ["jutti-size-fit-break-in", "winter-footwear-with-ethnic-wear", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "History of the jutti and mojari: from village leatherwork to everyday ethnic footwear",
+            "label": "Fashion history",
+            "desc": "Where the jutti, mojari and khussa come from, how Punjab and Rajasthan names differ, why they have no left or right foot, and what this means when you buy a pair.",
+            "card": "Jutti, mojari, khussa: one shoe family, many names. Its story and how to buy well.",
+            "intro": [
+                "The jutti is one of the few pieces of footwear that looks right with a kurta, a saree, a lehenga and even jeans. It is also one of the oldest handmade shoe traditions still being sold today.",
+                "Writers do not agree on an exact start date, so we do not give one. What they do agree on is the region, the craft and the way the shoe is made, and that is enough to help you buy a better pair.",
+            ],
+            "sections": [
+                {"h": "One shoe family, many names", "paras": [
+                    "In Punjab (on both sides of the border) the shoe is called a jutti. Elsewhere in India it is often called a mojari, which is the name most associated with Rajasthan, and in Pakistan the name khussa is used. A craft write-up on the Jodhpur mojari treats these as one shoe under different regional names, while other writers list small differences in style.",
+                    "A shared detail across sources: the traditional shoe has no separate left and right. Both shoes are cut the same and soften to your feet with wear.",
+                ]},
+                {"h": "From daily necessity to ornament", "paras": [
+                    "A Sahapedia article on the Jodhpur mojari describes it as a daily necessity in rural Rajasthan, worn by both men and women, made by cobblers called mochis. The same article says the simple mojari became highly ornamental in the Mughal period.",
+                    "Wikipedia says the gold and silver thread embroidery on juttis was inspired by royalty in the subcontinent. It also names Amritsar and Patiala as known centres for the heavily embroidered tilla jutti. Another popular article notes that real gold and silver thread was used in the times of kings and queens, which is why embroidered juttis still look festive today.",
+                ]},
+                {"h": "How a traditional pair is made", "bullets": [
+                    "Leather: The Sahapedia article describes mojaris at Patodi in Rajasthan made from camel, goat, cow and buffalo leather, with a tougher buffalo-leather sole.",
+                    "Two halves: The upper is embroidered by hand, often by women, while the leather cutting and stitching are done separately. A hand-embroidered pair can take days to make.",
+                    "Embroidery: Thread work, beads and in some places mirrors or small decorations are used. Gold or silver thread is used for custom or special pieces.",
+                    "Today: Modern pairs add rubber or cushioned soles and backless styles for comfort, but the leather-and-embroidery look is still the base.",
+                ]},
+                {"h": "What this means when you buy a pair", "bullets": [
+                    "Expect a break-in. A shoe with no left or right and a firm leather upper needs a few short wears before it softens. See our jutti size and break-in guide.",
+                    "Buy a size where the toe has a little room. Leather stretches a little but does not shrink back.",
+                    "Heavy embroidery goes best with plain outfits, and plain juttis go with a printed or embroidered kurta set. Let one of the two be the star.",
+                    "Read the description for the upper and sole material. Cushioned or rubber soles are easier for long walks than a thin leather sole.",
+                    "Keep them dry. Leather and thread work do not like water, so store them in a cloth bag away from damp.",
+                ]},
+            ],
+            "faq": [
+                ("Is a jutti the same as a mojari?", "They are very close. Jutti is the usual name in Punjab and mojari the usual name in Rajasthan and many other places. The shapes vary slightly, and shops often use the names loosely."),
+                ("Why do juttis not have a left and right foot?", "Traditional juttis are made in one shape for both feet, and the leather moulds to your feet as you wear them. Some modern pairs are made with a left and right."),
+                ("Can I wear juttis in winter?", "Yes. Wear them with thin socks if you can, or choose a closed-toe style. Check our winter footwear guide for ideas."),
+            ],
+        },
+        "hi": {
+            "title": "जूती और मोजड़ी का इतिहास: गाँव के चमड़े के काम से रोज़ के एथनिक फुटवियर तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "जूती, मोजड़ी और खुस्सा कहाँ से आए, पंजाब और राजस्थान के नाम में क्या फ़र्क है, इनमें दायाँ-बायाँ पैर क्यों नहीं होता, और खरीदते समय ये जानकारी कैसे काम आती है।",
+            "card": "जूती, मोजड़ी, खुस्सा: एक ही जूते के कई नाम। इसकी कहानी और खरीदने के आसान टिप्स।",
+            "intro": [
+                "जूती उन गिने-चुने फुटवियर में से है जो कुर्ते, साड़ी, लहंगे और यहाँ तक कि जींस के साथ भी अच्छी लगती है। ये हाथ से बनने वाली सबसे पुरानी जूता-परंपराओं में से भी एक है जो आज भी बिकती है।",
+                "इसकी शुरुआत की पक्की तारीख़ पर लिखने वाले एकमत नहीं हैं, इसलिए हम कोई तारीख़ नहीं दे रहे। जिस पर सब सहमत हैं वो इलाका, कारीगरी और बनाने का तरीका है, और बेहतर जोड़ी चुनने के लिए इतना काफ़ी है।",
+            ],
+            "sections": [
+                {"h": "एक जूते के कई नाम", "paras": [
+                    "पंजाब में (सीमा के दोनों तरफ़) इसे जूती कहते हैं। भारत में बाकी जगह इसे अक्सर मोजड़ी कहा जाता है, जो राजस्थान से जुड़ा नाम है, और पाकिस्तान में खुस्सा नाम चलता है। जोधपुर की मोजड़ी पर एक क्राफ़्ट लेख इन्हें अलग इलाकाई नामों वाला एक ही जूता मानता है, जबकि कुछ और लेखक स्टाइल के छोटे फ़र्क गिनाते हैं।",
+                    "एक बात जो सभी स्रोतों में मिलती है: पारंपरिक जूते में अलग दायाँ और बायाँ नहीं होता। दोनों पैर का जूता एक ही कट में बनता है और पहनते-पहनते आपके पैर के अनुसार ढल जाता है।",
+                ]},
+                {"h": "रोज़ की ज़रूरत से सजावट तक", "paras": [
+                    "सहपीडिया के एक लेख में जोधपुर की मोजड़ी को ग्रामीण राजस्थान की रोज़ की ज़रूरत बताया गया है, जिसे औरत-मर्द दोनों पहनते थे और जिसे मोची बनाते थे। उसी लेख के अनुसार मुग़ल दौर में सादी मोजड़ी बहुत सजावटी हो गई।",
+                    "विकिपीडिया के अनुसार जूतियों पर सोने-चाँदी के धागे की कढ़ाई उपमहाद्वीप के राजसी ठाठ से प्रेरित है, और भारी कढ़ाई वाली तिल्ला जूती के लिए अमृतसर और पटियाला के नाम लिए गए हैं। एक और लोकप्रिय लेख में लिखा है कि राजा-रानियों के समय असली सोने-चाँदी के धागे इस्तेमाल होते थे, इसीलिए कढ़ाई वाली जूतियाँ आज भी त्योहारी लगती हैं।",
+                ]},
+                {"h": "पारंपरिक जोड़ी कैसे बनती है", "bullets": [
+                    "चमड़ा: सहपीडिया लेख के अनुसार राजस्थान के पाटोदी में मोजड़ी ऊँट, बकरी, गाय और भैंस के चमड़े से बनती है, और तला भैंस के मज़बूत चमड़े का होता है।",
+                    "दो हिस्से: ऊपरी हिस्से की कढ़ाई हाथ से होती है, अक्सर औरतें करती हैं, जबकि चमड़े की कटाई-सिलाई अलग से होती है। हाथ की कढ़ाई वाली एक जोड़ी बनने में कई दिन लग सकते हैं।",
+                    "कढ़ाई: धागे का काम, मोती-मनके, और कुछ जगह शीशे या छोटी सजावट होती है। सोने या चाँदी का धागा खास या कस्टम ऑर्डर में लगता है।",
+                    "आज: नई जोड़ियों में रबर या कुशन वाले तले और बिना एड़ी की पट्टी वाले स्टाइल मिलते हैं, पर चमड़े और कढ़ाई का लुक वही है।",
+                ]},
+                {"h": "खरीदते समय इसका क्या मतलब है", "bullets": [
+                    "थोड़ा ढलने का समय दें। दायाँ-बायाँ अलग न होने वाली और सख़्त चमड़े की जूती को नरम होने में कुछ छोटे वियर लगते हैं। हमारी जूती साइज़ और ब्रेक-इन गाइड देखें।",
+                    "ऐसा साइज़ लें जिसमें पंजे के पास थोड़ी जगह हो। चमड़ा थोड़ा खिंचता है पर वापस सिकुड़ता नहीं।",
+                    "भारी कढ़ाई वाली जूती सादे कपड़ों पर जँचती है, और सादी जूती प्रिंटेड या कढ़ाई वाले कुर्ता सेट पर। दोनों में से एक को ही सितारा रखें।",
+                    "डिस्क्रिप्शन में ऊपरी हिस्से और तले का मटेरियल पढ़ें। लंबे चलने के लिए कुशन या रबर का तला पतले चमड़े के तले से आसान रहता है।",
+                    "इन्हें सूखा रखें। चमड़ा और धागे का काम पानी से खराब होते हैं, इसलिए कपड़े की थैली में नमी से दूर रखें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या जूती और मोजड़ी एक ही चीज़ है?", "दोनों बहुत करीबी हैं। पंजाब में जूती और राजस्थान व कई और जगह मोजड़ी नाम ज़्यादा चलता है। आकार में थोड़ा फ़र्क हो सकता है, और दुकानें नाम ढीले-ढाले इस्तेमाल करती हैं।"),
+                ("जूती में दायाँ-बायाँ पैर क्यों नहीं होता?", "पारंपरिक जूतियाँ दोनों पैरों के लिए एक ही आकार में बनती हैं, और चमड़ा पहनते हुए आपके पैर के अनुसार ढल जाता है। कुछ नई जोड़ियाँ दायाँ-बायाँ अलग भी बनती हैं।"),
+                ("क्या सर्दी में जूती पहन सकते हैं?", "हाँ। हो सके तो पतले मोज़े के साथ पहनें, या बंद पंजे वाला स्टाइल चुनें। और आइडिया के लिए हमारी विंटर फुटवियर गाइड देखें।"),
+            ],
+        },
+    },
+    {
+        "slug": "lohri-makar-sankranti-outfit-ideas",
+        "date": "2026-12-20", "cat": "jacket", "photo": "cat-jacket",
+        "links": [("Kurti sets for winter festivals", "सर्दी के त्योहार के लिए कुर्ती सेट", "winter kurti set for women"),
+                  ("Warm jackets and shrugs for women", "महिलाओं के लिए गर्म जैकेट और श्रग", "jacket shrug for women winter"),
+                  ("Juttis for ethnic wear", "एथनिक वियर के लिए जूती", "jutti for women")],
+        "related": ["winter-footwear-with-ethnic-wear", "how-to-style-shawl-with-suit-saree", "winter-sangeet-outfit-easy-to-dance", "woollen-kurti-buying-guide"],
+        "en": {
+            "title": "Lohri and Makar Sankranti outfit ideas: warm, easy and festive",
+            "label": "Style notes",
+            "desc": "What to wear for Lohri, Makar Sankranti, Pongal and kite-flying in mid-January: warm kurti sets, layers, bonfire-safe fabrics, comfortable footwear and simple jewellery.",
+            "card": "Bonfire evenings and rooftop kites: easy festive outfits that keep you warm.",
+            "intro": [
+                "Lohri, Makar Sankranti, Pongal and Uttarayan all fall around mid-January, and the exact day varies by state and calendar. For 2027, sources we checked list dates between 14 and 17 January depending on the festival and region, so check your local calendar.",
+                "The weather is cold, the plans are outdoors, and the outfit still has to look festive. Here is a plain guide to dressing for it.",
+            ],
+            "sections": [
+                {"h": "What the day usually involves", "paras": [
+                    "In Punjab, Lohri is an evening bonfire with songs and food offered to the fire. In Gujarat, Uttarayan means kite flying from the rooftop, and in Maharashtra people exchange til-gul (sesame and jaggery sweets). In the south, Pongal is cooked and celebrated at home. Your outfit should suit the plan: standing around a fire, climbing stairs to a terrace, or sitting for a family meal.",
+                ]},
+                {"h": "Outfit ideas that work", "bullets": [
+                    "Warm kurti set: A full-sleeve kurta with straight pants or palazzo and a dupatta. Choose a thicker fabric for the evening, and a warm colour such as mustard, maroon or deep green.",
+                    "Kurti with a jacket: A plain or quilted jacket over a printed kurti gives you a warm layer you can remove indoors.",
+                    "Saree with a shawl: For a family function, a cotton-silk or a soft saree with a full-sleeve blouse and a shawl works well. Our shawl styling guide has draping ideas.",
+                    "Co-ord set: A woollen or knit co-ord with a long shrug is easy for travel and for sitting on the floor.",
+                ]},
+                {"h": "Staying safe around a bonfire", "bullets": [
+                    "Avoid long, loose, very light synthetic dupattas right next to the fire. Pin or tuck the dupatta, or wear a stole around your shoulders instead.",
+                    "Keep a little distance from the flames and keep children and loose fabric away from the fire.",
+                    "Cotton and wool blends are a safer everyday choice than thin synthetic fabric near a flame, though no fabric is safe if it touches fire.",
+                ]},
+                {"h": "Feet, hands and jewellery", "bullets": [
+                    "Footwear: Closed juttis with thin socks, or flat shoes, are better than heels on a terrace or on uneven ground.",
+                    "Kite flying: Wear a close-fitting sleeve and keep the dupatta tied back. Loose ends can catch in the string.",
+                    "Jewellery: Light jhumkas or studs are comfortable. Avoid long, dangling pieces that can catch in a shawl or scarf.",
+                    "Add a woollen cap or scarf in a matching colour for the evening.",
+                ]},
+            ],
+            "faq": [
+                ("Which colours suit Lohri and Sankranti?", "There is no fixed rule in the sources we checked. Warm shades such as mustard, red, maroon and green look festive, and you can wear any colour you like."),
+                ("What should I wear for kite flying?", "A comfortable kurta set with a jacket, flat shoes and a dupatta tied back so it does not catch in the string."),
+                ("Can I wear a saree to a Lohri bonfire?", "Yes, but pin the pallu well and keep a safe distance from the fire. Wear a full-sleeve blouse and a shawl for warmth."),
+            ],
+        },
+        "hi": {
+            "title": "लोहड़ी और मकर संक्रांति के आउटफ़िट आइडिया: गर्म, आसान और त्योहारी",
+            "label": "स्टाइल नोट्स",
+            "desc": "जनवरी के बीच में लोहड़ी, मकर संक्रांति, पोंगल और पतंगबाज़ी के लिए क्या पहनें: गर्म कुर्ती सेट, लेयर, अलाव के पास सुरक्षित कपड़े, आरामदायक फुटवियर और सादी ज्वेलरी।",
+            "card": "अलाव की शामें और छत पर पतंगें: गर्माहट वाले आसान त्योहारी आउटफ़िट।",
+            "intro": [
+                "लोहड़ी, मकर संक्रांति, पोंगल और उत्तरायण सब जनवरी के बीच में आते हैं, और सटीक दिन राज्य और कैलेंडर के हिसाब से बदलता है। 2027 के लिए हमने जो स्रोत देखे उनमें त्योहार और इलाके के अनुसार तारीख़ 14 से 17 जनवरी के बीच बताई गई है, इसलिए अपना स्थानीय कैलेंडर देख लें।",
+                "मौसम ठंडा होता है, प्लान बाहर के होते हैं, और आउटफ़िट फिर भी त्योहारी दिखना चाहिए। यहाँ सरल गाइड है कि कैसे तैयार हों।",
+            ],
+            "sections": [
+                {"h": "उस दिन आमतौर पर क्या होता है", "paras": [
+                    "पंजाब में लोहड़ी शाम को अलाव, गीत और आग में चढ़ावे का त्योहार है। गुजरात में उत्तरायण यानी छत से पतंग उड़ाना, और महाराष्ट्र में लोग तिल-गुल (तिल और गुड़ की मिठाई) बाँटते हैं। दक्षिण में पोंगल घर पर पकाया और मनाया जाता है। आउटफ़िट प्लान के हिसाब से चुनें: आग के पास खड़े रहना, छत की सीढ़ियाँ चढ़ना, या परिवार के साथ बैठकर खाना।",
+                ]},
+                {"h": "काम के आउटफ़िट आइडिया", "bullets": [
+                    "गर्म कुर्ती सेट: फुल-स्लीव कुर्ता, सीधी पैंट या पलाज़ो और दुपट्टा। शाम के लिए मोटा कपड़ा चुनें, और सरसों, मरून या गहरे हरे जैसे गर्म रंग।",
+                    "कुर्ती के साथ जैकेट: प्रिंटेड कुर्ती पर सादी या क्विल्टेड जैकेट एक गर्म लेयर देती है जिसे घर के अंदर उतारा जा सकता है।",
+                    "शॉल के साथ साड़ी: पारिवारिक फंक्शन में कॉटन-सिल्क या मुलायम साड़ी, फुल-स्लीव ब्लाउज़ और शॉल अच्छी लगती है। ड्रेप के आइडिया हमारी शॉल स्टाइलिंग गाइड में हैं।",
+                    "को-ऑर्ड सेट: ऊनी या निट को-ऑर्ड और लंबा श्रग सफ़र में और ज़मीन पर बैठने के लिए आसान रहता है।",
+                ]},
+                {"h": "अलाव के पास सुरक्षा", "bullets": [
+                    "आग के ठीक पास लंबे, ढीले और बहुत हल्के सिंथेटिक दुपट्टे से बचें। दुपट्टे को पिन करें या खोंस लें, या उसकी जगह कंधों पर स्टोल रखें।",
+                    "लपटों से थोड़ी दूरी रखें, और बच्चों और ढीले कपड़ों को आग से दूर रखें।",
+                    "आग के पास पतले सिंथेटिक कपड़े की तुलना में कॉटन और ऊनी मिक्स रोज़ के लिए बेहतर चुनाव हैं, पर कोई भी कपड़ा आग छू जाए तो सुरक्षित नहीं होता।",
+                ]},
+                {"h": "पैर, हाथ और ज्वेलरी", "bullets": [
+                    "फुटवियर: छत पर या ऊबड़-खाबड़ ज़मीन पर हील से बेहतर है पतले मोज़े के साथ बंद जूती या फ्लैट जूते।",
+                    "पतंगबाज़ी: कसी हुई आस्तीन पहनें और दुपट्टा पीछे बाँध लें। ढीले सिरे डोर में फँस सकते हैं।",
+                    "ज्वेलरी: हल्के झुमके या स्टड आरामदायक रहते हैं। लंबे लटकने वाले पीस से बचें, वो शॉल या स्कार्फ़ में अटक सकते हैं।",
+                    "शाम के लिए मैचिंग रंग की ऊनी टोपी या स्कार्फ़ जोड़ लें।",
+                ]},
+            ],
+            "faq": [
+                ("लोहड़ी और संक्रांति के लिए कौन-से रंग अच्छे हैं?", "हमने जो स्रोत देखे उनमें कोई तय नियम नहीं मिला। सरसों, लाल, मरून और हरे जैसे गर्म शेड त्योहारी लगते हैं, और आप अपना पसंदीदा रंग पहन सकती हैं।"),
+                ("पतंग उड़ाने के लिए क्या पहनें?", "आरामदायक कुर्ता सेट, जैकेट, फ्लैट जूते और पीछे बँधा दुपट्टा, ताकि वो डोर में न फँसे।"),
+                ("क्या लोहड़ी के अलाव पर साड़ी पहन सकते हैं?", "हाँ, पर पल्लू अच्छे से पिन करें और आग से सुरक्षित दूरी रखें। गर्माहट के लिए फुल-स्लीव ब्लाउज़ और शॉल लें।"),
+            ],
+        },
+    },
 ]
