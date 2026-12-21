@@ -2757,4 +2757,162 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "jhumka-history-ancient-to-modern",
+        "date": "2026-12-21", "cat": "jhumka", "photo": "g-goldjhumka",
+        "links": [("Gold-tone jhumkas", "गोल्ड-टोन झुमके", "gold plated jhumka earrings for women"),
+                  ("Stud-and-jhumka (karnaphool style)", "कर्णफूल स्टाइल झुमके", "karnaphool jhumka earrings"),
+                  ("Ear chains for heavy jhumkas", "भारी झुमकों के लिए ईयर चेन", "ear chain support for heavy earrings")],
+        "related": ["wear-heavy-earrings-comfortably", "jhumka-without-piercing", "jewellery-according-to-neckline"],
+        "en": {
+            "title": "History of the jhumka: the bell-shaped earring from old gold to today",
+            "label": "Fashion history",
+            "desc": "What museum pieces tell us about Indian earrings and the jhumka, what karnaphool jhumka means, how heavy pairs were held up, and how to pick a pair today.",
+            "card": "Bell drops, ear flowers and hair chains: the story behind the jhumka.",
+            "intro": [
+                "A jhumka is easy to recognise: a small dome or bell that swings below the ear. It goes with a silk saree, a plain kurta and even a shirt, which is why it never really leaves the jewellery box.",
+                "You will find many confident origin stories online, and they do not agree with each other. So we stick to what museum records show, and leave the uncertain dates out.",
+            ],
+            "sections": [
+                {"h": "Earrings in India are very old", "paras": [
+                    "The Metropolitan Museum of Art in New York holds gold ear ornaments from Andhra Pradesh, made in the Satavahana period, around the 1st century BCE to the 1st century CE. The museum notes that both men and women wore earrings from childhood, and that heavy pieces stretched the earlobes.",
+                    "These are not jhumkas. They are shaped like curling tendrils. But they show how long ago Indian goldsmiths were already doing fine work for the ear, using sheet gold, wire and tiny gold granules.",
+                ]},
+                {"h": "The bell shape gets its name", "paras": [
+                    "The Met also has gold bell-shaped pieces from northern India, dated to the 18th and 19th centuries, and says this bell form is known as jhumka. Small beads hang from the rim, and the museum says they would have made a soft sound as the wearer moved.",
+                    "Another familiar name is karnaphool or karanphul jhumka. Karnaphool means a flower for the ear: a floral stud on top with a bell hanging below. The Royal Collection in Britain has a mid 19th century pair in gold with diamonds, rubies, emeralds and pearls, which it links to Odisha.",
+                ]},
+                {"h": "How heavy pieces were held up", "bullets": [
+                    "A 19th century head ornament at the Met has flower-and-bell jhumkas hanging beside the ears from a piece fixed at the top of the head.",
+                    "A heavy pair of earrings from Varanasi at the V&A museum, not bell-shaped, has strands of seed pearls and beads that were fastened to the hair to share the weight.",
+                    "Today's ear chains and hair-hook supports work on the same simple idea: the lobe should not carry everything.",
+                ]},
+                {"h": "What this means when you buy a pair", "bullets": [
+                    "Check the weight and size in the listing. A wide dome looks grand in photos but may feel heavy after an hour.",
+                    "Stud-and-jhumka designs frame the ear well. If your face is small, pick a smaller stud and bell.",
+                    "Gold-tone pairs suit silk and festive wear. Oxidised silver-look pairs suit cotton kurtas and daily outfits.",
+                    "Look at the back. A broad, firm back or push-back support helps a heavy earring sit upright.",
+                    "Most budget pairs are imitation jewellery. Keep them dry, apply perfume before you wear them, and store them separately.",
+                ]},
+            ],
+            "faq": [
+                ("Is the jhumka thousands of years old?", "Earrings in India certainly are. For the bell-shaped jhumka itself, online origin stories disagree, so we do not give a start date."),
+                ("What is a karnaphool jhumka?", "It is usually a flower-shaped stud with a bell-shaped drop below. Sellers use the name loosely, so check the photo and the measurements."),
+                ("How do I wear heavy jhumkas for a long function?", "Use ear chains or ear support patches, choose a firm back, and take the pair off for short breaks."),
+            ],
+        },
+        "hi": {
+            "title": "झुमके का इतिहास: पुराने सोने के गहनों से आज के झुमके तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "भारतीय कान के गहनों और झुमके के बारे में संग्रहालय क्या बताते हैं, कर्णफूल झुमका क्या है, भारी जोड़ी कैसे संभाली जाती थी और आज कैसे चुनें।",
+            "card": "घंटी जैसा झुमका, कर्णफूल और बालों वाली लड़ियाँ: झुमके की कहानी।",
+            "intro": [
+                "झुमका पहचानना आसान है: कान के नीचे झूलता एक छोटा गुंबद या घंटी। यह सिल्क साड़ी, सादे कुर्ते और शर्ट तक के साथ जँचता है, इसलिए गहनों के डिब्बे से कभी बाहर नहीं होता।",
+                "इंटरनेट पर इसकी शुरुआत की कई कहानियाँ पूरे भरोसे से लिखी मिलती हैं, पर वे आपस में मेल नहीं खातीं। इसलिए हम संग्रहालयों के रिकॉर्ड पर टिके रहेंगे और अनिश्चित तारीख़ें छोड़ देंगे।",
+            ],
+            "sections": [
+                {"h": "भारत में कान के गहने बहुत पुराने हैं", "paras": [
+                    "न्यूयॉर्क के मेट्रोपॉलिटन म्यूज़ियम में आंध्र प्रदेश के सोने के कर्ण-आभूषण रखे हैं, जो सातवाहन काल के हैं, लगभग ईसा पूर्व पहली सदी से ईस्वी पहली सदी तक। म्यूज़ियम के अनुसार औरत-मर्द दोनों बचपन से कान में गहने पहनते थे और भारी गहनों से कान की लौ खिंच जाती थी।",
+                    "ये झुमके नहीं हैं, इनका आकार घूमती हुई बेल जैसा है। पर इनसे पता चलता है कि भारतीय सुनार कितने पहले से सोने की पतरी, तार और बारीक दानों से कान के लिए महीन काम कर रहे थे।",
+                ]},
+                {"h": "घंटी वाला आकार और उसका नाम", "paras": [
+                    "मेट में उत्तर भारत के 18वीं-19वीं सदी के घंटी जैसे सोने के गहने भी हैं, और म्यूज़ियम बताता है कि इस घंटी वाले आकार को झुमका कहते हैं। किनारे पर छोटे मोती-दाने लटकते हैं, जो पहनने वाले के चलने पर हल्की आवाज़ करते होंगे।",
+                    "एक और जाना-पहचाना नाम है कर्णफूल झुमका। कर्णफूल यानी कान का फूल: ऊपर फूल जैसा स्टड और नीचे लटकती घंटी। ब्रिटेन के रॉयल कलेक्शन में 19वीं सदी के मध्य की सोने, हीरे, माणिक, पन्ने और मोती वाली एक जोड़ी है, जिसका संबंध ओडिशा से बताया गया है।",
+                ]},
+                {"h": "भारी गहनों का वज़न कैसे संभलता था", "bullets": [
+                    "मेट के 19वीं सदी के एक शिरोभूषण में सिर के ऊपर टिकने वाले गहने से कानों के पास फूल और घंटी वाले झुमके लटकते हैं।",
+                    "वी एंड ए म्यूज़ियम की वाराणसी की एक भारी जोड़ी (जो घंटी के आकार की नहीं है) में मोती और मनकों की लड़ियाँ हैं, जिन्हें वज़न बाँटने के लिए बालों में अटकाया जाता था।",
+                    "आज की ईयर चेन और बालों में लगने वाले सपोर्ट इसी सीधी सोच पर चलते हैं: पूरा वज़न सिर्फ़ कान की लौ पर न पड़े।",
+                ]},
+                {"h": "खरीदते समय ये कैसे काम आए", "bullets": [
+                    "लिस्टिंग में वज़न और नाप देखें। चौड़ा गुंबद फ़ोटो में शानदार लगता है, पर घंटे भर बाद भारी लग सकता है।",
+                    "स्टड के साथ झुमका कान को अच्छे से सजाता है। चेहरा छोटा हो तो छोटा स्टड और छोटी घंटी चुनें।",
+                    "गोल्ड-टोन जोड़ी सिल्क और त्योहारी कपड़ों पर जँचती है, और ऑक्सिडाइज़्ड जोड़ी सूती कुर्तों और रोज़ के पहनावे पर।",
+                    "पीछे का हिस्सा देखें। चौड़ा, मज़बूत बैक भारी झुमके को सीधा रखने में मदद करता है।",
+                    "ज़्यादातर बजट जोड़ियाँ आर्टिफ़िशियल ज्वेलरी होती हैं। इन्हें सूखा रखें, परफ़्यूम पहनने से पहले लगाएँ और अलग-अलग रखें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या झुमका हज़ारों साल पुराना है?", "भारत में कान के गहने ज़रूर बहुत पुराने हैं। घंटी वाले झुमके की शुरुआत पर कहानियाँ अलग-अलग हैं, इसलिए हम कोई तारीख़ नहीं बताते।"),
+                ("कर्णफूल झुमका क्या होता है?", "आमतौर पर फूल जैसा स्टड और उसके नीचे घंटी वाला लटकन। दुकानदार यह नाम ढीले ढंग से लगाते हैं, इसलिए फ़ोटो और नाप ज़रूर देखें।"),
+                ("लंबे फंक्शन में भारी झुमके कैसे पहनें?", "ईयर चेन या ईयर सपोर्ट पैच लगाएँ, मज़बूत बैक वाली जोड़ी चुनें और बीच-बीच में थोड़ी देर के लिए उतार दें।"),
+            ],
+        },
+    },
+    {
+        "slug": "thermals-under-kurti-suit-saree",
+        "date": "2026-12-21", "cat": "kurti", "photo": "p-pinkkurta",
+        "links": [("Thermal tops for women", "महिलाओं के थर्मल टॉप", "women thermal top full sleeve"),
+                  ("Thermal leggings for women", "थर्मल लेगिंग", "women thermal leggings bottom wear"),
+                  ("Low-neck thermal inners", "गहरे गले वाले थर्मल इनर", "women scoop neck thermal inner")],
+        "related": ["winter-office-outfit-layering-women", "woollen-kurti-buying-guide", "warm-saree-winter-wedding"],
+        "en": {
+            "title": "Thermals under kurtis, suits and sarees: stay warm without it showing",
+            "label": "Winter guide",
+            "desc": "How to choose thermal inners for kurtis, salwar suits and sarees: neckline, sleeve length, colour, fit and fabric, plus how to wash them so they keep their shape.",
+            "card": "Pick the right neckline, sleeve and colour so your thermal stays hidden.",
+            "intro": [
+                "A good thermal lets you wear your usual kurti or saree on a cold day without piling on three sweaters. The trouble starts when the neckline peeps out, the sleeve shows at the wrist or the whole outfit feels tight.",
+                "Most of this can be solved before you order, if you match the inner to the clothes you actually wear.",
+            ],
+            "sections": [
+                {"h": "Match the inner to your outfit", "bullets": [
+                    "Round or boat-neck kurti: A regular crew-neck thermal is usually fine. Check that it sits below the kurti's neckline.",
+                    "V-neck or deep neck: Choose a low scoop or V-neck inner, one step deeper than the kurti.",
+                    "Three-quarter sleeves: Pick a matching three-quarter inner, or be ready for the cuff to show.",
+                    "Churidar, pants or palazzo: Slim thermal leggings work under loose bottoms. Under a fitted churidar, try them together first.",
+                    "Saree: A thermal can replace or sit under the blouse only if neckline and sleeves stay hidden. Thermal leggings can go under the petticoat.",
+                ]},
+                {"h": "Fabric, colour and fit", "bullets": [
+                    "Fit: Close to the body but not tight. Folds and bunching show through thin kurtis.",
+                    "Colour: Under light colours, a shade close to your skin usually shows less than bright white. Dark inners suit dark outfits.",
+                    "Fabric: Read the fibre content. Cotton blends feel familiar on skin, wool blends are warmer but can itch some people, and synthetic blends dry faster.",
+                    "Thickness: A thin inner plus a shawl or jacket is easier to adjust than one very thick layer.",
+                ]},
+                {"h": "Comfort and care", "paras": [
+                    "Indoors, a warm room can make a thermal feel too much. Keep the outer layer removable, such as a shrug, shawl or jacket, so you can cool down without changing.",
+                    "Follow the care label. In general, a gentle wash, mild soap, no hard wringing and drying away from harsh heat help an inner keep its stretch. Dry it fully before folding it away.",
+                ]},
+            ],
+            "faq": [
+                ("Which thermal is best under a kurti?", "A thin, close-fitting one with a neckline and sleeves shorter or lower than the kurti's, so it stays hidden."),
+                ("Can thermals be worn all day?", "Many people do. If you feel itchy, sweaty or tight, switch to a softer or lighter fabric."),
+                ("What size should I buy?", "Use the brand's size chart with your bust, waist and hip measurements. Do not size up too much, or the folds will show."),
+            ],
+        },
+        "hi": {
+            "title": "कुर्ती, सूट और साड़ी के नीचे थर्मल: गर्म रहें और बाहर दिखे भी नहीं",
+            "label": "विंटर गाइड",
+            "desc": "कुर्ती, सलवार सूट और साड़ी के लिए थर्मल इनर कैसे चुनें: गला, आस्तीन, रंग, फ़िटिंग और कपड़ा, साथ में धोने का सही तरीका।",
+            "card": "सही गला, आस्तीन और रंग चुनें ताकि थर्मल छिपा रहे।",
+            "intro": [
+                "अच्छा थर्मल हो तो ठंड के दिन भी तीन स्वेटर लादे बिना अपनी रोज़ की कुर्ती या साड़ी पहन सकती हैं। दिक्कत तब होती है जब गला झाँकने लगे, कलाई पर आस्तीन दिखे या पूरा आउटफ़िट कसा लगे।",
+                "अगर इनर को अपने असली कपड़ों के हिसाब से चुनें, तो ज़्यादातर परेशानी ऑर्डर से पहले ही सुलझ जाती है।",
+            ],
+            "sections": [
+                {"h": "आउटफ़िट के हिसाब से इनर", "bullets": [
+                    "गोल या बोट नेक कुर्ती: साधारण क्रू-नेक थर्मल आमतौर पर चल जाता है। बस वह कुर्ती के गले से नीचे रहे।",
+                    "वी-नेक या गहरा गला: कुर्ती से थोड़ा और गहरा स्कूप या वी-नेक इनर लें।",
+                    "थ्री-फ़ोर्थ आस्तीन: इनर भी थ्री-फ़ोर्थ लें, वरना कफ़ दिखेगा।",
+                    "चूड़ीदार, पैंट या पलाज़ो: ढीले बॉटम के नीचे पतली थर्मल लेगिंग आराम से आ जाती है। फ़िट चूड़ीदार के साथ पहले पहनकर देखें।",
+                    "साड़ी: थर्मल ब्लाउज़ की जगह या उसके नीचे तभी पहनें जब गला और आस्तीन ठीक से छिपें। पेटीकोट के नीचे थर्मल लेगिंग पहन सकती हैं।",
+                ]},
+                {"h": "कपड़ा, रंग और फ़िटिंग", "bullets": [
+                    "फ़िटिंग: बदन से सटा हो पर कसा न हो। पतली कुर्ती में सिलवटें दिख जाती हैं।",
+                    "रंग: हल्के कपड़ों के नीचे चमकीले सफ़ेद से ज़्यादा स्किन के करीब वाला शेड छिपता है। गहरे कपड़ों के साथ गहरा इनर रखें।",
+                    "कपड़ा: फ़ाइबर पढ़ें। कॉटन मिक्स त्वचा पर सहज लगता है, ऊनी मिक्स ज़्यादा गर्म होता है पर कुछ लोगों को चुभ सकता है, और सिंथेटिक मिक्स जल्दी सूखता है।",
+                    "मोटाई: बहुत मोटी एक परत से बेहतर है पतला इनर और ऊपर शॉल या जैकेट।",
+                ]},
+                {"h": "आराम और देखभाल", "paras": [
+                    "घर या ऑफ़िस के गर्म कमरे में थर्मल ज़्यादा लग सकता है। ऊपर की परत ऐसी रखें जो उतर सके, जैसे श्रग, शॉल या जैकेट।",
+                    "केयर लेबल मानें। आमतौर पर हल्के हाथ से धोना, माइल्ड साबुन, ज़ोर से न निचोड़ना और तेज़ गर्मी से दूर सुखाना इनर का खिंचाव बनाए रखता है। पूरी तरह सूखने पर ही तह करके रखें।",
+                ]},
+            ],
+            "faq": [
+                ("कुर्ती के नीचे कौन-सा थर्मल सबसे अच्छा है?", "पतला और फ़िट, जिसका गला कुर्ती से गहरा और आस्तीन कुर्ती से लंबी न हो, ताकि वह छिपा रहे।"),
+                ("क्या थर्मल पूरा दिन पहन सकते हैं?", "बहुत लोग पहनते हैं। अगर खुजली, पसीना या कसाव लगे तो नरम या हल्का कपड़ा चुनें।"),
+                ("कौन-सा साइज़ लें?", "ब्रांड के साइज़ चार्ट से अपनी बस्ट, कमर और हिप का नाप मिलाएँ। बहुत बड़ा साइज़ न लें, वरना सिलवटें दिखेंगी।"),
+            ],
+        },
+    },
 ]
