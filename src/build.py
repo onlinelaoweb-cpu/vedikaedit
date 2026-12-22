@@ -60,7 +60,7 @@ def fname(lang, kind, slug=None):
     return f"{pre}{kind}.html"  # about / privacy
 
 
-def seo_head(lang, kind, slug, title, desc, crumb=None):
+def seo_head(lang, kind, slug, title, desc, crumb=None, og_img=None):
     """Canonical, hreflang, Open Graph, Twitter and JSON-LD tags. Skipped if SITE_URL is still a placeholder."""
     if "YOURDOMAIN" in SITE_URL:
         return ""
@@ -69,7 +69,7 @@ def seo_head(lang, kind, slug, title, desc, crumb=None):
         return SITE_URL + "/" if f == "index.html" else f"{SITE_URL}/{f}"
     me, en_u, hi_u = url(fname(lang, kind, slug)), url(en_f), url(hi_f)
     loc, alt = ("en_IN", "hi_IN") if lang == "en" else ("hi_IN", "en_IN")
-    img = f"{SITE_URL}/og-image.png"
+    img = f"{SITE_URL}/{og_img}" if og_img else f"{SITE_URL}/og-image.png"  # og_img: 1200x630 file path, e.g. photos/x-og.jpg
     h = (f'<link rel="canonical" href="{escq(me)}">\n'
          f'<link rel="alternate" hreflang="en" href="{escq(en_u)}">\n'
          f'<link rel="alternate" hreflang="hi" href="{escq(hi_u)}">\n'
@@ -209,6 +209,8 @@ def gcard_thumb(slug, alt):
     n = PHOTO_OF.get(slug)
     return f'<span class="gthumb">{photo_img(n, alt)}</span>' if n else ""
 PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash). Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash)। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
+# For articles with "photo_note": "illustrative" (own images, not from Unsplash).
+PHOTO_NOTE_ILLUS = {"en": "Illustrative image. Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए तस्वीर। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
 
 PICK_CSS = """
   .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; padding-block: 24px 16px; }
@@ -568,10 +570,10 @@ def bullet_html(text):
     return f"<li>{esc(text)}</li>"
 
 
-def document(lang, title, desc, body, extra_head="", kind=None, slug=None):
+def document(lang, title, desc, body, extra_head="", kind=None, slug=None, og_img=None):
     assert len(desc) <= 175, (title, len(desc))
     if kind:
-        extra_head = seo_head(lang, kind, slug, title, desc) + extra_head
+        extra_head = seo_head(lang, kind, slug, title, desc, og_img=og_img) + extra_head
     full = f"{title} | The Vedika Edit"
     page_title = full if len(full) <= 62 else title
     return f"""<!doctype html>
@@ -956,6 +958,10 @@ def article_page(a, lang):
         if s.get("bullets"):
             inner += '<ul class="checklist">' + "".join(bullet_html(x) for x in s["bullets"]) + "</ul>"
         parts.append(f"<section><h2>{esc(s['h'])}</h2>{inner}</section>")
+    note = PHOTO_NOTE_ILLUS[lang] if a.get("photo_note") == "illustrative" else PHOTO_NOTE[lang]
+    # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
+    for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
+        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang])}<figcaption>{note}</figcaption></figure>')
     picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
     if picks:
         cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)
@@ -977,16 +983,16 @@ def article_page(a, lang):
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"],
            "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "en-IN" if lang == "en" else "hi",
            "author": {"@type": "Organization", "name": "The Vedika Edit team"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
-           "mainEntityOfPage": page_url},
+           "mainEntityOfPage": page_url, **({"image": f"{SITE_URL}/{a['og']}"} if a.get("og") else {})},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faq"]]}]
     extra = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in ld)
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a> &rsaquo; {esc(t["title"])}'
     body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["pub"]}: {_pub(lang, a["date"])}')
             + '\n<main class="inner"><article class="article">\n'
-            + f'<figure class="gphoto">{photo_img(a["photo"], t["title"], eager=True)}<figcaption>{PHOTO_NOTE[lang]}</figcaption></figure>\n'
+            + f'<figure class="gphoto">{photo_img(a["photo"], t.get("photo_alt", t["title"]), eager=True)}<figcaption>{note}</figcaption></figure>\n'
             + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
-    return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"])
+    return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"], og_img=a.get("og"))
 
 
 def blog_page(lang):

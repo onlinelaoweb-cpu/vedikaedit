@@ -11,6 +11,8 @@
 #    (mehndi/haldi/sangeet topics), p-redlehenga (also a product), p-floralshirt (also a product). Never reuse the same photo for two articles.
 #  - "links": (EN label, HI label, Amazon search query). Tag is added automatically.
 #  - "related": slugs of other articles (optional). "date": ISO publish date.
+#  - Optional: "photo_note": "illustrative" (caption for our own images), "og": "photos/<name>-og.jpg" (1200x630 share image),
+#    "body_photos": [{"photo", "after": section index, "alt": {"en","hi"}}], per-language "photo_alt".
 #
 # PINTEREST COMMUNITY GUIDELINES (vedikaedit.in is blocked there; keep the whole site within them):
 #  - Original content that adds real value. No thin, repetitive or filler pages.
@@ -2917,13 +2919,18 @@ ARTICLES = [
     },
     {
         "slug": "dupatta-history-ancient-to-modern",
-        "date": "2026-12-22", "cat": "kurti", "photo": "p-pinksuit",
+        "date": "2026-12-22", "cat": "kurti", "photo": "dupatta-palace",
+        "photo_note": "illustrative", "og": "photos/dupatta-palace-og.jpg",
+        "body_photos": [{"photo": "dupatta-table", "after": 1,
+                         "alt": {"en": "Folded Banarasi zari and phulkari dupattas on a carved wooden table",
+                                 "hi": "नक्काशीदार लकड़ी की मेज़ पर तह किए हुए बनारसी ज़री और फुलकारी दुपट्टे"}}],
         "links": [("Phulkari dupattas for women", "फुलकारी दुपट्टा", "phulkari dupatta for women"),
                   ("Bandhani dupattas for women", "बांधनी दुपट्टा", "bandhani dupatta for women"),
                   ("Dupattas to pair with a kurta set", "कुर्ता सेट के साथ दुपट्टा", "dupatta for women kurta set")],
         "related": ["saree-history-ancient-to-modern", "plain-kurta-set-four-ways", "lehenga-history-ancient-to-modern"],
         "en": {
             "title": "History of the dupatta: from an ancient shoulder cloth to today's style piece",
+            "photo_alt": "Woman in a maroon zari dupatta in a carved sandstone palace courtyard",
             "label": "Fashion history",
             "desc": "Where the dupatta, chunni and odhni come from, what phulkari and bandhani add, how it is worn, and what this means when you pick one for your outfit.",
             "card": "Dupatta, chunni, odhni: a short history and how to choose one that lifts your outfit.",
@@ -2962,6 +2969,7 @@ ARTICLES = [
         },
         "hi": {
             "title": "दुपट्टे का इतिहास: प्राचीन कंधे के कपड़े से आज के स्टाइल पीस तक",
+            "photo_alt": "नक्काशीदार बलुआ पत्थर के महल के आँगन में मैरून ज़री दुपट्टा ओढ़े एक महिला",
             "label": "फ़ैशन इतिहास",
             "desc": "दुपट्टा, चुन्नी और ओढ़नी कहाँ से आए, फुलकारी और बांधनी इसमें क्या जोड़ते हैं, इसे कैसे ओढ़ा जाता है, और अपने आउटफ़िट के लिए चुनते समय ये जानकारी कैसे काम आती है।",
             "card": "दुपट्टा, चुन्नी, ओढ़नी: छोटा-सा इतिहास और अपने आउटफ़िट के लिए सही दुपट्टा चुनने के टिप्स।",
