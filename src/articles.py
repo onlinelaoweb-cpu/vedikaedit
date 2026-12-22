@@ -2915,4 +2915,174 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "dupatta-history-ancient-to-modern",
+        "date": "2026-12-22", "cat": "kurti", "photo": "p-pinksuit",
+        "links": [("Phulkari dupattas for women", "फुलकारी दुपट्टा", "phulkari dupatta for women"),
+                  ("Bandhani dupattas for women", "बांधनी दुपट्टा", "bandhani dupatta for women"),
+                  ("Dupattas to pair with a kurta set", "कुर्ता सेट के साथ दुपट्टा", "dupatta for women kurta set")],
+        "related": ["saree-history-ancient-to-modern", "plain-kurta-set-four-ways", "lehenga-history-ancient-to-modern"],
+        "en": {
+            "title": "History of the dupatta: from an ancient shoulder cloth to today's style piece",
+            "label": "Fashion history",
+            "desc": "Where the dupatta, chunni and odhni come from, what phulkari and bandhani add, how it is worn, and what this means when you pick one for your outfit.",
+            "card": "Dupatta, chunni, odhni: a short history and how to choose one that lifts your outfit.",
+            "intro": [
+                "A plain kurta set can look finished or unfinished depending on one piece of cloth: the dupatta. It is one of the most worn garments in India, and one of the least explained.",
+                "Historians do not agree on a single start date or place, so we leave out exact years. What the sources do agree on is the likely ancestry, the regional names and the crafts, and that is enough to help you choose better.",
+            ],
+            "sections": [
+                {"h": "Where the word and the garment come from", "paras": [
+                    "Wikipedia explains the word as coming from Sanskrit du (two) and patta (a strip of cloth), a shawl of doubled cloth. It says the dupatta is believed to have developed from the ancient uttariya, an upper cloth mentioned in Sanskrit and Pali literature, though the exact period is unknown. A fashion retailer's blog instead links it to long scarves seen on Indus Valley sculptures. These two accounts do not match, so treat the origin as open.",
+                    "The same Wikipedia page says fine, almost see-through muslin dupattas suggest the garment existed in South Asia before the Mughals, and that men also wore dupattas, for example in 18th-century Mughal courts.",
+                ]},
+                {"h": "Many names, many ways to wear it", "paras": [
+                    "Depending on region and language it is called dupatta, chunni, chunari or odhni. Odhni is the usual word in Rajasthan and Gujarat, where it goes with the ghagra choli, while the chunni is common with the Punjabi suit.",
+                    "It has been worn over one shoulder, draped across the chest in a U or V, tucked at the waist over a skirt, or pulled over the head. A head and face covering is called a ghoonghat, and new brides traditionally wore one. Sikh women, Wikipedia notes, traditionally wore the chunni in place of a turban.",
+                ]},
+                {"h": "Two crafts you will see on dupattas", "bullets": [
+                    "Phulkari (Punjab): the name means flower work. The Philadelphia Museum of Art describes it as embroidery on handspun, handwoven cotton called khaddar, using silk thread and mainly the darning stitch (straight stitches in parallel rows). Its pieces were shawls, veils and other cloths, and it was part of a dowry. Bagh is the dense, geometric style that covers the whole cloth.",
+                    "Bandhani (Gujarat and Rajasthan): cloth is pinched into tiny points, tied with thread and then dyed, so the tied spots stay as dots. The AIACA craft note and Wikipedia agree on this method and the two states. Sources give different early dates for it, so we do not quote one.",
+                    "Other weaves and crafts: Banarasi zari brocade and chikankari from Lucknow also appear on dupattas. The fabric can be cotton, silk, chiffon, georgette or organza.",
+                ]},
+                {"h": "What this means when you pick a dupatta", "bullets": [
+                    "Plain outfit, rich dupatta. A solid kurta set with a phulkari, bandhani or zari dupatta looks complete without extra jewellery.",
+                    "Printed or embroidered outfit, plain dupatta. Pick a solid in one colour from the outfit so the two do not compete.",
+                    "Check the fabric. Chiffon and georgette drape softly but slip and snag easily. Cotton stays in place and suits long days. Heavier silk or brocade suits weddings.",
+                    "Look at the size. A dupatta around two to two and a half metres long is easy to drape for daily wear. Longer ones suit cape or double-dupatta styles. Check the listed length.",
+                    "Care: bandhani and phulkari often have colours that can bleed in the first wash, so wash separately in cold water or dry clean if the label says so.",
+                    "Style it your way. A dupatta can also be belted at the waist, worn as a cape, or used as a scarf over a western top.",
+                ]},
+            ],
+            "faq": [
+                ("Are dupatta, chunni and odhni the same thing?", "Yes, they are regional names for the same kind of cloth. Dupatta and chunni are common in the north, odhni in Rajasthan and Gujarat."),
+                ("What is the difference between phulkari and bandhani?", "Phulkari is embroidery stitched on cloth, mainly from Punjab. Bandhani is tie-and-dye, mainly from Gujarat and Rajasthan, where the pattern comes from tying the cloth before dyeing."),
+                ("How do I stop a slippery dupatta from falling?", "Pin it at the shoulder with a small pin under a fold, or choose cotton or a slightly crisp fabric that grips the outfit."),
+            ],
+        },
+        "hi": {
+            "title": "दुपट्टे का इतिहास: प्राचीन कंधे के कपड़े से आज के स्टाइल पीस तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "दुपट्टा, चुन्नी और ओढ़नी कहाँ से आए, फुलकारी और बांधनी इसमें क्या जोड़ते हैं, इसे कैसे ओढ़ा जाता है, और अपने आउटफ़िट के लिए चुनते समय ये जानकारी कैसे काम आती है।",
+            "card": "दुपट्टा, चुन्नी, ओढ़नी: छोटा-सा इतिहास और अपने आउटफ़िट के लिए सही दुपट्टा चुनने के टिप्स।",
+            "intro": [
+                "एक सादा कुर्ता सेट पूरा लगेगा या अधूरा, ये अक्सर एक ही कपड़े पर टिका होता है: दुपट्टा। ये भारत में सबसे ज़्यादा पहने जाने वाले कपड़ों में से है, फिर भी इसके बारे में कम ही बताया जाता है।",
+                "इतिहासकार किसी एक शुरुआती तारीख़ या जगह पर एकमत नहीं हैं, इसलिए हम कोई साल नहीं लिख रहे। जिस पर स्रोत सहमत हैं, यानी संभावित पुरखे, इलाकाई नाम और कारीगरी, वो बेहतर चुनाव के लिए काफ़ी है।",
+            ],
+            "sections": [
+                {"h": "शब्द और पहनावा कहाँ से आया", "paras": [
+                    "विकिपीडिया के अनुसार शब्द संस्कृत के 'दु' (दो) और 'पट्ट' (कपड़े की पट्टी) से बना है, यानी दोहरे कपड़े की शॉल। उसी में लिखा है कि माना जाता है दुपट्टा प्राचीन उत्तरीय से विकसित हुआ, जिसका ज़िक्र संस्कृत और पाली साहित्य में मिलता है, हालाँकि सही समय पता नहीं। एक फ़ैशन रिटेलर के ब्लॉग में इसे सिंधु घाटी की मूर्तियों में दिखने वाले लंबे स्कार्फ़ से जोड़ा गया है। दोनों बातें मेल नहीं खातीं, इसलिए शुरुआत को खुला सवाल ही समझें।",
+                    "उसी पेज पर ये भी है कि बहुत बारीक, लगभग पारदर्शी मलमल के दुपट्टे बताते हैं कि ये पहनावा मुग़लों से पहले भी दक्षिण एशिया में था, और पुरुष भी दुपट्टे ओढ़ते थे, जैसे 18वीं सदी के मुग़ल दरबारों में।",
+                ]},
+                {"h": "कई नाम, पहनने के कई तरीके", "paras": [
+                    "इलाके और भाषा के हिसाब से इसे दुपट्टा, चुन्नी, चुनरी या ओढ़नी कहते हैं। राजस्थान और गुजरात में ओढ़नी चलता है, जो घाघरा चोली के साथ पहनी जाती है, जबकि चुन्नी पंजाबी सूट के साथ आम है।",
+                    "इसे एक कंधे पर, छाती पर U या V आकार में, कमर पर स्कर्ट में खोंसकर या सिर पर ओढ़कर पहना जाता रहा है। सिर और चेहरा ढकने को घूँघट कहते हैं, और नई दुल्हनें पारंपरिक रूप से घूँघट रखती थीं। विकिपीडिया के अनुसार सिख महिलाएँ परंपरागत रूप से पगड़ी की जगह चुन्नी ओढ़ती थीं।",
+                ]},
+                {"h": "दुपट्टों पर दिखने वाली दो कारीगरियाँ", "bullets": [
+                    "फुलकारी (पंजाब): नाम का मतलब है फूलों का काम। फ़िलाडेल्फ़िया म्यूज़ियम ऑफ़ आर्ट के अनुसार ये हाथ से काते-बुने मोटे सूती कपड़े खद्दर पर रेशमी धागे से, ज़्यादातर डार्निंग स्टिच (समानांतर सीधे टाँके) में की जाती है। इससे शॉल, घूँघट वाले कपड़े और दूसरे कपड़े बनते थे, और ये दहेज का हिस्सा भी होती थी। बाग़ वो घना, ज्यामितीय स्टाइल है जो पूरे कपड़े को ढक देता है।",
+                    "बांधनी (गुजरात और राजस्थान): कपड़े को छोटे-छोटे बिंदुओं में चुटकी से पकड़कर धागे से बाँधा जाता है और फिर रंगा जाता है, जिससे बँधी जगह पर बिंदु बन जाते हैं। AIACA के क्राफ़्ट नोट और विकिपीडिया इस तरीके और इन दो राज्यों पर सहमत हैं। शुरुआती तारीख़ें अलग-अलग स्रोतों में अलग हैं, इसलिए हम कोई तारीख़ नहीं लिख रहे।",
+                    "दूसरी कारीगरी: बनारसी ज़री ब्रोकेड और लखनऊ की चिकनकारी भी दुपट्टों पर मिलती है। कपड़ा सूती, रेशम, शिफ़ॉन, जॉर्जेट या ऑर्गेंज़ा हो सकता है।",
+                ]},
+                {"h": "दुपट्टा चुनते समय इसका मतलब", "bullets": [
+                    "सादा आउटफ़िट, भरा हुआ दुपट्टा। सादे कुर्ता सेट के साथ फुलकारी, बांधनी या ज़री का दुपट्टा अलग से ज़्यादा गहनों के बिना भी पूरा लुक दे देता है।",
+                    "प्रिंटेड या कढ़ाई वाला आउटफ़िट, सादा दुपट्टा। आउटफ़िट के किसी एक रंग का सॉलिड चुनें ताकि दोनों आपस में न टकराएँ।",
+                    "कपड़ा देखें। शिफ़ॉन और जॉर्जेट नरम गिरते हैं पर फिसलते और फँसते भी हैं। सूती टिका रहता है और पूरे दिन के लिए अच्छा है। भारी सिल्क या ब्रोकेड शादी के लिए ठीक है।",
+                    "लंबाई देखें। रोज़ के लिए करीब दो से ढाई मीटर का दुपट्टा आसानी से सँभलता है। केप या डबल दुपट्टा स्टाइल के लिए लंबा चाहिए। लिस्टिंग में लंबाई ज़रूर पढ़ें।",
+                    "देखभाल: बांधनी और फुलकारी में पहली धुलाई में रंग छूट सकता है, इसलिए अलग से ठंडे पानी में धोएँ, या लेबल कहे तो ड्राई क्लीन कराएँ।",
+                    "अपने तरीके से स्टाइल करें। दुपट्टे को कमर पर बेल्ट की तरह, केप की तरह या वेस्टर्न टॉप के ऊपर स्कार्फ़ की तरह भी पहन सकते हैं।",
+                ]},
+            ],
+            "faq": [
+                ("क्या दुपट्टा, चुन्नी और ओढ़नी एक ही चीज़ हैं?", "हाँ, ये एक ही तरह के कपड़े के इलाकाई नाम हैं। उत्तर में दुपट्टा और चुन्नी आम हैं, राजस्थान और गुजरात में ओढ़नी।"),
+                ("फुलकारी और बांधनी में क्या फ़र्क है?", "फुलकारी कपड़े पर की गई कढ़ाई है, मुख्य रूप से पंजाब की। बांधनी रंगाई की कला है, मुख्य रूप से गुजरात और राजस्थान की, जिसमें रंगने से पहले कपड़ा बाँधकर डिज़ाइन बनता है।"),
+                ("फिसलने वाला दुपट्टा गिरे नहीं, इसके लिए क्या करें?", "कंधे पर तह के नीचे छोटी पिन लगा लें, या सूती या थोड़ा कड़क कपड़ा चुनें जो आउटफ़िट पर टिका रहे।"),
+            ],
+        },
+    },
+    {
+        "slug": "pack-outfits-wedding-trip-winter",
+        "date": "2026-12-22", "cat": "bag", "photo": "g-wedding",
+        "links": [("Travel pouches and organisers", "ट्रैवल पाउच और ऑर्गेनाइज़र", "travel organiser pouch set for women"),
+                  ("Shawls for winter weddings", "शादी के लिए शॉल", "shawl for women winter"),
+                  ("Juttis to wear with ethnic outfits", "एथनिक आउटफ़िट के साथ जूती", "jutti for women ethnic wear")],
+        "related": ["warm-saree-winter-wedding", "wedding-guest-lehenga-saree-anarkali", "winter-footwear-with-ethnic-wear"],
+        "en": {
+            "title": "How to pack outfits for a winter wedding trip without crushed clothes",
+            "label": "Style notes",
+            "desc": "A simple packing plan for a two to four day winter wedding trip: outfits per function, layers, shoes, jewellery, and how to keep sarees, lehengas and kurta sets crease-free.",
+            "card": "Outfits for 3 functions in one bag: a packing plan with layers, shoes and jewellery.",
+            "intro": [
+                "In wedding season many of us travel for a few days to another city, with three or four functions and one bag. The usual result is too many outfits, not enough warm layers and creases on the one thing you wanted to wear.",
+                "This plan works backwards from the functions, so every item in the bag has a job. Adjust it to your own trip.",
+            ],
+            "sections": [
+                {"h": "Start with a function list", "bullets": [
+                    "Write each function (for example haldi, sangeet, wedding, reception) with its time of day, whether it is indoors or outdoors, and any colour request from the family.",
+                    "Choose one main outfit per function, and one spare for travel day or a surprise event.",
+                    "Repeat what you can. A plain dupatta, shawl, or jewellery set can change the look of the same kurta set or saree, so you carry less.",
+                ]},
+                {"h": "Pack the warm layers first", "paras": [
+                    "Winter weddings are often outdoors in the evening, and cold hits harder after sunset. Count one shawl or stole that goes with most outfits, one thin thermal if you feel the cold, and one jacket or cardigan for the travel and the late night.",
+                    "Our guides on thermals under a kurti or saree and on shawl styling can help you plan the layers so they do not spoil the outfit.",
+                ]},
+                {"h": "Keep the clothes crease-free", "bullets": [
+                    "Fold sarees along the existing pleats lengthwise, then into a flat square, and keep the pallu on top. Put a thin cloth between a zari border and the rest of the cloth.",
+                    "Lehengas and heavy outfits: fold loosely or roll the soft parts and place them on top of the other clothes, not at the bottom. Keep embroidery facing inward.",
+                    "Kurtas and suits: roll them if the fabric is cotton or rayon, fold them if it is silk or velvet.",
+                    "Use one cloth bag or garment cover per function so you can pull out one outfit without unpacking everything.",
+                    "When you reach, hang the outfits near the bathroom while you bathe, because steam relaxes light creases. Check the care label before using any iron on embellished or velvet fabric.",
+                ]},
+                {"h": "Shoes, jewellery and small things", "bullets": [
+                    "Shoes: two pairs are usually enough, one comfortable pair you can walk and dance in, and one dressier pair. Juttis and flats pack flat. Put them in cloth bags and keep them away from clothes.",
+                    "Jewellery: keep each set in a small pouch or a box with compartments so earrings, necklaces and chains do not tangle. Carry it in your hand luggage or your own bag, not in checked luggage.",
+                    "Small kit: safety pins, a few hair pins, double-sided tape, a sewing kit, a small mirror, a charger and a spare dupatta pin.",
+                    "Carry a small potli or sling for the function itself, and keep your phone, keys and a few essentials in it.",
+                ]},
+            ],
+            "faq": [
+                ("How many outfits should I pack for a three-day wedding trip?", "One main outfit per function plus one spare is a good rule. Reuse the same shawl, dupatta and jewellery in different combinations to carry less."),
+                ("Should I pack a heavy lehenga in a suitcase?", "You can, if you fold it loosely and keep it on top of other clothes. Many people carry it in a garment cover instead, so check what suits your journey."),
+                ("How do I stop jewellery from tangling?", "Keep each set in its own small pouch or in a box with compartments, and close earring hooks before storing."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दी की शादी के सफ़र के लिए आउटफ़िट कैसे पैक करें, बिना सिलवटों के",
+            "label": "स्टाइल नोट्स",
+            "desc": "दो से चार दिन की सर्दी की शादी के सफ़र के लिए आसान पैकिंग प्लान: हर फ़ंक्शन के आउटफ़िट, लेयर, जूते, गहने, और साड़ी, लहंगा और कुर्ता सेट को सिलवट से कैसे बचाएँ।",
+            "card": "तीन फ़ंक्शन के आउटफ़िट एक बैग में: लेयर, जूते और गहनों के साथ पैकिंग प्लान।",
+            "intro": [
+                "शादी के सीज़न में कई बार हम दूसरे शहर कुछ दिन के लिए जाते हैं, तीन-चार फ़ंक्शन और एक ही बैग के साथ। नतीजा अक्सर ये होता है कि आउटफ़िट ज़्यादा, गर्म लेयर कम, और जो ड्रेस सबसे ज़्यादा पहननी थी उसी पर सिलवटें।",
+                "ये प्लान फ़ंक्शन से शुरू होकर पीछे की तरफ़ चलता है, ताकि बैग की हर चीज़ का कोई काम हो। इसे अपने सफ़र के हिसाब से बदल लें।",
+            ],
+            "sections": [
+                {"h": "पहले फ़ंक्शन की लिस्ट बनाएँ", "bullets": [
+                    "हर फ़ंक्शन (जैसे हल्दी, संगीत, शादी, रिसेप्शन) के साथ लिखें कि दिन में है या शाम को, अंदर है या बाहर, और परिवार ने रंग की कोई माँग की है या नहीं।",
+                    "हर फ़ंक्शन के लिए एक मुख्य आउटफ़िट चुनें, और एक एक्स्ट्रा सफ़र के दिन या अचानक किसी प्रोग्राम के लिए।",
+                    "जो दोहरा सकते हैं, दोहराएँ। एक सादा दुपट्टा, शॉल या गहनों का सेट उसी कुर्ता सेट या साड़ी का लुक बदल देता है, तो सामान कम लगता है।",
+                ]},
+                {"h": "गर्म लेयर पहले पैक करें", "paras": [
+                    "सर्दी की शादियाँ अक्सर शाम को खुले में होती हैं, और सूरज ढलने के बाद ठंड ज़्यादा लगती है। ज़्यादातर आउटफ़िट के साथ चलने वाला एक शॉल या स्टोल, ठंड ज़्यादा लगे तो एक पतला थर्मल, और सफ़र और देर रात के लिए एक जैकेट या कार्डिगन रखें।",
+                    "कुर्ती या साड़ी के नीचे थर्मल और शॉल स्टाइलिंग वाली हमारी गाइड से आप लेयर इस तरह प्लान कर सकती हैं कि आउटफ़िट खराब न लगे।",
+                ]},
+                {"h": "कपड़े बिना सिलवट के रखने के तरीके", "bullets": [
+                    "साड़ी को पहले से बनी प्लीट्स पर लंबाई में मोड़ें, फिर चौकोर तह करें, और पल्लू ऊपर रखें। ज़री के बॉर्डर और बाकी कपड़े के बीच एक पतला कपड़ा रख दें।",
+                    "लहंगा और भारी आउटफ़िट: ढीला मोड़ें या नरम हिस्सों को रोल करें और बाकी कपड़ों के ऊपर रखें, सबसे नीचे नहीं। कढ़ाई वाला हिस्सा अंदर की तरफ़ रखें।",
+                    "कुर्ते और सूट: सूती या रेयॉन हों तो रोल करें, सिल्क या वेलवेट हों तो तह करें।",
+                    "हर फ़ंक्शन के लिए एक कपड़े का बैग या गारमेंट कवर रखें, ताकि पूरा बैग खोले बिना एक आउटफ़िट निकल सके।",
+                    "पहुँचकर आउटफ़िट बाथरूम के पास टाँग दें जब आप नहाएँ, क्योंकि भाप हल्की सिलवटें ढीली कर देती है। कढ़ाईदार या वेलवेट कपड़े पर प्रेस करने से पहले केयर लेबल ज़रूर देखें।",
+                ]},
+                {"h": "जूते, गहने और छोटी चीज़ें", "bullets": [
+                    "जूते: ज़्यादातर दो जोड़ी काफ़ी हैं, एक आरामदायक जिसमें चल और नाच सकें, और एक थोड़ी सजी हुई। जूती और फ़्लैट्स आसानी से चपटे पैक हो जाते हैं। उन्हें कपड़े के थैले में रखें और कपड़ों से अलग रखें।",
+                    "गहने: हर सेट को छोटे पाउच में या खानों वाले डिब्बे में रखें ताकि झुमके, हार और चेन उलझें नहीं। इन्हें अपने हैंड बैग में रखें, चेक-इन सामान में नहीं।",
+                    "छोटी किट: सेफ़्टी पिन, कुछ हेयर पिन, डबल साइड टेप, सुई-धागा, छोटा शीशा, चार्जर और एक एक्स्ट्रा दुपट्टा पिन।",
+                    "फ़ंक्शन के लिए एक छोटा पोटली या स्लिंग रखें, जिसमें फ़ोन, चाबी और ज़रूरी चीज़ें आ जाएँ।",
+                ]},
+            ],
+            "faq": [
+                ("तीन दिन की शादी के सफ़र में कितने आउटफ़िट रखूँ?", "हर फ़ंक्शन के लिए एक मुख्य आउटफ़िट और एक एक्स्ट्रा, ये अच्छा नियम है। सामान कम रखने के लिए वही शॉल, दुपट्टा और गहने अलग-अलग मेल में दोहराएँ।"),
+                ("क्या भारी लहंगा सूटकेस में रख सकते हैं?", "रख सकते हैं, अगर ढीला मोड़कर बाकी कपड़ों के ऊपर रखें। कई लोग इसे गारमेंट कवर में अलग ले जाते हैं, तो अपने सफ़र के हिसाब से तय करें।"),
+                ("गहने उलझें नहीं, इसके लिए क्या करें?", "हर सेट को उसके अपने छोटे पाउच या खानों वाले डिब्बे में रखें, और झुमकों के हुक बंद करके रखें।"),
+            ],
+        },
+    },
 ]
