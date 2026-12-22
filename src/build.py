@@ -209,8 +209,11 @@ def gcard_thumb(slug, alt):
     n = PHOTO_OF.get(slug)
     return f'<span class="gthumb">{photo_img(n, alt)}</span>' if n else ""
 PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash). Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash)। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
-# For articles with "photo_note": "illustrative" (own images, not from Unsplash).
-PHOTO_NOTE_ILLUS = {"en": "Illustrative image. Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए तस्वीर। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
+# For articles with "photo_note": "illustrative" (AI-generated images, not from Unsplash).
+# Site-wide footer: covers both Unsplash stock photos and AI-generated images.
+FOOT_PHOTO_NOTE = {"en": "Photos are illustrative (stock photos from Unsplash or AI-generated images). Not the linked products.",
+                   "hi": "फ़ोटो सिर्फ़ उदाहरण के लिए हैं (Unsplash की स्टॉक फ़ोटो या AI से बनाई गई तस्वीरें)। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
+PHOTO_NOTE_ILLUS = {"en": "AI-generated illustrative image. Not the linked products.", "hi": "AI से बनाई गई, सिर्फ़ उदाहरण के लिए तस्वीर। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
 
 PICK_CSS = """
   .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; padding-block: 24px 16px; }
@@ -552,7 +555,7 @@ def footer(lang):
     <p>{esc(u['foot_disc'])}</p>
     <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a></p>
     <p data-contact data-label="{escq(u['contact_label'])}" hidden></p>
-    <p class="foot-photo">{PHOTO_NOTE[lang]}</p>
+    <p class="foot-photo">{FOOT_PHOTO_NOTE[lang]}</p>
     <p>&copy; The Vedika Edit</p>
   </div>
 </footer>"""

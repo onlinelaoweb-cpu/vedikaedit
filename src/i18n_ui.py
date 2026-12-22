@@ -197,7 +197,7 @@ ABOUT = {
    ],
    [
     "How we write the guides",
-    "Each guide is built around one real shopping question, such as a wedding outfit under a fixed budget or what to check before buying a kurti online. We explain what to look for, what to avoid and how to split the budget, in English and Hindi. Our guides and Journal articles are written with the help of AI tools. We do not claim to have tested every product, and the photos on the site are illustrative stock photos (from Unsplash), not the exact products you will find on Amazon."
+    "Each guide is built around one real shopping question, such as a wedding outfit under a fixed budget or what to check before buying a kurti online. We explain what to look for, what to avoid and how to split the budget, in English and Hindi. Our guides and Journal articles are written with the help of AI tools. We do not claim to have tested every product, and the photos on the site are illustrations: most are stock photos (from Unsplash) and some are AI-generated images. None of them show the exact products you will find on Amazon."
    ],
             ("What The Vedika Edit is", "The Vedika Edit is a fashion guide site that helps you choose clothes, jewellery and accessories to fit your budget. The guides here are written around everyday shopping questions: what to check, what to avoid and how to split your budget."),
             ("Where the links go", "The Collection page and its product pages have pieces we picked by hand, and each button opens that exact product on Amazon.in. Other links open Amazon.in search results. Each product note is based on the Amazon product page, and we have not necessarily worn or tested the piece. We don't guarantee the price, stock or quality of any product, because that depends on Amazon and its sellers."),
@@ -216,7 +216,7 @@ ABOUT = {
    ],
    [
     "हम गाइड कैसे लिखते हैं",
-    "हर गाइड एक असली खरीदारी के सवाल पर बना है, जैसे तय बजट में शादी का आउटफ़िट, या ऑनलाइन कुर्ती खरीदने से पहले क्या देखें। हम बताते हैं कि क्या देखें, क्या न करें और बजट कैसे बाँटें, अंग्रेज़ी और हिंदी दोनों में। हमारे गाइड और जर्नल के लेख AI टूल्स की मदद से लिखे जाते हैं। हम यह दावा नहीं करते कि हमने हर प्रोडक्ट खुद आज़माया है, और साइट की फ़ोटो सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash से) हैं, Amazon पर मिलने वाले असली प्रोडक्ट नहीं।"
+    "हर गाइड एक असली खरीदारी के सवाल पर बना है, जैसे तय बजट में शादी का आउटफ़िट, या ऑनलाइन कुर्ती खरीदने से पहले क्या देखें। हम बताते हैं कि क्या देखें, क्या न करें और बजट कैसे बाँटें, अंग्रेज़ी और हिंदी दोनों में। हमारे गाइड और जर्नल के लेख AI टूल्स की मदद से लिखे जाते हैं। हम यह दावा नहीं करते कि हमने हर प्रोडक्ट खुद आज़माया है, और साइट की फ़ोटो सिर्फ़ उदाहरण के लिए हैं: ज़्यादातर स्टॉक फ़ोटो (Unsplash से) हैं और कुछ AI से बनाई गई तस्वीरें। इनमें से कोई भी Amazon पर मिलने वाला असली प्रोडक्ट नहीं दिखाती।"
    ],
             ("द वेदिका एडिट क्या है", "द वेदिका एडिट एक फैशन गाइड साइट है, जो बजट के हिसाब से कपड़े, ज्वेलरी और एक्सेसरीज़ चुनने में मदद करती है। यहाँ के गाइड आम खरीदारी के सवालों पर लिखे गए हैं: क्या देखें, क्या न करें, और बजट कैसे बाँटें।"),
             ("लिंक कहाँ खुलते हैं", "कलेक्शन पेज और उसके प्रोडक्ट पेज पर हमारे हाथ से चुने हुए पीस हैं, और हर बटन उसी प्रोडक्ट को सीधे Amazon.in पर खोलता है। बाकी लिंक Amazon.in के सर्च रिज़ल्ट पर खुलते हैं। हर प्रोडक्ट का नोट अमेज़न के प्रोडक्ट पेज की जानकारी पर आधारित है, और ज़रूरी नहीं कि हमने उसे पहना या आज़माया हो। हम प्रोडक्ट की कीमत, स्टॉक या क्वालिटी की गारंटी नहीं देते, क्योंकि यह Amazon और सेलर्स पर निर्भर करता है।"),
