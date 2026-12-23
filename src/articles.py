@@ -3093,4 +3093,176 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "banarasi-brocade-history-ancient-to-modern",
+        "date": "2026-12-23", "cat": "saree", "photo": "p-colorsaree",
+        "links": [("Banarasi sarees for women", "बनारसी साड़ी", "banarasi saree for women"),
+                  ("Zari border sarees", "ज़री बॉर्डर साड़ी", "zari border saree for women"),
+                  ("Silk sarees for weddings", "शादी के लिए सिल्क साड़ी", "silk saree for wedding women")],
+        "related": ["saree-history-ancient-to-modern", "warm-saree-winter-wedding", "saree-comfort-all-day-wedding"],
+        "en": {
+            "title": "History of Banarasi brocade: from Banaras looms to your wedding saree",
+            "label": "Fashion history",
+            "desc": "Where Banarasi brocade comes from, what zari really is, how looms changed, what the GI tag covers, and how to choose and care for a Banarasi saree or dupatta.",
+            "card": "Banarasi brocade and zari: a short, honest history and what to check before you buy one.",
+            "intro": [
+                "Banarasi is the saree many families buy once for a wedding and keep for decades. It is also one of the most copied names in Indian textiles, so knowing a little of the real story helps you read a listing better.",
+                "Historians disagree on exact dates, so we leave most years out. Below is what the sources we read agree on, and where they say \"believed\" or \"legend\", we say so too.",
+            ],
+            "sections": [
+                {"h": "Where Banarasi brocade comes from", "paras": [
+                    "Sahapedia describes Banaras (Varanasi) as an ancient centre of textile making, going by Sanskrit sources. Brocade weaving there is linked to Persian or Iranian craft skill: Sahapedia says local weavers are believed to have learnt brocading from Iranian craftsmen, and puts the likely start in the Sultanate period, in the 14th century. The Incredible India tourism page says the art is believed to have been brought by Persian artisans in the Mughal era.",
+                    "So the two sources differ on the period but agree on the Persian connection and on the word \"believed\". That is as far as the evidence goes, and anyone quoting an exact year is guessing.",
+                    "Sahapedia also mentions a legend that weavers from Gujarat moved to Banaras between the 14th and 16th centuries, fleeing famines, floods and fires. It says there is no firm evidence, though similarities with Gujarat textile styles lend the story some support.",
+                ]},
+                {"h": "What zari is, and how the weave works", "paras": [
+                    "Brocade means patterns woven into the cloth itself, not printed or stitched on afterwards. In Banarasi weaving the shine comes from zari, which Sahapedia defines as metallic threads of gold and silver wrapped around a cotton or silk core.",
+                    "Sahapedia notes the old pit looms are still seen today, but jacquard attachments that read punched cards have been added, and powerlooms run on electricity are in use too. Later, lurex and artificial silk also entered the trade. This is why two sarees both called \"Banarasi\" can be very different in quality and in how they were made.",
+                ]},
+                {"h": "Motifs and the modern era", "paras": [
+                    "Sahapedia lists patterns found in Banaras brocades: hunting scenes (shikargah), the tree of life, pomegranate flowers, paisley on the pallu and lattice layouts. Silk and zari brocades from Banaras were shown at the Great Exhibition in London in 1851.",
+                    "In 2009, weavers' associations of the Banaras region obtained a Geographical Indication (GI) for \"Banaras Brocades and Sarees\". A GI protects the name for goods from that region made in the recognised way, so it is worth knowing it exists when you read a seller's claims.",
+                ]},
+                {"h": "What this means when you buy and style it", "bullets": [
+                    "Read the fabric line. Pure silk, silk blend and synthetic are priced and feel very differently. A listing that does not say which one it is deserves a question or a skip.",
+                    "Read the words handloom and powerloom. Both exist. Neither is automatically bad, but you should know which one you are buying.",
+                    "Ask about the zari, not just the shine. The listing should say if it is real zari or imitation, since this affects weight, tarnish and resale.",
+                    "Let the saree be the star. A heavy brocade pallu needs simple jewellery, a plain or lightly worked blouse and a clean hairstyle.",
+                    "Heavy fabric needs more pleat support. Use pins, a good petticoat and stitch a fall at the bottom so it hangs well.",
+                    "Cheaper ways to wear the craft: a Banarasi dupatta over a plain kurta set, or a brocade blouse with a plain saree.",
+                    "Care: dry clean or follow the label. Store folded in a soft cotton or muslin cloth, away from damp, and refold along different lines every few months so the zari does not crack at the creases.",
+                ]},
+            ],
+            "faq": [
+                ("Is every Banarasi saree handwoven?", "No. Sahapedia notes that handcrafted pit looms, jacquard attachments and powerlooms all exist in Banaras today, so check whether the listing says handloom or powerloom."),
+                ("What is zari made of?", "Sahapedia describes it as metallic threads of gold and silver wrapped around a cotton or silk core. Cheaper imitation zari also exists, so read the listing."),
+                ("How do I store a Banarasi saree?", "Fold it in soft cotton or muslin, keep it dry and away from direct sun, and change the fold lines now and then so the zari does not break at one crease."),
+            ],
+        },
+        "hi": {
+            "title": "बनारसी ब्रोकेड का इतिहास: बनारस के करघों से आपकी शादी की साड़ी तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "बनारसी ब्रोकेड कहाँ से आया, ज़री असल में क्या है, करघे कैसे बदले, GI टैग क्या कवर करता है, और बनारसी साड़ी या दुपट्टा कैसे चुनें और सँभालें।",
+            "card": "बनारसी ब्रोकेड और ज़री: छोटा और ईमानदार इतिहास, और खरीदने से पहले क्या देखें।",
+            "intro": [
+                "बनारसी वो साड़ी है जो कई परिवार शादी के लिए एक बार लेते हैं और दशकों तक सँभालकर रखते हैं। ये भारतीय कपड़ों के सबसे ज़्यादा नकल किए जाने वाले नामों में भी है, इसलिए असली कहानी थोड़ी पता हो तो लिस्टिंग पढ़ना आसान हो जाता है।",
+                "इतिहासकार सटीक सालों पर एकमत नहीं हैं, इसलिए हम ज़्यादातर साल नहीं लिख रहे। नीचे वही है जिस पर हमारे पढ़े हुए स्रोत सहमत हैं, और जहाँ वे \"माना जाता है\" या \"किंवदंती\" कहते हैं, वहाँ हम भी वही कह रहे हैं।",
+            ],
+            "sections": [
+                {"h": "बनारसी ब्रोकेड कहाँ से आया", "paras": [
+                    "सहापीडिया के अनुसार संस्कृत स्रोतों के हिसाब से बनारस (वाराणसी) कपड़ा बनाने का प्राचीन केंद्र रहा है। वहाँ की ब्रोकेड बुनाई को फ़ारसी या ईरानी हुनर से जोड़ा जाता है: सहापीडिया कहता है कि माना जाता है स्थानीय बुनकरों ने ब्रोकेड का काम ईरानी कारीगरों से सीखा, और इसकी संभावित शुरुआत सल्तनत काल, यानी 14वीं सदी बताता है। इनक्रेडिबल इंडिया का पेज कहता है कि माना जाता है ये कला मुग़ल दौर में फ़ारसी कारीगर लेकर आए।",
+                    "यानी दोनों स्रोत समय पर अलग हैं, लेकिन फ़ारसी जुड़ाव और \"माना जाता है\" वाली भाषा पर एक जैसे हैं। सबूत यहीं तक जाते हैं, और जो कोई पक्का साल बताए वो अंदाज़ा लगा रहा है।",
+                    "सहापीडिया एक किंवदंती भी बताता है कि 14वीं से 16वीं सदी के बीच अकाल, बाढ़ और आग से बचकर गुजरात के बुनकर बनारस आए। वो साफ़ कहता है कि इसके पक्के सबूत नहीं हैं, हालाँकि गुजरात के कपड़ों से मिलती-जुलती शैलियाँ इस कहानी को कुछ सहारा देती हैं।",
+                ]},
+                {"h": "ज़री क्या है और बुनाई कैसे होती है", "paras": [
+                    "ब्रोकेड का मतलब है कि डिज़ाइन कपड़े में ही बुना गया है, बाद में छापा या सिला नहीं गया। बनारसी में चमक ज़री से आती है, जिसे सहापीडिया सोने और चाँदी के धात्विक धागे बताता है जो सूती या रेशमी कोर पर लिपटे होते हैं।",
+                    "सहापीडिया के अनुसार पुराने गड्ढे वाले करघे आज भी दिखते हैं, लेकिन उनमें पंच कार्ड पढ़ने वाले जैकार्ड अटैचमेंट जुड़ गए हैं, और बिजली से चलने वाले पावरलूम भी इस्तेमाल होते हैं। बाद में लूरेक्स और आर्टिफ़िशियल सिल्क भी आए। इसीलिए दो साड़ियाँ जिन्हें \"बनारसी\" कहा जाता है, क्वालिटी और बनावट में बहुत अलग हो सकती हैं।",
+                ]},
+                {"h": "डिज़ाइन और आज का दौर", "paras": [
+                    "सहापीडिया बनारसी ब्रोकेड के जो पैटर्न बताता है: शिकारगाह (शिकार के दृश्य), जीवन वृक्ष, अनार के फूल, पल्लू पर पेस्ली और जालीदार लेआउट। 1851 की लंदन की ग्रेट एग्ज़िबिशन में बनारस के सिल्क और ज़री ब्रोकेड दिखाए गए थे।",
+                    "2009 में बनारस क्षेत्र के बुनकर संघों को \"बनारस ब्रोकेड्स एंड सारीज़\" के लिए भौगोलिक संकेतक (GI) मिला। GI उस इलाके में मान्य तरीके से बने सामान के नाम को सुरक्षा देता है, इसलिए विक्रेता के दावे पढ़ते समय इसके बारे में जानना काम आता है।",
+                ]},
+                {"h": "खरीदते और पहनते समय इसका मतलब", "bullets": [
+                    "कपड़े की लाइन पढ़ें। प्योर सिल्क, सिल्क ब्लेंड और सिंथेटिक का एहसास और दाम बहुत अलग होता है। जो लिस्टिंग बताए ही नहीं कि कौन-सा है, उससे सवाल पूछें या छोड़ दें।",
+                    "हैंडलूम और पावरलूम शब्द देखें। दोनों होते हैं। कोई अपने-आप बुरा नहीं, पर आपको पता होना चाहिए कि आप क्या ले रहे हैं।",
+                    "सिर्फ़ चमक नहीं, ज़री के बारे में पूछें। लिस्टिंग में लिखा होना चाहिए कि असली ज़री है या इमिटेशन, क्योंकि इससे वज़न, काला पड़ना और दोबारा बेचने की क़ीमत पर असर पड़ता है।",
+                    "साड़ी को ही स्टार रहने दें। भारी ब्रोकेड पल्लू के साथ सादे गहने, सादा या हल्के काम वाला ब्लाउज़ और साफ़-सुथरा हेयरस्टाइल अच्छा लगता है।",
+                    "भारी कपड़े को प्लीट्स में ज़्यादा सहारा चाहिए। पिन, अच्छा पेटीकोट और नीचे फ़ॉल लगवाएँ ताकि साड़ी ठीक गिरे।",
+                    "कम खर्च में इस कला को पहनने के तरीके: सादे कुर्ता सेट के साथ बनारसी दुपट्टा, या सादी साड़ी के साथ ब्रोकेड ब्लाउज़।",
+                    "देखभाल: ड्राई क्लीन कराएँ या लेबल की सलाह मानें। मुलायम सूती या मलमल के कपड़े में तह करके नमी से दूर रखें, और हर कुछ महीने में तह की जगह बदलें ताकि ज़री एक ही सिलवट पर टूटे नहीं।",
+                ]},
+            ],
+            "faq": [
+                ("क्या हर बनारसी साड़ी हाथ से बुनी होती है?", "नहीं। सहापीडिया के अनुसार आज बनारस में हाथ के गड्ढे वाले करघे, जैकार्ड अटैचमेंट और पावरलूम, तीनों हैं, इसलिए देखें कि लिस्टिंग में हैंडलूम लिखा है या पावरलूम।"),
+                ("ज़री किससे बनती है?", "सहापीडिया इसे सोने और चाँदी के धात्विक धागे बताता है जो सूती या रेशमी कोर पर लिपटे होते हैं। सस्ती इमिटेशन ज़री भी मिलती है, इसलिए लिस्टिंग ध्यान से पढ़ें।"),
+                ("बनारसी साड़ी को कैसे रखें?", "मुलायम सूती या मलमल में तह करें, सूखी जगह और सीधी धूप से दूर रखें, और बीच-बीच में तह की जगह बदलें ताकि ज़री एक ही सिलवट पर न टूटे।"),
+            ],
+        },
+    },
+    {
+        "slug": "colour-combinations-kurta-dupatta-jewellery",
+        "date": "2026-12-23", "cat": "kurti", "photo": "p-pinksuit",
+        "links": [("Kurta sets with dupatta", "दुपट्टे वाला कुर्ता सेट", "kurta set with dupatta for women"),
+                  ("Contrast dupattas for kurta sets", "कॉन्ट्रास्ट दुपट्टा", "plain dupatta for women"),
+                  ("Jhumkas for kurta sets", "कुर्ता सेट के लिए झुमके", "jhumka earrings for women")],
+        "related": ["plain-kurta-set-four-ways", "jewellery-according-to-neckline", "dupatta-history-ancient-to-modern"],
+        "en": {
+            "title": "Colour combinations for kurta sets: dupatta, jewellery and footwear that go together",
+            "label": "Style notes",
+            "desc": "Simple colour rules for kurta sets in wedding season: how to pick a dupatta, jewellery and footwear that match without looking matchy, with combinations to try.",
+            "card": "Which dupatta, jhumka and footwear colour suits your kurta set: easy rules, no guesswork.",
+            "intro": [
+                "Wedding season means many functions and little time to plan. A kurta set you already own can look new if the dupatta, jewellery and footwear are chosen well, and it can look off if they are not.",
+                "You do not need a colour wheel. Three simple rules and a few safe combinations cover most outfits.",
+            ],
+            "sections": [
+                {"h": "Three rules that work almost every time", "bullets": [
+                    "One star. Let one item carry the colour or shine, either the outfit, the dupatta or the jewellery, and keep the other two quieter.",
+                    "Repeat a colour. If the kurta has a print or border, pick the dupatta or footwear in one small colour from it. This ties everything together without matching exactly.",
+                    "Contrast gently. A dupatta that is one or two shades deeper or lighter than the kurta looks planned. A very different colour should be a deliberate choice, not an accident.",
+                ]},
+                {"h": "Combinations you can try", "bullets": [
+                    "Mustard or yellow kurta: with a maroon, green or off-white dupatta. Gold-toned jewellery and tan or gold footwear.",
+                    "Maroon or wine: with a beige, gold or dusty pink dupatta. Antique-gold or oxidised silver jewellery both work.",
+                    "Bottle green or teal: with a soft gold, cream or pink dupatta. Gold jhumkas and gold or tan footwear.",
+                    "Pastels such as powder blue, mint or blush: with a slightly deeper shade of the same colour, or an off-white dupatta. Pearl or light jewellery keeps it soft.",
+                    "Black or navy: gets the most from a bright or embroidered dupatta, such as red, pink or gold. Keep jewellery simple.",
+                    "White or off-white: very flexible. Almost any bright dupatta works, and it is the easiest base for oxidised jewellery.",
+                ]},
+                {"h": "Jewellery and footwear", "paras": [
+                    "Pick metal tone first. Gold-tone suits warm colours like yellow, maroon, green and cream. Silver or oxidised looks good with black, navy, white, grey and cooler pastels. Mixing is fine if you keep the rest simple.",
+                    "Footwear is easiest in a neutral. Tan, gold, beige or black juttis or flats go with most colours. Match an accent colour only when you are sure it is in the dupatta or the print.",
+                ]},
+                {"h": "Mistakes to avoid", "bullets": [
+                    "Matching everything exactly. A full matching set of dupatta, jewellery and bag can look flat and old-fashioned.",
+                    "Heavy print on heavy print. If the kurta is busy, choose a plain dupatta, and the other way round.",
+                    "Judging colour from the listing alone. Studio lighting changes shades, so read customer photos and the colour name in the description.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear gold and silver jewellery together?", "Yes, if the rest of the look is simple. One bold piece with a few small pieces in the other tone looks intentional. If you are unsure, keep to one tone."),
+                ("Which dupatta colour goes with a printed kurta?", "A plain dupatta in one colour taken from the print is the safest choice. It adds contrast without clashing."),
+                ("What footwear colour is the safest?", "Tan, beige, gold or black. These neutrals go with most kurta sets, so you can reuse the same pair across several outfits."),
+            ],
+        },
+        "hi": {
+            "title": "कुर्ता सेट के लिए रंगों का मेल: दुपट्टा, गहने और फुटवियर जो साथ अच्छे लगें",
+            "label": "स्टाइल नोट्स",
+            "desc": "शादी के सीज़न में कुर्ता सेट के लिए आसान रंग-नियम: दुपट्टा, गहने और फुटवियर ऐसे चुनें कि मैचिंग भी न लगे और बेमेल भी नहीं, साथ में आज़माने लायक कॉम्बिनेशन।",
+            "card": "आपके कुर्ता सेट के साथ किस रंग का दुपट्टा, झुमका और फुटवियर जँचेगा: आसान नियम, बिना अंदाज़े के।",
+            "intro": [
+                "शादी का सीज़न यानी कई फ़ंक्शन और तैयारी का कम वक़्त। आपके पास पहले से जो कुर्ता सेट है, वो दुपट्टे, गहनों और फुटवियर के सही चुनाव से नया लग सकता है, और गलत चुनाव से बेमेल भी।",
+                "इसके लिए कलर व्हील की ज़रूरत नहीं। तीन आसान नियम और कुछ सुरक्षित कॉम्बिनेशन ज़्यादातर आउटफ़िट के लिए काफ़ी हैं।",
+            ],
+            "sections": [
+                {"h": "तीन नियम जो लगभग हर बार चलते हैं", "bullets": [
+                    "एक स्टार। रंग या चमक का भार एक ही चीज़ उठाए: आउटफ़िट, दुपट्टा या गहने। बाकी दो को शांत रखें।",
+                    "एक रंग दोहराएँ। अगर कुर्ते में प्रिंट या बॉर्डर है, तो दुपट्टा या फुटवियर उसी में से किसी एक छोटे रंग का लें। बिल्कुल मैचिंग के बिना भी सब जुड़ा हुआ लगता है।",
+                    "हल्का कॉन्ट्रास्ट। कुर्ते से एक-दो शेड गहरा या हल्का दुपट्टा सोचा-समझा लगता है। बिल्कुल अलग रंग जानबूझकर चुनें, इत्तेफ़ाक से नहीं।",
+                ]},
+                {"h": "आज़माने लायक कॉम्बिनेशन", "bullets": [
+                    "सरसों या पीला कुर्ता: मैरून, हरे या ऑफ़-व्हाइट दुपट्टे के साथ। गोल्ड-टोन गहने और टैन या गोल्डन फुटवियर।",
+                    "मैरून या वाइन: बेज, गोल्डन या डस्टी पिंक दुपट्टे के साथ। एंटीक गोल्ड और ऑक्सीडाइज़्ड सिल्वर, दोनों जँचते हैं।",
+                    "बॉटल ग्रीन या टील: हल्के सुनहरे, क्रीम या गुलाबी दुपट्टे के साथ। सोने जैसे झुमके और गोल्डन या टैन फुटवियर।",
+                    "पाउडर ब्लू, मिंट या ब्लश जैसे पेस्टल: उसी रंग के थोड़े गहरे शेड या ऑफ़-व्हाइट दुपट्टे के साथ। मोती या हल्के गहने इसे कोमल रखते हैं।",
+                    "काला या नेवी: चटक या कढ़ाई वाले दुपट्टे, जैसे लाल, गुलाबी या सुनहरे, के साथ सबसे खिलता है। गहने सादे रखें।",
+                    "सफ़ेद या ऑफ़-व्हाइट: सबसे लचीला। लगभग हर चटक दुपट्टा चलता है और ऑक्सीडाइज़्ड गहनों के लिए सबसे आसान बेस है।",
+                ]},
+                {"h": "गहने और फुटवियर", "paras": [
+                    "पहले धातु का टोन चुनें। गोल्ड-टोन पीले, मैरून, हरे और क्रीम जैसे गर्म रंगों पर जँचता है। सिल्वर या ऑक्सीडाइज़्ड काले, नेवी, सफ़ेद, ग्रे और ठंडे पेस्टल के साथ अच्छा लगता है। बाकी लुक सादा हो तो दोनों मिलाना भी ठीक है।",
+                    "फुटवियर न्यूट्रल रंग में सबसे आसान रहता है। टैन, गोल्डन, बेज या काली जूतियाँ और फ़्लैट्स ज़्यादातर रंगों के साथ चलते हैं। किसी एक्सेंट रंग से तभी मिलाएँ जब पक्का हो कि वो दुपट्टे या प्रिंट में है।",
+                ]},
+                {"h": "इन गलतियों से बचें", "bullets": [
+                    "हर चीज़ बिल्कुल मैच करना। दुपट्टा, गहने और बैग का पूरा मैचिंग सेट फीका और पुराने ढंग का लग सकता है।",
+                    "भारी प्रिंट पर भारी प्रिंट। कुर्ता भरा हुआ हो तो दुपट्टा सादा लें, और उल्टा भी।",
+                    "सिर्फ़ लिस्टिंग देखकर रंग तय करना। स्टूडियो की रोशनी में शेड बदल जाता है, इसलिए ग्राहकों की फ़ोटो और विवरण में रंग का नाम पढ़ें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या सोने और चाँदी के गहने साथ पहन सकते हैं?", "हाँ, अगर बाकी लुक सादा हो। एक बोल्ड पीस के साथ दूसरे टोन के कुछ छोटे पीस सोचे-समझे लगते हैं। उलझन हो तो एक ही टोन रखें।"),
+                ("प्रिंटेड कुर्ते के साथ किस रंग का दुपट्टा लें?", "प्रिंट में से ही किसी एक रंग का सादा दुपट्टा सबसे सुरक्षित है। इससे कॉन्ट्रास्ट भी मिलता है और टकराव भी नहीं होता।"),
+                ("किस रंग का फुटवियर सबसे सुरक्षित है?", "टैन, बेज, गोल्डन या काला। ये न्यूट्रल रंग ज़्यादातर कुर्ता सेट के साथ चलते हैं, इसलिए एक ही जोड़ी कई आउटफ़िट के साथ पहन सकते हैं।"),
+            ],
+        },
+    },
 ]
