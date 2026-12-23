@@ -42,6 +42,37 @@ def rupee(n):
 
 from collection import COLLECTION, LISTS
 from articles import ARTICLES
+from photo_desc import PHOTO_DESC, photo_alt
+
+
+def og_for(name):
+    """1200x630 share image (og:image) made from one of our photos; returns its path, e.g. photos/og/hero1.jpg.
+    Portrait photos are shown whole on a blurred copy of themselves, so the outfit is not cut off.
+    The file is kept in assets/photos/og/ and only made again when the photo is newer than it."""
+    from PIL import Image, ImageFilter, ImageEnhance
+    src = os.path.join(HERE, "assets", "photos", name + ".webp")
+    dst_dir = os.path.join(HERE, "assets", "photos", "og")
+    dst = os.path.join(dst_dir, name + ".jpg")
+    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+        os.makedirs(dst_dir, exist_ok=True)
+        W, H = 1200, 630
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+            w, h = im.size
+            def cover(img):
+                sc = max(W / img.width, H / img.height)
+                img = img.resize((round(img.width * sc), round(img.height * sc)), Image.LANCZOS)
+                x, y = (img.width - W) // 2, int((img.height - H) * 0.3)
+                return img.crop((x, y, x + W, y + H))
+            if w / h >= 1.3:
+                card = cover(im)
+            else:
+                card = ImageEnhance.Brightness(cover(im).filter(ImageFilter.GaussianBlur(28))).enhance(0.55)
+                sc = H / h
+                fg = im.resize((round(w * sc), H), Image.LANCZOS)
+                card.paste(fg, ((W - fg.width) // 2, 0))
+            card.save(dst, "JPEG", quality=82, optimize=True, progressive=True)
+    return f"photos/og/{name}.jpg"
 CAT_SLUGS = ["kurti","saree","coord","dress","jhumka","bag","jutti","jacket"]
 
 
@@ -201,13 +232,16 @@ PHOTO_OF = {
 def _dims(name):
     from PIL import Image
     with Image.open(os.path.join(HERE, "assets", "photos", name + ".webp")) as im: return im.size
-def photo_img(name, alt="", cls="", eager=False):
+def photo_img(name, alt="", cls="", eager=False, lang=None):
+    """lang given: the alt text describes what the photo shows (photo_desc.py), not the product or article."""
     w, h = _dims(name)
+    if lang:
+        alt = photo_alt(name, lang)
     return (f'<img{(" class=%s" % chr(34)+cls+chr(34)) if cls else ""} src="photos/{name}.webp" width="{w}" height="{h}" alt="{escq(alt)}" '
             f'{"fetchpriority=%shigh%s" % (chr(34),chr(34)) if eager else "loading=%slazy%s decoding=%sasync%s" % (chr(34),chr(34),chr(34),chr(34))}>')
-def gcard_thumb(slug, alt):
+def gcard_thumb(slug, alt, lang=None):
     n = PHOTO_OF.get(slug)
-    return f'<span class="gthumb">{photo_img(n, alt)}</span>' if n else ""
+    return f'<span class="gthumb">{photo_img(n, alt, lang=lang)}</span>' if n else ""
 PHOTO_NOTE = {"en": "Illustrative stock photo (Unsplash). Not the linked products.", "hi": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो (Unsplash)। ये लिंक किए गए प्रोडक्ट नहीं हैं।"}
 # For articles with "photo_note": "illustrative" (AI-generated images, not from Unsplash).
 # Site-wide footer: covers both Unsplash stock photos and AI-generated images.
@@ -348,6 +382,7 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
   .tbl.mix td:last-child, .tbl.mix th:last-child { text-align: left; white-space: normal; }
 
   .note-small { font-size: 0.85rem; color: var(--muted); }
+  .aff-top { margin: 18px 0 0; padding: 8px 12px; font-size: 0.9rem; color: var(--muted); background: var(--surface); border-left: 3px solid var(--gold); border-radius: 4px; }
   .split-bar { display: flex; gap: 3px; height: 14px; border-radius: 999px; overflow: hidden; margin: 6px 0 18px; }
   .split-bar span { min-width: 6px; }
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 10px; vertical-align: baseline; }
@@ -577,6 +612,9 @@ def document(lang, title, desc, body, extra_head="", kind=None, slug=None, og_im
     assert len(desc) <= 175, (title, len(desc))
     if kind:
         extra_head = seo_head(lang, kind, slug, title, desc, og_img=og_img) + extra_head
+    if kind != "home" and "amazon.in/" in body:
+        assert '<main class="inner">' in body, title
+        body = body.replace('<main class="inner">', f'<main class="inner"><p class="aff-top">{esc(UI[lang]["disclosure"])}</p>', 1)
     full = f"{title} | The Vedika Edit"
     page_title = full if len(full) <= 62 else title
     return f"""<!doctype html>
@@ -676,7 +714,7 @@ def guide_page(g, lang):
   <p>{esc(u['cta_p'])}</p>
   <a href="{fname(lang, 'home')}#finder">{esc(u['cta_btn'])}</a></section>""")
     rel = "".join(
-        f'<a class="gcard" href="{fname(lang, "guide", r)}">{gcard_thumb(r, by_slug[r][lang]["h1"])}<span class="glabel">{esc(by_slug[r][lang]["label"])}</span><h3>{esc(by_slug[r][lang]["h1"])}</h3><p>{esc(by_slug[r][lang]["card"])}</p><span class="go">{esc(u["read"])} &rarr;</span></a>'
+        f'<a class="gcard" href="{fname(lang, "guide", r)}">{gcard_thumb(r, by_slug[r][lang]["h1"], lang)}<span class="glabel">{esc(by_slug[r][lang]["label"])}</span><h3>{esc(by_slug[r][lang]["h1"])}</h3><p>{esc(by_slug[r][lang]["card"])}</p><span class="go">{esc(u["read"])} &rarr;</span></a>'
         for r in g["related"])
     parts.append(f'<section><h2>{esc(u["related_h"])}</h2><div class="guides">{rel}</div></section>')
 
@@ -685,8 +723,8 @@ def guide_page(g, lang):
     ld = json.dumps(faq_ld, ensure_ascii=False).replace("</", "<\\/")
     extra = f'<script type="application/ld+json">{ld}</script>\n'
     body = (header_band(lang, fname("en", "guide", g["slug"]), fname("hi", "guide", g["slug"]), t["label"], t["h1"])
-            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{photo_img(PHOTO_OF[g["slug"]], t["h1"], eager=True)}<figcaption>{PHOTO_NOTE[lang]}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
-    return document(lang, t["h1"], t["desc"], body, extra, "guide", g["slug"])
+            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{photo_img(PHOTO_OF[g["slug"]], t["h1"], eager=True, lang=lang)}<figcaption>{PHOTO_NOTE[lang]}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
+    return document(lang, t["h1"], t["desc"], body, extra, "guide", g["slug"], og_img=og_for(PHOTO_OF[g["slug"]]) if g["slug"] in PHOTO_OF else None)
 
 
 
@@ -735,7 +773,7 @@ def pcard(p, lang, where, h="h3", note=True):
     why_html = f'<p class="cwhy">{esc(COLL_TXT[lang]["why"])}: {esc(why)}</p>' if why else ""
     note_html = f'<p>{esc(t["note"])}</p>' if note else ""
     band = f' data-band="{p["band"]}"' if p.get("band") else ""
-    return (f'<article class="ccard" data-cat="{p["cat"]}"{band}>{photo_img(p["photo"], t["name"])}'
+    return (f'<article class="ccard" data-cat="{p["cat"]}"{band}>{photo_img(p["photo"], t["name"], lang=lang)}'
             f'<div class="cbody"><span class="ctag">{esc(t["tag"])}</span><{h}>{esc(t["name"])}</{h}>{note_html}{why_html}'
             f'<a class="clink" href="{fname(lang, "product", asin.lower())}">{esc(COLL_TXT[lang]["details"])} &rarr;</a>'
             f'<a class="cbtn" data-pick="{asin}" data-where="{where}" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(COLL_TXT[lang]["btn"])} &rarr;</a></div></article>')
@@ -792,7 +830,7 @@ def product_page(p, lang):
     others = [q for q in COLLECTION if q["cat"] == p["cat"] and q is not p][:3]
     more = (f'<section><h2>{esc(c["more"])}</h2><div class="cgrid cgrid-in">' + "".join(pcard(q, lang, "product-more", note=False) for q in others) + "</div></section>") if others else ""
     body = (journal_band(lang, "product", asin.lower(), crumbs, t["tag"], t["name"])
-            + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True)}<p class="pdp-note">{PDP_PHOTO_NOTE[lang]}</p></div><div>'
+            + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True, lang=lang)}<p class="pdp-note">{PDP_PHOTO_NOTE[lang]}</p></div><div>'
             f'<p>{esc(t["note"])}</p>{why_html}{facts_html}'
             f'{faq_html}<h2>{esc(c["before_h"])}</h2><p>{esc(c["before"])}</p>'
             f'<p><a class="cbtn" data-pick="{asin}" data-where="product" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(c["btn"])} &rarr;</a></p>'
@@ -805,7 +843,7 @@ def product_page(p, lang):
     if faq:
         ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
         extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-    return document(lang, title if len(title) <= 70 else t["name"], desc, body, extra, "product", asin.lower())
+    return document(lang, title if len(title) <= 70 else t["name"], desc, body, extra, "product", asin.lower(), og_img=og_for(p["photo"]))
 
 
 def list_page(L, lang):
@@ -829,7 +867,7 @@ def list_page(L, lang):
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["h1"], "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": p[lang]["name"], "url": f"{SITE_URL}/{fname(lang, 'product', re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower())}"} for i, p in enumerate(items)]}
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-    return document(lang, t["title"], t["desc"], body, extra, "list", L["slug"])
+    return document(lang, t["title"], t["desc"], body, extra, "list", L["slug"], og_img=og_for(items[0]["photo"]) if items else None)
 
 
 def collection_page(lang):
@@ -946,7 +984,7 @@ def journal_band(lang, kind, slug, crumbs, label, h1, sub=""):
 
 def article_card(lang, a):
     t = a[lang]
-    return (f'<a class="gcard" href="{fname(lang, "article", a["slug"])}"><span class="gthumb">{photo_img(a["photo"], t["title"])}</span>'
+    return (f'<a class="gcard" href="{fname(lang, "article", a["slug"])}"><span class="gthumb">{photo_img(a["photo"], t["title"], lang=lang)}</span>'
             f'<span class="glabel">{esc(t["label"])}</span><h3>{esc(t["title"])}</h3><p>{esc(t["card"])}</p>'
             f'<span class="go">{esc(BLOG_TXT[lang]["read"])} &rarr;</span></a>')
 
@@ -964,7 +1002,7 @@ def article_page(a, lang):
     note = PHOTO_NOTE_ILLUS[lang] if a.get("photo_note") == "illustrative" else PHOTO_NOTE[lang]
     # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
     for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
-        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang])}<figcaption>{note}</figcaption></figure>')
+        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang], lang=lang)}<figcaption>{note}</figcaption></figure>')
     picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
     if picks:
         cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)
@@ -986,16 +1024,16 @@ def article_page(a, lang):
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"],
            "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "en-IN" if lang == "en" else "hi",
            "author": {"@type": "Organization", "name": "The Vedika Edit team"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
-           "mainEntityOfPage": page_url, **({"image": f"{SITE_URL}/{a['og']}"} if a.get("og") else {})},
+           "mainEntityOfPage": page_url, "image": f"{SITE_URL}/{a.get('og') or og_for(a['photo'])}"},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faq"]]}]
     extra = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in ld)
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a> &rsaquo; {esc(t["title"])}'
     body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["pub"]}: {_pub(lang, a["date"])}')
             + '\n<main class="inner"><article class="article">\n'
-            + f'<figure class="gphoto">{photo_img(a["photo"], t.get("photo_alt", t["title"]), eager=True)}<figcaption>{note}</figcaption></figure>\n'
+            + f'<figure class="gphoto">{photo_img(a["photo"], t.get("photo_alt", t["title"]), eager=True, lang=lang)}<figcaption>{note}</figcaption></figure>\n'
             + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
-    return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"], og_img=a.get("og"))
+    return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"], og_img=a.get("og") or og_for(a["photo"]))
 
 
 def blog_page(lang):
@@ -1203,7 +1241,7 @@ def home_parts(lang):
     u = UI[lang]
     home, en_file, hi_file = fname(lang, "home"), fname("en", "home"), fname("hi", "home")
     cards = "".join(
-        f'<a class="gcard" href="{fname(lang, "guide", g["slug"])}">{gcard_thumb(g["slug"], g[lang]["h1"])}<span class="glabel">{esc(g[lang]["label"])}</span><h3>{esc(g[lang]["h1"])}</h3><p>{esc(g[lang]["card"])}</p><span class="go">{esc(u["read"])} &rarr;</span></a>\n      '
+        f'<a class="gcard" href="{fname(lang, "guide", g["slug"])}">{gcard_thumb(g["slug"], g[lang]["h1"], lang)}<span class="glabel">{esc(g[lang]["label"])}</span><h3>{esc(g[lang]["h1"])}</h3><p>{esc(g[lang]["card"])}</p><span class="go">{esc(u["read"])} &rarr;</span></a>\n      '
         for g in GUIDES)
     _more = {"en": "Show all %d guides", "hi": "सभी %d गाइड देखें"}[lang] % len(GUIDES)
     _p = cards.split('<a class="gcard"')
@@ -1406,6 +1444,8 @@ write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
 write("favicon.svg", FAVICON)
 shutil.copy(os.path.join(HERE, "assets", "og-image.png"), os.path.join(OUT, "og-image.png"))
+_no_desc = [f[:-5] for f in os.listdir(os.path.join(HERE, "assets", "photos")) if f.endswith(".webp") and f[:-5] not in PHOTO_DESC]
+assert not _no_desc, ("add these photos to photo_desc.py", _no_desc)
 shutil.copytree(os.path.join(HERE,"assets","photos"), os.path.join(OUT,"photos"))
 shutil.copytree(os.path.join(HERE,"assets","fonts"), os.path.join(OUT,"fonts"))
 shutil.copytree(os.path.join(HERE,"assets","share"), os.path.join(OUT,"share"))
