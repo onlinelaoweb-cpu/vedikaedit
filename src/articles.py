@@ -3095,13 +3095,18 @@ ARTICLES = [
     },
     {
         "slug": "banarasi-brocade-history-ancient-to-modern",
-        "date": "2026-12-23", "cat": "saree", "photo": "p-colorsaree",
+        "date": "2026-12-23", "cat": "saree", "photo": "banarasi-loom",
+        "photo_note": "illustrative", "og": "photos/banarasi-loom-og.jpg",
+        "body_photos": [{"photo": "banarasi-suits-table", "after": 2,
+                         "alt": {"en": "Woman in a green embroidered kurta set holding a pink dupatta beside a table of folded suits, juttis and bangles",
+                                 "hi": "हरे कढ़ाई वाले कुर्ता सेट में एक महिला गुलाबी दुपट्टा पकड़े, पास की मेज़ पर तह किए सूट, जूतियाँ और चूड़ियाँ"}}],
         "links": [("Banarasi sarees for women", "बनारसी साड़ी", "banarasi saree for women"),
                   ("Zari border sarees", "ज़री बॉर्डर साड़ी", "zari border saree for women"),
                   ("Silk sarees for weddings", "शादी के लिए सिल्क साड़ी", "silk saree for wedding women")],
         "related": ["saree-history-ancient-to-modern", "warm-saree-winter-wedding", "saree-comfort-all-day-wedding"],
         "en": {
             "title": "History of Banarasi brocade: from Banaras looms to your wedding saree",
+            "photo_alt": "Woman in a red and purple Banarasi zari saree seated beside a wooden handloom in a carved palace courtyard",
             "label": "Fashion history",
             "desc": "Where Banarasi brocade comes from, what zari really is, how looms changed, what the GI tag covers, and how to choose and care for a Banarasi saree or dupatta.",
             "card": "Banarasi brocade and zari: a short, honest history and what to check before you buy one.",
@@ -3141,6 +3146,7 @@ ARTICLES = [
         },
         "hi": {
             "title": "बनारसी ब्रोकेड का इतिहास: बनारस के करघों से आपकी शादी की साड़ी तक",
+            "photo_alt": "नक्काशीदार महल के आँगन में लकड़ी के हथकरघे के पास लाल-बैंगनी बनारसी ज़री साड़ी पहने बैठी एक महिला",
             "label": "फ़ैशन इतिहास",
             "desc": "बनारसी ब्रोकेड कहाँ से आया, ज़री असल में क्या है, करघे कैसे बदले, GI टैग क्या कवर करता है, और बनारसी साड़ी या दुपट्टा कैसे चुनें और सँभालें।",
             "card": "बनारसी ब्रोकेड और ज़री: छोटा और ईमानदार इतिहास, और खरीदने से पहले क्या देखें।",
