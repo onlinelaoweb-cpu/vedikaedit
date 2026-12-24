@@ -3271,4 +3271,178 @@ ARTICLES = [
             ],
         },
     },
+    {'slug': 'kashmir-shawl-pashmina-history-ancient-to-modern',
+     'date': '2026-12-24',
+     'cat': 'jacket',
+     'photo': 'g-winter',
+     'photo_note': 'illustrative',
+     'links': [('Pashmina-style shawls for women', 'पश्मीना स्टाइल शॉल', 'pashmina shawl for women'),
+               ('Embroidered shawls', 'कढ़ाई वाली शॉल', 'embroidered shawl for women'),
+               ('Paisley print stoles', 'पेस्ली प्रिंट स्टोल', 'paisley stole for women')],
+     'related': ['how-to-style-shawl-with-suit-saree', 'winter-jacket-buying-guide-women', 'dupatta-history-ancient-to-modern'],
+     'en': {'title': 'History of the Kashmir shawl and pashmina: from mountain goats to paisley',
+            'label': 'Fashion history',
+            'desc': 'Where pashm wool comes from, how Kashmir shawls were woven and embroidered, how paisley got its name, and what to check when a listing says pashmina.',
+            'card': 'Pashmina, kani and paisley: a short, honest history and what to check before you buy a shawl.',
+            'intro': ['Winter shawls are everywhere right now, and the word pashmina is on almost every listing. It helps to know what the word originally meant, because today it is used for very '
+                      'different things.',
+                      'Historians disagree on early dates, so we leave out most years. What follows is what the three sources we read agree on: Encyclopedia of India (via Encyclopedia.com), Wikipedia '
+                      'and Live History India. Where they differ, we say so.'],
+            'sections': [{'h': 'Pashm: the wool behind the name',
+                          'paras': ['All three sources describe pashm as the fine undercoat of goats that live on the high plateaus of Tibet and Ladakh. Pashmina is the cloth woven from that wool. Live '
+                                    'History India says the word means "soft gold" in Kashmiri.',
+                                    'Shahtoosh is a different, much rarer fibre from the Tibetan antelope. Wikipedia and Encyclopedia.com both note that trade in it is banned, so a shawl sold as '
+                                    'shahtoosh today is a red flag, not a bargain.']},
+                         {'h': 'How old is the Kashmir shawl? Sources differ',
+                          'paras': ['Nobody can give one reliable start date. Wikipedia says the earliest known mentions of an established industry are from the 11th century and that some writers '
+                                    'suggest it is much older. Live History India traces fine Kashmir shawls back to around the 2nd century BCE, without a primary source. Encyclopedia of India says the '
+                                    'earliest clear documentation is from the late 16th century, in the Ain-i-Akbari, when the trade was already mature, and calls the true origin "lost in a haze of myth '
+                                    'and legend".',
+                                    'Kashmiri tradition credits a 15th-century sultan, Zain-ul-Abidin, with building up the craft and bringing in skilled weavers. Wikipedia places him in the 14th '
+                                    'century, so even this date is not settled. The sources also mention Mughal courts valuing the shawls; Wikipedia notes that pairs of shawls were given as robes of '
+                                    'honour.']},
+                         {'h': 'Woven or embroidered: two ways to make a shawl',
+                          'paras': ['The classic Kashmir shawl was woven with the pattern built into the cloth, using many small bobbins, one for each patch of colour. It is slow work, and Encyclopedia '
+                                    'of India says it is called kani. Wikipedia links the name kani to the village of Kanihama, so the origin of the word is also disputed.',
+                                    'Embroidery on plain pashmina was the faster alternative. Encyclopedia of India says it became common by the mid-19th century and kept the industry going when woven '
+                                    'kani work nearly vanished in the early 20th century.']},
+                         {'h': 'Paisley: how a Kashmir motif got a Scottish name',
+                          'paras': ['The bent-tip teardrop motif is called buta or boteh. Shawls reached Britain and France in the late 18th century through officers and traders, and became high fashion '
+                                    'in Europe. All three sources agree that the pattern is called paisley after the Scottish town whose weavers made cheaper copies. They give different dates for when '
+                                    'that took off, so we have not picked one.',
+                                    'Wikipedia adds that by the late 19th century imitations were eclipsing genuine shawls in advertising, and Encyclopedia of India links the decline of the woven shawl '
+                                    'to changing fashion, taxes and weavers leaving Kashmir.']},
+                         {'h': 'What this means when you buy and style a shawl',
+                          'bullets': ['Read the fibre line. Wikipedia notes that from the late 1990s sellers used "pashmina" loosely, even for plain-weave cashmere. A listing should say pure pashmina, a '
+                                      'blend or acrylic, and the feel and care are different for each.',
+                                      'A printed paisley stole is a design, not proof of Kashmir wool. Enjoy the motif, but do not expect the same softness or warmth as real pashm.',
+                                      'Woven pattern or embroidery? A woven pattern shows on both sides. Embroidery sits on the surface, and a listing should tell you which it is.',
+                                      'Style it simply. A plain or paisley shawl over a plain kurta set, a simple saree or a coat lets the motif stand out. Pair a heavily embroidered shawl with solid '
+                                      'colours.',
+                                      'Care: follow the label. Fine wool is usually washed gently by hand or dry cleaned, dried flat, and stored folded with a cotton cloth, away from damp.',
+                                      'Never buy anything sold as shahtoosh.']}],
+            'faq': [('Is pashmina the same as cashmere?',
+                     'Wikipedia describes both as coming from the same type of goat, with pashmina being a finer subset. In shops the words are often used loosely, so read the fibre details in the '
+                     'listing.'),
+                    ('Why is it called paisley?',
+                     'Because Scottish weavers in the town of Paisley made copies of the Kashmiri buta pattern, and the name stuck in English. All three sources we read agree on this.'),
+                    ('How should I store a woollen shawl?', 'Clean it first, fold it with a soft cotton cloth, and keep it dry. Avoid hanging it for long periods, which can stretch the fabric.')]},
+     'hi': {'title': 'कश्मीरी शॉल और पश्मीना का इतिहास: पहाड़ी बकरियों से पेस्ली तक',
+            'label': 'फ़ैशन इतिहास',
+            'desc': 'पश्म ऊन कहाँ से आती है, कश्मीरी शॉल कैसे बुनी और काढ़ी जाती थीं, पेस्ली को ये नाम कैसे मिला, और लिस्टिंग में "पश्मीना" दिखे तो क्या जाँचें।',
+            'card': 'पश्मीना, कानी और पेस्ली: छोटा और ईमानदार इतिहास, और शॉल खरीदने से पहले क्या देखें।',
+            'intro': ['इन दिनों हर तरफ़ शॉल दिख रही हैं और लगभग हर लिस्टिंग में "पश्मीना" लिखा होता है। ये जानना काम आता है कि इस शब्द का असल मतलब क्या था, क्योंकि आज ये बहुत अलग-अलग चीज़ों के लिए '
+                      'इस्तेमाल हो रहा है।',
+                      'शुरुआती सालों पर इतिहासकार एकमत नहीं हैं, इसलिए हम ज़्यादातर साल नहीं लिख रहे। नीचे वही है जिस पर हमारे पढ़े तीन स्रोत सहमत हैं: एनसाइक्लोपीडिया ऑफ़ इंडिया (Encyclopedia.com के '
+                      'ज़रिए), विकिपीडिया और लाइव हिस्ट्री इंडिया। जहाँ वे अलग कहते हैं, वहाँ हम बता रहे हैं।'],
+            'sections': [{'h': 'पश्म: नाम के पीछे की ऊन',
+                          'paras': ['तीनों स्रोत पश्म को तिब्बत और लद्दाख के ऊँचे पठारों की बकरियों का महीन अंदरूनी रोआँ बताते हैं। उस ऊन से बुने कपड़े को पश्मीना कहते हैं। लाइव हिस्ट्री इंडिया के '
+                                    'अनुसार कश्मीरी में इसका मतलब "नरम सोना" है।',
+                                    'शहतूश एक अलग और बहुत दुर्लभ रेशा है जो तिब्बती हिरण (चिरू) से मिलता है। विकिपीडिया और Encyclopedia.com, दोनों बताते हैं कि इसके व्यापार पर रोक है, इसलिए आज कोई शॉल '
+                                    'शहतूश बताकर बिके तो वह सौदा नहीं, खतरे की घंटी है।']},
+                         {'h': 'कश्मीरी शॉल कितनी पुरानी है? स्रोत अलग हैं',
+                          'paras': ['कोई एक भरोसेमंद शुरुआती तारीख़ नहीं बताई जा सकती। विकिपीडिया कहता है कि जमे हुए उद्योग का सबसे पुराना ज्ञात ज़िक्र 11वीं सदी का है और कुछ लोग इसे कहीं ज़्यादा पुराना '
+                                    'मानते हैं। लाइव हिस्ट्री इंडिया बिना किसी मूल स्रोत के इसे लगभग दूसरी सदी ईसा पूर्व तक ले जाता है। एनसाइक्लोपीडिया ऑफ़ इंडिया के अनुसार सबसे पुराना साफ़ दस्तावेज़ी '
+                                    'ज़िक्र 16वीं सदी के आख़िर में आइन-ए-अकबरी में है, तब तक ये काम पूरी तरह विकसित हो चुका था, और असली शुरुआत को वह "मिथकों और किंवदंतियों के धुँधलके में खोई" बताता है।',
+                                    'कश्मीरी परंपरा इस कला को बढ़ावा देने और कुशल बुनकर बुलाने का श्रेय 15वीं सदी के सुल्तान ज़ैनुल आबिदीन को देती है। विकिपीडिया उन्हें 14वीं सदी में रखता है, यानी ये '
+                                    'तारीख़ भी तय नहीं है। स्रोत ये भी बताते हैं कि मुग़ल दरबारों में शॉलों की क़द्र थी; विकिपीडिया के अनुसार खिलअत यानी सम्मान-वस्त्र के रूप में शॉल की जोड़ी दी जाती '
+                                    'थी।']},
+                         {'h': 'बुनी हुई या काढ़ी हुई: शॉल बनाने के दो तरीके',
+                          'paras': ['पुरानी कश्मीरी शॉल में डिज़ाइन कपड़े में ही बुना जाता था, हर रंग के टुकड़े के लिए छोटी-छोटी बॉबिन के साथ। ये बहुत धीमा काम है, और एनसाइक्लोपीडिया ऑफ़ इंडिया इसे '
+                                    '"कानी" कहता है। विकिपीडिया इस नाम को कनिहामा गाँव से जोड़ता है, यानी शब्द की उत्पत्ति पर भी मतभेद है।',
+                                    'सादी पश्मीना पर कढ़ाई तेज़ विकल्प थी। एनसाइक्लोपीडिया ऑफ़ इंडिया के अनुसार ये 19वीं सदी के बीच तक आम हो गई और जब बुनी हुई कानी का काम 20वीं सदी की शुरुआत तक लगभग '
+                                    'ख़त्म हो गया, तब कढ़ाई वाली शॉलों ने इस उद्योग को ज़िंदा रखा।']},
+                         {'h': 'पेस्ली: कश्मीर के डिज़ाइन को स्कॉटिश नाम कैसे मिला',
+                          'paras': ['मुड़े सिरे वाली बूँद जैसी आकृति को बूटा या बोतेह कहते हैं। 18वीं सदी के आख़िर में अधिकारियों और व्यापारियों के ज़रिए शॉलें ब्रिटेन और फ़्रांस पहुँचीं और यूरोप में '
+                                    'ऊँचा फ़ैशन बन गईं। तीनों स्रोत मानते हैं कि इस डिज़ाइन को पेस्ली स्कॉटलैंड के उस शहर के नाम पर कहते हैं जहाँ के बुनकरों ने सस्ती नकलें बनाईं। ये नकलें कब ज़ोर '
+                                    'पकड़ीं, इस पर तारीख़ें अलग हैं, इसलिए हमने कोई एक नहीं चुनी।',
+                                    'विकिपीडिया जोड़ता है कि 19वीं सदी के आख़िर तक नकलें असली शॉलों को विज्ञापनों में पीछे छोड़ चुकी थीं, और एनसाइक्लोपीडिया ऑफ़ इंडिया बुनी शॉल के पतन को बदलते फ़ैशन, '
+                                    'करों और बुनकरों के कश्मीर छोड़ने से जोड़ता है।']},
+                         {'h': 'शॉल खरीदते और पहनते समय इसका मतलब',
+                          'bullets': ['रेशे की लाइन पढ़ें। विकिपीडिया बताता है कि 1990 के दशक के आख़िर से विक्रेता "पश्मीना" शब्द ढीले ढंग से इस्तेमाल करने लगे, सादी बुनाई की कैशमीयर के लिए भी। लिस्टिंग '
+                                      'में लिखा होना चाहिए कि शुद्ध पश्मीना है, मिश्रण है या एक्रिलिक, क्योंकि हर एक का एहसास और देखभाल अलग है।',
+                                      'प्रिंटेड पेस्ली स्टोल एक डिज़ाइन है, कश्मीरी ऊन का सबूत नहीं। डिज़ाइन का मज़ा लें, पर असली पश्म जैसी नरमी और गर्माहट की उम्मीद न रखें।',
+                                      'बुनी हुई या काढ़ी हुई? बुना डिज़ाइन दोनों तरफ़ दिखता है। कढ़ाई सतह पर होती है, और लिस्टिंग में बताया होना चाहिए कि कौन-सी है।',
+                                      'सादगी से पहनें। सादे कुर्ता सेट, सिंपल साड़ी या कोट पर सादी या पेस्ली शॉल डिज़ाइन को उभारती है। भारी कढ़ाई वाली शॉल के साथ एक ही रंग के कपड़े पहनें।',
+                                      'देखभाल: लेबल की सलाह मानें। महीन ऊन आम तौर पर हल्के हाथ से धोई या ड्राई क्लीन कराई जाती है, सपाट सुखाई जाती है, और सूती कपड़े में तह करके नमी से दूर रखी जाती है।',
+                                      'शहतूश बताकर बिकने वाली कोई चीज़ कभी न खरीदें।']}],
+            'faq': [('क्या पश्मीना और कैशमीयर एक ही हैं?',
+                     'विकिपीडिया दोनों को एक ही तरह की बकरी से बताता है, जिसमें पश्मीना ज़्यादा महीन हिस्सा है। दुकानों में शब्द ढीले ढंग से बोले जाते हैं, इसलिए लिस्टिंग में रेशे का ब्योरा पढ़ें।'),
+                    ('इसे पेस्ली क्यों कहते हैं?',
+                     'क्योंकि स्कॉटलैंड के पेस्ली शहर के बुनकरों ने कश्मीरी बूटा डिज़ाइन की नकल बनाई और अंग्रेज़ी में यही नाम चल पड़ा। हमारे पढ़े तीनों स्रोत इस पर सहमत हैं।'),
+                    ('ऊनी शॉल को कैसे रखें?', 'पहले साफ़ करें, सूती कपड़े के साथ तह करें और सूखी जगह रखें। लंबे समय तक टाँगकर न रखें, इससे कपड़ा खिंच सकता है।')]}},
+    {'slug': 'mix-and-match-ethnic-wardrobe-new-year',
+     'date': '2026-12-24',
+     'cat': 'kurti',
+     'photo': 'g-shopping',
+     'photo_note': 'illustrative',
+     'links': [('Plain kurta sets', 'सादे कुर्ता सेट', 'plain kurta set for women'),
+               ('Straight pants for kurtis', 'कुर्ती के लिए स्ट्रेट पैंट', 'straight pants for kurti women'),
+               ('Plain dupattas', 'सादे दुपट्टे', 'plain dupatta for women')],
+     'related': ['plain-kurta-set-four-ways', 'colour-combinations-kurta-dupatta-jewellery', 'how-to-style-shawl-with-suit-saree'],
+     'en': {'title': 'A mix-and-match ethnic wardrobe for the New Year: how to get more outfits from fewer pieces',
+            'label': 'Style notes',
+            'desc': 'Start the year with a smaller, smarter ethnic wardrobe: how to audit what you own, which basics to add, and how a few pieces turn into many outfits.',
+            'card': 'Fewer pieces, more outfits: a simple mix-and-match plan for kurtas, bottoms, dupattas and footwear.',
+            'intro': ['After a season of weddings and parties, the wardrobe is usually full but nothing seems to go together. A small reset at the start of the year costs less than buying new outfits, '
+                      'and it makes getting dressed faster.',
+                      'The idea is simple: pick pieces that mix with each other. A plain kurta that goes with three bottoms and two dupattas gives you six outfits, not one.'],
+            'sections': [{'h': 'Step 1: Look at what you already own',
+                          'bullets': ['Take everything out and sort it into tops, bottoms, dupattas and footwear. Seeing it together shows what you have too many of.',
+                                      'Keep a pile of pieces you wore recently and like. These tell you your real colours and fits.',
+                                      'Put aside what is torn, too tight or never worn. Decide to repair, alter, pass on or let go.',
+                                      'Note the gaps. Most people find they have many printed kurtas but few plain bottoms and dupattas.']},
+                         {'h': 'Step 2: The basics worth having',
+                          'bullets': ['Two or three plain or lightly printed kurtas in colours you wear often, such as one deep colour, one light and one neutral.',
+                                      'Two bottoms that go with all of them: straight pants or palazzo in a neutral shade, plus leggings if you like them.',
+                                      'Two plain dupattas, one light and one deep, ideally in soft fabric that drapes well.',
+                                      'One festive kurta set that you can dress down or up.',
+                                      'One warm layer, such as a shawl or a long jacket, that goes over everything.',
+                                      'Footwear that works across colours: a tan or gold jutti and one comfortable flat sandal.']},
+                         {'h': 'Step 3: Turn those pieces into outfits',
+                          'bullets': ['Same kurta, different dupatta: a light dupatta for daytime and a deep one for evening changes the whole look.',
+                                      'Same bottom, different kurta: a neutral straight pant works with almost every kurta you own.',
+                                      'Change the finish, not the outfit: jhumkas and juttis make a daily kurta festive, and a plain stud and flats make a festive one office-ready.',
+                                      'Layer for winter: a shawl or jacket in a neutral tone should go over every combination.']},
+                         {'h': 'Buying tips so the pieces actually mix',
+                          'paras': ['Choose colours from one family. If you favour warm shades like maroon, mustard and cream, everything will tend to go together. If you prefer cool shades, stay with '
+                                    'navy, grey and pastels.',
+                                    'Check the fabric as well as the colour. Pieces that you plan to mix should have a similar weight, or the combination will hang oddly. Read the size chart each time, '
+                                    'since sizing differs between sellers, and look at customer photos for real colour.']}],
+            'faq': [('How many ethnic outfits do I really need?',
+                     'There is no fixed number. A few well-chosen kurtas, two or three bottoms and a couple of dupattas can make a dozen combinations. Start with what you already wear most.'),
+                    ('Which colours mix most easily?', 'Neutrals such as white, beige, black and grey, plus one or two colours you love. Pick one metal tone for jewellery and stay with it.'),
+                    ('Should I buy matching sets or separate pieces?', 'Sets are easy, but separate pieces mix better. A set in a plain colour gives you both: you can wear it together or break it up.')]},
+     'hi': {'title': 'नए साल के लिए मिक्स-एंड-मैच एथनिक वॉर्डरोब: कम कपड़ों से ज़्यादा आउटफ़िट कैसे बनाएँ',
+            'label': 'स्टाइल नोट्स',
+            'desc': 'साल की शुरुआत छोटी और समझदार एथनिक वॉर्डरोब से करें: जो है उसे कैसे जाँचें, कौन-से बेसिक जोड़ें, और कुछ पीस से कई आउटफ़िट कैसे बनाएँ।',
+            'card': 'कम पीस, ज़्यादा आउटफ़िट: कुर्ते, बॉटम, दुपट्टे और फुटवियर का आसान मिक्स-एंड-मैच प्लान।',
+            'intro': ['शादी और पार्टियों के सीज़न के बाद अलमारी भरी होती है, फिर भी कुछ भी आपस में मैच होता नहीं लगता। साल की शुरुआत में थोड़ी छँटाई नए कपड़े खरीदने से सस्ती पड़ती है और तैयार होना भी '
+                      'तेज़ हो जाता है।',
+                      'बात सीधी है: ऐसे पीस रखें जो आपस में मिल जाएँ। एक सादा कुर्ता जो तीन बॉटम और दो दुपट्टों के साथ चले, वो एक नहीं, छह आउटफ़िट देता है।'],
+            'sections': [{'h': 'पहला कदम: जो है, उसे देखिए',
+                          'bullets': ['सब कुछ बाहर निकालें और टॉप, बॉटम, दुपट्टे और फुटवियर में बाँट दें। एक साथ देखने पर पता चलता है कि क्या ज़रूरत से ज़्यादा है।',
+                                      'हाल में पहने हुए और पसंद आए पीस अलग रखें। इनसे आपके असली रंग और फिट का पता चलता है।',
+                                      'जो फटा हो, तंग हो या कभी पहना न गया हो, उसे अलग करें। तय करें कि सिलवाना है, ठीक कराना है, किसी को देना है या छोड़ना है।',
+                                      'कमी नोट करें। ज़्यादातर लोगों के पास प्रिंटेड कुर्ते बहुत होते हैं, पर सादे बॉटम और दुपट्टे कम।']},
+                         {'h': 'दूसरा कदम: ज़रूरी बेसिक',
+                          'bullets': ['दो-तीन सादे या हल्के प्रिंट वाले कुर्ते, उन रंगों में जो आप अक्सर पहनती हैं: एक गहरा, एक हल्का और एक न्यूट्रल।',
+                                      'दो बॉटम जो सबके साथ चलें: न्यूट्रल रंग की स्ट्रेट पैंट या पलाज़ो, और पसंद हो तो लेगिंग।',
+                                      'दो सादे दुपट्टे, एक हल्का और एक गहरा, अच्छा हो कि मुलायम फैब्रिक के जो अच्छे से लटकें।',
+                                      'एक फ़ेस्टिव कुर्ता सेट जिसे सादा या सजा, दोनों तरह पहना जा सके।',
+                                      'एक गर्म लेयर, जैसे शॉल या लंबी जैकेट, जो हर चीज़ के ऊपर चले।',
+                                      'ऐसे फुटवियर जो सब रंगों पर चलें: टैन या गोल्डन जूती और एक आरामदायक फ़्लैट सैंडल।']},
+                         {'h': 'तीसरा कदम: इन पीस से आउटफ़िट बनाइए',
+                          'bullets': ['वही कुर्ता, अलग दुपट्टा: दिन में हल्का और शाम को गहरा दुपट्टा पूरा लुक बदल देता है।',
+                                      'वही बॉटम, अलग कुर्ता: न्यूट्रल स्ट्रेट पैंट आपके लगभग हर कुर्ते के साथ चलती है।',
+                                      'आउटफ़िट नहीं, फ़िनिश बदलें: झुमके और जूतियाँ रोज़ के कुर्ते को फ़ेस्टिव बना देते हैं, और सादे टॉप्स और फ़्लैट्स फ़ेस्टिव कुर्ते को ऑफ़िस लायक।',
+                                      'सर्दी में लेयर करें: न्यूट्रल रंग की शॉल या जैकेट हर कॉम्बिनेशन के ऊपर चलनी चाहिए।']},
+                         {'h': 'खरीदारी के टिप्स, ताकि पीस सच में आपस में मिलें',
+                          'paras': ['रंग एक ही परिवार से चुनें। अगर आपको मैरून, सरसों और क्रीम जैसे गर्म रंग पसंद हैं तो सब कुछ आपस में चल जाएगा। ठंडे रंग पसंद हों तो नेवी, ग्रे और पेस्टल पर टिकें।',
+                                    'रंग के साथ फैब्रिक भी देखें। जिन पीस को मिलाना है उनका वज़न मिलता-जुलता होना चाहिए, वरना कॉम्बिनेशन अजीब लटकता है। हर बार साइज़ चार्ट पढ़ें क्योंकि अलग-अलग '
+                                    'विक्रेताओं के साइज़ अलग होते हैं, और असली रंग के लिए ग्राहकों की फ़ोटो देखें।']}],
+            'faq': [('मुझे असल में कितने एथनिक आउटफ़िट चाहिए?',
+                     'कोई तय संख्या नहीं है। कुछ सोच-समझकर चुने कुर्ते, दो-तीन बॉटम और कुछ दुपट्टे दर्जन भर कॉम्बिनेशन दे सकते हैं। शुरुआत उन चीज़ों से करें जो आप सबसे ज़्यादा पहनती हैं।'),
+                    ('कौन-से रंग सबसे आसानी से मिलते हैं?', 'सफ़ेद, बेज, काला और ग्रे जैसे न्यूट्रल, और एक-दो पसंदीदा रंग। गहनों के लिए एक ही धातु का टोन चुनकर उसी पर टिकें।'),
+                    ('मैचिंग सेट लें या अलग-अलग पीस?', 'सेट आसान होते हैं, पर अलग पीस ज़्यादा मिक्स होते हैं। सादे रंग का सेट दोनों काम करता है: साथ पहनें या अलग-अलग।')]}},
 ]
