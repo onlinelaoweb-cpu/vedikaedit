@@ -547,7 +547,7 @@ ARTICLES = [
                   ("Long coats for women", "महिलाओं के लंबे कोट", "long coat for women winter")],
         "related": ["wash-store-woollens-at-home", "fabric-guide-cotton-rayon-georgette"],
         "en": {
-            "title": "Party dresses in winter: how to look festive and stay warm",
+            "title": "Winter party dress for New Year and Christmas: look festive and stay warm",
             "label": "Winter guide",
             "desc": "How to choose and layer a dress for Christmas, New Year and winter parties: warm fabrics, sleeves, jackets, stockings and footwear that work together.",
             "card": "Warm fabrics and smart layers for Christmas and New Year parties.",
@@ -582,7 +582,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "सर्दी में पार्टी ड्रेस: सजी भी दिखें और ठंड भी न लगे",
+            "title": "न्यू ईयर पार्टी के लिए विंटर ड्रेस: सजी भी दिखें और ठंड भी न लगे",
             "label": "सर्दी गाइड",
             "desc": "क्रिसमस, न्यू ईयर और सर्दी की पार्टी के लिए ड्रेस कैसे चुनें और लेयर करें: गरम फैब्रिक, स्लीव, जैकेट, स्टॉकिंग्स और फुटवियर।",
             "card": "क्रिसमस और न्यू ईयर पार्टी के लिए गरम फैब्रिक और समझदार लेयरिंग।",
@@ -1641,7 +1641,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "हल्दी की रस्म में क्या पहनें",
+            "title": "हल्दी में क्या पहनें: हल्दी फंक्शन के लिए रंग और आउटफिट गाइड",
             "label": "ओकेज़न गाइड",
             "desc": "हल्दी के लिए ऐसा आउटफिट चुनें जो दाग, उठने-बैठने और सर्दी की सुबह को झेल सके: रंग, फैब्रिक, आसान कट, गहने और फ़ुटवियर।",
             "card": "पीला ही ज़रूरी है? फैब्रिक, कट और दाग की तैयारी।",
@@ -2283,7 +2283,7 @@ ARTICLES = [
                   ("Sweater dresses", "स्वेटर ड्रेस", "sweater dress for women")],
         "related": ["winter-party-dress-stay-warm", "christmas-new-year-red-outfit-ideas", "dress-length-guide-mini-midi-maxi"],
         "en": {
-            "title": "Winter party wear dress designs: which style to choose",
+            "title": "Winter party wear dress for women: 5 designs and how to choose",
             "label": "Style notes",
             "desc": "Velvet, wrap, A-line, sweater and satin dresses for winter parties: how each design looks, which body shapes it suits and what to check before ordering.",
             "card": "Velvet, wrap, A-line, sweater: pick a winter party dress design that works for you.",
@@ -2317,7 +2317,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "विंटर पार्टी वियर ड्रेस डिज़ाइन: कौन-सी स्टाइल चुनें",
+            "title": "विंटर पार्टी वियर ड्रेस फॉर वुमन: 5 डिज़ाइन और सही स्टाइल कैसे चुनें",
             "label": "स्टाइल नोट्स",
             "desc": "सर्दी की पार्टी के लिए वेलवेट, रैप, ए-लाइन, स्वेटर और सैटिन ड्रेस: हर डिज़ाइन कैसा दिखता है, किस शेप पर जँचता है और ऑर्डर से पहले क्या देखें।",
             "card": "वेलवेट, रैप, ए-लाइन, स्वेटर: अपने लिए सही विंटर पार्टी ड्रेस डिज़ाइन चुनें।",
