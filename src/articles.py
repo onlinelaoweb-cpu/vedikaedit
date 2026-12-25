@@ -3445,4 +3445,176 @@ ARTICLES = [
                      'कोई तय संख्या नहीं है। कुछ सोच-समझकर चुने कुर्ते, दो-तीन बॉटम और कुछ दुपट्टे दर्जन भर कॉम्बिनेशन दे सकते हैं। शुरुआत उन चीज़ों से करें जो आप सबसे ज़्यादा पहनती हैं।'),
                     ('कौन-से रंग सबसे आसानी से मिलते हैं?', 'सफ़ेद, बेज, काला और ग्रे जैसे न्यूट्रल, और एक-दो पसंदीदा रंग। गहनों के लिए एक ही धातु का टोन चुनकर उसी पर टिकें।'),
                     ('मैचिंग सेट लें या अलग-अलग पीस?', 'सेट आसान होते हैं, पर अलग पीस ज़्यादा मिक्स होते हैं। सादे रंग का सेट दोनों काम करता है: साथ पहनें या अलग-अलग।')]}},
+    {
+        "slug": "salwar-kameez-history-ancient-to-modern",
+        "date": "2026-12-25", "cat": "kurti", "photo": "p-pinksuit",
+        "photo_note": "illustrative",
+        "links": [("Salwar suits for women", "सलवार सूट", "salwar suit for women"),
+                  ("Churidar kurta sets", "चूड़ीदार कुर्ता सेट", "churidar kurta set for women"),
+                  ("Patiala salwar suits", "पटियाला सलवार सूट", "patiala salwar suit for women")],
+        "related": ["dupatta-history-ancient-to-modern", "kurti-neckline-sleeve-guide", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "History of the salwar kameez: from Punjab and the Mughal era to everyday wear",
+            "label": "Fashion history",
+            "desc": "Where the salwar kameez comes from, how it spread across India, what churidar, Patiala and dhoti salwar mean, and what to check when you buy a suit today.",
+            "card": "Salwar kameez history, plainly told, and how to choose the right bottom and kameez length.",
+            "intro": [
+                "The salwar kameez is probably the most worn outfit in India today, from school uniforms to office wear. Its story is older than most people think, but historians do not agree on every date, so we only write what our sources agree on.",
+                "We read an encyclopaedia entry, Singapore's National Library infopedia and a feature in The Tribune. Where they differ or say \"believed\", we say so too.",
+            ],
+            "sections": [
+                {"h": "Where it comes from", "paras": [
+                    "The infopedia entry calls the salwar kameez the traditional dress of women in the Punjab region, which is why it is also known as the Punjabi suit. It says the outfit is believed to have come from the costumes of the Mughals. Wikipedia says the shalwar and kameez were introduced into northern South Asia by arriving Muslims in the 13th century, and adds that loose trousers of this kind were worn across a wide region including Central and West Asia.",
+                    "The words themselves point the same way: the Concise Oxford dictionary traces salwar to Persian, and kameez to Arabic. The Tribune also says kameez is Arabic in origin.",
+                    "One caution: Wikipedia notes that at least one scholar, J. P. S. Uberoi, sees Punjabi dress as partly a constructed tradition rather than something with a clear, unbroken history. So treat any very confident origin story with care.",
+                ]},
+                {"h": "How it spread across India", "paras": [
+                    "Wikipedia says the suit was at first worn by Muslim women and gradually spread, and that many Hindu women later adopted it. The Tribune quotes 19th-century writers and district gazetteers describing Punjabi women's dress as a suthan or pyjama, a short kurti and a chaddar or dupatta.",
+                    "In the 20th century it moved well beyond Punjab. Wikipedia says its popularity in India grew in the 1960s through Hindi cinema, and later became the accepted dress of female college students across the subcontinent. The infopedia entry says that from the 1980s it was adopted as a uniform for girls aged 12 to 16 in government schools in India. The Tribune adds that many states moved to the salwar kameez as school uniform, and that women in Tamil Nadu have shifted from sarees to it in recent decades.",
+                ]},
+                {"h": "Bottoms, kameez and dupatta: what changed", "paras": [
+                    "The basic idea is a long tunic over loose trousers that narrow at the ankle, with a dupatta over the shoulders or head. Wikipedia lists many regional trousers, among them the Patiala salwar, which has many folds and takes its name from the city of Patiala, and the churidar, a close-fitting version. It also mentions dhoti shalwars as a modern equivalent of the loose Punjabi suthan.",
+                    "The infopedia entry notes that kameez length has gone up and down with fashion, from mid-thigh to well below the knee, and that trouser cuffs have ranged from very wide to very narrow. The Tribune says the dupatta has changed from a wide, long cloth to a narrow modern one, and in some schools it was replaced by a koti, a sleeveless jacket.",
+                ]},
+                {"h": "What this means when you buy and style it", "bullets": [
+                    "Pick the bottom for the occasion. Churidar is neat and good for work and travel. Patiala and dhoti salwar are roomy and comfortable but add volume, so keep the kameez simple.",
+                    "Balance volume. Loose bottom with a fitted or straight kameez looks tidy. If both are voluminous, the outfit can feel heavy.",
+                    "Check kameez length against your height and the bottom. Mid-thigh kameez with churidar looks different from a knee-length one with palazzo or straight pants.",
+                    "Read the size chart for bust, waist and hip, and for churidar also the ankle opening and bottom length, so it does not bunch up or ride short.",
+                    "The dupatta is optional today. A suit with a dupatta suits weddings and festivals, and many people skip it for office or college.",
+                    "Fabric: cotton is easy for daily wear, georgette and chanderi-type blends suit parties. Read the fabric line in the listing.",
+                    "Mix and match. A plain kameez with a contrast dupatta, or a printed kameez with plain bottoms, gives you more outfits from fewer pieces.",
+                ]},
+            ],
+            "faq": [
+                ("Is the salwar kameez only a Punjabi dress?", "It is traditionally linked with Punjab, and sources such as Singapore's infopedia call it the Punjabi suit. But it has spread across India and is worn in many regions today."),
+                ("What is the difference between churidar and Patiala salwar?", "Churidar is a close-fitting trouser that gathers at the ankle. The Patiala salwar has many folds and is much fuller. Both go with a kameez."),
+                ("Do I have to wear a dupatta with a salwar kameez?", "No. Traditionally it is part of the outfit, but today many women wear suits without one, especially for office or college. For weddings and festivals it adds a finished look."),
+            ],
+        },
+        "hi": {
+            "title": "सलवार कमीज़ का इतिहास: पंजाब और मुग़ल दौर से रोज़ के पहनावे तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "सलवार कमीज़ कहाँ से आई, भारत भर में कैसे फैली, चूड़ीदार, पटियाला और धोती सलवार का मतलब क्या है, और आज सूट खरीदते समय क्या देखें।",
+            "card": "सलवार कमीज़ का सीधा-सादा इतिहास, और सही बॉटम व कमीज़ की लंबाई कैसे चुनें।",
+            "intro": [
+                "सलवार कमीज़ शायद आज भारत में सबसे ज़्यादा पहना जाने वाला आउटफ़िट है, स्कूल यूनिफ़ॉर्म से लेकर ऑफ़िस तक। इसकी कहानी जितना लोग सोचते हैं उससे पुरानी है, पर इतिहासकार हर तारीख़ पर एकमत नहीं हैं, इसलिए हम सिर्फ़ वही लिख रहे हैं जिस पर हमारे स्रोत सहमत हैं।",
+                "हमने एक एनसाइक्लोपीडिया पेज, सिंगापुर की नेशनल लाइब्रेरी का इन्फ़ोपीडिया और द ट्रिब्यून का एक फ़ीचर पढ़ा। जहाँ ये अलग बातें कहते हैं या \"माना जाता है\" लिखते हैं, वहाँ हम भी वही लिख रहे हैं।",
+            ],
+            "sections": [
+                {"h": "ये कहाँ से आई", "paras": [
+                    "इन्फ़ोपीडिया इसे पंजाब क्षेत्र की महिलाओं का पारंपरिक पहनावा बताता है, इसीलिए इसे पंजाबी सूट भी कहते हैं। उसके मुताबिक माना जाता है कि ये मुग़लों के पहनावे से आई है। विकिपीडिया कहता है कि शलवार और कमीज़ को 13वीं सदी में उत्तरी दक्षिण एशिया में आने वाले मुसलमान लेकर आए, और ये भी जोड़ता है कि इस तरह की ढीली पतलूनें मध्य और पश्चिम एशिया समेत एक बड़े इलाके में पहनी जाती थीं।",
+                    "शब्द भी यही इशारा करते हैं: कॉन्साइज़ ऑक्सफ़ोर्ड डिक्शनरी सलवार को फ़ारसी और कमीज़ को अरबी से जोड़ती है। ट्रिब्यून भी कहता है कि कमीज़ शब्द अरबी मूल का है।",
+                    "एक सावधानी: विकिपीडिया बताता है कि कम से कम एक विद्वान, जे. पी. एस. उबेरोई, पंजाबी पहनावे को कुछ हद तक गढ़ी हुई परंपरा मानते हैं, यानी उसका कोई साफ़ और अटूट इतिहास नहीं। इसलिए बहुत पक्के लहजे वाली किसी भी उत्पत्ति की कहानी को सोच-समझकर लें।",
+                ]},
+                {"h": "भारत भर में कैसे फैली", "paras": [
+                    "विकिपीडिया के अनुसार शुरू में ये मुस्लिम महिलाएँ पहनती थीं और धीरे-धीरे फैली, और बाद में कई हिंदू महिलाओं ने भी इसे अपनाया। ट्रिब्यून 19वीं सदी के लेखकों और ज़िला गज़ेटियर का हवाला देता है, जिनमें पंजाबी महिलाओं का पहनावा सुथन या पायजामा, छोटी कुर्ती और चादर या दुपट्टा बताया गया है।",
+                    "20वीं सदी में ये पंजाब से बहुत आगे निकल गई। विकिपीडिया कहता है कि 1960 के दशक में हिंदी सिनेमा के ज़रिए भारत में इसकी लोकप्रियता बढ़ी, और बाद में ये पूरे उपमहाद्वीप में कॉलेज की लड़कियों का आम पहनावा बन गई। इन्फ़ोपीडिया के अनुसार 1980 के दशक से भारत के सरकारी स्कूलों में 12 से 16 साल की लड़कियों के लिए ये यूनिफ़ॉर्म बनी। ट्रिब्यून जोड़ता है कि कई राज्यों ने स्कूल यूनिफ़ॉर्म में सलवार कमीज़ अपनाई, और तमिलनाडु में पिछले दशकों में महिलाएँ साड़ी से इसकी ओर आई हैं।",
+                ]},
+                {"h": "बॉटम, कमीज़ और दुपट्टा: क्या बदला", "paras": [
+                    "बुनियादी ढाँचा वही है: लंबी कमीज़, टखने पर सँकरी होती ढीली सलवार, और कंधों या सिर पर दुपट्टा। विकिपीडिया कई इलाकाई सलवारों की सूची देता है, जैसे पटियाला सलवार, जिसमें बहुत सारी चुन्नटें होती हैं और जिसका नाम पटियाला शहर पर है, और चूड़ीदार, जो तंग फ़िट होता है। वो धोती सलवार को ढीली पंजाबी सुथन का आज का रूप भी बताता है।",
+                    "इन्फ़ोपीडिया के अनुसार कमीज़ की लंबाई फ़ैशन के साथ ऊपर-नीचे होती रही है, जाँघ के बीच से घुटने के काफ़ी नीचे तक, और पायचों की चौड़ाई भी बहुत चौड़ी से बहुत सँकरी तक रही है। ट्रिब्यून कहता है कि दुपट्टा चौड़े और लंबे कपड़े से आज के पतले दुपट्टे में बदल गया है, और कुछ स्कूलों में उसकी जगह कोटी, यानी बिना बाँह की जैकेट, ने ले ली।",
+                ]},
+                {"h": "खरीदते और पहनते समय इसका मतलब", "bullets": [
+                    "मौके के हिसाब से बॉटम चुनें। चूड़ीदार साफ़-सुथरा है और ऑफ़िस व सफ़र में ठीक रहता है। पटियाला और धोती सलवार खुले और आरामदायक हैं, पर वॉल्यूम बढ़ाते हैं, इसलिए कमीज़ सादी रखें।",
+                    "वॉल्यूम का संतुलन रखें। ढीले बॉटम के साथ फ़िटेड या सीधी कमीज़ सुथरी लगती है। दोनों ही भारी हों तो आउटफ़िट भारी लग सकता है।",
+                    "कमीज़ की लंबाई अपनी हाइट और बॉटम के हिसाब से देखें। चूड़ीदार के साथ जाँघ तक की कमीज़ और पलाज़ो या सीधी पैंट के साथ घुटने तक की कमीज़ अलग लुक देती है।",
+                    "साइज़ चार्ट में बस्ट, कमर और हिप देखें, और चूड़ीदार के लिए टखने का घेरा और बॉटम की लंबाई भी, ताकि वो सिकुड़े नहीं या छोटा न पड़े।",
+                    "दुपट्टा आज वैकल्पिक है। शादी और त्योहार में दुपट्टे वाला सूट अच्छा लगता है, ऑफ़िस या कॉलेज के लिए कई लोग उसे छोड़ देती हैं।",
+                    "कपड़ा: रोज़ के लिए सूती आसान है, पार्टी के लिए जॉर्जेट और चंदेरी जैसे ब्लेंड अच्छे हैं। लिस्टिंग में कपड़े की लाइन ज़रूर पढ़ें।",
+                    "मिक्स-मैच करें। सादी कमीज़ के साथ अलग रंग का दुपट्टा, या प्रिंट वाली कमीज़ के साथ सादा बॉटम, कम पीस में ज़्यादा आउटफ़िट देता है।",
+                ]},
+            ],
+            "faq": [
+                ("क्या सलवार कमीज़ सिर्फ़ पंजाबी पहनावा है?", "पारंपरिक रूप से इसे पंजाब से जोड़ा जाता है, और सिंगापुर का इन्फ़ोपीडिया जैसे स्रोत इसे पंजाबी सूट कहते हैं। पर आज ये पूरे भारत में और कई इलाकों में पहनी जाती है।"),
+                ("चूड़ीदार और पटियाला सलवार में क्या फ़र्क है?", "चूड़ीदार तंग फ़िट होता है और टखने पर सिकुड़ता है। पटियाला सलवार में बहुत चुन्नटें होती हैं और वो काफ़ी खुली होती है। दोनों कमीज़ के साथ पहनी जाती हैं।"),
+                ("क्या सलवार कमीज़ के साथ दुपट्टा ज़रूरी है?", "नहीं। पारंपरिक रूप से ये आउटफ़िट का हिस्सा है, पर आज कई महिलाएँ इसके बिना पहनती हैं, ख़ासकर ऑफ़िस या कॉलेज में। शादी और त्योहार में दुपट्टा लुक पूरा करता है।"),
+            ],
+        },
+    },
+    {
+        "slug": "republic-day-26-january-outfit-ideas-women",
+        "date": "2026-12-25", "cat": "kurti", "photo": "p-pinkpaisley",
+        "photo_note": "illustrative",
+        "links": [("Cotton kurta sets for women", "महिलाओं के कॉटन कुर्ता सेट", "cotton kurta set for women"),
+                  ("White kurti for women", "सफ़ेद कुर्ती", "white kurti for women"),
+                  ("Dupatta for kurta set", "कुर्ता सेट के लिए दुपट्टा", "dupatta for kurta set women")],
+        "related": ["plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women"],
+        "en": {
+            "title": "Republic Day outfit ideas for women: easy, comfortable looks for 26 January",
+            "label": "Seasonal style",
+            "desc": "Simple 26 January outfit ideas for school, office and society events: white and saffron kurtas, tricolour dupattas, winter layers and comfortable footwear.",
+            "card": "Republic Day looks that are comfortable in winter and not over the top.",
+            "intro": [
+                "Republic Day falls on 26 January, in the middle of winter in most of India. Flag hoisting is often early in the morning, so the outfit has to be warm, easy to sit and stand in, and neat enough for photos.",
+                "You do not need a head-to-toe tricolour. A few small touches usually look better and are easier to wear again afterwards.",
+            ],
+            "sections": [
+                {"h": "Easy colour ideas", "bullets": [
+                    "White kurta or kurti with a saffron or green dupatta: clean, simple, and the dupatta can be reused with other outfits.",
+                    "Saffron or orange kurta set with white bottoms: bright but still simple. Add a plain white or off-white dupatta.",
+                    "Green kurta with white pants and a light orange accent, such as a stole or earrings.",
+                    "A white saree or a plain saree with a coloured border works well for office or school functions. Keep the blouse simple.",
+                    "If you prefer not to wear the colours, white, cream or any plain solid is always fine.",
+                ]},
+                {"h": "Make it work for a cold morning", "paras": [
+                    "Wear a thin thermal under your kurta, and carry a plain shawl or stole that matches one of the colours. A white or cream cardigan or a neutral jacket goes with everything.",
+                    "Choose socks with closed shoes or comfortable juttis if the ground may be damp. Avoid very thin sandals if you will stand outdoors for a long time.",
+                ]},
+                {"h": "Keep it simple and respectful", "paras": [
+                    "Use the colours as accents, such as a dupatta, a stole, a bindi or a small piece of jewellery. Avoid printing the flag on clothes or wearing it as a garment, and keep any badge or small flag pin neat and properly placed.",
+                    "Jewellery can stay light: small jhumkas or studs and a few bangles. Heavy earrings are tiring if you stand for a long time.",
+                ]},
+                {"h": "What to check before you buy", "bullets": [
+                    "Order early. Delivery can slow down in the weeks before a holiday, so give yourself some time.",
+                    "Check the fabric line. Cotton and cotton blends are comfortable for daytime functions, while thin synthetic fabric can feel cold in the morning.",
+                    "Read the size chart and the colour description. White can be sheer, so check whether it needs a slip or inner.",
+                    "Choose a dupatta in a colour you will reuse. A saffron or green dupatta works with many plain kurtas.",
+                ]},
+            ],
+            "faq": [
+                ("Do I have to wear saffron, white and green on Republic Day?", "No. It is a popular choice, but plain white, cream or any neat solid colour is fine. Use the tricolour as an accent if you like."),
+                ("What should I wear if I will stand outside in the morning?", "A kurta with a thermal underneath, a shawl or jacket, closed footwear and socks. Keep the outfit simple so you are not adjusting it all morning."),
+                ("Can I reuse the outfit after Republic Day?", "Yes, if you choose plain pieces. A white kurti, a plain dupatta in saffron or green and a neutral jacket can be worn many other times."),
+            ],
+        },
+        "hi": {
+            "title": "गणतंत्र दिवस के लिए महिलाओं के आउटफ़िट आइडिया: 26 जनवरी के आसान और आरामदायक लुक",
+            "label": "मौसमी स्टाइल",
+            "desc": "स्कूल, ऑफ़िस और सोसाइटी के कार्यक्रमों के लिए 26 जनवरी के आसान आउटफ़िट: सफ़ेद और केसरिया कुर्ते, तिरंगे रंग के दुपट्टे, सर्दी की लेयरिंग और आरामदायक फ़ुटवियर।",
+            "card": "सर्दी में आरामदायक और ज़्यादा भड़कीले नहीं, ऐसे गणतंत्र दिवस लुक।",
+            "intro": [
+                "गणतंत्र दिवस 26 जनवरी को आता है, जो भारत के ज़्यादातर हिस्सों में सर्दी के बीच पड़ता है। झंडा फहराना अक्सर सुबह जल्दी होता है, इसलिए आउटफ़िट गरम हो, बैठने-खड़े होने में आरामदायक हो और फ़ोटो में सुथरा दिखे।",
+                "सिर से पाँव तक तिरंगा पहनना ज़रूरी नहीं। कुछ छोटे रंग-स्पर्श अक्सर बेहतर लगते हैं और बाद में दोबारा पहनना भी आसान रहता है।",
+            ],
+            "sections": [
+                {"h": "आसान रंग आइडिया", "bullets": [
+                    "सफ़ेद कुर्ता या कुर्ती के साथ केसरिया या हरा दुपट्टा: साफ़, सादा, और दुपट्टा दूसरे आउटफ़िट के साथ भी चल जाता है।",
+                    "केसरिया या नारंगी कुर्ता सेट के साथ सफ़ेद बॉटम: चटक लेकिन सादा। साथ में सादा सफ़ेद या ऑफ़-व्हाइट दुपट्टा लें।",
+                    "हरा कुर्ता, सफ़ेद पैंट और हल्का नारंगी टच, जैसे स्टोल या कान की बालियाँ।",
+                    "ऑफ़िस या स्कूल के कार्यक्रम के लिए सफ़ेद साड़ी, या रंगीन बॉर्डर वाली सादी साड़ी अच्छी लगती है। ब्लाउज़ सादा रखें।",
+                    "अगर रंग नहीं पहनने हैं तो सफ़ेद, क्रीम या कोई भी सादा एक रंग हमेशा ठीक रहता है।",
+                ]},
+                {"h": "ठंडी सुबह के लिए तैयारी", "paras": [
+                    "कुर्ते के नीचे पतला थर्मल पहनें, और किसी एक रंग से मिलती सादी शॉल या स्टोल साथ रखें। सफ़ेद या क्रीम कार्डिगन या न्यूट्रल जैकेट हर चीज़ के साथ चल जाती है।",
+                    "अगर ज़मीन गीली हो सकती है तो मोज़े के साथ बंद जूते या आरामदायक जूतियाँ पहनें। अगर देर तक बाहर खड़ा रहना है तो बहुत पतली चप्पलों से बचें।",
+                ]},
+                {"h": "सादा और सम्मानजनक रखें", "paras": [
+                    "रंगों को छोटे टच की तरह इस्तेमाल करें, जैसे दुपट्टा, स्टोल, बिंदी या छोटा गहना। कपड़ों पर झंडे की छपाई या उसे पहनावे की तरह पहनने से बचें, और कोई बैज या छोटा झंडा पिन लगाएँ तो उसे सलीके से और सही जगह लगाएँ।",
+                    "गहने हल्के रखें: छोटे झुमके या स्टड और कुछ चूड़ियाँ। देर तक खड़े रहना हो तो भारी बालियाँ थका देती हैं।",
+                ]},
+                {"h": "खरीदने से पहले क्या देखें", "bullets": [
+                    "जल्दी ऑर्डर करें। छुट्टी से पहले के हफ़्तों में डिलीवरी धीमी हो सकती है, इसलिए थोड़ा समय हाथ में रखें।",
+                    "कपड़े की लाइन देखें। सूती और सूती ब्लेंड दिन के कार्यक्रम के लिए आरामदायक हैं, जबकि पतला सिंथेटिक कपड़ा सुबह ठंडा लग सकता है।",
+                    "साइज़ चार्ट और रंग का विवरण पढ़ें। सफ़ेद कपड़ा पारदर्शी हो सकता है, इसलिए देखें कि अंदर स्लिप या इनर चाहिए या नहीं।",
+                    "ऐसे रंग का दुपट्टा लें जिसे आप दोबारा पहनेंगी। केसरिया या हरा दुपट्टा कई सादे कुर्तों के साथ चलता है।",
+                ]},
+            ],
+            "faq": [
+                ("क्या गणतंत्र दिवस पर केसरिया, सफ़ेद और हरा पहनना ज़रूरी है?", "नहीं। ये लोकप्रिय चुनाव है, पर सादा सफ़ेद, क्रीम या कोई भी सुथरा एक रंग भी ठीक है। चाहें तो तिरंगे रंग छोटे टच की तरह रखें।"),
+                ("अगर सुबह बाहर खड़ा रहना हो तो क्या पहनें?", "नीचे थर्मल के साथ कुर्ता, ऊपर शॉल या जैकेट, मोज़े के साथ बंद फ़ुटवियर। आउटफ़िट सादा रखें ताकि पूरी सुबह उसे ठीक न करना पड़े।"),
+                ("क्या गणतंत्र दिवस के बाद आउटफ़िट दोबारा पहन सकती हैं?", "हाँ, अगर आप सादे पीस चुनें। सफ़ेद कुर्ती, केसरिया या हरा सादा दुपट्टा और न्यूट्रल जैकेट बाद में कई मौकों पर पहने जा सकते हैं।"),
+            ],
+        },
+    },
 ]
