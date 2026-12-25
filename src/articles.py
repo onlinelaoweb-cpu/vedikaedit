@@ -25,7 +25,7 @@
 ARTICLES = [
     {
         "slug": "kurti-neckline-sleeve-guide",
-        "date": "2026-12-06", "cat": "kurti", "photo": "cat-kurti",
+        "date": "2026-12-06", "cat": "kurti", "photo": "u-green-embroidered-kurta",
         "links": [("Kurtis with V-neck", "वी-नेक कुर्ती", "v neck kurti for women"),
                   ("Kurtis with three-quarter sleeves", "थ्री-फोर्थ स्लीव कुर्ती", "three quarter sleeve kurti for women"),
                   ("Kurtis with a round neck", "राउंड नेक कुर्ती", "round neck kurti for women")],
@@ -2595,7 +2595,7 @@ ARTICLES = [
     },
     {
         "slug": "jutti-mojari-history-ancient-to-modern",
-        "date": "2026-12-20", "cat": "jutti", "photo": "cat-jutti",
+        "date": "2026-12-20", "cat": "jutti", "photo": "u-orange-jutti",
         "links": [("Embroidered juttis for women", "कढ़ाई वाली जूती", "embroidered jutti for women"),
                   ("Rajasthani mojari for women", "राजस्थानी मोजड़ी", "mojari for women"),
                   ("Juttis to wear with kurta sets", "कुर्ता सेट के साथ जूती", "jutti for women ethnic wear")],

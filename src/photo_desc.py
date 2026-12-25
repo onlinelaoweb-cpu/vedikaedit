@@ -70,6 +70,10 @@ PHOTO_DESC = {
     "u-paithani-saree": {"by": "Chandrakant Sontakke", "en": "Woman in a mustard silk saree with a red border and gold jewellery, hands folded in namaste", "hi": "लाल बॉर्डर वाली सरसों रंग की सिल्क साड़ी और सोने के गहनों में नमस्ते करती एक महिला"},
     "u-paisley-shawl": {"by": "Seljan Salim", "en": "Woman wrapped in a dark green shawl with large orange paisley motifs", "hi": "बड़े नारंगी पेज़ली डिज़ाइन वाली गहरी हरी शॉल ओढ़े एक महिला"},
     "u-grey-woollen-shawl": {"by": "Omid Ajorlo", "en": "Smiling woman with a soft grey woollen shawl over her head and shoulders", "hi": "सिर और कंधों पर मुलायम स्लेटी ऊनी शॉल ओढ़े मुस्कुराती एक महिला"},
+    "u-cream-beaded-jutti": {"by": "Farhan Chohan", "en": "Pair of cream juttis with gold and pink beadwork on a white fur rug", "hi": "सफ़ेद फ़र रग पर सुनहरे और गुलाबी मोतियों के काम वाली क्रीम जूतियों की जोड़ी"},
+    "u-orange-jutti": {"by": "Farhan Chohan", "en": "Pair of orange embroidered juttis beside a lantern and yellow flowers", "hi": "लालटेन और पीले फूलों के पास नारंगी कढ़ाई वाली जूतियों की जोड़ी"},
+    "u-green-embroidered-kurta": {"by": "Arto Suraj", "en": "Smiling woman in a dark green kurta with floral embroidery on the neckline", "hi": "गले पर फूलों की कढ़ाई वाले गहरे हरे कुर्ते में मुस्कुराती एक महिला"},
+    "u-navy-floral-kurta": {"by": "Anil Sharma", "en": "Woman in a navy floral printed straight kurta with jeans", "hi": "जींस के साथ नेवी फूलों वाले प्रिंट के सीधे कुर्ते में एक महिला"},
 }
 
 ALT_PREFIX = {
