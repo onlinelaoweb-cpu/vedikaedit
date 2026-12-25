@@ -220,13 +220,13 @@ HI_GUIDE_CSS = "  :root:lang(hi) h1 { max-width: 24ch; font-size: clamp(1.8rem, 
 
 
 PHOTO_OF = {
- "wedding-kurta-set-under-2000":"cat-kurti","college-kurti-under-500":"hero2","office-wear-under-4000":"cat-bag",
- "winter-layering-shrug-guide":"g-winter","how-to-choose-jhumkas":"cat-jhumka","saree-under-1000":"cat-saree",
+ "wedding-kurta-set-under-2000":"cat-kurti","college-kurti-under-500":"g-redkurti","office-wear-under-4000":"cat-bag",
+ "winter-layering-shrug-guide":"g-office","how-to-choose-jhumkas":"cat-jhumka","saree-under-1000":"cat-saree",
  "ethnic-wear-footwear-jutti-sandals":"cat-jutti","online-fashion-shopping-mistakes":"g-shopping",
- "co-ord-set-styling":"cat-coord","festive-look-under-1500":"hero1","how-to-measure-size-for-online-clothes":"cat-dress",
+ "co-ord-set-styling":"cat-coord","festive-look-under-1500":"hero3","how-to-measure-size-for-online-clothes":"cat-dress",
  "party-dress-under-1500":"cat-dress","wedding-guest-outfit-under-3000":"g-wedding","winter-cardigan-sweater-under-1000":"g-office",
- "women-watches-under-2000":"cat-bag","cotton-saree-daily-wear-under-1500":"hero3","daily-wear-flats-sandals-under-800":"cat-jutti",
- "kurta-set-with-dupatta-under-1500":"hero2","haldi-mehendi-outfit-under-1500":"g-haldi","plus-size-kurti-under-1000":"hero2",
+ "women-watches-under-2000":"cat-bag","cotton-saree-daily-wear-under-1500":"p-colorsaree","daily-wear-flats-sandals-under-800":"cat-jutti",
+ "kurta-set-with-dupatta-under-1500":"kurta-sets-table","haldi-mehendi-outfit-under-1500":"p-mehndi-friends","plus-size-kurti-under-1000":"cat-kurti",
  "winter-jacket-shawl-under-1500":"cat-jacket","cotton-night-suit-under-700":"g-nightwear","palazzo-leggings-pants-for-kurti":"cat-coord",
  "oxidised-jewellery-under-500":"g-jewellery"}
 def _dims(name):
@@ -239,6 +239,11 @@ def photo_img(name, alt="", cls="", eager=False, lang=None):
         alt = photo_alt(name, lang)
     return (f'<img{(" class=%s" % chr(34)+cls+chr(34)) if cls else ""} src="photos/{name}.webp" width="{w}" height="{h}" alt="{escq(alt)}" '
             f'{"fetchpriority=%shigh%s" % (chr(34),chr(34)) if eager else "loading=%slazy%s decoding=%sasync%s" % (chr(34),chr(34),chr(34),chr(34))}>')
+def photo_note(name, lang):
+    """Caption under a photo: AI-generated or Unsplash stock, decided by the photo itself (photo_desc.py)."""
+    return PHOTO_NOTE_ILLUS[lang] if PHOTO_DESC[name].get("ai") else PHOTO_NOTE[lang]
+
+
 def gcard_thumb(slug, alt, lang=None):
     n = PHOTO_OF.get(slug)
     return f'<span class="gthumb">{photo_img(n, alt, lang=lang)}</span>' if n else ""
@@ -723,7 +728,7 @@ def guide_page(g, lang):
     ld = json.dumps(faq_ld, ensure_ascii=False).replace("</", "<\\/")
     extra = f'<script type="application/ld+json">{ld}</script>\n'
     body = (header_band(lang, fname("en", "guide", g["slug"]), fname("hi", "guide", g["slug"]), t["label"], t["h1"])
-            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{photo_img(PHOTO_OF[g["slug"]], t["h1"], eager=True, lang=lang)}<figcaption>{PHOTO_NOTE[lang]}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
+            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{photo_img(PHOTO_OF[g["slug"]], t["h1"], eager=True, lang=lang)}<figcaption>{photo_note(PHOTO_OF[g["slug"]], lang)}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
     return document(lang, t["h1"], t["desc"], body, extra, "guide", g["slug"], og_img=og_for(PHOTO_OF[g["slug"]]) if g["slug"] in PHOTO_OF else None)
 
 
@@ -999,10 +1004,10 @@ def article_page(a, lang):
         if s.get("bullets"):
             inner += '<ul class="checklist">' + "".join(bullet_html(x) for x in s["bullets"]) + "</ul>"
         parts.append(f"<section><h2>{esc(s['h'])}</h2>{inner}</section>")
-    note = PHOTO_NOTE_ILLUS[lang] if a.get("photo_note") == "illustrative" else PHOTO_NOTE[lang]
+    note = photo_note(a["photo"], lang)
     # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
     for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
-        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang], lang=lang)}<figcaption>{note}</figcaption></figure>')
+        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang], lang=lang)}<figcaption>{photo_note(bp["photo"], lang)}</figcaption></figure>')
     picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
     if picks:
         cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)

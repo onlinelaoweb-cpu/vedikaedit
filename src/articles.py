@@ -177,7 +177,7 @@ ARTICLES = [
     },
     {
         "slug": "wedding-guest-lehenga-saree-anarkali",
-        "date": "2026-12-06", "cat": "saree", "photo": "p-anarkali",
+        "date": "2026-12-06", "cat": "saree", "photo": "p-beigesharara",
         "links": [("Lehenga choli sets", "लहंगा चोली सेट", "lehenga choli set for women wedding"),
                   ("Anarkali suits", "अनारकली सूट", "anarkali suit for women party wear"),
                   ("Party wear sarees", "पार्टी वियर साड़ी", "party wear saree for women")],
@@ -249,7 +249,7 @@ ARTICLES = [
     },
     {
         "slug": "fabric-guide-cotton-rayon-georgette",
-        "date": "2026-12-06", "cat": "kurti", "photo": "hero2",
+        "date": "2026-12-06", "cat": "kurti", "photo": "dupatta-table",
         "links": [("Cotton kurtis", "कॉटन कुर्ती", "cotton kurti for women"),
                   ("Rayon kurtis", "रेयॉन कुर्ती", "rayon kurti for women"),
                   ("Georgette kurtis", "जॉर्जेट कुर्ती", "georgette kurti for women")],
@@ -321,7 +321,7 @@ ARTICLES = [
     },
     {
         "slug": "plain-kurta-set-four-ways",
-        "date": "2026-12-06", "cat": "coord", "photo": "cat-coord",
+        "date": "2026-12-06", "cat": "coord", "photo": "p-pinkkurta",
         "links": [("Plain kurta sets", "सादे कुर्ता सेट", "plain kurta set for women"),
                   ("Printed dupattas", "प्रिंटेड दुपट्टा", "printed dupatta for women"),
                   ("Juttis for women", "महिलाओं की जूती", "jutti for women")],
@@ -467,7 +467,7 @@ ARTICLES = [
     },
     {
         "slug": "wash-store-woollens-at-home",
-        "date": "2026-12-07", "cat": "jacket", "photo": "g-winter",
+        "date": "2026-12-07", "cat": "jacket", "photo": "g-office",
         "links": [("Woollen wash detergent", "ऊनी कपड़ों का डिटर्जेंट", "woolwash liquid detergent for woollens"),
                   ("Garment storage covers", "कपड़े रखने के कवर", "garment storage cover for clothes"),
                   ("Cardigans for women", "महिलाओं के कार्डिगन", "cardigan for women")],
@@ -691,7 +691,7 @@ ARTICLES = [
     },
     {
         "slug": "velvet-kurta-set-buying-care",
-        "date": "2026-12-09", "cat": "kurti", "photo": "p-beigesharara",
+        "date": "2026-12-09", "cat": "kurti", "photo": "p-anarkali",
         "links": [("Velvet kurta sets", "वेलवेट कुर्ता सेट", "velvet kurta set with dupatta for women"),
                   ("Straight velvet kurtis", "स्ट्रेट वेलवेट कुर्ती", "straight velvet kurti for women"),
                   ("Velvet dupattas and stoles", "वेलवेट दुपट्टा और स्टोल", "velvet dupatta for women")],
@@ -995,7 +995,7 @@ ARTICLES = [
     },
     {
         "slug": "artificial-jewellery-care-storage",
-        "date": "2026-12-11", "cat": "jhumka", "photo": "cat-jhumka",
+        "date": "2026-12-11", "cat": "jhumka", "photo": "g-jewellery",
         "links": [("Jewellery organiser boxes", "ज्वेलरी ऑर्गनाइज़र बॉक्स", "jewellery organiser box for earrings and necklace"),
                   ("Zip pouches for jewellery", "ज्वेलरी के ज़िप पाउच", "small zip lock pouches for jewellery storage"),
                   ("Jhumka earrings", "झुमके", "jhumka earrings for women")],
@@ -1219,7 +1219,7 @@ ARTICLES = [
     },
     {
         "slug": "winter-co-ord-set-guide",
-        "date": "2026-12-12", "cat": "coord", "photo": "p-floralshirt",
+        "date": "2026-12-12", "cat": "coord", "photo": "hero2",
         "links": [("Winter co-ord sets", "विंटर को-ऑर्ड सेट", "winter co ord set for women"),
                   ("Woollen co-ord sets", "ऊनी को-ऑर्ड सेट", "woollen co ord set for women"),
                   ("Velvet co-ord sets", "वेलवेट को-ऑर्ड सेट", "velvet co ord set for women")],
@@ -1523,7 +1523,7 @@ ARTICLES = [
     },
     {
         "slug": "jewellery-according-to-neckline",
-        "date": "2026-12-14", "cat": "jhumka", "photo": "g-jewellery",
+        "date": "2026-12-14", "cat": "jhumka", "photo": "cat-jhumka",
         "links": [("Choker necklace sets", "चोकर सेट", "choker necklace set for women"),
                   ("Long necklace sets", "लंबा हार सेट", "long necklace set for women"),
                   ("Statement earrings", "स्टेटमेंट ईयररिंग्स", "statement earrings for women ethnic")],
@@ -1601,7 +1601,7 @@ ARTICLES = [
     },
     {
         "slug": "haldi-function-outfit-guide",
-        "date": "2026-12-15", "cat": "kurti", "photo": "p-mehndi-friends",
+        "date": "2026-12-15", "cat": "kurti", "photo": "g-haldi",
         "links": [("Yellow kurta sets", "पीले कुर्ता सेट", "yellow kurta set with dupatta for women haldi"),
                   ("Yellow sharara sets", "पीले शरारा सेट", "yellow sharara set for women haldi"),
                   ("Floral jewellery sets", "फ्लोरल ज्वेलरी सेट", "floral jewellery set for haldi")],
@@ -2129,7 +2129,7 @@ ARTICLES = [
     },
     {
         "slug": "saree-comfort-all-day-wedding",
-        "date": "2026-12-18", "cat": "saree", "photo": "p-mehndi-hands",
+        "date": "2026-12-18", "cat": "saree", "photo": "hero1",
         "links": [("Saree shapewear", "साड़ी शेपवियर", "saree shapewear for women"),
                   ("Saree pins", "साड़ी पिन", "saree safety pins"),
                   ("Easy-to-drape sarees", "आसान ड्रेप वाली साड़ी", "lightweight saree for women")],
@@ -2429,7 +2429,7 @@ ARTICLES = [
     },
     {
         "slug": "lehenga-history-ancient-to-modern",
-        "date": "2026-12-19", "cat": "saree", "photo": "p-redlehenga",
+        "date": "2026-12-19", "cat": "saree", "photo": "p-mehndi-bride",
         "links": [("Lehenga choli sets", "लहंगा चोली सेट", "lehenga choli set for women"),
                   ("Cotton and printed lehengas", "कॉटन और प्रिंटेड लहंगा", "cotton printed lehenga for women"),
                   ("Lehenga dupattas", "लहंगे के दुपट्टे", "dupatta for lehenga women")],
@@ -2679,7 +2679,7 @@ ARTICLES = [
     },
     {
         "slug": "lohri-makar-sankranti-outfit-ideas",
-        "date": "2026-12-20", "cat": "jacket", "photo": "cat-jacket",
+        "date": "2026-12-20", "cat": "jacket", "photo": "p-pinksuit",
         "links": [("Kurti sets for winter festivals", "सर्दी के त्योहार के लिए कुर्ती सेट", "winter kurti set for women"),
                   ("Warm jackets and shrugs for women", "महिलाओं के लिए गर्म जैकेट और श्रग", "jacket shrug for women winter"),
                   ("Juttis for ethnic wear", "एथनिक वियर के लिए जूती", "jutti for women")],
@@ -2843,7 +2843,7 @@ ARTICLES = [
     },
     {
         "slug": "thermals-under-kurti-suit-saree",
-        "date": "2026-12-21", "cat": "kurti", "photo": "p-pinkkurta",
+        "date": "2026-12-21", "cat": "kurti", "photo": "g-winter",
         "links": [("Thermal tops for women", "महिलाओं के थर्मल टॉप", "women thermal top full sleeve"),
                   ("Thermal leggings for women", "थर्मल लेगिंग", "women thermal leggings bottom wear"),
                   ("Low-neck thermal inners", "गहरे गले वाले थर्मल इनर", "women scoop neck thermal inner")],
