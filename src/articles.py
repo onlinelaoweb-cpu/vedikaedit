@@ -1981,7 +1981,7 @@ ARTICLES = [
     },
     {
         "slug": "how-to-style-shawl-with-suit-saree",
-        "date": "2026-12-17", "cat": "jacket", "photo": "g-winter",
+        "date": "2026-12-17", "cat": "jacket", "photo": "u-paisley-shawl",
         "links": [("Woollen shawls", "ऊनी शॉल", "woollen shawl for women"),
                   ("Embroidered shawls", "कढ़ाई वाली शॉल", "embroidered shawl for women"),
                   ("Stoles for winter", "सर्दियों के स्टोल", "winter stole for women")],
@@ -3274,7 +3274,7 @@ ARTICLES = [
     {'slug': 'kashmir-shawl-pashmina-history-ancient-to-modern',
      'date': '2026-12-24',
      'cat': 'jacket',
-     'photo': 'u-rust-scarf',
+     'photo': 'u-grey-woollen-shawl',
      'photo_note': 'illustrative',
      'links': [('Pashmina-style shawls for women', 'पश्मीना स्टाइल शॉल', 'pashmina shawl for women'),
                ('Embroidered shawls', 'कढ़ाई वाली शॉल', 'embroidered shawl for women'),

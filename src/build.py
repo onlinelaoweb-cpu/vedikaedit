@@ -223,11 +223,11 @@ PHOTO_OF = {
  "wedding-kurta-set-under-2000":"u-pink-kurta-set","college-kurti-under-500":"g-redkurti","office-wear-under-4000":"u-black-pant-suit",
  "winter-layering-shrug-guide":"u-knit-sweater","how-to-choose-jhumkas":"cat-jhumka","saree-under-1000":"cat-saree",
  "ethnic-wear-footwear-jutti-sandals":"cat-jutti","online-fashion-shopping-mistakes":"g-shopping",
- "co-ord-set-styling":"cat-coord","festive-look-under-1500":"hero3","how-to-measure-size-for-online-clothes":"u-measuring-tape",
+ "co-ord-set-styling":"cat-coord","festive-look-under-1500":"u-paithani-saree","how-to-measure-size-for-online-clothes":"u-measuring-tape",
  "party-dress-under-1500":"cat-dress","wedding-guest-outfit-under-3000":"g-wedding","winter-cardigan-sweater-under-1000":"u-grey-cardigan",
  "women-watches-under-2000":"u-watch-wrist","cotton-saree-daily-wear-under-1500":"p-colorsaree","daily-wear-flats-sandals-under-800":"cat-jutti",
  "kurta-set-with-dupatta-under-1500":"u-mint-kurta-set","haldi-mehendi-outfit-under-1500":"p-mehndi-friends","plus-size-kurti-under-1000":"cat-kurti",
- "winter-jacket-shawl-under-1500":"cat-jacket","cotton-night-suit-under-700":"g-nightwear","palazzo-leggings-pants-for-kurti":"cat-coord",
+ "winter-jacket-shawl-under-1500":"u-rust-scarf","cotton-night-suit-under-700":"g-nightwear","palazzo-leggings-pants-for-kurti":"cat-coord",
  "oxidised-jewellery-under-500":"g-jewellery"}
 def _dims(name):
     from PIL import Image

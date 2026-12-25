@@ -67,6 +67,9 @@ PHOTO_DESC = {
     "u-white-blockprint-kurta": {"by": "Shahenaz India", "en": "Woman in a white block-print kurta with pink flowers and white pants", "hi": "गुलाबी फूलों वाले सफ़ेद ब्लॉक-प्रिंट कुर्ते और सफ़ेद पैंट में एक महिला"},
     "u-black-pant-suit": {"by": "Nassim Boughazi", "en": "Woman in a black double-breasted pant suit on a city street", "hi": "शहर की सड़क पर काले डबल-ब्रेस्टेड पैंट सूट में एक महिला"},
     "u-measuring-tape": {"by": "Diana Polekhina", "en": "A measuring tape on a yellow background", "hi": "पीले बैकग्राउंड पर एक नापने वाला फ़ीता"},
+    "u-paithani-saree": {"by": "Chandrakant Sontakke", "en": "Woman in a mustard silk saree with a red border and gold jewellery, hands folded in namaste", "hi": "लाल बॉर्डर वाली सरसों रंग की सिल्क साड़ी और सोने के गहनों में नमस्ते करती एक महिला"},
+    "u-paisley-shawl": {"by": "Seljan Salim", "en": "Woman wrapped in a dark green shawl with large orange paisley motifs", "hi": "बड़े नारंगी पेज़ली डिज़ाइन वाली गहरी हरी शॉल ओढ़े एक महिला"},
+    "u-grey-woollen-shawl": {"by": "Omid Ajorlo", "en": "Smiling woman with a soft grey woollen shawl over her head and shoulders", "hi": "सिर और कंधों पर मुलायम स्लेटी ऊनी शॉल ओढ़े मुस्कुराती एक महिला"},
 }
 
 ALT_PREFIX = {
