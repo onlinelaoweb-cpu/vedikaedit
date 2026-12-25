@@ -50,6 +50,20 @@ PHOTO_DESC = {
     "p-pinkpaisley": {"en": "Woman in a pink paisley printed kurta and pants set", "hi": "गुलाबी पेज़ली प्रिंट वाले कुर्ता और पैंट सेट में एक महिला"},
     "p-pinksuit": {"en": "Woman in a pink printed salwar suit sitting on a hillside", "hi": "पहाड़ी पर बैठी, गुलाबी प्रिंट वाले सलवार सूट में एक महिला"},
     "p-redlehenga": {"en": "Woman in a long flowing red gown outdoors", "hi": "बाहर लंबा, लहराता लाल गाउन पहने एक महिला"},
+    # Unsplash photos chosen and downloaded by the site owner (Dec 25, 2026); "by" = photographer, shown in the caption.
+    "u-grey-cardigan": {"by": "Mahdi Chaghari", "en": "Woman in a grey knit cardigan with a soft grey scarf", "hi": "स्लेटी बुने हुए कार्डिगन और मुलायम स्लेटी स्कार्फ़ में एक महिला"},
+    "u-pink-kurta-set": {"by": "Muneeb Malhotra", "en": "Woman in a pink embroidered kurta set with dupatta, seated", "hi": "दुपट्टे के साथ गुलाबी कढ़ाई वाले कुर्ता सेट में बैठी एक महिला"},
+    "u-plaid-scarf": {"by": "Alora Griffiths", "en": "Woman with a red plaid scarf over a cardigan, autumn trees behind", "hi": "कार्डिगन के ऊपर लाल चेक वाला स्कार्फ़ लपेटे एक महिला, पीछे पतझड़ के पेड़"},
+    "u-mint-kurta-set": {"by": "Muneeb Malhotra", "en": "Woman in a mint green embroidered kurta set with dupatta", "hi": "दुपट्टे के साथ हल्के हरे कढ़ाई वाले कुर्ता सेट में एक महिला"},
+    "u-rust-scarf": {"by": "Greta Arday", "en": "Woman wrapped in a rust-coloured woollen scarf outdoors", "hi": "बाहर जंग-रंग का ऊनी स्कार्फ़ लपेटे एक महिला"},
+    "u-watch-wrist": {"by": "Lola Rose", "en": "Close-up of a woman wearing a slim rose gold watch", "hi": "पतली रोज़ गोल्ड घड़ी पहने एक महिला की क्लोज़-अप तस्वीर"},
+    "u-orange-saree": {"by": "Harbaksh Singh", "en": "Woman in an orange embroidered saree outdoors, seen from the back", "hi": "बाहर पीछे से दिखती, नारंगी कढ़ाई वाली साड़ी में एक महिला"},
+    "u-white-organza-saree": {"by": "Niaz Ahmed", "en": "Woman in a sheer white floral organza saree with a sequin border", "hi": "सीक्विन बॉर्डर वाली पारदर्शी सफ़ेद फूलों वाली ऑर्गेंज़ा साड़ी में एक महिला"},
+    "u-teal-handloom-saree": {"by": "Debojyoti Dutta", "en": "Woman in a teal handloom saree with the pallu flying in the wind", "hi": "हवा में लहराते पल्लू के साथ टील रंग की हैंडलूम साड़ी में एक महिला"},
+    "u-kurta-sharara": {"by": "Dollar Gill", "en": "Woman in a multicolour embroidered kurta with a green sharara", "hi": "हरे शरारे के साथ बहुरंगी कढ़ाई वाले कुर्ते में एक महिला"},
+    "u-knit-sweater": {"by": "Laura Chouette", "en": "Black and white photo of a woman in a soft knit sweater", "hi": "मुलायम बुने हुए स्वेटर में एक महिला की ब्लैक एंड व्हाइट तस्वीर"},
+    "u-maroon-boots": {"by": "Kyle Loftus", "en": "Maroon leather ankle boots on a light floor", "hi": "हल्के फ़र्श पर मैरून चमड़े के एंकल बूट"},
+    "u-maroon-cardigan": {"by": "Andreas Eriksson", "en": "Maroon patterned knit cardigan hanging on a wooden fence", "hi": "लकड़ी की बाड़ पर टंगा मैरून डिज़ाइन वाला बुना हुआ कार्डिगन"},
 }
 
 ALT_PREFIX = {

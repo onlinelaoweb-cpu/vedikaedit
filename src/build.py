@@ -220,13 +220,13 @@ HI_GUIDE_CSS = "  :root:lang(hi) h1 { max-width: 24ch; font-size: clamp(1.8rem, 
 
 
 PHOTO_OF = {
- "wedding-kurta-set-under-2000":"cat-kurti","college-kurti-under-500":"g-redkurti","office-wear-under-4000":"cat-bag",
- "winter-layering-shrug-guide":"g-office","how-to-choose-jhumkas":"cat-jhumka","saree-under-1000":"cat-saree",
+ "wedding-kurta-set-under-2000":"u-pink-kurta-set","college-kurti-under-500":"g-redkurti","office-wear-under-4000":"cat-bag",
+ "winter-layering-shrug-guide":"u-knit-sweater","how-to-choose-jhumkas":"cat-jhumka","saree-under-1000":"cat-saree",
  "ethnic-wear-footwear-jutti-sandals":"cat-jutti","online-fashion-shopping-mistakes":"g-shopping",
  "co-ord-set-styling":"cat-coord","festive-look-under-1500":"hero3","how-to-measure-size-for-online-clothes":"cat-dress",
- "party-dress-under-1500":"cat-dress","wedding-guest-outfit-under-3000":"g-wedding","winter-cardigan-sweater-under-1000":"g-office",
- "women-watches-under-2000":"cat-bag","cotton-saree-daily-wear-under-1500":"p-colorsaree","daily-wear-flats-sandals-under-800":"cat-jutti",
- "kurta-set-with-dupatta-under-1500":"kurta-sets-table","haldi-mehendi-outfit-under-1500":"p-mehndi-friends","plus-size-kurti-under-1000":"cat-kurti",
+ "party-dress-under-1500":"cat-dress","wedding-guest-outfit-under-3000":"g-wedding","winter-cardigan-sweater-under-1000":"u-grey-cardigan",
+ "women-watches-under-2000":"u-watch-wrist","cotton-saree-daily-wear-under-1500":"p-colorsaree","daily-wear-flats-sandals-under-800":"cat-jutti",
+ "kurta-set-with-dupatta-under-1500":"u-mint-kurta-set","haldi-mehendi-outfit-under-1500":"p-mehndi-friends","plus-size-kurti-under-1000":"cat-kurti",
  "winter-jacket-shawl-under-1500":"cat-jacket","cotton-night-suit-under-700":"g-nightwear","palazzo-leggings-pants-for-kurti":"cat-coord",
  "oxidised-jewellery-under-500":"g-jewellery"}
 def _dims(name):
@@ -241,7 +241,13 @@ def photo_img(name, alt="", cls="", eager=False, lang=None):
             f'{"fetchpriority=%shigh%s" % (chr(34),chr(34)) if eager else "loading=%slazy%s decoding=%sasync%s" % (chr(34),chr(34),chr(34),chr(34))}>')
 def photo_note(name, lang):
     """Caption under a photo: AI-generated or Unsplash stock, decided by the photo itself (photo_desc.py)."""
-    return PHOTO_NOTE_ILLUS[lang] if PHOTO_DESC[name].get("ai") else PHOTO_NOTE[lang]
+    d = PHOTO_DESC[name]
+    if d.get("ai"):
+        return PHOTO_NOTE_ILLUS[lang]
+    if d.get("by"):  # photographer credit for Unsplash photos where we know who took them
+        return (f"Illustrative stock photo by {esc(d['by'])} (Unsplash). Not the linked products." if lang == "en"
+                else f"सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो: {esc(d['by'])} (Unsplash)। ये लिंक किए गए प्रोडक्ट नहीं हैं।")
+    return PHOTO_NOTE[lang]
 
 
 def gcard_thumb(slug, alt, lang=None):

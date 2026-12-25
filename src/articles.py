@@ -467,7 +467,7 @@ ARTICLES = [
     },
     {
         "slug": "wash-store-woollens-at-home",
-        "date": "2026-12-07", "cat": "jacket", "photo": "g-office",
+        "date": "2026-12-07", "cat": "jacket", "photo": "u-maroon-cardigan",
         "links": [("Woollen wash detergent", "ऊनी कपड़ों का डिटर्जेंट", "woolwash liquid detergent for woollens"),
                   ("Garment storage covers", "कपड़े रखने के कवर", "garment storage cover for clothes"),
                   ("Cardigans for women", "महिलाओं के कार्डिगन", "cardigan for women")],
@@ -921,7 +921,7 @@ ARTICLES = [
     },
     {
         "slug": "warm-saree-winter-wedding",
-        "date": "2026-12-10", "cat": "saree", "photo": "cat-saree",
+        "date": "2026-12-10", "cat": "saree", "photo": "u-orange-saree",
         "links": [("Silk blend sarees", "सिल्क ब्लेंड साड़ी", "silk blend saree for women wedding"),
                   ("Full sleeve blouses", "फुल स्लीव ब्लाउज़", "full sleeve readymade blouse for women"),
                   ("Shawls for sarees", "साड़ी के लिए शॉल", "embroidered shawl for women saree")],
@@ -2055,7 +2055,7 @@ ARTICLES = [
     },
     {
         "slug": "winter-footwear-with-ethnic-wear",
-        "date": "2026-12-18", "cat": "jutti", "photo": "cat-jutti",
+        "date": "2026-12-18", "cat": "jutti", "photo": "u-maroon-boots",
         "links": [("Juttis for women", "महिलाओं की जूतियाँ", "jutti for women"),
                   ("Ankle boots for women", "महिलाओं के एंकल बूट", "ankle boots for women"),
                   ("Woollen socks for women", "महिलाओं के ऊनी मोज़े", "woollen socks for women")],
@@ -2353,7 +2353,7 @@ ARTICLES = [
     },
     {
         "slug": "saree-history-ancient-to-modern",
-        "date": "2026-12-18", "cat": "saree", "photo": "cat-saree",
+        "date": "2026-12-18", "cat": "saree", "photo": "u-teal-handloom-saree",
         "links": [("Handloom sarees", "हैंडलूम साड़ी", "handloom saree for women"),
                   ("Cotton sarees", "कॉटन साड़ी", "cotton saree for women"),
                   ("Ready-to-wear sarees", "रेडी-टू-वियर साड़ी", "ready to wear saree for women")],
@@ -2509,7 +2509,7 @@ ARTICLES = [
     },
     {
         "slug": "get-the-look-bollywood-chiffon-saree",
-        "date": "2026-12-19", "cat": "saree", "photo": "cat-saree",
+        "date": "2026-12-19", "cat": "saree", "photo": "u-white-organza-saree",
         "links": [("Chiffon sarees", "शिफॉन साड़ी", "chiffon saree for women"),
                   ("Matching saree blouses", "मैचिंग साड़ी ब्लाउज़", "readymade saree blouse for women"),
                   ("Saree shapewear and petticoats", "साड़ी पेटीकोट और शेपवियर", "saree shapewear petticoat for women")],
@@ -2843,7 +2843,7 @@ ARTICLES = [
     },
     {
         "slug": "thermals-under-kurti-suit-saree",
-        "date": "2026-12-21", "cat": "kurti", "photo": "g-winter",
+        "date": "2026-12-21", "cat": "kurti", "photo": "u-plaid-scarf",
         "links": [("Thermal tops for women", "महिलाओं के थर्मल टॉप", "women thermal top full sleeve"),
                   ("Thermal leggings for women", "थर्मल लेगिंग", "women thermal leggings bottom wear"),
                   ("Low-neck thermal inners", "गहरे गले वाले थर्मल इनर", "women scoop neck thermal inner")],
@@ -3274,7 +3274,7 @@ ARTICLES = [
     {'slug': 'kashmir-shawl-pashmina-history-ancient-to-modern',
      'date': '2026-12-24',
      'cat': 'jacket',
-     'photo': 'g-winter',
+     'photo': 'u-rust-scarf',
      'photo_note': 'illustrative',
      'links': [('Pashmina-style shawls for women', 'पश्मीना स्टाइल शॉल', 'pashmina shawl for women'),
                ('Embroidered shawls', 'कढ़ाई वाली शॉल', 'embroidered shawl for women'),
@@ -3374,7 +3374,7 @@ ARTICLES = [
     {'slug': 'mix-and-match-ethnic-wardrobe-new-year',
      'date': '2026-12-24',
      'cat': 'kurti',
-     'photo': 'g-shopping',
+     'photo': 'u-kurta-sharara',
      'photo_note': 'illustrative',
      'links': [('Plain kurta sets', 'सादे कुर्ता सेट', 'plain kurta set for women'),
                ('Straight pants for kurtis', 'कुर्ती के लिए स्ट्रेट पैंट', 'straight pants for kurti women'),
