@@ -3534,7 +3534,7 @@ ARTICLES = [
     },
     {
         "slug": "republic-day-26-january-outfit-ideas-women",
-        "date": "2026-12-25", "cat": "kurti", "photo": "p-pinkpaisley",
+        "date": "2026-12-25", "cat": "kurti", "photo": "u-white-blockprint-kurta",
         "photo_note": "illustrative",
         "links": [("Cotton kurta sets for women", "महिलाओं के कॉटन कुर्ता सेट", "cotton kurta set for women"),
                   ("White kurti for women", "सफ़ेद कुर्ती", "white kurti for women"),

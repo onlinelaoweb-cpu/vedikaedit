@@ -64,6 +64,9 @@ PHOTO_DESC = {
     "u-knit-sweater": {"by": "Laura Chouette", "en": "Black and white photo of a woman in a soft knit sweater", "hi": "मुलायम बुने हुए स्वेटर में एक महिला की ब्लैक एंड व्हाइट तस्वीर"},
     "u-maroon-boots": {"by": "Kyle Loftus", "en": "Maroon leather ankle boots on a light floor", "hi": "हल्के फ़र्श पर मैरून चमड़े के एंकल बूट"},
     "u-maroon-cardigan": {"by": "Andreas Eriksson", "en": "Maroon patterned knit cardigan hanging on a wooden fence", "hi": "लकड़ी की बाड़ पर टंगा मैरून डिज़ाइन वाला बुना हुआ कार्डिगन"},
+    "u-white-blockprint-kurta": {"by": "Shahenaz India", "en": "Woman in a white block-print kurta with pink flowers and white pants", "hi": "गुलाबी फूलों वाले सफ़ेद ब्लॉक-प्रिंट कुर्ते और सफ़ेद पैंट में एक महिला"},
+    "u-black-pant-suit": {"by": "Nassim Boughazi", "en": "Woman in a black double-breasted pant suit on a city street", "hi": "शहर की सड़क पर काले डबल-ब्रेस्टेड पैंट सूट में एक महिला"},
+    "u-measuring-tape": {"by": "Diana Polekhina", "en": "A measuring tape on a yellow background", "hi": "पीले बैकग्राउंड पर एक नापने वाला फ़ीता"},
 }
 
 ALT_PREFIX = {
