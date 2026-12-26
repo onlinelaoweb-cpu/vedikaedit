@@ -24,6 +24,7 @@ GROUPS = [
     ("yellow-kurta", "kurti", "yellow kurta set for women", 800, 2000, "Yellow kurta set", "पीला कुर्ता सेट"),
     ("white-kurta", "kurti", "white cotton kurta set for women", 600, 1500, "White cotton kurta set", "सफ़ेद कॉटन कुर्ता सेट"),
     ("dupatta", "kurti", "women dupatta", 300, 800, "Dupatta", "दुपट्टा"),
+    ("phulkari", "kurti", "phulkari dupatta for women", 400, 1200, "Phulkari dupatta", "फुलकारी दुपट्टा"),
     ("cotton-saree", "saree", "cotton saree for women daily wear", 700, 1500, "Daily cotton saree", "रोज़ की कॉटन साड़ी"),
     ("rtw-saree", "saree", "ready to wear saree for women", 1000, 2500, "Ready-to-wear saree", "रेडी-टू-वियर साड़ी"),
     ("chiffon-saree", "saree", "chiffon saree for women", 700, 1800, "Chiffon saree", "शिफॉन साड़ी"),
@@ -63,7 +64,7 @@ GROUPS = [
 ]
 BY_KEY = {g[0]: g for g in GROUPS}
 # Occasion groups shown only on their articles, not in the Collection "Shop by budget" list.
-ARTICLE_ONLY = {"yellow-kurta", "white-kurta", "yellow-saree",
+ARTICLE_ONLY = {"phulkari", "yellow-kurta", "white-kurta", "yellow-saree",
                 "boys-kurta", "boys-nehru", "girls-lehenga", "girls-sharara", "kids-jutti", "men-kurta", "nehru-jacket"}
 
 # Default groups for an article whose slug is not listed below (by its "cat").
@@ -112,7 +113,7 @@ ARTICLE_GROUPS = {
     "lehenga-history-ancient-to-modern": ["lehenga"],
     "get-the-look-bollywood-chiffon-saree": ["chiffon-saree", "blouse"],
     "jutti-mojari-history-ancient-to-modern": ["jutti"],
-    "lohri-makar-sankranti-outfit-ideas": ["woollen-kurti", "shawl"],
+    "lohri-makar-sankranti-outfit-ideas": ["phulkari", "woollen-kurti", "yellow-kurta", "thermals"],
     "jhumka-history-ancient-to-modern": ["oxidised-jhumka", "kundan-jhumka"],
     "thermals-under-kurti-suit-saree": ["thermals"],
     "dupatta-history-ancient-to-modern": ["dupatta", "kurta-set"],

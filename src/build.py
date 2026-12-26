@@ -1231,14 +1231,14 @@ BLOG_TXT = {
            "lede": "Plain, useful advice on what to wear and what to check before you buy.",
            "read": "Read", "crumb": "Journal", "coll_h": "Picks from our Collection", "coll_p": "Hand-picked pieces related to this article.",
            "coll_all": "See the whole Collection", "shop_h": "Browse on Amazon", "faq_h": "Quick answers", "more_h": "More from the Journal",
-           "pub": "Published", "by": "By Priya", "months": ["January","February","March","April","May","June","July","August","September","October","November","December"]},
+           "pub": "Published", "upd": "Updated", "by": "By Priya", "months": ["January","February","March","April","May","June","July","August","September","October","November","December"]},
     "hi": {"nav": "जर्नल", "h1": "द जर्नल", "label": "स्टाइल नोट्स",
            "title": "द जर्नल: भारतीय महिलाओं के लिए बजट फैशन की सलाह",
            "desc": "कुर्ती, साड़ी, फैब्रिक और त्योहारी आउटफिट पर द वेदिका एडिट की सरल और ईमानदार सलाह, AI टूल्स की मदद से लिखी गई।",
            "lede": "क्या पहनें और खरीदने से पहले क्या देखें, इस पर सीधी और काम की सलाह।",
            "read": "पढ़ें", "crumb": "जर्नल", "coll_h": "हमारे कलेक्शन से चुनी हुई चीज़ें", "coll_p": "इस लेख से जुड़ी चुनी हुई चीज़ें।",
            "coll_all": "पूरा कलेक्शन देखें", "shop_h": "अमेज़न पर देखें", "faq_h": "छोटे जवाब", "more_h": "जर्नल से और पढ़ें",
-           "pub": "प्रकाशित", "by": "लेखक: प्रिया", "months": ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"]},
+           "pub": "प्रकाशित", "upd": "अपडेट", "by": "लेखक: प्रिया", "months": ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"]},
 }
 
 
@@ -1285,7 +1285,11 @@ def article_card(lang, a):
 
 ARTICLE_LASTMOD_FLOOR = "2026-12-26"  # last change made to every article (byline, Shop by budget / Shop the look); bump when all articles change again
 def art_modified(a):
-    return max(a["date"], ARTICLE_LASTMOD_FLOOR)
+    return max(a["date"], a.get("updated", ""), ARTICLE_LASTMOD_FLOOR)
+
+
+def art_sortdate(a):  # Journal order: a big rewrite ("updated") counts as new
+    return max(a["date"], a.get("updated", ""))
 
 
 def article_page(a, lang):
@@ -1339,7 +1343,7 @@ def article_page(a, lang):
     extra = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in ld)
     fam = f' &rsaquo; <a href="{fname(lang, "family")}">{esc(FAMILY_TXT[lang]["crumb"])}</a>' if a.get("family") else ""
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a>{fam} &rsaquo; {esc(t["title"])}'
-    body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["by"]} · {c["pub"]}: {_pub(lang, a["date"])}')
+    body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["by"]} · {c["pub"]}: {_pub(lang, a["date"])}' + (f' · {c["upd"]}: {_pub(lang, a["updated"])}' if a.get("updated") else ""))
             + '\n<main class="inner"><article class="article">\n'
             + f'<figure class="gphoto">{hero_img(a["photo"], t.get("photo_alt", t["title"]), lang=lang)}<figcaption>{note}</figcaption></figure>\n'
             + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
@@ -1380,7 +1384,7 @@ def blog_page(lang):
     c = BLOG_TXT[lang]
     home = fname(lang, "home")
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; {esc(c["crumb"])}'
-    cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=lambda x: x["date"], reverse=True))
+    cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=art_sortdate, reverse=True))
     body = (journal_band(lang, "blog", None, crumbs, c["label"], c["h1"], c["lede"])
             + f'\n<main class="inner">{wa_mini(lang, "journal-top")}{family_link(lang)}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
     return document(lang, c["title"], c["desc"], body, "", "blog")
