@@ -84,6 +84,8 @@ PHOTO_DESC = {
     "u-couple-red-gold-river": {"by": "Sean Williams", "en": "Bride in a red embroidered lehenga and groom in a gold sherwani with a red turban and dupatta, by a river", "hi": "नदी किनारे लाल कढ़ाई वाले लहंगे में दुल्हन और लाल पगड़ी-दुपट्टे के साथ सुनहरी शेरवानी में दूल्हा"},
     "u-couple-red-gold-pool": {"by": "Amish Thakkar", "en": "Bride and groom in red and gold wedding outfits standing by a pool with palm trees", "hi": "ताड़ के पेड़ों वाले पूल के किनारे लाल-सुनहरे शादी के कपड़ों में दूल्हा-दुल्हन"},
     "u-mehndi-hands-chooda": {"by": "Love Arya", "en": "Close-up of a bride's mehndi hands with a red chooda, held by the groom's hand", "hi": "लाल चूड़े के साथ दुल्हन के मेहंदी वाले हाथों का क्लोज़-अप, दूल्हे के हाथ में"},
+    "u-man-wallet-pocket": {"by": "Clay Banks", "en": "Man in a grey blazer slipping a slim brown leather wallet into his inside pocket", "hi": "स्लेटी ब्लेज़र की अंदर की जेब में पतला भूरा लेदर बटुआ रखता एक आदमी"},
+    "u-man-watch-jacket": {"by": "Hunters Race", "en": "Man in a dark jacket wearing an analog watch with a white dial and navy strap", "hi": "गहरे रंग की जैकेट में सफ़ेद डायल और नेवी पट्टे वाली एनालॉग घड़ी पहने एक आदमी"},
     "u-green-gift-box": {"by": "Baibhav Kumar", "en": "Gift box in green paper tied with twine, beside a vase of roses", "hi": "गुलाब के फूलदान के पास, सुतली से बँधा हरे काग़ज़ वाला गिफ़्ट बॉक्स"},
 }
 

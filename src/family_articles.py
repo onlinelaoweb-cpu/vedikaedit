@@ -226,7 +226,7 @@ FAMILY_ARTICLES = [
     {
         "slug": "gift-ideas-for-husband-father-under-500-1000-2000",
         "date": "2026-12-26", "cat": "jacket", "photo": "u-mens-accessories-flatlay", "family": True,
-        "body_photos": [{"photo": "u-man-yellow-kurta", "after": 2}, {"photo": "u-green-gift-box", "after": 5}],
+        "body_photos": [{"photo": "u-man-wallet-pocket", "after": 1}, {"photo": "u-man-yellow-kurta", "after": 2}, {"photo": "u-man-watch-jacket", "after": 3}, {"photo": "u-green-gift-box", "after": 5}],
         "links": [("Men's leather wallets", "पुरुषों के लेदर वॉलेट", "men leather wallet"),
                   ("Men's analog watches", "पुरुषों की एनालॉग घड़ियाँ", "men analog watch"),
                   ("Men's kurta pajama sets", "पुरुषों के कुर्ता पजामा सेट", "men kurta pajama set")],
