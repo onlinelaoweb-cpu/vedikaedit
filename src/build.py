@@ -1096,14 +1096,14 @@ BLOG_TXT = {
            "lede": "Plain, useful advice on what to wear and what to check before you buy.",
            "read": "Read", "crumb": "Journal", "coll_h": "Picks from our Collection", "coll_p": "Hand-picked pieces related to this article.",
            "coll_all": "See the whole Collection", "shop_h": "Browse on Amazon", "faq_h": "Quick answers", "more_h": "More from the Journal",
-           "pub": "Published", "months": ["January","February","March","April","May","June","July","August","September","October","November","December"]},
+           "pub": "Published", "by": "By Priya", "months": ["January","February","March","April","May","June","July","August","September","October","November","December"]},
     "hi": {"nav": "जर्नल", "h1": "द जर्नल", "label": "स्टाइल नोट्स",
            "title": "द जर्नल: भारतीय महिलाओं के लिए बजट फैशन की सलाह",
            "desc": "कुर्ती, साड़ी, फैब्रिक और त्योहारी आउटफिट पर द वेदिका एडिट की सरल और ईमानदार सलाह, AI टूल्स की मदद से लिखी गई।",
            "lede": "क्या पहनें और खरीदने से पहले क्या देखें, इस पर सीधी और काम की सलाह।",
            "read": "पढ़ें", "crumb": "जर्नल", "coll_h": "हमारे कलेक्शन से चुनी हुई चीज़ें", "coll_p": "इस लेख से जुड़ी चुनी हुई चीज़ें।",
            "coll_all": "पूरा कलेक्शन देखें", "shop_h": "अमेज़न पर देखें", "faq_h": "छोटे जवाब", "more_h": "जर्नल से और पढ़ें",
-           "pub": "प्रकाशित", "months": ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"]},
+           "pub": "प्रकाशित", "by": "लेखक: प्रिया", "months": ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"]},
 }
 
 
@@ -1190,13 +1190,13 @@ def article_page(a, lang):
     page_url = f"{SITE_URL}/{fname(lang, 'article', a['slug'])}"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"],
            "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "en-IN" if lang == "en" else "hi",
-           "author": {"@type": "Organization", "name": "The Vedika Edit", "url": SITE_URL + "/about.html"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
+           "author": {"@type": "Person", "name": "Priya" if lang == "en" else "प्रिया"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
            "mainEntityOfPage": page_url, "image": f"{SITE_URL}/{a.get('og') or og_for(a['photo'])}"},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faq"]]}]
     extra = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in ld)
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a> &rsaquo; {esc(t["title"])}'
-    body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["pub"]}: {_pub(lang, a["date"])}')
+    body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["by"]} · {c["pub"]}: {_pub(lang, a["date"])}')
             + '\n<main class="inner"><article class="article">\n'
             + f'<figure class="gphoto">{photo_img(a["photo"], t.get("photo_alt", t["title"]), eager=True, lang=lang)}<figcaption>{note}</figcaption></figure>\n'
             + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
