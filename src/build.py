@@ -341,6 +341,24 @@ PICK_CSS = """
 """
 
 PHOTO_CSS = """
+  .tlab { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; padding-inline: 8px; }
+  .tname { font-family: var(--font-display); font-weight: 700; font-size: 1.7rem; line-height: 1.1; color: #FFFFFF; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+  .tsub { font-family: var(--font-deva); font-size: .95rem; line-height: 1.2; color: #F4E2C0; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  .fbox { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 6px; box-shadow: 0 24px 44px -30px var(--shadow); }
+  .fsum { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 20px; }
+  .fsum::-webkit-details-marker { display: none; }
+  .fsum-txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .fsum h2 { font-size: clamp(1.25rem, 4.2vw, 1.7rem); }
+  .fsum-btn { flex: none; font-weight: 600; font-size: .9rem; padding: 10px 16px; border-radius: 999px; background: var(--hero-bg); color: var(--hero-fg); white-space: nowrap; }
+  .fsum-btn::after { content: " \\25BE"; }
+  .fbox[open] .fsum-btn::after { content: " \\25B4"; }
+  .fsum-btn .fc, .fbox[open] .fsum-btn .fo { display: none; }
+  .fbox[open] .fsum-btn .fc { display: inline; }
+  .fsum:hover .fsum-btn { background: var(--accent); }
+  .fsum:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .fbox .fnow { padding: 0 20px; margin-bottom: 14px; }
+  .fbox .finder { border: 0; border-top: 1px solid var(--line); box-shadow: none; border-radius: 0 0 6px 6px; }
+  @media (max-width: 420px) { .fsum { flex-direction: column; align-items: flex-start; } }
   .guides.collapsed .xtra { display: none !important; }
   .more-btn { text-align: center; margin: 22px 0 0; }
   .more-btn button { font: inherit; font-weight: 600; cursor: pointer; padding: 12px 26px; border-radius: 999px; border: 1.5px solid var(--gold); background: var(--surface); color: var(--ink); }
@@ -1510,7 +1528,7 @@ HOME_JS = r"""
       a.className = "card";
       if (c.coll) { a.href = c.coll; }
       else { a.href = link(c.q, band); a.target = "_blank"; a.rel = "noopener noreferrer sponsored nofollow"; }
-      a.innerHTML = '<span class="swatch"><img src="photos/' + c.img + '.webp" alt="" loading="lazy" decoding="async"><span class="deva" lang="hi">' + c.deva + '</span></span><span class="cbody"><h3>' + c.name + "</h3><p>" + c.hint + '</p><span class="go">' + UI.see + " &rarr;</span></span>";
+      a.innerHTML = '<span class="swatch"><img src="photos/' + c.img + '.webp" alt="" loading="lazy" decoding="async"><span class="tlab"><span class="' + (c.tmain_hi ? "deva" : "tname") + '" lang="' + (c.tmain_hi ? "hi" : "en") + '">' + c.tmain + '</span>' + (c.tsub ? '<span class="tsub" lang="hi">' + c.tsub + '</span>' : '') + '</span></span><span class="cbody"><h3>' + c.name + "</h3><p>" + c.hint + '</p><span class="go">' + UI.see + " &rarr;</span></span>";
       grid.appendChild(a);
     });
   }
@@ -1575,6 +1593,11 @@ HOME_JS = r"""
     if (v >= 500 && v <= 50000) { fin.budget = v; renderFinder(); }
   });
 
+  function openFinder() { var fb = document.getElementById("finderBox"); if (fb) fb.open = true; }
+  if (location.hash === "#finder") openFinder();
+  window.addEventListener("hashchange", function () { if (location.hash === "#finder") openFinder(); });
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#finder"]'), function (a) { a.addEventListener("click", openFinder); });
+
   var sm = document.getElementById("showMore");
   if (sm) sm.addEventListener("click", function () {
     document.getElementById("guideList").classList.remove("collapsed");
@@ -1588,6 +1611,7 @@ HOME_JS = r"""
 """
 
 
+TILE_EN = ["Kurtis", "Sarees", "Co-ords", "Dresses", "Jhumkas", "Bags", "Juttis", "Jackets"]
 CAT_IMG = ["cat-kurti","cat-saree","cat-coord","cat-dress","cat-jhumka","cat-bag","cat-jutti","cat-jacket"]
 
 def home_data(lang):
@@ -1595,7 +1619,7 @@ def home_data(lang):
     assert len(h["cats"]) == 8 == len(DEVA) == len(CAT_Q)
     d = {
         "bands": [dict(id=a, num=b, sub=c, suffix=s, say=say) for a, b, c, s, say in h["bands"]],
-        "cats": [dict(deva=DEVA[i], name=n, hint=t, q=CAT_Q[i], img=CAT_IMG[i], coll=(fname(lang, "collection") + "#" + CAT_SLUGS[i]) if any(p["cat"] == CAT_SLUGS[i] for p in COLLECTION) else "") for i, (n, t) in enumerate(h["cats"])],
+        "cats": [dict(deva=DEVA[i], tmain=(TILE_EN[i] if lang == "en" else DEVA[i]), tmain_hi=(lang != "en"), tsub=(DEVA[i] if lang == "en" else ""), name=n, hint=t, q=CAT_Q[i], img=CAT_IMG[i], coll=(fname(lang, "collection") + "#" + CAT_SLUGS[i]) if any(p["cat"] == CAT_SLUGS[i] for p in COLLECTION) else "") for i, (n, t) in enumerate(h["cats"])],
         "notes": [dict(h=a, p=b, q=c, cta=e) for a, b, c, e in h["notes"]],
         "occs": [dict(id=i, label=l, items=[dict(name=n, q=q, w=w, tip=t) for n, q, w, t in items]) for i, l, items in h["occs"]],
         "ui": {"now": u["now_tpl"], "see": u["see_amazon"], "total": u["total_prefix"]},
@@ -1614,7 +1638,7 @@ def home_parts(lang):
         for g in GUIDES)
     _more = {"en": "Show all %d guides", "hi": "सभी %d गाइड देखें"}[lang] % len(GUIDES)
     _p = cards.split('<a class="gcard"')
-    cards = _p[0] + "".join(('<a class="gcard xtra"' if i >= 9 else '<a class="gcard"') + x for i, x in enumerate(_p[1:]))
+    cards = _p[0] + "".join(('<a class="gcard xtra"' if i >= 4 else '<a class="gcard"') + x for i, x in enumerate(_p[1:]))
     more_btn = f'<p class="more-btn"><button type="button" id="showMore" aria-expanded="false">{_more}</button></p>'
     data = json.dumps(home_data(lang), ensure_ascii=False).replace("</", "<\\/")
     js = HOME_JS.replace("__DATA__", data)
@@ -1656,12 +1680,23 @@ def home_parts(lang):
 
 <main class="inner stack">
   {picks_section(lang)}
-  <section id="finder" aria-labelledby="finder-h">
+  <section id="shop" aria-labelledby="shop-h">
     <div class="section-head">
-      <span class="label">{esc(u['finder_label'])}</span>
-      <h2 id="finder-h">{esc(u['finder_h'])}</h2>
-      <p class="now">{esc(u['finder_now'])}</p>
+      <span class="label">{esc(u['shop_label'])}</span>
+      <h2 id="shop-h">{esc(u['shop_h'])}</h2>
+      <p class="now" id="now" aria-live="polite"></p>
     </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="finder" aria-labelledby="finder-h">
+    <details class="fbox" id="finderBox">
+    <summary class="fsum">
+      <span class="fsum-txt"><span class="label">{esc(u['finder_label'])}</span>
+      <h2 id="finder-h">{esc(u['finder_h'])}</h2></span>
+      <span class="fsum-btn"><span class="fo">{esc(u['finder_open'])}</span><span class="fc">{esc(u['finder_close'])}</span></span>
+    </summary>
+    <p class="now fnow">{esc(u['finder_now'])}</p>
     <div class="finder">
       <div class="f-row">
         <span class="label" id="occ-label">{esc(u['occ_label'])}</span>
@@ -1678,15 +1713,7 @@ def home_parts(lang):
       <ul class="look" id="look" aria-live="polite"></ul>
       <div class="total"><span>{esc(u['finder_note'])}</span><strong id="total"></strong></div>
     </div>
-  </section>
-
-  <section id="shop" aria-labelledby="shop-h">
-    <div class="section-head">
-      <span class="label">{esc(u['shop_label'])}</span>
-      <h2 id="shop-h">{esc(u['shop_h'])}</h2>
-      <p class="now" id="now" aria-live="polite"></p>
-    </div>
-    <div class="grid" id="grid"></div>
+    </details>
   </section>
 
   <section id="guides" aria-labelledby="guides-h">

@@ -134,6 +134,24 @@
   .band-foot a { color: var(--hero-fg); }
   @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } .gcard:hover { transform: none; } }
 
+  .tlab { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; padding-inline: 8px; }
+  .tname { font-family: var(--font-display); font-weight: 700; font-size: 1.7rem; line-height: 1.1; color: #FFFFFF; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+  .tsub { font-family: var(--font-deva); font-size: .95rem; line-height: 1.2; color: #F4E2C0; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  .fbox { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 6px; box-shadow: 0 24px 44px -30px var(--shadow); }
+  .fsum { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 20px; }
+  .fsum::-webkit-details-marker { display: none; }
+  .fsum-txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .fsum h2 { font-size: clamp(1.25rem, 4.2vw, 1.7rem); }
+  .fsum-btn { flex: none; font-weight: 600; font-size: .9rem; padding: 10px 16px; border-radius: 999px; background: var(--hero-bg); color: var(--hero-fg); white-space: nowrap; }
+  .fsum-btn::after { content: " \25BE"; }
+  .fbox[open] .fsum-btn::after { content: " \25B4"; }
+  .fsum-btn .fc, .fbox[open] .fsum-btn .fo { display: none; }
+  .fbox[open] .fsum-btn .fc { display: inline; }
+  .fsum:hover .fsum-btn { background: var(--accent); }
+  .fsum:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .fbox .fnow { padding: 0 20px; margin-bottom: 14px; }
+  .fbox .finder { border: 0; border-top: 1px solid var(--line); box-shadow: none; border-radius: 0 0 6px 6px; }
+  @media (max-width: 420px) { .fsum { flex-direction: column; align-items: flex-start; } }
   .guides.collapsed .xtra { display: none !important; }
   .more-btn { text-align: center; margin: 22px 0 0; }
   .more-btn button { font: inherit; font-weight: 600; cursor: pointer; padding: 12px 26px; border-radius: 999px; border: 1.5px solid var(--gold); background: var(--surface); color: var(--ink); }
