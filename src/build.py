@@ -42,6 +42,7 @@ def rupee(n):
 
 from collection import COLLECTION, LISTS
 import budget_shop as BS
+import shop_look as SL
 from articles import ARTICLES
 from photo_desc import PHOTO_DESC, photo_alt
 
@@ -451,6 +452,38 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
   .foot-brand i { color: var(--gold); font-weight: 500; }
 """ + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS + HI_GUIDE_CSS
 
+READ_CSS = """
+  /* readability: bigger body text and small print (audit Dec 2026) */
+  body { font-size: 18px; }
+  .note-small, .pdp-note { font-size: 0.95rem; }
+  .gphoto figcaption { font-size: 0.9rem; }
+  .foot-photo { opacity: 1; font-size: 0.9rem; }
+  .band-foot { font-size: 0.95rem; }
+  .label, .glabel, .ctag { font-size: 0.8rem; }
+  .crumbs, .updated { font-size: 0.92rem; }
+  .gcard p, .cbody p, .card p { font-size: 0.98rem; }
+  .go { font-size: 0.92rem; }
+  .amz, .amz-b, .cbtn { font-size: 0.95rem; }
+  .lang-menu a small, .lang-sep { font-size: 0.82rem; }
+  /* Shop the look */
+  .look { padding-top: 24px; }
+  .look-box { margin-top: 14px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .look-box h3 { margin: 0 0 10px; font-size: 1.08rem; line-height: 1.3; }
+  .look-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .look-list li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .look-role { min-width: 7.5em; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .gift-link { display: block; margin: 18px 0 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; text-decoration: none; font-weight: 600; }
+  /* cookie notice */
+  .ck { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; max-width: 640px; margin-inline: auto; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 8px; box-shadow: 0 18px 40px -18px var(--shadow); padding: 14px 16px; font-size: 0.95rem; }
+  .ck p { margin: 0 0 10px; }
+  .ck a { color: var(--accent); }
+  .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
+  .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  :root:lang(hi) .look-role { min-width: 6em; }
+"""
+STYLE_CSS += READ_CSS
+
 FONT_CSS_FILES = []  # filled by build_fonts_css()
 def build_fonts_css():
     LAT = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
@@ -491,6 +524,31 @@ window.VE_CONFIG = {
 };
 (function () {
   var cfg = window.VE_CONFIG;
+  // Cookie notice: analytics run unless the visitor chose "No thanks" (stored on this device).
+  var CK = "ve_cookie_choice", choice = null;
+  try { choice = localStorage.getItem(CK); } catch (e) {}
+  if (choice === "no") { cfg.clarity = ""; cfg.ga = ""; }
+  function cookieNotice() {
+    if (choice) return;
+    var hi = (document.documentElement.lang || "").indexOf("hi") === 0;
+    var box = document.createElement("div");
+    box.className = "ck"; box.setAttribute("role", "region"); box.setAttribute("aria-label", hi ? "कुकी सूचना" : "Cookie notice");
+    box.innerHTML = hi
+      ? '<p>हम यह समझने के लिए कुकीज़ और एनालिटिक्स (Google Analytics, Microsoft Clarity) इस्तेमाल करते हैं कि कौन-से पेज काम आते हैं। <a href="hi-privacy.html">प्राइवेसी पॉलिसी</a></p><button type="button" class="ok">ठीक है</button><button type="button" class="no">नहीं, धन्यवाद</button>'
+      : '<p>We use cookies and analytics (Google Analytics, Microsoft Clarity) to see which pages help readers. <a href="privacy.html">Privacy policy</a></p><button type="button" class="ok">OK</button><button type="button" class="no">No thanks</button>';
+    function done(v) {
+      try { localStorage.setItem(CK, v); } catch (e) {}
+      if (v === "no") {
+        if (window.VE_GA_ID) window["ga-disable-" + window.VE_GA_ID] = true;
+        if (window.clarity) window.clarity("consent", false);
+      }
+      box.remove();
+    }
+    box.querySelector(".ok").addEventListener("click", function () { done("yes"); });
+    box.querySelector(".no").addEventListener("click", function () { done("no"); });
+    document.body.appendChild(box);
+  }
+  window.VE_GA_ID = cfg.ga;
 
   // Microsoft Clarity analytics (loads only if an ID is set above).
   if (cfg.clarity && /^[a-z0-9]{6,12}$/.test(cfg.clarity)) {
@@ -512,11 +570,11 @@ window.VE_CONFIG = {
     window.gtag("config", cfg.ga, { anonymize_ip: true });
     // Count every outbound Amazon click: which product / which page block sent it.
     document.addEventListener("click", function (e) {
-      var a = e.target.closest ? e.target.closest("a[data-pick], a[data-q]") : null;
+      var a = e.target.closest ? e.target.closest("a[data-pick], a[data-q], a[data-band]") : null;
       if (!a) return;
       var pick = a.getAttribute("data-pick");
       window.gtag("event", "affiliate_click", {
-        item: pick || ("search: " + (a.getAttribute("data-q") || "")).slice(0, 90),
+        item: pick || ("search: " + (a.getAttribute("data-q") || a.textContent.trim())).slice(0, 90),
         kind: pick ? "product" : "search",
         placement: a.getAttribute("data-where") || "other",
         category: a.getAttribute("data-cat") || "",
@@ -566,8 +624,8 @@ window.VE_CONFIG = {
       })(tl[i]);
     }
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply);
-  else apply();
+  if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", apply); document.addEventListener("DOMContentLoaded", cookieNotice); }
+  else { apply(); cookieNotice(); }
 
   // Close the language menu on outside click or Escape.
   document.addEventListener("click", function (e) {
@@ -609,7 +667,7 @@ def footer(lang):
     <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a></p>
     <p data-contact data-label="{escq(u['contact_label'])}" hidden></p>
     <p class="foot-photo">{FOOT_PHOTO_NOTE[lang]}</p>
-    <p>&copy; The Vedika Edit</p>
+    <p>&copy; {TODAY[:4]} The Vedika Edit</p>
   </div>
 </footer>"""
 
@@ -637,6 +695,36 @@ def budget_section(lang, keys, where):
     t = BS.TXT[lang]
     return (f'<section class="bshop"><h2>{esc(t["h"])}</h2><p class="note-small">{esc(t["p"])} {esc(UI[lang]["aff_note"])}</p>'
             f'{budget_rows(lang, keys, where)}</section>')
+
+
+def look_section(lang, keys, where):
+    """'Shop the look': one complete outfit as tagged Amazon searches, one row per piece."""
+    if not keys:
+        return ""
+    t = SL.TXT[lang]
+    i = 0 if lang == "en" else 1
+    boxes = ""
+    for k in keys:
+        name_en, name_hi, items = SL.LOOKS[k]
+        rows = "".join(
+            f'<li><span class="look-role">{esc(SL.ROLE[r][i])}</span><a class="amz" data-q="{escq(q)}" data-where="{where}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(en if lang == "en" else hi)} &rarr;</a></li>'
+            for r, en, hi, q in items)
+        boxes += f'<div class="look-box"><h3>{esc(name_en if lang == "en" else name_hi)}</h3><ul class="look-list">{rows}</ul></div>'
+    return (f'<section class="look"><h2>{esc(t["h"])}</h2><p class="note-small">{esc(t["p"])} {esc(UI[lang]["aff_note"])}</p>{boxes}</section>')
+
+
+def gift_section(lang, slug):
+    tiers = SL.GIFTS.get(slug)
+    if not tiers:
+        return ""
+    t = SL.GIFT_TXT[lang]
+    out = ""
+    for lo, hi, items in tiers:
+        links = "".join(
+            f'<a class="amz amz-b" data-band="gift" data-where="gift-{hi}" href="{escq(SL.search_url(q, lo, hi))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(en if lang == "en" else hn)} &rarr;</a>'
+            for en, hn, q in items)
+        out += f'<div class="brow"><h3>{esc(SL.gift_heading(lo, hi, lang))}</h3><div class="amz-links">{links}</div></div>'
+    return f'<section class="bshop gift" id="gifts"><h2>{esc(t["h"])}</h2><p class="note-small">{esc(t["p"])} {esc(UI[lang]["aff_note"])}</p>{out}</section>'
 
 
 def bullet_html(text):
@@ -742,6 +830,9 @@ def guide_page(g, lang):
     links = "".join(
         f'<a class="amz" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(l)} &rarr;</a>'
         for l, q in zip(t["links"], g["qs"]))
+    _lk = look_section(lang, SL.GUIDE_LOOKS.get(g["slug"], []), "look-" + g["slug"][:30])
+    if _lk:
+        parts.append(_lk)
     _bs = budget_section(lang, BS.groups_for_guide(g["slug"]), "guide-" + g["slug"][:30])
     if _bs:
         parts.append(_bs)
@@ -871,6 +962,11 @@ def product_page(p, lang):
     lists_html = (f'<p class="note-small">{esc(c["in_lists"])}: ' + " &middot; ".join(f'<a class="clink" href="{fname(lang, "list", L["slug"])}">{esc(L[lang]["h1"])}</a>' for L in in_lists) + "</p>") if in_lists else ""
     others = [q for q in COLLECTION if q["cat"] == p["cat"] and q is not p][:3]
     more = (f'<section><h2>{esc(c["more"])}</h2><div class="cgrid cgrid-in">' + "".join(pcard(q, lang, "product-more", note=False) for q in others) + "</div></section>") if others else ""
+    # Thin-page fix: same-category Journal articles and budget searches (no new claims about this product)
+    arts = sorted([x for x in ARTICLES if x["cat"] == p["cat"]], key=lambda x: x["date"], reverse=True)[:3]
+    if arts:
+        more += f'<section><h2>{esc(c["arts_h"])}</h2><div class="guides">' + "".join(article_card(lang, x) for x in arts) + "</div></section>"
+    more += budget_section(lang, BS.CAT_DEFAULT.get(p["cat"], []), "product-budget")
     body = (journal_band(lang, "product", asin.lower(), crumbs, t["tag"], t["name"])
             + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True, lang=lang)}<p class="pdp-note">{PDP_PHOTO_NOTE[lang]}</p></div><div>'
             f'<p>{esc(t["note"])}</p>{why_html}{facts_html}'
@@ -910,6 +1006,17 @@ def list_page(L, lang):
         {"@type": "ListItem", "position": i + 1, "name": p[lang]["name"], "url": f"{SITE_URL}/{fname(lang, 'product', re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower())}"} for i, p in enumerate(items)]}
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     return document(lang, t["title"], t["desc"], body, extra, "list", L["slug"], og_img=og_for(items[0]["photo"]) if items else None)
+
+
+GIFT_SLUG = "gift-ideas-for-women-under-500-1000-2000"
+GIFT_LINK_TXT = {"en": "New: January gift guide, ideas under ₹500, ₹1,000 and ₹2,000",
+                 "hi": "नया: जनवरी गिफ़्ट गाइड, ₹500, ₹1,000 और ₹2,000 तक के तोहफ़े"}
+
+
+def gift_link(lang):
+    if not any(a["slug"] == GIFT_SLUG for a in ARTICLES):
+        return ""
+    return f'<a class="gift-link" href="{fname(lang, "article", GIFT_SLUG)}">{esc(GIFT_LINK_TXT[lang])} &rarr;</a>'
 
 
 def collection_page(lang):
@@ -975,7 +1082,7 @@ def collection_page(lang):
     <p class="updated">{esc(c['lede'])}</p>
   </div>
 </div>
-<main class="inner">{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
+<main class="inner">{gift_link(lang)}{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
 {"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS + ["b-" + b for b in bands_present])}<div class="cgrid">{cards}</div>{empties}
 <div class="cempty" id="cnomatch" hidden><p>{esc(c['nomatch'])}</p></div>{bshop}<p class="note-small cnote">{esc(c['note'])}</p></main>
 """ + footer(lang) + js
@@ -985,14 +1092,14 @@ def collection_page(lang):
 BLOG_TXT = {
     "en": {"nav": "Journal", "h1": "The Journal", "label": "Style notes",
            "title": "The Journal: budget fashion advice for Indian women",
-           "desc": "Simple, honest advice on kurtis, sarees, fabrics and festive outfits, written by the Vedika Edit team.",
+           "desc": "Simple, honest advice on kurtis, sarees, fabrics and festive outfits from The Vedika Edit, written with the help of AI tools.",
            "lede": "Plain, useful advice on what to wear and what to check before you buy.",
            "read": "Read", "crumb": "Journal", "coll_h": "Picks from our Collection", "coll_p": "Hand-picked pieces related to this article.",
            "coll_all": "See the whole Collection", "shop_h": "Browse on Amazon", "faq_h": "Quick answers", "more_h": "More from the Journal",
            "pub": "Published", "months": ["January","February","March","April","May","June","July","August","September","October","November","December"]},
     "hi": {"nav": "जर्नल", "h1": "द जर्नल", "label": "स्टाइल नोट्स",
            "title": "द जर्नल: भारतीय महिलाओं के लिए बजट फैशन की सलाह",
-           "desc": "कुर्ती, साड़ी, फैब्रिक और त्योहारी आउटफिट पर सरल और ईमानदार सलाह, द वेदिका एडिट टीम की ओर से।",
+           "desc": "कुर्ती, साड़ी, फैब्रिक और त्योहारी आउटफिट पर द वेदिका एडिट की सरल और ईमानदार सलाह, AI टूल्स की मदद से लिखी गई।",
            "lede": "क्या पहनें और खरीदने से पहले क्या देखें, इस पर सीधी और काम की सलाह।",
            "read": "पढ़ें", "crumb": "जर्नल", "coll_h": "हमारे कलेक्शन से चुनी हुई चीज़ें", "coll_p": "इस लेख से जुड़ी चुनी हुई चीज़ें।",
            "coll_all": "पूरा कलेक्शन देखें", "shop_h": "अमेज़न पर देखें", "faq_h": "छोटे जवाब", "more_h": "जर्नल से और पढ़ें",
@@ -1055,6 +1162,12 @@ def article_page(a, lang):
     # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
     for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
         parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang], lang=lang)}<figcaption>{photo_note(bp["photo"], lang)}</figcaption></figure>')
+    _gift = gift_section(lang, a["slug"])
+    if _gift:
+        parts.append(_gift)
+    _look = look_section(lang, SL.ARTICLE_LOOKS.get(a["slug"], []), "look-" + a["slug"][:30])
+    if _look:
+        parts.append(_look)
     picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
     if picks:
         cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)
@@ -1065,7 +1178,8 @@ def article_page(a, lang):
     links = "".join(
         f'<a class="amz" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(l_en if lang == "en" else l_hi)} &rarr;</a>'
         for l_en, l_hi, q in a["links"])
-    parts.append(budget_section(lang, BS.groups_for_article(a["slug"], a["cat"]), "article-" + a["slug"][:30]))
+    if not _gift:
+        parts.append(budget_section(lang, BS.groups_for_article(a["slug"], a["cat"]), "article-" + a["slug"][:30]))
     parts.append(share_row(lang, fname(lang, "article", a["slug"]), t["title"], a["photo"]))
     parts.append(f'<section><h2>{esc(c["shop_h"])}</h2><p class="note-small">{esc(UI[lang]["aff_note"])}</p><div class="amz-links">{links}</div></section>')
     parts.append(f'<section><h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in t["faq"]) + "</section>")
@@ -1076,7 +1190,7 @@ def article_page(a, lang):
     page_url = f"{SITE_URL}/{fname(lang, 'article', a['slug'])}"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"],
            "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "en-IN" if lang == "en" else "hi",
-           "author": {"@type": "Organization", "name": "The Vedika Edit team"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
+           "author": {"@type": "Organization", "name": "The Vedika Edit", "url": SITE_URL + "/about.html"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
            "mainEntityOfPage": page_url, "image": f"{SITE_URL}/{a.get('og') or og_for(a['photo'])}"},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faq"]]}]
@@ -1137,8 +1251,8 @@ HOME_CSS = rep(HOME_CSS, '--font-display: "Bodoni Moda", "Didot", "Times New Rom
 HOME_CSS = rep(HOME_CSS, '--font-body: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;', f"--font-body: {FONT_BODY};")
 HOME_CSS = rep(HOME_CSS, "  .brand { font-family: var(--font-display);", '  .brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
 HOME_CSS = rep(HOME_CSS, "  .foot-brand { font-family: var(--font-display);", '  .foot-brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
-HOME_CSS = HOME_CSS + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS
-HERO_ART = '      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" alt="" loading="lazy"></div></div>\n'
+HOME_CSS = HOME_CSS + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS + READ_CSS
+HERO_ART = '      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" width="900" height="1350" alt="" loading="lazy"></div></div>\n'
 
 
 HOME_JS = r"""
@@ -1474,7 +1588,7 @@ pairs += ([("blog.html", "hi-blog.html")] + [(f"blog-{a['slug']}.html", f"hi-blo
 pairs += [("about.html", "hi-about.html"), ("privacy.html", "hi-privacy.html"), ("contact.html", "hi-contact.html")]
 
 
-GUIDE_LASTMOD = "2026-11-30"  # matches the "Updated November 2026" line on guide pages; bump together with g_updated in i18n_ui.py
+GUIDE_LASTMOD = "2026-12-26"  # matches the "Updated December 2026" line on guide pages; bump together with g_updated in i18n_ui.py
 SITE_LASTMOD = "2026-12-06"  # home/about/privacy/contact: logo + header change
 
 

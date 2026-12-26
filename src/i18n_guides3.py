@@ -11,7 +11,7 @@ GUIDES3 = [
                "saree for wedding guest women", "sharara set for women party wear"],
         "amounts": [2500, 500, 700, 300], "total": 4000,
         "en": {
-            "h1": "Wedding Guest Outfit on a Budget: Lehenga, Anarkali, Saree or Sharara",
+            "h1": "Wedding Guest Outfit on a Budget: Lehenga, Saree or Anarkali",
             "desc": "How to pick a wedding guest outfit on a budget: compare lehenga, anarkali, saree and sharara, check fabric, fit and what's included, and plan the full look.",
             "label": "Wedding guide",
             "card": "Lehenga, anarkali, saree or sharara: how to choose on a budget.",

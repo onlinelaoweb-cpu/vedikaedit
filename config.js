@@ -11,6 +11,31 @@ window.VE_CONFIG = {
 };
 (function () {
   var cfg = window.VE_CONFIG;
+  // Cookie notice: analytics run unless the visitor chose "No thanks" (stored on this device).
+  var CK = "ve_cookie_choice", choice = null;
+  try { choice = localStorage.getItem(CK); } catch (e) {}
+  if (choice === "no") { cfg.clarity = ""; cfg.ga = ""; }
+  function cookieNotice() {
+    if (choice) return;
+    var hi = (document.documentElement.lang || "").indexOf("hi") === 0;
+    var box = document.createElement("div");
+    box.className = "ck"; box.setAttribute("role", "region"); box.setAttribute("aria-label", hi ? "कुकी सूचना" : "Cookie notice");
+    box.innerHTML = hi
+      ? '<p>हम यह समझने के लिए कुकीज़ और एनालिटिक्स (Google Analytics, Microsoft Clarity) इस्तेमाल करते हैं कि कौन-से पेज काम आते हैं। <a href="hi-privacy.html">प्राइवेसी पॉलिसी</a></p><button type="button" class="ok">ठीक है</button><button type="button" class="no">नहीं, धन्यवाद</button>'
+      : '<p>We use cookies and analytics (Google Analytics, Microsoft Clarity) to see which pages help readers. <a href="privacy.html">Privacy policy</a></p><button type="button" class="ok">OK</button><button type="button" class="no">No thanks</button>';
+    function done(v) {
+      try { localStorage.setItem(CK, v); } catch (e) {}
+      if (v === "no") {
+        if (window.VE_GA_ID) window["ga-disable-" + window.VE_GA_ID] = true;
+        if (window.clarity) window.clarity("consent", false);
+      }
+      box.remove();
+    }
+    box.querySelector(".ok").addEventListener("click", function () { done("yes"); });
+    box.querySelector(".no").addEventListener("click", function () { done("no"); });
+    document.body.appendChild(box);
+  }
+  window.VE_GA_ID = cfg.ga;
 
   // Microsoft Clarity analytics (loads only if an ID is set above).
   if (cfg.clarity && /^[a-z0-9]{6,12}$/.test(cfg.clarity)) {
@@ -32,11 +57,11 @@ window.VE_CONFIG = {
     window.gtag("config", cfg.ga, { anonymize_ip: true });
     // Count every outbound Amazon click: which product / which page block sent it.
     document.addEventListener("click", function (e) {
-      var a = e.target.closest ? e.target.closest("a[data-pick], a[data-q]") : null;
+      var a = e.target.closest ? e.target.closest("a[data-pick], a[data-q], a[data-band]") : null;
       if (!a) return;
       var pick = a.getAttribute("data-pick");
       window.gtag("event", "affiliate_click", {
-        item: pick || ("search: " + (a.getAttribute("data-q") || "")).slice(0, 90),
+        item: pick || ("search: " + (a.getAttribute("data-q") || a.textContent.trim())).slice(0, 90),
         kind: pick ? "product" : "search",
         placement: a.getAttribute("data-where") || "other",
         category: a.getAttribute("data-cat") || "",
@@ -86,8 +111,8 @@ window.VE_CONFIG = {
       })(tl[i]);
     }
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply);
-  else apply();
+  if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", apply); document.addEventListener("DOMContentLoaded", cookieNotice); }
+  else { apply(); cookieNotice(); }
 
   // Close the language menu on outside click or Escape.
   document.addEventListener("click", function (e) {

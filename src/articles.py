@@ -547,7 +547,7 @@ ARTICLES = [
                   ("Long coats for women", "महिलाओं के लंबे कोट", "long coat for women winter")],
         "related": ["wash-store-woollens-at-home", "fabric-guide-cotton-rayon-georgette"],
         "en": {
-            "title": "Winter party dress for New Year and Christmas: look festive and stay warm",
+            "title": "Winter party dress for New Year: look festive and stay warm",
             "label": "Winter guide",
             "desc": "How to choose and layer a dress for Christmas, New Year and winter parties: warm fabrics, sleeves, jackets, stockings and footwear that work together.",
             "card": "Warm fabrics and smart layers for Christmas and New Year parties.",
@@ -777,7 +777,7 @@ ARTICLES = [
                   ("Earring support patches", "ईयरलोब सपोर्ट पैच", "earlobe support patches for heavy earrings")],
         "related": ["wedding-guest-lehenga-saree-anarkali", "wedding-bag-potli-clutch-sling"],
         "en": {
-            "title": "How to wear heavy earrings without ear pain: ear chains, patches and tips",
+            "title": "Wear heavy earrings without ear pain: chains, patches, tips",
             "label": "Jewellery notes",
             "desc": "How to wear heavy earrings and jhumkas without pain: ear chains, earlobe support patches, wider backs, and how to plan a long wedding day comfortably.",
             "card": "Ear chains, support patches and timing: comfort for a long function.",
@@ -811,7 +811,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "भारी झुमके बिना कान दर्द के कैसे पहनें: कान चेन, पैच और आसान टिप्स",
+            "title": "भारी झुमके बिना कान दर्द के कैसे पहनें: चेन, पैच और टिप्स",
             "label": "ज्वेलरी नोट्स",
             "desc": "शादी में भारी झुमकों से कान दुखते हैं? कान चेन, सपोर्ट पैच और अच्छे पेंच से वज़न बाँटने के आसान तरीके, और झुमके कब उतार देने चाहिए।",
             "card": "कान चेन, सपोर्ट पैच और सही टाइमिंग: लंबे फंक्शन में भी आराम।",
@@ -1833,7 +1833,7 @@ ARTICLES = [
         "links": [("Red dresses", "रेड ड्रेस", "red dress for women party wear"),
                   ("Red kurtis", "लाल कुर्ती", "red kurti for women"),
                   ("Red sarees", "लाल साड़ी", "red saree for women party wear")],
-        "related": ["winter-party-dress-stay-warm", "jewellery-according-to-neckline"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "winter-party-dress-stay-warm", "jewellery-according-to-neckline"],
         "en": {
             "title": "Christmas and New Year: easy ways to wear red",
             "label": "Occasion guide",
@@ -2317,7 +2317,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "विंटर पार्टी वियर ड्रेस फॉर वुमन: 5 डिज़ाइन और सही स्टाइल कैसे चुनें",
+            "title": "विंटर पार्टी वियर ड्रेस: 5 डिज़ाइन और सही स्टाइल कैसे चुनें",
             "label": "स्टाइल नोट्स",
             "desc": "सर्दी की पार्टी के लिए वेलवेट, रैप, ए-लाइन, स्वेटर और सैटिन ड्रेस: हर डिज़ाइन कैसा दिखता है, किस शेप पर जँचता है और ऑर्डर से पहले क्या देखें।",
             "card": "वेलवेट, रैप, ए-लाइन, स्वेटर: अपने लिए सही विंटर पार्टी ड्रेस डिज़ाइन चुनें।",
@@ -2361,7 +2361,7 @@ ARTICLES = [
         "en": {
             "title": "The history of the saree: from ancient cloth to modern drapes",
             "label": "Fashion history",
-            "desc": "How the saree travelled from early Indian textiles and ancient sculptures to regional drapes and today's ready-to-wear styles, with what history means for choosing one.",
+            "desc": "How the saree travelled from early Indian textiles and ancient sculptures to regional drapes and today's ready-to-wear styles, and what it means when you choose one.",
             "card": "From ancient draped cloth to today's pre-stitched sarees, in simple steps.",
             "intro": [
                 "The saree is one of the oldest ways of dressing still worn every day. The word itself comes from Sanskrit and means a strip of cloth, which is a good description of the garment.",
@@ -2517,7 +2517,7 @@ ARTICLES = [
         "en": {
             "title": "Get the look: the classic Hindi-film chiffon saree, on a budget",
             "label": "Get the look",
-            "desc": "Recreate the flowing chiffon saree look from classic Hindi films: tone-on-tone colour, easy draping, the right blouse and jewellery, and how to stay comfortable in the cold.",
+            "desc": "Recreate the flowing chiffon saree look of classic Hindi films: tone-on-tone colour, easy draping, the right blouse and jewellery, and staying warm.",
             "card": "Flowing chiffon, one colour, simple styling: how to recreate the film-saree look.",
             "intro": [
                 "Chiffon sarees have a long place in Hindi cinema. Writers on film costume point to the 1980s and 1990s, with films such as Mr. India (1987) and Chandni (1989), as the time when flowing chiffon sarees became a big part of the screen look.",
@@ -2601,7 +2601,7 @@ ARTICLES = [
                   ("Juttis to wear with kurta sets", "कुर्ता सेट के साथ जूती", "jutti for women ethnic wear")],
         "related": ["jutti-size-fit-break-in", "winter-footwear-with-ethnic-wear", "plain-kurta-set-four-ways"],
         "en": {
-            "title": "History of the jutti and mojari: from village leatherwork to everyday ethnic footwear",
+            "title": "History of the jutti and mojari: from village craft to today",
             "label": "Fashion history",
             "desc": "Where the jutti, mojari and khussa come from, how Punjab and Rajasthan names differ, why they have no left or right foot, and what this means when you buy a pair.",
             "card": "Jutti, mojari, khussa: one shoe family, many names. Its story and how to buy well.",
@@ -2639,7 +2639,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "जूती और मोजड़ी का इतिहास: गाँव के चमड़े के काम से रोज़ के एथनिक फुटवियर तक",
+            "title": "जूती और मोजड़ी का इतिहास: गाँव के हुनर से आज के फुटवियर तक",
             "label": "फ़ैशन इतिहास",
             "desc": "जूती, मोजड़ी और खुस्सा कहाँ से आए, पंजाब और राजस्थान के नाम में क्या फ़र्क है, इनमें दायाँ-बायाँ पैर क्यों नहीं होता, और खरीदते समय ये जानकारी कैसे काम आती है।",
             "card": "जूती, मोजड़ी, खुस्सा: एक ही जूते के कई नाम। इसकी कहानी और खरीदने के आसान टिप्स।",
@@ -2683,11 +2683,11 @@ ARTICLES = [
         "links": [("Kurti sets for winter festivals", "सर्दी के त्योहार के लिए कुर्ती सेट", "winter kurti set for women"),
                   ("Warm jackets and shrugs for women", "महिलाओं के लिए गर्म जैकेट और श्रग", "jacket shrug for women winter"),
                   ("Juttis for ethnic wear", "एथनिक वियर के लिए जूती", "jutti for women")],
-        "related": ["winter-footwear-with-ethnic-wear", "how-to-style-shawl-with-suit-saree", "winter-sangeet-outfit-easy-to-dance", "woollen-kurti-buying-guide"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "winter-footwear-with-ethnic-wear", "how-to-style-shawl-with-suit-saree", "winter-sangeet-outfit-easy-to-dance", "woollen-kurti-buying-guide"],
         "en": {
             "title": "Lohri and Makar Sankranti outfit ideas: warm, easy and festive",
             "label": "Style notes",
-            "desc": "What to wear for Lohri, Makar Sankranti, Pongal and kite-flying in mid-January: warm kurti sets, layers, bonfire-safe fabrics, comfortable footwear and simple jewellery.",
+            "desc": "What to wear for Lohri, Makar Sankranti, Pongal and kite-flying: warm kurti sets, layers, bonfire-safe fabrics, comfortable footwear and simple jewellery.",
             "card": "Bonfire evenings and rooftop kites: easy festive outfits that keep you warm.",
             "intro": [
                 "Lohri, Makar Sankranti, Pongal and Uttarayan all fall around mid-January, and the exact day varies by state and calendar. For 2027, sources we checked list dates between 14 and 17 January depending on the festival and region, so check your local calendar.",
@@ -2767,7 +2767,7 @@ ARTICLES = [
                   ("Ear chains for heavy jhumkas", "भारी झुमकों के लिए ईयर चेन", "ear chain support for heavy earrings")],
         "related": ["wear-heavy-earrings-comfortably", "jhumka-without-piercing", "jewellery-according-to-neckline"],
         "en": {
-            "title": "History of the jhumka: the bell-shaped earring from old gold to today",
+            "title": "History of the jhumka: the bell earring from old gold to today",
             "label": "Fashion history",
             "desc": "What museum pieces tell us about Indian earrings and the jhumka, what karnaphool jhumka means, how heavy pairs were held up, and how to pick a pair today.",
             "card": "Bell drops, ear flowers and hair chains: the story behind the jhumka.",
@@ -2849,7 +2849,7 @@ ARTICLES = [
                   ("Low-neck thermal inners", "गहरे गले वाले थर्मल इनर", "women scoop neck thermal inner")],
         "related": ["winter-office-outfit-layering-women", "woollen-kurti-buying-guide", "warm-saree-winter-wedding"],
         "en": {
-            "title": "Thermals under kurtis, suits and sarees: stay warm without it showing",
+            "title": "Thermals under kurtis, suits and sarees, without them showing",
             "label": "Winter guide",
             "desc": "How to choose thermal inners for kurtis, salwar suits and sarees: neckline, sleeve length, colour, fit and fabric, plus how to wash them so they keep their shape.",
             "card": "Pick the right neckline, sleeve and colour so your thermal stays hidden.",
@@ -2883,7 +2883,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "कुर्ती, सूट और साड़ी के नीचे थर्मल: गर्म रहें और बाहर दिखे भी नहीं",
+            "title": "कुर्ती, सूट और साड़ी के नीचे थर्मल: गर्म रहें, दिखे भी नहीं",
             "label": "विंटर गाइड",
             "desc": "कुर्ती, सलवार सूट और साड़ी के लिए थर्मल इनर कैसे चुनें: गला, आस्तीन, रंग, फ़िटिंग और कपड़ा, साथ में धोने का सही तरीका।",
             "card": "सही गला, आस्तीन और रंग चुनें ताकि थर्मल छिपा रहे।",
@@ -2929,7 +2929,7 @@ ARTICLES = [
                   ("Dupattas to pair with a kurta set", "कुर्ता सेट के साथ दुपट्टा", "dupatta for women kurta set")],
         "related": ["saree-history-ancient-to-modern", "plain-kurta-set-four-ways", "lehenga-history-ancient-to-modern"],
         "en": {
-            "title": "History of the dupatta: from an ancient shoulder cloth to today's style piece",
+            "title": "History of the dupatta: from shoulder cloth to style piece",
             "photo_alt": "Woman in a maroon zari dupatta in a carved sandstone palace courtyard",
             "label": "Fashion history",
             "desc": "Where the dupatta, chunni and odhni come from, what phulkari and bandhani add, how it is worn, and what this means when you pick one for your outfit.",
@@ -3015,9 +3015,9 @@ ARTICLES = [
                   ("Juttis to wear with ethnic outfits", "एथनिक आउटफ़िट के साथ जूती", "jutti for women ethnic wear")],
         "related": ["warm-saree-winter-wedding", "wedding-guest-lehenga-saree-anarkali", "winter-footwear-with-ethnic-wear"],
         "en": {
-            "title": "How to pack outfits for a winter wedding trip without crushed clothes",
+            "title": "How to pack for a winter wedding trip without crushed clothes",
             "label": "Style notes",
-            "desc": "A simple packing plan for a two to four day winter wedding trip: outfits per function, layers, shoes, jewellery, and how to keep sarees, lehengas and kurta sets crease-free.",
+            "desc": "A packing plan for a two to four day winter wedding trip: outfits per function, layers, shoes, jewellery, and keeping sarees and lehengas crease-free.",
             "card": "Outfits for 3 functions in one bag: a packing plan with layers, shoes and jewellery.",
             "intro": [
                 "In wedding season many of us travel for a few days to another city, with three or four functions and one bag. The usual result is too many outfits, not enough warm layers and creases on the one thing you wanted to wear.",
@@ -3054,7 +3054,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "सर्दी की शादी के सफ़र के लिए आउटफ़िट कैसे पैक करें, बिना सिलवटों के",
+            "title": "सर्दी की शादी के सफ़र के लिए बिना सिलवट आउटफ़िट कैसे पैक करें",
             "label": "स्टाइल नोट्स",
             "desc": "दो से चार दिन की सर्दी की शादी के सफ़र के लिए आसान पैकिंग प्लान: हर फ़ंक्शन के आउटफ़िट, लेयर, जूते, गहने, और साड़ी, लहंगा और कुर्ता सेट को सिलवट से कैसे बचाएँ।",
             "card": "तीन फ़ंक्शन के आउटफ़िट एक बैग में: लेयर, जूते और गहनों के साथ पैकिंग प्लान।",
@@ -3102,7 +3102,7 @@ ARTICLES = [
                   ("Silk sarees for weddings", "शादी के लिए सिल्क साड़ी", "silk saree for wedding women")],
         "related": ["saree-history-ancient-to-modern", "warm-saree-winter-wedding", "saree-comfort-all-day-wedding"],
         "en": {
-            "title": "History of Banarasi brocade: from Banaras looms to your wedding saree",
+            "title": "History of Banarasi brocade: from Banaras looms to your saree",
             "photo_alt": "Woman in a red and purple Banarasi zari saree seated beside a wooden handloom in a carved palace courtyard",
             "label": "Fashion history",
             "desc": "Where Banarasi brocade comes from, what zari really is, how looms changed, what the GI tag covers, and how to choose and care for a Banarasi saree or dupatta.",
@@ -3191,7 +3191,7 @@ ARTICLES = [
                   ("Jhumkas for kurta sets", "कुर्ता सेट के लिए झुमके", "jhumka earrings for women")],
         "related": ["plain-kurta-set-four-ways", "jewellery-according-to-neckline", "dupatta-history-ancient-to-modern"],
         "en": {
-            "title": "Colour combinations for kurta sets: dupatta, jewellery and footwear that go together",
+            "title": "Kurta set colour combinations: dupatta, jewellery and footwear",
             "photo_alt": "Woman in a green embroidered kurta set holding a pink dupatta beside a table of folded kurta sets, juttis and bangles",
             "label": "Style notes",
             "desc": "Simple colour rules for kurta sets in wedding season: how to pick a dupatta, jewellery and footwear that match without looking matchy, with combinations to try.",
@@ -3231,7 +3231,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "कुर्ता सेट के लिए रंगों का मेल: दुपट्टा, गहने और फुटवियर जो साथ अच्छे लगें",
+            "title": "कुर्ता सेट के रंगों का मेल: दुपट्टा, गहने और फुटवियर",
             "photo_alt": "हरे कढ़ाई वाले कुर्ता सेट में गुलाबी दुपट्टा पकड़े एक महिला, पास की मेज़ पर तह किए कुर्ता सेट, जूतियाँ और चूड़ियाँ",
             "label": "स्टाइल नोट्स",
             "desc": "शादी के सीज़न में कुर्ता सेट के लिए आसान रंग-नियम: दुपट्टा, गहने और फुटवियर ऐसे चुनें कि मैचिंग भी न लगे और बेमेल भी नहीं, साथ में आज़माने लायक कॉम्बिनेशन।",
@@ -3280,7 +3280,7 @@ ARTICLES = [
                ('Embroidered shawls', 'कढ़ाई वाली शॉल', 'embroidered shawl for women'),
                ('Paisley print stoles', 'पेस्ली प्रिंट स्टोल', 'paisley stole for women')],
      'related': ['how-to-style-shawl-with-suit-saree', 'winter-jacket-buying-guide-women', 'dupatta-history-ancient-to-modern'],
-     'en': {'title': 'History of the Kashmir shawl and pashmina: from mountain goats to paisley',
+     'en': {'title': 'History of the Kashmir shawl and pashmina, from wool to paisley',
             'label': 'Fashion history',
             'desc': 'Where pashm wool comes from, how Kashmir shawls were woven and embroidered, how paisley got its name, and what to check when a listing says pashmina.',
             'card': 'Pashmina, kani and paisley: a short, honest history and what to check before you buy a shawl.',
@@ -3380,7 +3380,7 @@ ARTICLES = [
                ('Straight pants for kurtis', 'कुर्ती के लिए स्ट्रेट पैंट', 'straight pants for kurti women'),
                ('Plain dupattas', 'सादे दुपट्टे', 'plain dupatta for women')],
      'related': ['plain-kurta-set-four-ways', 'colour-combinations-kurta-dupatta-jewellery', 'how-to-style-shawl-with-suit-saree'],
-     'en': {'title': 'A mix-and-match ethnic wardrobe for the New Year: how to get more outfits from fewer pieces',
+     'en': {'title': 'Mix-and-match ethnic wardrobe: more outfits from fewer pieces',
             'label': 'Style notes',
             'desc': 'Start the year with a smaller, smarter ethnic wardrobe: how to audit what you own, which basics to add, and how a few pieces turn into many outfits.',
             'card': 'Fewer pieces, more outfits: a simple mix-and-match plan for kurtas, bottoms, dupattas and footwear.',
@@ -3413,7 +3413,7 @@ ARTICLES = [
                      'There is no fixed number. A few well-chosen kurtas, two or three bottoms and a couple of dupattas can make a dozen combinations. Start with what you already wear most.'),
                     ('Which colours mix most easily?', 'Neutrals such as white, beige, black and grey, plus one or two colours you love. Pick one metal tone for jewellery and stay with it.'),
                     ('Should I buy matching sets or separate pieces?', 'Sets are easy, but separate pieces mix better. A set in a plain colour gives you both: you can wear it together or break it up.')]},
-     'hi': {'title': 'नए साल के लिए मिक्स-एंड-मैच एथनिक वॉर्डरोब: कम कपड़ों से ज़्यादा आउटफ़िट कैसे बनाएँ',
+     'hi': {'title': 'मिक्स-एंड-मैच एथनिक वॉर्डरोब: कम कपड़ों से ज़्यादा आउटफ़िट',
             'label': 'स्टाइल नोट्स',
             'desc': 'साल की शुरुआत छोटी और समझदार एथनिक वॉर्डरोब से करें: जो है उसे कैसे जाँचें, कौन-से बेसिक जोड़ें, और कुछ पीस से कई आउटफ़िट कैसे बनाएँ।',
             'card': 'कम पीस, ज़्यादा आउटफ़िट: कुर्ते, बॉटम, दुपट्टे और फुटवियर का आसान मिक्स-एंड-मैच प्लान।',
@@ -3454,7 +3454,7 @@ ARTICLES = [
                   ("Patiala salwar suits", "पटियाला सलवार सूट", "patiala salwar suit for women")],
         "related": ["dupatta-history-ancient-to-modern", "kurti-neckline-sleeve-guide", "plain-kurta-set-four-ways"],
         "en": {
-            "title": "History of the salwar kameez: from Punjab and the Mughal era to everyday wear",
+            "title": "History of the salwar kameez: from the Mughal era to today",
             "label": "Fashion history",
             "desc": "Where the salwar kameez comes from, how it spread across India, what churidar, Patiala and dhoti salwar mean, and what to check when you buy a suit today.",
             "card": "Salwar kameez history, plainly told, and how to choose the right bottom and kameez length.",
@@ -3539,9 +3539,9 @@ ARTICLES = [
         "links": [("Cotton kurta sets for women", "महिलाओं के कॉटन कुर्ता सेट", "cotton kurta set for women"),
                   ("White kurti for women", "सफ़ेद कुर्ती", "white kurti for women"),
                   ("Dupatta for kurta set", "कुर्ता सेट के लिए दुपट्टा", "dupatta for kurta set women")],
-        "related": ["plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women"],
         "en": {
-            "title": "Republic Day outfit ideas for women: easy, comfortable looks for 26 January",
+            "title": "Republic Day outfit ideas for women: easy looks for 26 January",
             "label": "Seasonal style",
             "desc": "Simple 26 January outfit ideas for school, office and society events: white and saffron kurtas, tricolour dupattas, winter layers and comfortable footwear.",
             "card": "Republic Day looks that are comfortable in winter and not over the top.",
@@ -3579,7 +3579,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "गणतंत्र दिवस के लिए महिलाओं के आउटफ़िट आइडिया: 26 जनवरी के आसान और आरामदायक लुक",
+            "title": "गणतंत्र दिवस पर महिलाओं के आउटफ़िट: 26 जनवरी के आसान लुक",
             "label": "मौसमी स्टाइल",
             "desc": "स्कूल, ऑफ़िस और सोसाइटी के कार्यक्रमों के लिए 26 जनवरी के आसान आउटफ़िट: सफ़ेद और केसरिया कुर्ते, तिरंगे रंग के दुपट्टे, सर्दी की लेयरिंग और आरामदायक फ़ुटवियर।",
             "card": "सर्दी में आरामदायक और ज़्यादा भड़कीले नहीं, ऐसे गणतंत्र दिवस लुक।",
@@ -3626,7 +3626,7 @@ ARTICLES = [
                   ("Straight cut kurtis", "स्ट्रेट कट कुर्ती", "straight kurti for women")],
         "related": ["salwar-kameez-history-ancient-to-modern", "kurti-neckline-sleeve-guide", "plain-kurta-set-four-ways", "fabric-guide-cotton-rayon-georgette"],
         "en": {
-            "title": "History of the kurta and kurti: from Central Asian tunics to everyday wear",
+            "title": "History of the kurta and kurti: from tunic to everyday wear",
             "label": "Fashion history",
             "desc": "Where the kurta comes from, how the Mughal court shaped it, what Lucknowi, Bhopali and kalidar mean, how the short kurti arrived, and what to check when you buy one.",
             "card": "Kurta and kurti history, plainly told, with tips on cut, length and fabric.",
@@ -3669,7 +3669,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "कुर्ता और कुर्ती का इतिहास: मध्य एशिया के ट्यूनिक से रोज़ के पहनावे तक",
+            "title": "कुर्ता और कुर्ती का इतिहास: ट्यूनिक से रोज़ के पहनावे तक",
             "label": "फ़ैशन इतिहास",
             "desc": "कुर्ता कहाँ से आया, मुग़ल दरबार ने उसे कैसे गढ़ा, लखनवी, भोपाली और कलीदार का मतलब, छोटी कुर्ती कैसे आई, और खरीदते समय क्या देखें।",
             "card": "कुर्ता और कुर्ती का इतिहास सरल भाषा में, कट, लंबाई और कपड़े की टिप्स के साथ।",
@@ -3721,7 +3721,7 @@ ARTICLES = [
                   ("Printed scarves and stoles", "प्रिंटेड स्कार्फ़ और स्टोल", "printed scarf for women")],
         "related": ["kurta-kurti-history-ancient-to-modern", "salwar-kameez-history-ancient-to-modern", "jutti-size-fit-break-in", "colour-combinations-kurta-dupatta-jewellery"],
         "en": {
-            "title": "Get the look: the Jab We Met Geet style, patiala and short kurti, on a budget",
+            "title": "Get the look: Geet's patiala and short kurti from Jab We Met",
             "label": "Get the look",
             "desc": "Recreate the bright patiala and short kurti look from Jab We Met on a budget: colours, juttis, a scarf, a backpack and easy styling for winter.",
             "card": "Bright patiala, short kurti, jutti and a scarf: the Geet look in simple steps.",
@@ -3762,7 +3762,7 @@ ARTICLES = [
             ],
         },
         "hi": {
-            "title": "गेट द लुक: जब वी मेट की गीत वाला स्टाइल, पटियाला और छोटी कुर्ती, कम बजट में",
+            "title": "गेट द लुक: जब वी मेट की गीत वाला पटियाला और छोटी कुर्ती",
             "label": "गेट द लुक",
             "desc": "जब वी मेट वाला चटक पटियाला और छोटी कुर्ती का लुक कम बजट में बनाएँ: रंग, जुत्ती, स्कार्फ़, बैकपैक और सर्दी के लिए आसान स्टाइलिंग।",
             "card": "चटक पटियाला, छोटी कुर्ती, जुत्ती और स्कार्फ़: गीत वाला लुक आसान स्टेप्स में।",
@@ -3800,6 +3800,112 @@ ARTICLES = [
                 ("पटियाला के साथ कितनी लंबी कुर्ती अच्छी लगती है?", "छोटी या हिप तक की कुर्ती अच्छी लगती है, क्योंकि पटियाला में पहले से घेर होता है। बहुत लंबा कुर्ता पटियाला के साथ भारी लग सकता है, जब तक वो सीधा और हल्का न हो।"),
                 ("क्या ये लुक सर्दी में पहन सकते हैं?", "हाँ। न्यूट्रल शेड की सादी जैकेट या कार्डिगन डालें, नीचे पतला थर्मल पहनें और पटियाला को अकेला चटक पीस रहने दें।"),
                 ("क्या सफ़र में पटियाला आरामदायक रहता है?", "आम तौर पर हाँ, क्योंकि वो ढीला होता है और चलने में आसान। कॉटन या कॉटन ब्लेंड जैसा नरम कपड़ा चुनें और देखें कि कमर लंबे समय तक आरामदायक रहे।"),
+            ],
+        },
+    },
+    {
+        "slug": "gift-ideas-for-women-under-500-1000-2000",
+        "date": "2026-12-26", "cat": "jhumka", "photo": "g-winter",
+        "links": [("Gift sets for women", "महिलाओं के लिए गिफ़्ट सेट", "gift set for women"),
+                  ("Jewellery gift box", "ज्वेलरी गिफ़्ट बॉक्स", "jewellery gift box for women"),
+                  ("Woollen shawl for gifting", "तोहफ़े के लिए ऊनी शॉल", "women woollen shawl gift")],
+        "related": ["lohri-makar-sankranti-outfit-ideas", "republic-day-26-january-outfit-ideas-women", "artificial-jewellery-care-storage"],
+        "en": {
+            "title": "Gift ideas for women under ₹500, ₹1,000 and ₹2,000",
+            "label": "Gift guide",
+            "desc": "Gift ideas for your wife, sister, mother or a friend at three budgets, for Lohri, Republic Day or a January birthday, and how to pick a gift that needs no size.",
+            "card": "Simple gift ideas at three budgets, and how to pick one she will actually use.",
+            "intro": [
+                "January brings Lohri and Makar Sankranti, the Republic Day holiday, and for many families a wedding or a birthday too. A small, thoughtful gift for your wife, sister, mother or a friend does not need a big budget. It needs a little thought about what she already wears.",
+                "Below are ideas at three budgets. Each button opens an Amazon search in that price range, so you can compare designs and read reviews before you choose. These are general ideas, not tested products, so check the details on the product page.",
+            ],
+            "sections": [
+                {"h": "Start with what she already uses", "paras": [
+                    "Look at what she reaches for most: oxidised or gold-tone jewellery, bright or soft colours, kurtis or western wear. A gift that fits her existing style gets used. A gift that needs a new outfit to go with it often stays in the box.",
+                    "Gifts that need no size are the safest: earrings, stoles, shawls, bags, watches and jewellery boxes. Clothes and footwear make lovely gifts only when you know her size, or when the seller allows an easy exchange.",
+                ]},
+                {"h": "Under ₹500", "bullets": [
+                    "Oxidised jhumkas: They go with kurtis, cotton sarees and even jeans, and most women wear them often. Pick a light pair if she has sensitive ears.",
+                    "A printed stole or dupatta: Easy to add to a plain kurta set. Choose a colour that appears in clothes she already owns.",
+                    "A potli bag: Useful for weddings and festivals, and it needs no size.",
+                    "Hair accessories: A set of claw clips or hair pins is small but used every day.",
+                    "A jewellery organiser: Helps keep earrings in pairs and stops artificial pieces from tangling.",
+                ]},
+                {"h": "₹500 to ₹1,000", "bullets": [
+                    "A woollen shawl or stole: A good winter gift that works over a suit, a saree or a coat.",
+                    "A cotton kurti: Only if you know her size. A plain or lightly printed one is easiest to style.",
+                    "Juttis: Comfortable for functions and everyday wear. Check the size chart carefully, because jutti sizes can vary between brands.",
+                    "A sling bag: Handy for markets and outings, and it keeps both hands free.",
+                    "Gold-tone or kundan jhumkas: A dressier pair for weddings and festivals.",
+                ]},
+                {"h": "₹1,000 to ₹2,000", "bullets": [
+                    "A women's analog watch: A simple dial and a comfortable strap suit office and family events alike.",
+                    "A kurta set with dupatta: A complete outfit she can wear right away, if you are sure of the size.",
+                    "An office or college tote: A zip on top and an inner pocket make it useful every day.",
+                    "A woollen cardigan: Works over kurtis and western wear through the winter.",
+                    "A jewellery set with earrings: Pick the metal tone she usually wears, gold-tone or oxidised.",
+                ]},
+                {"h": "Before you order", "bullets": [
+                    "Check the return and exchange window, and whether the seller allows an exchange for size.",
+                    "Order a few days before the festival or birthday. Deliveries can take longer around holidays.",
+                    "Read the product details for material, size and what is included in the box.",
+                    "Look at customer photos where you can. Studio photos can change how a colour looks.",
+                    "If the checkout offers gift wrap or a gift message, you can add it there.",
+                ]},
+            ],
+            "faq": [
+                ("What is a safe gift if I do not know her size?", "Jewellery, a stole or shawl, a bag, a watch or a jewellery box. None of these needs a size, and they suit most styles."),
+                ("Is jewellery a good gift for a mother or mother-in-law?", "Yes, if it matches what she already wears. Many prefer a lighter, everyday pair of earrings or a simple set over a very heavy piece."),
+                ("Can I gift clothes for Lohri or Republic Day?", "Yes. A warm kurta set, a shawl or a white or saffron dupatta fits both days. For clothes, choose a seller that allows easy size exchange."),
+            ],
+        },
+        "hi": {
+            "title": "महिलाओं के लिए ₹500, ₹1,000 और ₹2,000 तक के तोहफ़े",
+            "label": "गिफ़्ट गाइड",
+            "desc": "पत्नी, बहन, माँ या सहेली के लिए तीन बजट में तोहफ़ों के आइडिया, लोहड़ी, गणतंत्र दिवस या जनवरी के जन्मदिन के लिए, और बिना साइज़ वाला तोहफ़ा कैसे चुनें।",
+            "card": "तीन बजट में आसान तोहफ़े, और ऐसा तोहफ़ा कैसे चुनें जो सच में इस्तेमाल हो।",
+            "intro": [
+                "जनवरी में लोहड़ी और मकर संक्रांति आती है, गणतंत्र दिवस की छुट्टी होती है, और कई परिवारों में शादी या जन्मदिन भी। पत्नी, बहन, माँ या सहेली के लिए छोटे और सोच-समझकर दिए गए तोहफ़े के लिए बड़ा बजट ज़रूरी नहीं। बस यह देखना होता है कि वो पहले से क्या पहनती हैं।",
+                "नीचे तीन बजट के हिसाब से आइडिया हैं। हर बटन उसी दाम की रेंज में अमेज़न सर्च खोलता है, ताकि आप डिज़ाइन देख सकें और रिव्यू पढ़कर चुन सकें। ये आम आइडिया हैं, आज़माए हुए प्रोडक्ट नहीं, इसलिए प्रोडक्ट पेज पर पूरी जानकारी देख लें।",
+            ],
+            "sections": [
+                {"h": "पहले देखें कि वो क्या इस्तेमाल करती हैं", "paras": [
+                    "देखें कि वो सबसे ज़्यादा क्या पहनती हैं: ऑक्सीडाइज़्ड या गोल्ड-टोन ज्वेलरी, चटक या हल्के रंग, कुर्ती या वेस्टर्न कपड़े। जो तोहफ़ा उनके मौजूदा स्टाइल से मेल खाता है, वही इस्तेमाल होता है। जिसके साथ पहनने के लिए नया आउटफ़िट चाहिए, वो अक्सर डिब्बे में ही रह जाता है।",
+                    "जिन तोहफ़ों में साइज़ नहीं लगता, वो सबसे सुरक्षित हैं: ईयररिंग, स्टोल, शॉल, बैग, घड़ी और ज्वेलरी बॉक्स। कपड़े और फुटवियर तभी अच्छे तोहफ़े हैं जब आपको साइज़ पता हो, या सेलर आसानी से बदलने देता हो।",
+                ]},
+                {"h": "₹500 तक", "bullets": [
+                    "ऑक्सीडाइज़्ड झुमके: कुर्ती, कॉटन साड़ी और जींस, सबके साथ जँचते हैं और ज़्यादातर महिलाएँ इन्हें अक्सर पहनती हैं। अगर कान नाज़ुक हैं तो हल्की जोड़ी चुनें।",
+                    "प्रिंटेड स्टोल या दुपट्टा: सादे कुर्ता सेट के साथ आसानी से जुड़ जाता है। ऐसा रंग चुनें जो उनके मौजूदा कपड़ों में हो।",
+                    "पोटली बैग: शादी और त्योहार में काम आता है, और इसमें साइज़ की चिंता नहीं।",
+                    "बालों की एक्सेसरी: क्लॉ क्लिप या हेयर पिन का सेट छोटा है, पर रोज़ काम आता है।",
+                    "ज्वेलरी ऑर्गनाइज़र: ईयररिंग की जोड़ियाँ साथ रहती हैं और आर्टिफ़िशियल ज्वेलरी उलझती नहीं।",
+                ]},
+                {"h": "₹500 से ₹1,000", "bullets": [
+                    "ऊनी शॉल या स्टोल: सर्दी का अच्छा तोहफ़ा, जो सूट, साड़ी या कोट के ऊपर चलता है।",
+                    "कॉटन कुर्ती: सिर्फ़ तब, जब साइज़ पता हो। सादी या हल्के प्रिंट वाली कुर्ती को स्टाइल करना सबसे आसान है।",
+                    "जूती: फ़ंक्शन और रोज़ के लिए आरामदायक। साइज़ चार्ट ध्यान से देखें, क्योंकि अलग-अलग ब्रांड में जूती का साइज़ बदल सकता है।",
+                    "स्लिंग बैग: बाज़ार और घूमने के लिए आसान, और दोनों हाथ खाली रहते हैं।",
+                    "गोल्ड-टोन या कुंदन झुमके: शादी और त्योहार के लिए थोड़ी सजी हुई जोड़ी।",
+                ]},
+                {"h": "₹1,000 से ₹2,000", "bullets": [
+                    "महिलाओं की एनालॉग घड़ी: सादा डायल और आरामदायक स्ट्रैप ऑफ़िस और पारिवारिक मौकों, दोनों पर जँचता है।",
+                    "दुपट्टे वाला कुर्ता सेट: पूरा आउटफ़िट, जो वो तुरंत पहन सकें, अगर साइज़ पक्का पता हो।",
+                    "ऑफ़िस या कॉलेज टोट बैग: ऊपर ज़िप और अंदर जेब हो तो रोज़ काम आता है।",
+                    "ऊनी कार्डिगन: पूरी सर्दी कुर्ती और वेस्टर्न कपड़ों, दोनों के ऊपर चलता है।",
+                    "ईयररिंग के साथ ज्वेलरी सेट: वही मेटल टोन चुनें जो वो आम तौर पर पहनती हैं, गोल्ड-टोन या ऑक्सीडाइज़्ड।",
+                ]},
+                {"h": "ऑर्डर करने से पहले", "bullets": [
+                    "रिटर्न और एक्सचेंज की अवधि देखें, और यह भी कि सेलर साइज़ बदलने देता है या नहीं।",
+                    "त्योहार या जन्मदिन से कुछ दिन पहले ऑर्डर करें। छुट्टियों के आसपास डिलीवरी में ज़्यादा समय लग सकता है।",
+                    "प्रोडक्ट की जानकारी में कपड़ा, साइज़ और डिब्बे में क्या-क्या आता है, यह पढ़ लें।",
+                    "जहाँ हो सके, ग्राहकों की फ़ोटो देखें। स्टूडियो फ़ोटो में रंग अलग दिख सकता है।",
+                    "अगर चेकआउट पर गिफ़्ट रैप या गिफ़्ट मैसेज का विकल्प हो, तो वहीं जोड़ सकते हैं।",
+                ]},
+            ],
+            "faq": [
+                ("साइज़ न पता हो तो कौन-सा तोहफ़ा सुरक्षित है?", "ज्वेलरी, स्टोल या शॉल, बैग, घड़ी या ज्वेलरी बॉक्स। इनमें साइज़ नहीं लगता और ये ज़्यादातर स्टाइल के साथ चल जाते हैं।"),
+                ("क्या माँ या सास के लिए ज्वेलरी अच्छा तोहफ़ा है?", "हाँ, अगर वो उनकी पहनी जाने वाली ज्वेलरी से मेल खाती हो। कई लोग बहुत भारी पीस के बजाय रोज़ पहनने लायक हल्के ईयररिंग या सादा सेट पसंद करते हैं।"),
+                ("क्या लोहड़ी या गणतंत्र दिवस पर कपड़े तोहफ़े में दे सकते हैं?", "हाँ। गर्म कुर्ता सेट, शॉल या सफ़ेद या केसरिया दुपट्टा दोनों दिनों के लिए ठीक है। कपड़ों के लिए ऐसा सेलर चुनें जो आसानी से साइज़ बदलने देता हो।"),
             ],
         },
     },

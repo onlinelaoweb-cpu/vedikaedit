@@ -359,6 +359,35 @@
   :root:lang(hi) .tbl tfoot td { font-weight: 400; }
   :root:lang(hi) .tag b, :root:lang(hi) .cap, :root:lang(hi) .total strong { font-weight: 700; }
   :root:lang(hi) .deva-line.alt { font-family: var(--font-display); font-style: italic; letter-spacing: 0.02em; }
+
+  /* readability: bigger body text and small print (audit Dec 2026) */
+  body { font-size: 18px; }
+  .note-small, .pdp-note { font-size: 0.95rem; }
+  .gphoto figcaption { font-size: 0.9rem; }
+  .foot-photo { opacity: 1; font-size: 0.9rem; }
+  .band-foot { font-size: 0.95rem; }
+  .label, .glabel, .ctag { font-size: 0.8rem; }
+  .crumbs, .updated { font-size: 0.92rem; }
+  .gcard p, .cbody p, .card p { font-size: 0.98rem; }
+  .go { font-size: 0.92rem; }
+  .amz, .amz-b, .cbtn { font-size: 0.95rem; }
+  .lang-menu a small, .lang-sep { font-size: 0.82rem; }
+  /* Shop the look */
+  .look { padding-top: 24px; }
+  .look-box { margin-top: 14px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .look-box h3 { margin: 0 0 10px; font-size: 1.08rem; line-height: 1.3; }
+  .look-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .look-list li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .look-role { min-width: 7.5em; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .gift-link { display: block; margin: 18px 0 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; text-decoration: none; font-weight: 600; }
+  /* cookie notice */
+  .ck { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; max-width: 640px; margin-inline: auto; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 8px; box-shadow: 0 18px 40px -18px var(--shadow); padding: 14px 16px; font-size: 0.95rem; }
+  .ck p { margin: 0 0 10px; }
+  .ck a { color: var(--accent); }
+  .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
+  .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  :root:lang(hi) .look-role { min-width: 6em; }
 </style>
 </head>
 <body>
@@ -388,7 +417,7 @@
         <ul class="tags" id="bands" aria-label="Choose your budget"></ul>
         <p class="disclosure">Disclosure: As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra when you buy through our links.</p>
       </div>
-      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" alt="" loading="lazy"></div></div>
+      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" width="900" height="1350" alt="" loading="lazy"></div></div>
     </section>
   </div>
 </div>
@@ -447,7 +476,7 @@
       <a class="gcard xtra" href="festive-look-under-1500.html"><span class="gthumb"><img src="photos/u-paithani-saree.webp" width="900" height="1480" alt="Illustrative photo: Woman in a mustard silk saree with a red border and gold jewellery, hands folded in namaste" loading="lazy" decoding="async"></span><span class="glabel">Festive guide</span><h3>A Festive Look on a Budget: Diwali and Family Functions</h3><p>Kurti, jhumkas and dupatta in one palette.</p><span class="go">Read &rarr;</span></a>
       <a class="gcard xtra" href="how-to-measure-size-for-online-clothes.html"><span class="gthumb"><img src="photos/u-measuring-tape.webp" width="1200" height="882" alt="Illustrative photo: A measuring tape on a yellow background" loading="lazy" decoding="async"></span><span class="glabel">Size guide</span><h3>How to Measure Yourself for Online Clothes</h3><p>Take 4 measurements in 5 minutes and stop guessing sizes.</p><span class="go">Read &rarr;</span></a>
       <a class="gcard xtra" href="party-dress-under-1500.html"><span class="gthumb"><img src="photos/cat-dress.webp" width="640" height="960" alt="Illustrative photo: Woman in a long cream satin dress sitting on a sofa" loading="lazy" decoding="async"></span><span class="glabel">Party guide</span><h3>Budget Party Dress: How to Choose</h3><p>Fabric, fit, colours and a full look.</p><span class="go">Read &rarr;</span></a>
-      <a class="gcard xtra" href="wedding-guest-outfit-under-3000.html"><span class="gthumb"><img src="photos/g-wedding.webp" width="640" height="960" alt="Illustrative photo: Bride in a red dupatta during a wedding ceremony" loading="lazy" decoding="async"></span><span class="glabel">Wedding guide</span><h3>Wedding Guest Outfit on a Budget: Lehenga, Anarkali, Saree or Sharara</h3><p>Lehenga, anarkali, saree or sharara: how to choose on a budget.</p><span class="go">Read &rarr;</span></a>
+      <a class="gcard xtra" href="wedding-guest-outfit-under-3000.html"><span class="gthumb"><img src="photos/g-wedding.webp" width="640" height="960" alt="Illustrative photo: Bride in a red dupatta during a wedding ceremony" loading="lazy" decoding="async"></span><span class="glabel">Wedding guide</span><h3>Wedding Guest Outfit on a Budget: Lehenga, Saree or Anarkali</h3><p>Lehenga, anarkali, saree or sharara: how to choose on a budget.</p><span class="go">Read &rarr;</span></a>
       <a class="gcard xtra" href="winter-cardigan-sweater-under-1000.html"><span class="gthumb"><img src="photos/u-grey-cardigan.webp" width="900" height="1125" alt="Illustrative photo: Woman in a grey knit cardigan with a soft grey scarf" loading="lazy" decoding="async"></span><span class="glabel">Winter guide</span><h3>Budget Winter Cardigan and Sweater: What to Check</h3><p>Wool or acrylic, fit, itch and a winter set.</p><span class="go">Read &rarr;</span></a>
       <a class="gcard xtra" href="women-watches-under-2000.html"><span class="gthumb"><img src="photos/u-watch-wrist.webp" width="900" height="1350" alt="Illustrative photo: Close-up of a woman wearing a slim rose gold watch" loading="lazy" decoding="async"></span><span class="glabel">Accessory guide</span><h3>Budget Watches for Women: Analog or Smart, What to Check</h3><p>Analog or smart, dial size, strap and reviews to trust.</p><span class="go">Read &rarr;</span></a>
       <a class="gcard xtra" href="cotton-saree-daily-wear-under-1500.html"><span class="gthumb"><img src="photos/p-colorsaree.webp" width="640" height="960" alt="Illustrative photo: Woman in a multicolour printed saree on colourful steps" loading="lazy" decoding="async"></span><span class="glabel">Saree guide</span><h3>Daily Wear Cotton Saree on a Budget: How to Choose</h3><p>Cotton types, weave, blouse piece and a budget.</p><span class="go">Read &rarr;</span></a>
@@ -465,7 +494,7 @@
 
   <section id="notes" aria-labelledby="notes-h">
     <div class="section-head">
-      <span class="label">November &middot; weddings &amp; winter</span>
+      <span class="label">December &amp; January &middot; weddings &amp; winter</span>
       <h2 id="notes-h">Style notes for this season</h2>
     </div>
     <div class="notes" id="notesGrid"></div>
@@ -480,7 +509,7 @@
     <p><a href="collection.html">Collection</a> &middot; <a href="blog.html">Journal</a> &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="contact.html">Contact</a></p>
     <p data-contact data-label="Contact: " hidden></p>
     <p class="foot-photo">Photos are illustrative (stock photos from Unsplash or AI-generated images). Not the linked products.</p>
-    <p>&copy; The Vedika Edit</p>
+    <p>&copy; 2026 The Vedika Edit</p>
   </div>
 </footer>
 

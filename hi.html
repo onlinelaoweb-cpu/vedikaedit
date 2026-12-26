@@ -359,6 +359,35 @@
   :root:lang(hi) .tbl tfoot td { font-weight: 400; }
   :root:lang(hi) .tag b, :root:lang(hi) .cap, :root:lang(hi) .total strong { font-weight: 700; }
   :root:lang(hi) .deva-line.alt { font-family: var(--font-display); font-style: italic; letter-spacing: 0.02em; }
+
+  /* readability: bigger body text and small print (audit Dec 2026) */
+  body { font-size: 18px; }
+  .note-small, .pdp-note { font-size: 0.95rem; }
+  .gphoto figcaption { font-size: 0.9rem; }
+  .foot-photo { opacity: 1; font-size: 0.9rem; }
+  .band-foot { font-size: 0.95rem; }
+  .label, .glabel, .ctag { font-size: 0.8rem; }
+  .crumbs, .updated { font-size: 0.92rem; }
+  .gcard p, .cbody p, .card p { font-size: 0.98rem; }
+  .go { font-size: 0.92rem; }
+  .amz, .amz-b, .cbtn { font-size: 0.95rem; }
+  .lang-menu a small, .lang-sep { font-size: 0.82rem; }
+  /* Shop the look */
+  .look { padding-top: 24px; }
+  .look-box { margin-top: 14px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .look-box h3 { margin: 0 0 10px; font-size: 1.08rem; line-height: 1.3; }
+  .look-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .look-list li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .look-role { min-width: 7.5em; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .gift-link { display: block; margin: 18px 0 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; text-decoration: none; font-weight: 600; }
+  /* cookie notice */
+  .ck { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; max-width: 640px; margin-inline: auto; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 8px; box-shadow: 0 18px 40px -18px var(--shadow); padding: 14px 16px; font-size: 0.95rem; }
+  .ck p { margin: 0 0 10px; }
+  .ck a { color: var(--accent); }
+  .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
+  .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  :root:lang(hi) .look-role { min-width: 6em; }
 </style>
 </head>
 <body>
@@ -388,7 +417,7 @@
         <ul class="tags" id="bands" aria-label="अपना बजट चुनें"></ul>
         <p class="disclosure">डिस्क्लोज़र: As an Amazon Associate I earn from qualifying purchases. हमारे लिंक से खरीदने पर आपको कोई अतिरिक्त पैसा नहीं देना पड़ता।</p>
       </div>
-      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" alt="" loading="lazy"></div></div>
+      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" width="900" height="1350" alt="" loading="lazy"></div></div>
     </section>
   </div>
 </div>
@@ -465,7 +494,7 @@
 
   <section id="notes" aria-labelledby="notes-h">
     <div class="section-head">
-      <span class="label">नवंबर &middot; शादी और सर्दी</span>
+      <span class="label">दिसंबर और जनवरी &middot; शादी और सर्दी</span>
       <h2 id="notes-h">इस सीज़न के स्टाइल नोट्स</h2>
     </div>
     <div class="notes" id="notesGrid"></div>
@@ -480,7 +509,7 @@
     <p><a href="hi-collection.html">कलेक्शन</a> &middot; <a href="hi-blog.html">जर्नल</a> &middot; <a href="hi-about.html">हमारे बारे में</a> &middot; <a href="hi-privacy.html">प्राइवेसी</a> &middot; <a href="hi-contact.html">संपर्क</a></p>
     <p data-contact data-label="संपर्क: " hidden></p>
     <p class="foot-photo">फ़ोटो सिर्फ़ उदाहरण के लिए हैं (Unsplash की स्टॉक फ़ोटो या AI से बनाई गई तस्वीरें)। ये लिंक किए गए प्रोडक्ट नहीं हैं।</p>
-    <p>&copy; The Vedika Edit</p>
+    <p>&copy; 2026 The Vedika Edit</p>
   </div>
 </footer>
 
