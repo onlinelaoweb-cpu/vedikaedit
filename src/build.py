@@ -523,17 +523,31 @@ READ_CSS = """
   .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
   :root:lang(hi) .look-role { min-width: 6em; }
-  /* WhatsApp channel follow box */
-  .wa-box { margin-top: 8px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
-  .wa-box h2 { margin: 0; font-size: 1.3rem; }
-  .wa-box p { margin: 0; }
-  .wa-btn { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1F7A45; color: #fff; font-weight: 600; text-decoration: none; }
-  .wa-btn:hover, .wa-btn:focus-visible { background: #165C33; color: #fff; }
+  /* WhatsApp channel: brand card (plum + gold) with a WhatsApp-green button */
+  .wa-btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; background: #1E7A45; color: #fff !important; font-weight: 700; font-size: 1rem; line-height: 1.2; text-decoration: none; box-shadow: 0 6px 16px -6px rgba(15, 80, 45, .55); transition: transform .15s ease, background .15s ease; }
+  .wa-btn:hover, .wa-btn:focus-visible { background: #156036; transform: translateY(-1px); }
+  .wa-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .wa-ico { flex: none; display: block; }
+  .wa-box { position: relative; display: flex; gap: 18px; align-items: flex-start; padding: 24px 22px; border-radius: 16px; color: #FFF7FA;
+    background: radial-gradient(120% 140% at 100% 0%, rgba(226,176,74,.22) 0%, rgba(226,176,74,0) 45%), linear-gradient(150deg, #3A0F3B 0%, #5A1A55 100%);
+    border: 1px solid rgba(226,176,74,.55); box-shadow: 0 18px 40px -22px rgba(58,15,59,.75); overflow: hidden; }
+  .wa-box::before { content: ""; position: absolute; left: 22px; right: 22px; top: 0; height: 3px; background: linear-gradient(90deg, #E2B04A, rgba(226,176,74,0)); }
+  .wa-badge { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #1E7A45; color: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.12); }
+  .wa-badge .wa-ico { width: 28px; height: 28px; }
+  .wa-body { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; min-width: 0; }
+  .wa-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #E2B04A; }
+  :root:lang(hi) .wa-kicker { letter-spacing: .02em; font-size: .9rem; }
+  .wa-box h2 { margin: 0; font-family: var(--font-display); font-size: clamp(1.4rem, 4.6vw, 1.8rem); line-height: 1.2; color: #FFF7FA; }
+  .wa-box p { margin: 0 0 6px; color: #EBD9E4; max-width: 52ch; }
   main.inner > .wa-box { margin: 8px auto 40px; max-width: 720px; }
-  .wa-mini { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; max-width: none !important; }
-  .wa-mini .wa-btn { padding: 9px 16px; font-size: 0.95rem; }
-  .wa-dark { margin: 14px 0 6px; background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.22); border-left-color: #3FBF73; color: var(--hero-fg); }
+  @media (max-width: 520px) { .wa-box { flex-direction: column; gap: 14px; padding: 22px 18px; } .wa-btn { width: 100%; justify-content: center; } }
+  .wa-mini { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 0; padding: 14px 16px; border-radius: 14px;
+    background: linear-gradient(150deg, #3A0F3B 0%, #5A1A55 100%); border: 1px solid rgba(226,176,74,.55); box-shadow: 0 12px 28px -20px rgba(58,15,59,.7); color: #FFF7FA; }
+  .wa-mini-t { font-weight: 600; flex: 1 1 14em; }
+  .wa-mini .wa-btn { padding: 10px 18px; font-size: .95rem; }
+  .wa-dark { margin: 16px 0 6px; background: rgba(255,255,255,.07); box-shadow: none; }
   main.inner > .wa-mini { margin: 18px 0 0; }
+  @media (max-width: 520px) { .wa-mini .wa-btn { width: 100%; justify-content: center; } }
 """
 STYLE_CSS += READ_CSS
 
@@ -711,23 +725,30 @@ def lang_switcher(lang, en_file, hi_file):
 
 
 WA_CHANNEL = "https://whatsapp.com/channel/0029VbEze9UKwqSXC6YCDp1p"  # The Vedika Edit WhatsApp channel (owner's link, Dec 26 2026)
+WA_ICON = ('<svg class="wa-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">'
+           '<path fill="currentColor" d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.8a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4z"/>'
+           '<path fill="currentColor" d="M9.1 7.3c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 4 2.2.9 2.7.7 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5.3-.4c.1-.2 0-.3 0-.5l-.7-1.7z"/></svg>')
 WA_TXT = {
-    "en": {"h": "Our WhatsApp channel", "p": "New looks, seasonal guides and outfit ideas, shared on The Vedika Edit WhatsApp channel. It is free to join.",
-           "btn": "Join WhatsApp channel", "foot": "WhatsApp channel", "mini": "New looks and outfit ideas on WhatsApp."},
-    "hi": {"h": "हमारा व्हाट्सऐप चैनल", "p": "नए लुक, मौसमी गाइड और आउटफ़िट आइडिया हमारे व्हाट्सऐप चैनल पर मिलते हैं। जॉइन करना मुफ़्त है।",
-           "btn": "व्हाट्सऐप चैनल जॉइन करें", "foot": "व्हाट्सऐप चैनल", "mini": "नए लुक और आउटफ़िट आइडिया व्हाट्सऐप पर।"},
+    "en": {"k": "Free on WhatsApp", "h": "New looks, straight to your phone",
+           "p": "Outfit ideas, seasonal guides and budget picks from The Vedika Edit, on our WhatsApp channel. Joining is free, and you can leave any time.",
+           "btn": "Join WhatsApp channel", "foot": "WhatsApp channel", "mini": "New outfit ideas and budget picks, free on WhatsApp."},
+    "hi": {"k": "व्हाट्सऐप पर मुफ़्त", "h": "नए लुक, सीधे आपके फ़ोन पर",
+           "p": "आउटफ़िट आइडिया, मौसमी गाइड और बजट पिक्स, द वेदिका एडिट के व्हाट्सऐप चैनल पर। जॉइन करना मुफ़्त है, और जब चाहें छोड़ सकती हैं।",
+           "btn": "व्हाट्सऐप चैनल जॉइन करें", "foot": "व्हाट्सऐप चैनल", "mini": "नए आउटफ़िट आइडिया और बजट पिक्स, व्हाट्सऐप पर मुफ़्त।"},
 }
+def _wa_btn(lang, where):
+    t = WA_TXT[lang]
+    return f'<a class="wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener" data-where="{escq(where)}">{WA_ICON}<span>{esc(t["btn"])}</span></a>'
 def wa_follow(lang, where):
     t = WA_TXT[lang]
-    return (f'<section class="wa-box" aria-label="{escq(t["h"])}"><h2>{esc(t["h"])}</h2><p>{esc(t["p"])}</p>'
-            f'<a class="wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener" data-where="{escq(where)}">{esc(t["btn"])} &rarr;</a></section>')
+    return (f'<section class="wa-box" aria-label="{escq(t["foot"])}"><span class="wa-badge">{WA_ICON}</span>'
+            f'<div class="wa-body"><span class="wa-kicker">{esc(t["k"])}</span><h2>{esc(t["h"])}</h2><p>{esc(t["p"])}</p>{_wa_btn(lang, where)}</div></section>')
 
 
 def wa_mini(lang, where, dark=False):
     """Compact one-line version near the top of a page (home hero, Collection, after an article's intro)."""
     t = WA_TXT[lang]
-    return (f'<p class="wa-mini{" wa-dark" if dark else ""}"><span>{esc(t["mini"])}</span> '
-            f'<a class="wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener" data-where="{escq(where)}">{esc(t["btn"])} &rarr;</a></p>')
+    return (f'<div class="wa-mini{" wa-dark" if dark else ""}"><span class="wa-mini-t">{esc(t["mini"])}</span>{_wa_btn(lang, where)}</div>')
 
 
 def footer(lang):
