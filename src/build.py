@@ -524,7 +524,6 @@ READ_CSS = """
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
   :root:lang(hi) .look-role { min-width: 6em; }
   /* Home link in the top nav */
-  .top nav a.nav-home { color: var(--hero-fg); font-weight: 600; }
   .top nav a[aria-current="page"] { color: var(--gold); border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
   /* WhatsApp channel: brand card (plum + gold) with a WhatsApp-green button */
   .wa-btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; background: #1E7A45; color: #fff !important; font-weight: 700; font-size: 1rem; line-height: 1.2; text-decoration: none; box-shadow: 0 6px 16px -6px rgba(15, 80, 45, .55); transition: transform .15s ease, background .15s ease; }
@@ -1095,7 +1094,7 @@ def list_page(L, lang):
     arts = [by[r] for r in L.get("cat_articles", []) if r in by]
     arts_html = (f'<section><h2>{esc(c["arts_h"])}</h2><div class="guides">' + "".join(article_card(lang, a) for a in arts) + "</div></section>") if arts else ""
     body = (journal_band(lang, "list", L["slug"], crumbs, c["picks_in"], t["h1"])
-            + '\n<main class="inner"><article class="article">' + "".join(f"<p>{esc(x)}</p>" for x in t["intro"]) + "</article>"
+            + f'\n<main class="inner">{wa_mini(lang, "picks-top")}<article class="article">' + "".join(f"<p>{esc(x)}</p>" for x in t["intro"]) + "</article>"
             + f'<div class="cgrid">{cards}</div>'
             + f'<article class="article"><section><h2>{esc(c["tips_h"])}</h2>{tips}</section></article>'
             + arts_html
@@ -1336,7 +1335,7 @@ def family_page(lang):
               f' &rsaquo; {esc(c["crumb"])}')
     cards = "".join(article_card(lang, a) for a in sorted(FAMILY, key=lambda x: (x["date"], x["slug"]), reverse=True))
     body = (journal_band(lang, "family", None, crumbs, c["label"], c["h1"], c["lede"])
-            + f'\n<main class="inner"><div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+            + f'\n<main class="inner">{wa_mini(lang, "family-top")}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
     return document(lang, c["title"], c["desc"], body, "", "family")
 
 
@@ -1346,7 +1345,7 @@ def blog_page(lang):
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; {esc(c["crumb"])}'
     cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=lambda x: x["date"], reverse=True))
     body = (journal_band(lang, "blog", None, crumbs, c["label"], c["h1"], c["lede"])
-            + f'\n<main class="inner">{family_link(lang)}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+            + f'\n<main class="inner">{wa_mini(lang, "journal-top")}{family_link(lang)}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
     return document(lang, c["title"], c["desc"], body, "", "blog")
 
 
@@ -1369,9 +1368,31 @@ def sticky_header(content):
     return _HEADER_RE.sub(lambda m: f'<div class="site-head"><div class="inner">{m.group(2)}</div></div>\n<div class="band-hero">{m.group(1)}', content, count=1)
 
 
+def nav_current(name, content):
+    """Mark the top-nav item for the current section (Journal, Collection, Guides); Home is marked on the home pages."""
+    if name in ("index.html", "hi.html", "index.fragment.html"):
+        return content
+    pre = "hi-" if name.startswith("hi-") else ""
+    base = name[len(pre):]
+    if base.startswith("blog") or base == "family.html":
+        target = f'href="{pre}blog.html"'
+    elif base == "collection.html" or base.startswith(("p-", "picks-")):
+        target = f'href="{pre}collection.html"'
+    elif base[:-5] in {g["slug"] for g in GUIDES}:
+        target = f'href="{"hi.html" if pre else "index.html"}#guides"'
+    else:
+        return content
+    a = content.find('<nav aria-label="')
+    b = content.find("</nav>", a)
+    if a < 0 or b < 0:
+        return content
+    nav = content[a:b].replace(f"<a {target}>", f'<a {target} aria-current="page">', 1)
+    return content[:a] + nav + content[b:]
+
+
 def write(name, content):
     if name.endswith(".html"):
-        content = sticky_header(content)
+        content = nav_current(name, sticky_header(content))
         # new address whenever the CSS changes, so phones don't keep the old cached stylesheet
         ver = hashlib.md5(STYLE_CSS.encode("utf-8")).hexdigest()[:8]
         content = content.replace('href="style.css"', f'href="style.css?v={ver}"')
