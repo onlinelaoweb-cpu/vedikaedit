@@ -1269,7 +1269,7 @@ def article_page(a, lang):
     _look = look_section(lang, SL.ARTICLE_LOOKS.get(a["slug"], []), "look-" + a["slug"][:30])
     if _look:
         parts.append(_look)
-    picks = [p for p in COLLECTION if p["cat"] == a["cat"]][:3]
+    picks = [] if a.get("family") else [p for p in COLLECTION if p["cat"] == a["cat"]][:3]  # women's picks do not fit Family articles
     if picks:
         cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)
         if len(parts) >= 3:
@@ -1298,12 +1298,43 @@ def article_page(a, lang):
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in t["faq"]]}]
     extra = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in ld)
-    crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a> &rsaquo; {esc(t["title"])}'
+    fam = f' &rsaquo; <a href="{fname(lang, "family")}">{esc(FAMILY_TXT[lang]["crumb"])}</a>' if a.get("family") else ""
+    crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a>{fam} &rsaquo; {esc(t["title"])}'
     body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["by"]} · {c["pub"]}: {_pub(lang, a["date"])}')
             + '\n<main class="inner"><article class="article">\n'
             + f'<figure class="gphoto">{hero_img(a["photo"], t.get("photo_alt", t["title"]), lang=lang)}<figcaption>{note}</figcaption></figure>\n'
             + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
     return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"], og_img=a.get("og") or og_for(a["photo"]))
+
+
+FAMILY_TXT = {
+    "en": {"nav": "Family", "crumb": "Family", "label": "For your family", "h1": "Family",
+           "title": "Family: kids' ethnic wear, matching outfits and gifts for him",
+           "desc": "Guides for the women who shop for the whole family: kids' ethnic wear for weddings and festivals, couple and family matching outfits, and gift ideas for husband or father.",
+           "lede": "The Vedika Edit is about women's fashion. These guides help when you are also shopping for your kids, your husband or your father.",
+           "link": "Family: kids' ethnic wear, matching outfits and gifts for him"},
+    "hi": {"nav": "परिवार", "crumb": "परिवार", "label": "आपके परिवार के लिए", "h1": "परिवार",
+           "title": "परिवार: बच्चों के एथनिक कपड़े, मैचिंग आउटफ़िट और उनके लिए तोहफ़े",
+           "desc": "पूरे परिवार की खरीदारी करने वाली महिलाओं के लिए गाइड: शादी और त्योहार के लिए बच्चों के एथनिक कपड़े, कपल और परिवार के मैचिंग आउटफ़िट, और पति या पिता के लिए तोहफ़ों के आइडिया।",
+           "lede": "द वेदिका एडिट महिलाओं के फ़ैशन के बारे में है। जब आप बच्चों, पति या पिता के लिए भी खरीदारी करती हैं, तब ये गाइड काम आती हैं।",
+           "link": "परिवार: बच्चों के एथनिक कपड़े, मैचिंग आउटफ़िट और उनके लिए तोहफ़े"},
+}
+FAMILY = [a for a in ARTICLES if a.get("family")]
+
+
+def family_link(lang):
+    return f'<a class="gift-link" href="{fname(lang, "family")}">{esc(FAMILY_TXT[lang]["link"])} &rarr;</a>' if FAMILY else ""
+
+
+def family_page(lang):
+    c = FAMILY_TXT[lang]
+    home = fname(lang, "home")
+    crumbs = (f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(BLOG_TXT[lang]["crumb"])}</a>'
+              f' &rsaquo; {esc(c["crumb"])}')
+    cards = "".join(article_card(lang, a) for a in sorted(FAMILY, key=lambda x: (x["date"], x["slug"]), reverse=True))
+    body = (journal_band(lang, "family", None, crumbs, c["label"], c["h1"], c["lede"])
+            + f'\n<main class="inner"><div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+    return document(lang, c["title"], c["desc"], body, "", "family")
 
 
 def blog_page(lang):
@@ -1312,7 +1343,7 @@ def blog_page(lang):
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; {esc(c["crumb"])}'
     cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=lambda x: x["date"], reverse=True))
     body = (journal_band(lang, "blog", None, crumbs, c["label"], c["h1"], c["lede"])
-            + f'\n<main class="inner"><div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+            + f'\n<main class="inner">{family_link(lang)}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
     return document(lang, c["title"], c["desc"], body, "", "blog")
 
 
@@ -1649,6 +1680,8 @@ for lang in LANGS:
             write(fname(lang, "list", _L["slug"]), list_page(_L, lang))
     if ARTICLES:
         write(fname(lang, "blog"), blog_page(lang))
+        if FAMILY:
+            write(fname(lang, "family"), family_page(lang))
         for a in ARTICLES:
             write(fname(lang, "article", a["slug"]), article_page(a, lang))
 write("style.css", STYLE_CSS)
@@ -1693,6 +1726,7 @@ pairs += ([("collection.html", "hi-collection.html")] if COLLECTION else [])
 pairs += [(f"picks-{L['slug']}.html", f"hi-picks-{L['slug']}.html") for L in LISTS]
 pairs += [(f"p-{re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower()}.html", f"hi-p-{re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower()}.html") for p in COLLECTION]
 pairs += ([("blog.html", "hi-blog.html")] + [(f"blog-{a['slug']}.html", f"hi-blog-{a['slug']}.html") for a in ARTICLES] if ARTICLES else [])
+pairs += ([("family.html", "hi-family.html")] if FAMILY else [])
 pairs += [("about.html", "hi-about.html"), ("privacy.html", "hi-privacy.html"), ("contact.html", "hi-contact.html")]
 
 

@@ -181,7 +181,7 @@ ARTICLES = [
         "links": [("Lehenga choli sets", "लहंगा चोली सेट", "lehenga choli set for women wedding"),
                   ("Anarkali suits", "अनारकली सूट", "anarkali suit for women party wear"),
                   ("Party wear sarees", "पार्टी वियर साड़ी", "party wear saree for women")],
-        "related": ["saree-for-beginners", "plain-kurta-set-four-ways"],
+        "related": ["saree-for-beginners", "plain-kurta-set-four-ways", "kids-ethnic-wear-wedding-diwali-republic-day", "family-couple-matching-outfits-weddings-festivals"],
         "en": {
             "title": "Lehenga, saree or anarkali: what to wear as a wedding guest",
             "label": "Wedding guide",
@@ -3013,7 +3013,7 @@ ARTICLES = [
         "links": [("Travel pouches and organisers", "ट्रैवल पाउच और ऑर्गेनाइज़र", "travel organiser pouch set for women"),
                   ("Shawls for winter weddings", "शादी के लिए शॉल", "shawl for women winter"),
                   ("Juttis to wear with ethnic outfits", "एथनिक आउटफ़िट के साथ जूती", "jutti for women ethnic wear")],
-        "related": ["warm-saree-winter-wedding", "wedding-guest-lehenga-saree-anarkali", "winter-footwear-with-ethnic-wear"],
+        "related": ["warm-saree-winter-wedding", "wedding-guest-lehenga-saree-anarkali", "winter-footwear-with-ethnic-wear", "kids-ethnic-wear-wedding-diwali-republic-day"],
         "en": {
             "title": "How to pack for a winter wedding trip without crushed clothes",
             "label": "Style notes",
@@ -3539,7 +3539,7 @@ ARTICLES = [
         "links": [("Cotton kurta sets for women", "महिलाओं के कॉटन कुर्ता सेट", "cotton kurta set for women"),
                   ("White kurti for women", "सफ़ेद कुर्ती", "white kurti for women"),
                   ("Dupatta for kurta set", "कुर्ता सेट के लिए दुपट्टा", "dupatta for kurta set women")],
-        "related": ["gift-ideas-for-women-under-500-1000-2000", "plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women", "basant-panchami-yellow-outfit-ideas", "holi-white-outfit-guide"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women", "basant-panchami-yellow-outfit-ideas", "holi-white-outfit-guide", "kids-ethnic-wear-wedding-diwali-republic-day"],
         "en": {
             "title": "Republic Day outfit ideas for women: easy looks for 26 January",
             "label": "Seasonal style",
@@ -3809,7 +3809,7 @@ ARTICLES = [
         "links": [("Gift sets for women", "महिलाओं के लिए गिफ़्ट सेट", "gift set for women"),
                   ("Jewellery gift box", "ज्वेलरी गिफ़्ट बॉक्स", "jewellery gift box for women"),
                   ("Woollen shawl for gifting", "तोहफ़े के लिए ऊनी शॉल", "women woollen shawl gift")],
-        "related": ["lohri-makar-sankranti-outfit-ideas", "republic-day-26-january-outfit-ideas-women", "artificial-jewellery-care-storage", "valentines-day-outfit-ideas-indian-fusion"],
+        "related": ["lohri-makar-sankranti-outfit-ideas", "republic-day-26-january-outfit-ideas-women", "artificial-jewellery-care-storage", "valentines-day-outfit-ideas-indian-fusion", "gift-ideas-for-husband-father-under-500-1000-2000"],
         "en": {
             "title": "Gift ideas for women under ₹500, ₹1,000 and ₹2,000",
             "label": "Gift guide",
@@ -4001,7 +4001,7 @@ ARTICLES = [
         "links": [("Red and pink kurta sets", "लाल और गुलाबी कुर्ता सेट", "red kurta set for women"),
                   ("Midi dresses for a date", "डेट के लिए मिडी ड्रेस", "women midi dress"),
                   ("Short denim jackets", "छोटी डेनिम जैकेट", "women denim jacket")],
-        "related": ["gift-ideas-for-women-under-500-1000-2000", "christmas-new-year-red-outfit-ideas", "winter-party-wear-dress-designs", "get-the-look-bollywood-chiffon-saree"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "christmas-new-year-red-outfit-ideas", "winter-party-wear-dress-designs", "get-the-look-bollywood-chiffon-saree", "gift-ideas-for-husband-father-under-500-1000-2000", "family-couple-matching-outfits-weddings-festivals"],
         "en": {
             "title": "Valentine's Day outfit ideas: Indian and fusion looks",
             "label": "Seasonal style",
@@ -4166,3 +4166,7 @@ ARTICLES = [
         },
     },
 ]
+
+# Family section (kids, matching outfits, gifts for him): kept in family_articles.py
+from family_articles import FAMILY_ARTICLES  # noqa: E402
+ARTICLES += FAMILY_ARTICLES

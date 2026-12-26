@@ -10,6 +10,7 @@ TAG = "thevedikaedit-21"
 ROLE = {
     "outfit": ("Outfit", "आउटफ़िट"), "dupatta": ("Dupatta", "दुपट्टा"), "jewellery": ("Jewellery", "ज्वेलरी"),
     "footwear": ("Footwear", "फुटवियर"), "bag": ("Bag", "बैग"), "layer": ("Warm layer", "गर्म लेयर"), "extra": ("Also", "साथ में"),
+    "jacket": ("Jacket", "जैकेट"), "her": ("For you", "आपके लिए"), "him": ("For him", "उनके लिए"), "kids": ("For the kids", "बच्चों के लिए"),
 }
 
 TXT = {
@@ -19,6 +20,25 @@ TXT = {
 
 # key -> (EN look name, HI look name, [items])
 LOOKS = {
+    "kids-boy": ("A wedding look for a little boy that he can run around in", "शादी के लिए छोटे लड़के का लुक, जिसमें वो दौड़-भाग कर सके", [
+        ("outfit", "Cotton silk kurta pajama", "कॉटन-सिल्क कुर्ता पजामा", "boys cotton silk kurta pajama set"),
+        ("jacket", "Nehru jacket", "नेहरू जैकेट", "boys nehru jacket"),
+        ("footwear", "Soft-sole mojaris", "मुलायम तले की मोजड़ी", "boys ethnic mojari"),
+        ("layer", "Thermal inner set for winter", "सर्दी के लिए थर्मल इनर सेट", "kids thermal inner wear set"),
+    ]),
+    "kids-girl": ("A festive look for a little girl, easy to sit and play in", "छोटी बच्ची का त्योहारी लुक, जिसमें बैठना और खेलना आसान हो", [
+        ("outfit", "Lehenga choli with an elastic waist", "इलास्टिक कमर वाला लहंगा चोली", "girls lehenga choli elastic waist"),
+        ("footwear", "Soft juttis", "मुलायम जूती", "girls ethnic jutti"),
+        ("extra", "Soft hair accessories", "बालों की मुलायम एक्सेसरी", "girls hair accessories set"),
+        ("layer", "Light cardigan", "हल्का कार्डिगन", "girls cardigan"),
+    ]),
+    "couple-festive": ("A coordinated festive look for the family", "परिवार के लिए तालमेल वाला त्योहारी लुक", [
+        ("her", "Maroon kurta set with dupatta", "दुपट्टे के साथ मैरून कुर्ता सेट", "maroon kurta set with dupatta women"),
+        ("him", "Cream kurta pajama", "क्रीम कुर्ता पजामा", "men cream kurta pajama set"),
+        ("him", "Maroon Nehru jacket", "मैरून नेहरू जैकेट", "men maroon nehru jacket"),
+        ("kids", "Kids' kurta in maroon", "बच्चों का मैरून कुर्ता", "kids maroon kurta pajama set"),
+        ("footwear", "Juttis for you", "आपके लिए जूती", "women ethnic jutti"),
+    ]),
     "haldi": ("A yellow Haldi look you can sit and dance in", "हल्दी का पीला लुक, जिसमें आराम से बैठ और नाच सकें", [
         ("outfit", "Yellow kurta sharara set", "पीला कुर्ता शरारा सेट", "yellow kurta sharara set women"),
         ("jewellery", "Floral jewellery set", "फूलों वाला ज्वेलरी सेट", "floral jewellery set for haldi women"),
@@ -160,6 +180,8 @@ LOOKS = {
 }
 
 ARTICLE_LOOKS = {
+    "kids-ethnic-wear-wedding-diwali-republic-day": ["kids-boy", "kids-girl"],
+    "family-couple-matching-outfits-weddings-festivals": ["couple-festive"],
     "basant-panchami-yellow-outfit-ideas": ["basant"],
     "valentines-day-outfit-ideas-indian-fusion": ["valentine"],
     "holi-white-outfit-guide": ["holi"],
@@ -213,6 +235,29 @@ GIFT_TXT = {
 }
 
 GIFTS = {
+    "gift-ideas-for-husband-father-under-500-1000-2000": [
+        (None, 500, [
+            ("Leather wallet", "लेदर का बटुआ", "men leather wallet"),
+            ("Woollen muffler", "ऊनी मफ़लर", "men woollen muffler"),
+            ("Reversible belt", "दोनों तरफ़ वाली बेल्ट", "men reversible leather belt"),
+            ("Cotton handkerchiefs", "कॉटन रूमाल", "men cotton handkerchief set"),
+            ("Socks pack", "मोज़ों का पैक", "men socks pack"),
+        ]),
+        (500, 1000, [
+            ("Cotton kurta", "कॉटन कुर्ता", "men cotton kurta"),
+            ("Sleeveless sweater", "बिना बाँह का स्वेटर", "men sleeveless sweater"),
+            ("Kolhapuri chappals", "कोल्हापुरी चप्पल", "men kolhapuri chappal"),
+            ("Card holder", "कार्ड होल्डर", "men leather card holder"),
+            ("Woollen cap and gloves", "ऊनी टोपी और दस्ताने", "men woollen cap and gloves set"),
+        ]),
+        (1000, 2000, [
+            ("Men's analog watch", "पुरुषों की एनालॉग घड़ी", "men analog watch"),
+            ("Nehru jacket", "नेहरू जैकेट", "men nehru jacket"),
+            ("Kurta pajama set", "कुर्ता पजामा सेट", "men kurta pajama set"),
+            ("Men's woollen shawl", "पुरुषों की ऊनी शॉल", "men woollen shawl"),
+            ("Office backpack", "ऑफ़िस बैकपैक", "men laptop backpack"),
+        ]),
+    ],
     "gift-ideas-for-women-under-500-1000-2000": [
         (None, 500, [
             ("Oxidised jhumkas", "ऑक्सीडाइज़्ड झुमके", "oxidised jhumka earrings for women"),

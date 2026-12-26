@@ -52,10 +52,19 @@ GROUPS = [
     ("cardigan", "jacket", "women woollen cardigan", 700, 1500, "Cardigan", "कार्डिगन"),
     ("shrug", "jacket", "women long shrug", 500, 1200, "Shrug", "श्रग"),
     ("thermals", "jacket", "women thermal top and leggings set", 500, 1000, "Thermal inner wear", "थर्मल इनर वियर"),
+    # Family section (shown only on the Family articles, not in the Collection list)
+    ("boys-kurta", "kurti", "boys kurta pajama set", 500, 1200, "Boys' kurta pajama set", "लड़कों का कुर्ता पजामा सेट"),
+    ("boys-nehru", "jacket", "boys kurta pajama with nehru jacket", 700, 1500, "Boys' kurta with Nehru jacket", "नेहरू जैकेट वाला लड़कों का कुर्ता सेट"),
+    ("girls-lehenga", "saree", "girls lehenga choli", 700, 1800, "Girls' lehenga choli", "लड़कियों का लहंगा चोली"),
+    ("girls-sharara", "kurti", "girls kurta sharara set", 600, 1500, "Girls' kurta sharara set", "लड़कियों का कुर्ता शरारा सेट"),
+    ("kids-jutti", "jutti", "kids ethnic jutti", 300, 800, "Kids' juttis", "बच्चों की जूती"),
+    ("men-kurta", "kurti", "men cotton kurta pajama set", 600, 1500, "Men's kurta pajama set", "पुरुषों का कुर्ता पजामा सेट"),
+    ("nehru-jacket", "jacket", "men nehru jacket", 800, 2000, "Men's Nehru jacket", "पुरुषों की नेहरू जैकेट"),
 ]
 BY_KEY = {g[0]: g for g in GROUPS}
 # Occasion groups shown only on their articles, not in the Collection "Shop by budget" list.
-ARTICLE_ONLY = {"yellow-kurta", "white-kurta", "yellow-saree"}
+ARTICLE_ONLY = {"yellow-kurta", "white-kurta", "yellow-saree",
+                "boys-kurta", "boys-nehru", "girls-lehenga", "girls-sharara", "kids-jutti", "men-kurta", "nehru-jacket"}
 
 # Default groups for an article whose slug is not listed below (by its "cat").
 CAT_DEFAULT = {"kurti": ["daily-kurti", "kurta-set"], "saree": ["cotton-saree", "rtw-saree"], "coord": ["coord"],
@@ -63,6 +72,8 @@ CAT_DEFAULT = {"kurti": ["daily-kurti", "kurta-set"], "saree": ["cotton-saree", 
                "jutti": ["jutti"], "jacket": ["jacket", "shawl"]}
 
 ARTICLE_GROUPS = {
+    "kids-ethnic-wear-wedding-diwali-republic-day": ["boys-kurta", "boys-nehru", "girls-lehenga", "girls-sharara", "kids-jutti"],
+    "family-couple-matching-outfits-weddings-festivals": ["kurta-set", "men-kurta", "nehru-jacket", "boys-kurta"],
     "basant-panchami-yellow-outfit-ideas": ["yellow-kurta", "yellow-saree", "dupatta"],
     "valentines-day-outfit-ideas-indian-fusion": ["party-dress", "casual-dress", "coord"],
     "holi-white-outfit-guide": ["white-kurta", "palazzo", "flats"],
