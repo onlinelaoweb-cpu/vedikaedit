@@ -99,6 +99,12 @@
   .cnote { padding-block: 8px 56px; }
   @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2 { font-size: 0.98rem; } .cbody p { display: none; } }
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .bshop { padding-top: 24px; }
+  .bcat[hidden] { display: none !important; }
+  .bcat-h { margin: 22px 0 4px; font-size: 1.15rem; }
+  .brow { padding: 12px 0; border-top: 1px solid var(--line); }
+  .brow h3, .brow h4 { margin: 0 0 10px; font-size: 1rem; }
+  .amz-b { font-size: 0.88rem; padding: 9px 14px; }
   .amz { text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); }
   .amz:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
 

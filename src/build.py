@@ -41,6 +41,7 @@ def rupee(n):
 
 
 from collection import COLLECTION, LISTS
+import budget_shop as BS
 from articles import ARTICLES
 from photo_desc import PHOTO_DESC, photo_alt
 
@@ -423,6 +424,12 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
   .cnote { padding-block: 8px 56px; }
   @media (max-width: 560px) { .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .cbody { padding: 12px; } .cbody h2 { font-size: 0.98rem; } .cbody p { display: none; } }
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .bshop { padding-top: 24px; }
+  .bcat[hidden] { display: none !important; }
+  .bcat-h { margin: 22px 0 4px; font-size: 1.15rem; }
+  .brow { padding: 12px 0; border-top: 1px solid var(--line); }
+  .brow h3, .brow h4 { margin: 0 0 10px; font-size: 1rem; }
+  .amz-b { font-size: 0.88rem; padding: 9px 14px; }
   .amz { text-decoration: none; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.9rem; background: var(--surface); }
   .amz:hover { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
 
@@ -611,6 +618,27 @@ def amazon_href(q):
     return "https://www.amazon.in/s?k=" + urllib.parse.quote_plus(q) + "&tag=thevedikaedit-21"
 
 
+def budget_rows(lang, keys, where, h="h3"):
+    """Rows of three tagged Amazon price-range searches (budget / mid / premium) for each group key."""
+    rows = ""
+    for k in keys:
+        g = BS.BY_KEY[k]
+        name = g[5] if lang == "en" else g[6]
+        links = "".join(
+            f'<a class="amz amz-b" data-band="{bid}" data-where="{where}" href="{escq(url)}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(BS.label(k, i, lang))} &rarr;</a>'
+            for i, (bid, url) in enumerate(BS.band_links(k)))
+        rows += f'<div class="brow" data-cat="{g[1]}"><{h}>{esc(name)}</{h}><div class="amz-links">{links}</div></div>'
+    return rows
+
+
+def budget_section(lang, keys, where):
+    if not keys:
+        return ""
+    t = BS.TXT[lang]
+    return (f'<section class="bshop"><h2>{esc(t["h"])}</h2><p class="note-small">{esc(t["p"])} {esc(UI[lang]["aff_note"])}</p>'
+            f'{budget_rows(lang, keys, where)}</section>')
+
+
 def bullet_html(text):
     if ": " in text:
         head, rest = text.split(": ", 1)
@@ -714,6 +742,9 @@ def guide_page(g, lang):
     links = "".join(
         f'<a class="amz" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(l)} &rarr;</a>'
         for l, q in zip(t["links"], g["qs"]))
+    _bs = budget_section(lang, BS.groups_for_guide(g["slug"]), "guide-" + g["slug"][:30])
+    if _bs:
+        parts.append(_bs)
     parts.append(f"""<section>
   <h2>{esc(u['amazon_h'])}</h2>
   <p class="note-small">{esc(u['aff_note'])}</p>
@@ -903,6 +934,14 @@ def collection_page(lang):
         f'<div class="cempty" data-empty="{s}" hidden><p>{esc(c["empty"])}</p>'
         f'<a class="cbtn" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(n)} &rarr; Amazon</a></div>'
         for s, n, q in zip(CAT_SLUGS, names, CAT_Q) if counts[s] == 0)
+    bt = BS.TXT[lang]
+    bshop = ""
+    for s, n in zip(CAT_SLUGS, names):
+        keys = [g[0] for g in BS.GROUPS if g[1] == s]
+        if keys:
+            bshop += f'<div class="bcat" data-cat="{s}"><h3 class="bcat-h">{esc(n)}</h3>{budget_rows(lang, keys, "collection-budget", h="h4")}</div>'
+    bshop = (f'<section class="bshop" id="budget" aria-labelledby="budget-h"><h2 id="budget-h">{esc(bt["h"])}</h2>'
+             f'<p class="note-small">{esc(bt["p"])}</p>{bshop}</section>')
     js = """<script>
 (function () {
   var qb = document.getElementById("cq"), nm = document.getElementById("cnomatch"), chips = document.querySelectorAll(".chip"), cards = document.querySelectorAll(".ccard"), empties = document.querySelectorAll(".cempty");
@@ -911,6 +950,8 @@ def collection_page(lang):
     if (!document.querySelector('.chip[data-f="' + f + '"]')) f = "all";
     for (i = 0; i < cards.length; i++) { var on = f === "all" || cards[i].getAttribute("data-cat") === f || "b-" + cards[i].getAttribute("data-band") === f;
       if (on && term && cards[i].textContent.toLowerCase().indexOf(term) < 0) on = false; cards[i].hidden = !on; if (on) n++; }
+    var bc = document.querySelectorAll(".bcat");
+    for (i = 0; i < bc.length; i++) bc[i].hidden = !(f === "all" || f.indexOf("b-") === 0 || bc[i].getAttribute("data-cat") === f);
     for (i = 0; i < empties.length; i++) empties[i].hidden = !(n === 0 && !term && empties[i].getAttribute("data-empty") === f);
     nm.hidden = !(n === 0 && term);
     for (i = 0; i < chips.length; i++) { if (chips[i].getAttribute("data-f") === f) chips[i].setAttribute("aria-current", "true"); else chips[i].removeAttribute("aria-current"); }
@@ -936,7 +977,7 @@ def collection_page(lang):
 </div>
 <main class="inner">{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
 {"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS + ["b-" + b for b in bands_present])}<div class="cgrid">{cards}</div>{empties}
-<div class="cempty" id="cnomatch" hidden><p>{esc(c['nomatch'])}</p></div><p class="note-small cnote">{esc(c['note'])}</p></main>
+<div class="cempty" id="cnomatch" hidden><p>{esc(c['nomatch'])}</p></div>{bshop}<p class="note-small cnote">{esc(c['note'])}</p></main>
 """ + footer(lang) + js
     return document(lang, c["title"], c["desc"], body, "", "collection")
 
@@ -1024,6 +1065,7 @@ def article_page(a, lang):
     links = "".join(
         f'<a class="amz" data-q="{escq(q)}" href="{escq(amazon_href(q))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(l_en if lang == "en" else l_hi)} &rarr;</a>'
         for l_en, l_hi, q in a["links"])
+    parts.append(budget_section(lang, BS.groups_for_article(a["slug"], a["cat"]), "article-" + a["slug"][:30]))
     parts.append(share_row(lang, fname(lang, "article", a["slug"]), t["title"], a["photo"]))
     parts.append(f'<section><h2>{esc(c["shop_h"])}</h2><p class="note-small">{esc(UI[lang]["aff_note"])}</p><div class="amz-links">{links}</div></section>')
     parts.append(f'<section><h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in t["faq"]) + "</section>")
