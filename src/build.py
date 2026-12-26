@@ -523,6 +523,13 @@ READ_CSS = """
   .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
   :root:lang(hi) .look-role { min-width: 6em; }
+  /* WhatsApp channel follow box */
+  .wa-box { margin-top: 8px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .wa-box h2 { margin: 0; font-size: 1.3rem; }
+  .wa-box p { margin: 0; }
+  .wa-btn { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1F7A45; color: #fff; font-weight: 600; text-decoration: none; }
+  .wa-btn:hover, .wa-btn:focus-visible { background: #165C33; color: #fff; }
+  main.inner > .wa-box { margin: 8px auto 40px; max-width: 720px; }
 """
 STYLE_CSS += READ_CSS
 
@@ -699,6 +706,19 @@ def lang_switcher(lang, en_file, hi_file):
             f'</div></details>')
 
 
+WA_CHANNEL = "https://whatsapp.com/channel/0029VbEze9UKwqSXC6YCDp1p"  # The Vedika Edit WhatsApp channel (owner's link, Dec 26 2026)
+WA_TXT = {
+    "en": {"h": "Our WhatsApp channel", "p": "New looks, seasonal guides and outfit ideas, shared on The Vedika Edit WhatsApp channel. It is free to join.",
+           "btn": "Join WhatsApp channel", "foot": "WhatsApp channel"},
+    "hi": {"h": "हमारा व्हाट्सऐप चैनल", "p": "नए लुक, मौसमी गाइड और आउटफ़िट आइडिया हमारे व्हाट्सऐप चैनल पर मिलते हैं। जॉइन करना मुफ़्त है।",
+           "btn": "व्हाट्सऐप चैनल जॉइन करें", "foot": "व्हाट्सऐप चैनल"},
+}
+def wa_follow(lang, where):
+    t = WA_TXT[lang]
+    return (f'<section class="wa-box" aria-label="{escq(t["h"])}"><h2>{esc(t["h"])}</h2><p>{esc(t["p"])}</p>'
+            f'<a class="wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener" data-where="{escq(where)}">{esc(t["btn"])} &rarr;</a></section>')
+
+
 def footer(lang):
     u = UI[lang]
     return f"""<footer class="band-foot">
@@ -706,7 +726,7 @@ def footer(lang):
     <span class="foot-brand">The Vedika <i>Edit</i></span>
     <p>{esc(u['foot_assoc'])}</p>
     <p>{esc(u['foot_disc'])}</p>
-    <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a></p>
+    <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a> &middot; <a href="{WA_CHANNEL}" target="_blank" rel="noopener">{esc(WA_TXT[lang]['foot'])}</a></p>
     <p data-contact data-label="{escq(u['contact_label'])}" hidden></p>
     <p class="foot-photo">{FOOT_PHOTO_NOTE[lang]}</p>
     <p>&copy; {TODAY[:4]} The Vedika Edit</p>
@@ -885,6 +905,7 @@ def guide_page(g, lang):
 </section>""")
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in t["faq"])
     parts.append(f"<section><h2>{esc(u['faq_h'])}</h2><div>{faq}</div></section>")
+    parts.append(wa_follow(lang, "guide-" + g["slug"][:30]))
     parts.append(f"""<section class="cta"><h2>{esc(u['cta_h'])}</h2>
   <p>{esc(u['cta_p'])}</p>
   <a href="{fname(lang, 'home')}#finder">{esc(u['cta_btn'])}</a></section>""")
@@ -1230,6 +1251,7 @@ def article_page(a, lang):
     parts.append(share_row(lang, fname(lang, "article", a["slug"]), t["title"], a["photo"]))
     parts.append(f'<section><h2>{esc(c["shop_h"])}</h2><p class="note-small">{esc(UI[lang]["aff_note"])}</p><div class="amz-links">{links}</div></section>')
     parts.append(f'<section><h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in t["faq"]) + "</section>")
+    parts.append(wa_follow(lang, "article-" + a["slug"][:30]))
     by = {x["slug"]: x for x in ARTICLES}
     rel = [by[r] for r in a.get("related", []) if r in by]
     if rel:
@@ -1553,6 +1575,7 @@ def home_parts(lang):
     </div>
     <div class="notes" id="notesGrid"></div>
   </section>
+  {wa_follow(lang, "home")}
 </main>
 
 {footer(lang)}

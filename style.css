@@ -284,3 +284,10 @@
   .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
   :root:lang(hi) .look-role { min-width: 6em; }
+  /* WhatsApp channel follow box */
+  .wa-box { margin-top: 8px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .wa-box h2 { margin: 0; font-size: 1.3rem; }
+  .wa-box p { margin: 0; }
+  .wa-btn { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1F7A45; color: #fff; font-weight: 600; text-decoration: none; }
+  .wa-btn:hover, .wa-btn:focus-visible { background: #165C33; color: #fff; }
+  main.inner > .wa-box { margin: 8px auto 40px; max-width: 720px; }

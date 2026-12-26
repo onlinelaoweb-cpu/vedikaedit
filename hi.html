@@ -388,6 +388,13 @@
   .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
   :root:lang(hi) .look-role { min-width: 6em; }
+  /* WhatsApp channel follow box */
+  .wa-box { margin-top: 8px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .wa-box h2 { margin: 0; font-size: 1.3rem; }
+  .wa-box p { margin: 0; }
+  .wa-btn { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1F7A45; color: #fff; font-weight: 600; text-decoration: none; }
+  .wa-btn:hover, .wa-btn:focus-visible { background: #165C33; color: #fff; }
+  main.inner > .wa-box { margin: 8px auto 40px; max-width: 720px; }
 </style>
 </head>
 <body>
@@ -499,6 +506,7 @@
     </div>
     <div class="notes" id="notesGrid"></div>
   </section>
+  <section class="wa-box" aria-label="हमारा व्हाट्सऐप चैनल"><h2>हमारा व्हाट्सऐप चैनल</h2><p>नए लुक, मौसमी गाइड और आउटफ़िट आइडिया हमारे व्हाट्सऐप चैनल पर मिलते हैं। जॉइन करना मुफ़्त है।</p><a class="wa-btn" href="https://whatsapp.com/channel/0029VbEze9UKwqSXC6YCDp1p" target="_blank" rel="noopener" data-where="home">व्हाट्सऐप चैनल जॉइन करें &rarr;</a></section>
 </main>
 
 <footer class="band-foot">
@@ -506,7 +514,7 @@
     <span class="foot-brand">The Vedika <i>Edit</i></span>
     <p>As an Amazon Associate I earn from qualifying purchases.</p>
     <p>कीमत, ऑफ़र और उपलब्धता Amazon.in पर कभी भी बदल सकते हैं। खरीदने से पहले Amazon पर अंतिम कीमत देख लें। सभी लिंक Amazon.in पर खुलते हैं।</p>
-    <p><a href="hi-collection.html">कलेक्शन</a> &middot; <a href="hi-blog.html">जर्नल</a> &middot; <a href="hi-about.html">हमारे बारे में</a> &middot; <a href="hi-privacy.html">प्राइवेसी</a> &middot; <a href="hi-contact.html">संपर्क</a></p>
+    <p><a href="hi-collection.html">कलेक्शन</a> &middot; <a href="hi-blog.html">जर्नल</a> &middot; <a href="hi-about.html">हमारे बारे में</a> &middot; <a href="hi-privacy.html">प्राइवेसी</a> &middot; <a href="hi-contact.html">संपर्क</a> &middot; <a href="https://whatsapp.com/channel/0029VbEze9UKwqSXC6YCDp1p" target="_blank" rel="noopener">व्हाट्सऐप चैनल</a></p>
     <p data-contact data-label="संपर्क: " hidden></p>
     <p class="foot-photo">फ़ोटो सिर्फ़ उदाहरण के लिए हैं (Unsplash की स्टॉक फ़ोटो या AI से बनाई गई तस्वीरें)। ये लिंक किए गए प्रोडक्ट नहीं हैं।</p>
     <p>&copy; 2026 The Vedika Edit</p>
