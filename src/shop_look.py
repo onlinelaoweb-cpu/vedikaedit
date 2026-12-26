@@ -136,9 +136,33 @@ LOOKS = {
         ("bag", "Small clutch", "छोटा क्लच", "women party clutch"),
         ("layer", "Short jacket for the evening", "शाम के लिए छोटी जैकेट", "women short jacket"),
     ]),
+    "basant": ("A yellow Basant Panchami look", "बसंत पंचमी का पीला लुक", [
+        ("outfit", "Yellow kurta set", "पीला कुर्ता सेट", "yellow kurta set for women"),
+        ("dupatta", "Pink or green dupatta", "गुलाबी या हरा दुपट्टा", "pink dupatta for women"),
+        ("jewellery", "Gold-tone jhumkas", "गोल्ड-टोन झुमके", "gold plated jhumka earrings"),
+        ("footwear", "Flat juttis", "फ्लैट जूती", "women flat jutti ethnic"),
+        ("layer", "Cream shawl for the morning", "सुबह के लिए क्रीम शॉल", "women cream shawl"),
+    ]),
+    "valentine": ("A relaxed fusion date look", "डेट का आरामदायक फ़्यूज़न लुक", [
+        ("outfit", "Red or pink short kurti", "लाल या गुलाबी छोटी कुर्ती", "red short kurti for women"),
+        ("extra", "Straight-fit jeans", "स्ट्रेट-फ़िट जींस", "women straight fit jeans"),
+        ("layer", "Short denim jacket", "छोटी डेनिम जैकेट", "women denim jacket"),
+        ("jewellery", "Statement earrings", "स्टेटमेंट ईयररिंग", "statement earrings for women party"),
+        ("bag", "Small sling bag", "छोटा स्लिंग बैग", "women small sling bag"),
+    ]),
+    "holi": ("A white Holi look that is easy to wash", "होली का सफ़ेद लुक, जो धोने में आसान हो", [
+        ("outfit", "White cotton kurta", "सफ़ेद कॉटन कुर्ता", "white cotton kurta for women"),
+        ("extra", "Cotton leggings", "कॉटन लेगिंग्स", "cotton leggings for women"),
+        ("dupatta", "Bright bandhani dupatta", "चटक बंधनी दुपट्टा", "bandhani dupatta for women"),
+        ("footwear", "Flip-flops with grip", "अच्छी पकड़ वाली चप्पल", "women flip flops"),
+        ("extra", "Sunglasses", "धूप का चश्मा", "women sunglasses"),
+    ]),
 }
 
 ARTICLE_LOOKS = {
+    "basant-panchami-yellow-outfit-ideas": ["basant"],
+    "valentines-day-outfit-ideas-indian-fusion": ["valentine"],
+    "holi-white-outfit-guide": ["holi"],
     "haldi-function-outfit-guide": ["haldi"],
     "mehndi-function-outfit-guide": ["mehndi"],
     "winter-sangeet-outfit-easy-to-dance": ["sangeet"],

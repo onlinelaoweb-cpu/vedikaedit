@@ -75,6 +75,48 @@ def og_for(name):
                 card.paste(fg, ((W - fg.width) // 2, 0))
             card.save(dst, "JPEG", quality=82, optimize=True, progressive=True)
     return f"photos/og/{name}.jpg"
+HERO_W = (480, 720, 960)
+HERO_POS = {"cat-kurti": 0.78, "hero2": 0.78, "cat-dress": 0.62}  # same as the object-position overrides in PHOTO_CSS  # widths made for page-top photos (the article column is at most 720 CSS px wide)
+def hero_file(name, w, aspect=0.85, pos=None, q=72):
+    """Smaller, cropped copy of a photo for the top of a page; returns (path, width, height).
+    The .gphoto box is at most 360px tall, so a tall portrait never shows more than about w/0.85 of its height:
+    the copy is cut to that aspect at the same object-position (pos), so what readers see stays the same.
+    Kept in assets/photos/hero/ and only made again when the photo is newer than it."""
+    from PIL import Image
+    if pos is None:
+        pos = HERO_POS.get(name, 0.25)
+    src = os.path.join(HERE, "assets", "photos", name + ".webp")
+    dst_dir = os.path.join(HERE, "assets", "photos", "hero")
+    with Image.open(src) as im0:
+        ow, oh = im0.size
+    w = min(w, ow)
+    ch = min(oh, round(ow / aspect))
+    h = round(ch * w / ow)
+    dst = os.path.join(dst_dir, f"{name}-{w}.webp")
+    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+        os.makedirs(dst_dir, exist_ok=True)
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+            top = round((oh - ch) * pos)
+            im = im.crop((0, top, ow, top + ch)).resize((w, h), Image.LANCZOS)
+            im.save(dst, "WEBP", quality=q, method=6)
+    return f"photos/hero/{name}-{w}.webp", w, h
+def hero_img(name, alt="", lang=None, eager=True):
+    """Page-top photo (articles, guides): small files with srcset, width/height set, alt from photo_desc.py."""
+    if lang:
+        alt = photo_alt(name, lang)
+    files = {}
+    for w in HERO_W:
+        p, fw, fh = hero_file(name, w)
+        files[fw] = (p, fh)
+    ws = sorted(files)
+    big = ws[-1]
+    srcset = ", ".join(f"{files[w][0]} {w}w" for w in ws)
+    load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    if name in HERO_POS:  # keep the crop identical to the full photo with its object-position override
+        load += f' style="object-position: 50% {round(HERO_POS[name] * 100)}%"'
+    return (f'<img src="{files[ws[1] if len(ws) > 1 else big][0]}" srcset="{srcset}" sizes="(max-width: 760px) calc(100vw - 32px), 720px" '
+            f'width="{big}" height="{files[big][1]}" alt="{escq(alt)}" {load}>')
 CAT_SLUGS = ["kurti","saree","coord","dress","jhumka","bag","jutti","jacket"]
 
 
@@ -856,7 +898,7 @@ def guide_page(g, lang):
     ld = json.dumps(faq_ld, ensure_ascii=False).replace("</", "<\\/")
     extra = f'<script type="application/ld+json">{ld}</script>\n'
     body = (header_band(lang, fname("en", "guide", g["slug"]), fname("hi", "guide", g["slug"]), t["label"], t["h1"])
-            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{photo_img(PHOTO_OF[g["slug"]], t["h1"], eager=True, lang=lang)}<figcaption>{photo_note(PHOTO_OF[g["slug"]], lang)}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
+            + '\n<main class="inner"><article class="article">\n' + (f'<figure class="gphoto">{hero_img(PHOTO_OF[g["slug"]], t["h1"], lang=lang)}<figcaption>{photo_note(PHOTO_OF[g["slug"]], lang)}</figcaption></figure>\n' if g["slug"] in PHOTO_OF else "") + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
     return document(lang, t["h1"], t["desc"], body, extra, "guide", g["slug"], og_img=og_for(PHOTO_OF[g["slug"]]) if g["slug"] in PHOTO_OF else None)
 
 
@@ -1044,7 +1086,7 @@ def collection_page(lang):
     bt = BS.TXT[lang]
     bshop = ""
     for s, n in zip(CAT_SLUGS, names):
-        keys = [g[0] for g in BS.GROUPS if g[1] == s]
+        keys = [g[0] for g in BS.GROUPS if g[1] == s and g[0] not in BS.ARTICLE_ONLY]
         if keys:
             bshop += f'<div class="bcat" data-cat="{s}"><h3 class="bcat-h">{esc(n)}</h3>{budget_rows(lang, keys, "collection-budget", h="h4")}</div>'
     bshop = (f'<section class="bshop" id="budget" aria-labelledby="budget-h"><h2 id="budget-h">{esc(bt["h"])}</h2>'
@@ -1148,6 +1190,11 @@ def article_card(lang, a):
             f'<span class="go">{esc(BLOG_TXT[lang]["read"])} &rarr;</span></a>')
 
 
+ARTICLE_LASTMOD_FLOOR = "2026-12-26"  # last change made to every article (byline, Shop by budget / Shop the look); bump when all articles change again
+def art_modified(a):
+    return max(a["date"], ARTICLE_LASTMOD_FLOOR)
+
+
 def article_page(a, lang):
     c = BLOG_TXT[lang]
     t = a[lang]
@@ -1161,7 +1208,7 @@ def article_page(a, lang):
     note = photo_note(a["photo"], lang)
     # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
     for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
-        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{photo_img(bp["photo"], bp["alt"][lang], lang=lang)}<figcaption>{photo_note(bp["photo"], lang)}</figcaption></figure>')
+        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{hero_img(bp["photo"], bp["alt"][lang], lang=lang, eager=False)}<figcaption>{photo_note(bp["photo"], lang)}</figcaption></figure>')
     _gift = gift_section(lang, a["slug"])
     if _gift:
         parts.append(_gift)
@@ -1189,7 +1236,7 @@ def article_page(a, lang):
         parts.append(f'<section><h2>{esc(c["more_h"])}</h2><div class="guides">' + "".join(article_card(lang, r) for r in rel) + "</div></section>")
     page_url = f"{SITE_URL}/{fname(lang, 'article', a['slug'])}"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"],
-           "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "en-IN" if lang == "en" else "hi",
+           "datePublished": a["date"], "dateModified": art_modified(a), "inLanguage": "en-IN" if lang == "en" else "hi",
            "author": {"@type": "Person", "name": "Priya" if lang == "en" else "प्रिया"}, "publisher": {"@type": "Organization", "name": "The Vedika Edit"},
            "mainEntityOfPage": page_url, "image": f"{SITE_URL}/{a.get('og') or og_for(a['photo'])}"},
           {"@context": "https://schema.org", "@type": "FAQPage",
@@ -1198,7 +1245,7 @@ def article_page(a, lang):
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; <a href="{fname(lang, "blog")}">{esc(c["crumb"])}</a> &rsaquo; {esc(t["title"])}'
     body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["by"]} · {c["pub"]}: {_pub(lang, a["date"])}')
             + '\n<main class="inner"><article class="article">\n'
-            + f'<figure class="gphoto">{photo_img(a["photo"], t.get("photo_alt", t["title"]), eager=True, lang=lang)}<figcaption>{note}</figcaption></figure>\n'
+            + f'<figure class="gphoto">{hero_img(a["photo"], t.get("photo_alt", t["title"]), lang=lang)}<figcaption>{note}</figcaption></figure>\n'
             + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
     return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"], og_img=a.get("og") or og_for(a["photo"]))
 
@@ -1252,7 +1299,10 @@ HOME_CSS = rep(HOME_CSS, '--font-body: "Hanken Grotesk", "Segoe UI", system-ui, 
 HOME_CSS = rep(HOME_CSS, "  .brand { font-family: var(--font-display);", '  .brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
 HOME_CSS = rep(HOME_CSS, "  .foot-brand { font-family: var(--font-display);", '  .foot-brand { font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;')
 HOME_CSS = HOME_CSS + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS + READ_CSS
-HERO_ART = '      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame"><img class="main" src="photos/hero1.webp" width="900" height="1350" alt="" fetchpriority="high"><img class="mini" src="photos/hero2.webp" width="900" height="1350" alt="" loading="lazy"></div></div>\n'
+_h1a, _h1b, _h2 = hero_file("hero1", 400, 0.75, 0.20, 75), hero_file("hero1", 600, 0.75, 0.20, 75), hero_file("hero2", 240, 0.75, 0.78, 75)
+HERO_ART = ('      <div class="hero-art hp" aria-hidden="true"><div class="hp-frame">'
+            f'<img class="main" src="{_h1b[0]}" srcset="{_h1a[0]} 400w, {_h1b[0]} 600w" sizes="(max-width: 819px) 220px, 300px" width="{_h1b[1]}" height="{_h1b[2]}" alt="" fetchpriority="high">'
+            f'<img class="mini" src="{_h2[0]}" width="{_h2[1]}" height="{_h2[2]}" alt="" loading="lazy" decoding="async"></div></div>\n')
 
 
 HOME_JS = r"""
@@ -1589,7 +1639,7 @@ pairs += [("about.html", "hi-about.html"), ("privacy.html", "hi-privacy.html"), 
 
 
 GUIDE_LASTMOD = "2026-12-26"  # matches the "Updated December 2026" line on guide pages; bump together with g_updated in i18n_ui.py
-SITE_LASTMOD = "2026-12-06"  # home/about/privacy/contact: logo + header change
+SITE_LASTMOD = "2026-12-26"  # home, Collection, Journal, product, About/Privacy/Contact pages: cookie notice, text size, budget rows, related articles (Dec 26)
 
 
 def sm_entry(loc, en_url, hi_url, lastmod=None):
@@ -1605,7 +1655,7 @@ for en_f, hi_f in pairs:
     lm = GUIDE_LASTMOD if en_f.removesuffix(".html") in {g["slug"] for g in GUIDES} else SITE_LASTMOD
     _bs = en_f.removesuffix(".html").removeprefix("blog-")
     if en_f.startswith("blog-") and _bs in {a["slug"] for a in ARTICLES}:
-        lm = next(a["date"] for a in ARTICLES if a["slug"] == _bs)
+        lm = art_modified(next(a for a in ARTICLES if a["slug"] == _bs))
     entries += sm_entry(en_url, en_url, hi_url, lm) + sm_entry(hi_url, en_url, hi_url, lm)
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + entries + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {SITE_URL}/sitemap.xml\n")

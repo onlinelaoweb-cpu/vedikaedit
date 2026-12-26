@@ -21,11 +21,14 @@ GROUPS = [
     ("woollen-kurti", "kurti", "women woollen kurti", 700, 1500, "Woollen kurti", "ऊनी कुर्ती"),
     ("plus-kurti", "kurti", "plus size kurti for women", 500, 1200, "Plus-size kurti", "प्लस साइज़ कुर्ती"),
     ("palazzo", "kurti", "women palazzo pants", 400, 900, "Palazzo and pants for kurti", "कुर्ती के लिए पलाज़ो और पैंट"),
+    ("yellow-kurta", "kurti", "yellow kurta set for women", 800, 2000, "Yellow kurta set", "पीला कुर्ता सेट"),
+    ("white-kurta", "kurti", "white cotton kurta set for women", 600, 1500, "White cotton kurta set", "सफ़ेद कॉटन कुर्ता सेट"),
     ("dupatta", "kurti", "women dupatta", 300, 800, "Dupatta", "दुपट्टा"),
     ("cotton-saree", "saree", "cotton saree for women daily wear", 700, 1500, "Daily cotton saree", "रोज़ की कॉटन साड़ी"),
     ("rtw-saree", "saree", "ready to wear saree for women", 1000, 2500, "Ready-to-wear saree", "रेडी-टू-वियर साड़ी"),
     ("chiffon-saree", "saree", "chiffon saree for women", 700, 1800, "Chiffon saree", "शिफॉन साड़ी"),
     ("silk-saree", "saree", "banarasi silk saree for women", 1500, 4000, "Banarasi and silk saree", "बनारसी और सिल्क साड़ी"),
+    ("yellow-saree", "saree", "mustard yellow saree for women", 800, 2500, "Yellow saree", "पीली साड़ी"),
     ("blouse", "saree", "readymade saree blouse for women", 400, 1000, "Readymade saree blouse", "रेडीमेड साड़ी ब्लाउज़"),
     ("lehenga", "saree", "lehenga choli for women", 1500, 4000, "Lehenga choli", "लहंगा चोली"),
     ("coord", "coord", "women co-ord set", 800, 2000, "Co-ord set", "को-ऑर्ड सेट"),
@@ -51,6 +54,8 @@ GROUPS = [
     ("thermals", "jacket", "women thermal top and leggings set", 500, 1000, "Thermal inner wear", "थर्मल इनर वियर"),
 ]
 BY_KEY = {g[0]: g for g in GROUPS}
+# Occasion groups shown only on their articles, not in the Collection "Shop by budget" list.
+ARTICLE_ONLY = {"yellow-kurta", "white-kurta", "yellow-saree"}
 
 # Default groups for an article whose slug is not listed below (by its "cat").
 CAT_DEFAULT = {"kurti": ["daily-kurti", "kurta-set"], "saree": ["cotton-saree", "rtw-saree"], "coord": ["coord"],
@@ -58,6 +63,9 @@ CAT_DEFAULT = {"kurti": ["daily-kurti", "kurta-set"], "saree": ["cotton-saree", 
                "jutti": ["jutti"], "jacket": ["jacket", "shawl"]}
 
 ARTICLE_GROUPS = {
+    "basant-panchami-yellow-outfit-ideas": ["yellow-kurta", "yellow-saree", "dupatta"],
+    "valentines-day-outfit-ideas-indian-fusion": ["party-dress", "casual-dress", "coord"],
+    "holi-white-outfit-guide": ["white-kurta", "palazzo", "flats"],
     "kurti-neckline-sleeve-guide": ["daily-kurti", "kurta-set"],
     "saree-for-beginners": ["rtw-saree", "cotton-saree", "blouse"],
     "wedding-guest-lehenga-saree-anarkali": ["lehenga", "silk-saree", "anarkali"],

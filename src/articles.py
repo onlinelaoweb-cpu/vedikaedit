@@ -253,7 +253,7 @@ ARTICLES = [
         "links": [("Cotton kurtis", "कॉटन कुर्ती", "cotton kurti for women"),
                   ("Rayon kurtis", "रेयॉन कुर्ती", "rayon kurti for women"),
                   ("Georgette kurtis", "जॉर्जेट कुर्ती", "georgette kurti for women")],
-        "related": ["kurti-neckline-sleeve-guide", "saree-for-beginners"],
+        "related": ["kurti-neckline-sleeve-guide", "saree-for-beginners", "holi-white-outfit-guide"],
         "en": {
             "title": "Cotton, rayon or georgette: which fabric for Indian weather",
             "label": "Fabric guide",
@@ -1605,7 +1605,7 @@ ARTICLES = [
         "links": [("Yellow kurta sets", "पीले कुर्ता सेट", "yellow kurta set with dupatta for women haldi"),
                   ("Yellow sharara sets", "पीले शरारा सेट", "yellow sharara set for women haldi"),
                   ("Floral jewellery sets", "फ्लोरल ज्वेलरी सेट", "floral jewellery set for haldi")],
-        "related": ["mehndi-function-outfit-guide", "velvet-kurta-set-buying-care"],
+        "related": ["mehndi-function-outfit-guide", "velvet-kurta-set-buying-care", "basant-panchami-yellow-outfit-ideas"],
         "en": {
             "title": "What to wear to a haldi function",
             "label": "Occasion guide",
@@ -1833,7 +1833,7 @@ ARTICLES = [
         "links": [("Red dresses", "रेड ड्रेस", "red dress for women party wear"),
                   ("Red kurtis", "लाल कुर्ती", "red kurti for women"),
                   ("Red sarees", "लाल साड़ी", "red saree for women party wear")],
-        "related": ["gift-ideas-for-women-under-500-1000-2000", "winter-party-dress-stay-warm", "jewellery-according-to-neckline"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "winter-party-dress-stay-warm", "jewellery-according-to-neckline", "valentines-day-outfit-ideas-indian-fusion"],
         "en": {
             "title": "Christmas and New Year: easy ways to wear red",
             "label": "Occasion guide",
@@ -2281,7 +2281,7 @@ ARTICLES = [
         "links": [("Velvet dresses for women", "महिलाओं की वेलवेट ड्रेस", "velvet dress for women"),
                   ("Full sleeve party dresses", "फुल स्लीव पार्टी ड्रेस", "full sleeve party wear dress for women"),
                   ("Sweater dresses", "स्वेटर ड्रेस", "sweater dress for women")],
-        "related": ["winter-party-dress-stay-warm", "christmas-new-year-red-outfit-ideas", "dress-length-guide-mini-midi-maxi"],
+        "related": ["winter-party-dress-stay-warm", "christmas-new-year-red-outfit-ideas", "dress-length-guide-mini-midi-maxi", "valentines-day-outfit-ideas-indian-fusion"],
         "en": {
             "title": "Winter party wear dress for women: 5 designs and how to choose",
             "label": "Style notes",
@@ -2683,7 +2683,7 @@ ARTICLES = [
         "links": [("Kurti sets for winter festivals", "सर्दी के त्योहार के लिए कुर्ती सेट", "winter kurti set for women"),
                   ("Warm jackets and shrugs for women", "महिलाओं के लिए गर्म जैकेट और श्रग", "jacket shrug for women winter"),
                   ("Juttis for ethnic wear", "एथनिक वियर के लिए जूती", "jutti for women")],
-        "related": ["gift-ideas-for-women-under-500-1000-2000", "winter-footwear-with-ethnic-wear", "how-to-style-shawl-with-suit-saree", "winter-sangeet-outfit-easy-to-dance", "woollen-kurti-buying-guide"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "winter-footwear-with-ethnic-wear", "how-to-style-shawl-with-suit-saree", "winter-sangeet-outfit-easy-to-dance", "woollen-kurti-buying-guide", "basant-panchami-yellow-outfit-ideas"],
         "en": {
             "title": "Lohri and Makar Sankranti outfit ideas: warm, easy and festive",
             "label": "Style notes",
@@ -3189,7 +3189,7 @@ ARTICLES = [
         "links": [("Kurta sets with dupatta", "दुपट्टे वाला कुर्ता सेट", "kurta set with dupatta for women"),
                   ("Contrast dupattas for kurta sets", "कॉन्ट्रास्ट दुपट्टा", "plain dupatta for women"),
                   ("Jhumkas for kurta sets", "कुर्ता सेट के लिए झुमके", "jhumka earrings for women")],
-        "related": ["plain-kurta-set-four-ways", "jewellery-according-to-neckline", "dupatta-history-ancient-to-modern"],
+        "related": ["plain-kurta-set-four-ways", "jewellery-according-to-neckline", "dupatta-history-ancient-to-modern", "basant-panchami-yellow-outfit-ideas"],
         "en": {
             "title": "Kurta set colour combinations: dupatta, jewellery and footwear",
             "photo_alt": "Woman in a green embroidered kurta set holding a pink dupatta beside a table of folded kurta sets, juttis and bangles",
@@ -3539,7 +3539,7 @@ ARTICLES = [
         "links": [("Cotton kurta sets for women", "महिलाओं के कॉटन कुर्ता सेट", "cotton kurta set for women"),
                   ("White kurti for women", "सफ़ेद कुर्ती", "white kurti for women"),
                   ("Dupatta for kurta set", "कुर्ता सेट के लिए दुपट्टा", "dupatta for kurta set women")],
-        "related": ["gift-ideas-for-women-under-500-1000-2000", "plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women"],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "plain-kurta-set-four-ways", "colour-combinations-kurta-dupatta-jewellery", "winter-office-outfit-layering-women", "basant-panchami-yellow-outfit-ideas", "holi-white-outfit-guide"],
         "en": {
             "title": "Republic Day outfit ideas for women: easy looks for 26 January",
             "label": "Seasonal style",
@@ -3809,7 +3809,7 @@ ARTICLES = [
         "links": [("Gift sets for women", "महिलाओं के लिए गिफ़्ट सेट", "gift set for women"),
                   ("Jewellery gift box", "ज्वेलरी गिफ़्ट बॉक्स", "jewellery gift box for women"),
                   ("Woollen shawl for gifting", "तोहफ़े के लिए ऊनी शॉल", "women woollen shawl gift")],
-        "related": ["lohri-makar-sankranti-outfit-ideas", "republic-day-26-january-outfit-ideas-women", "artificial-jewellery-care-storage"],
+        "related": ["lohri-makar-sankranti-outfit-ideas", "republic-day-26-january-outfit-ideas-women", "artificial-jewellery-care-storage", "valentines-day-outfit-ideas-indian-fusion"],
         "en": {
             "title": "Gift ideas for women under ₹500, ₹1,000 and ₹2,000",
             "label": "Gift guide",
@@ -3906,6 +3906,262 @@ ARTICLES = [
                 ("साइज़ न पता हो तो कौन-सा तोहफ़ा सुरक्षित है?", "ज्वेलरी, स्टोल या शॉल, बैग, घड़ी या ज्वेलरी बॉक्स। इनमें साइज़ नहीं लगता और ये ज़्यादातर स्टाइल के साथ चल जाते हैं।"),
                 ("क्या माँ या सास के लिए ज्वेलरी अच्छा तोहफ़ा है?", "हाँ, अगर वो उनकी पहनी जाने वाली ज्वेलरी से मेल खाती हो। कई लोग बहुत भारी पीस के बजाय रोज़ पहनने लायक हल्के ईयररिंग या सादा सेट पसंद करते हैं।"),
                 ("क्या लोहड़ी या गणतंत्र दिवस पर कपड़े तोहफ़े में दे सकते हैं?", "हाँ। गर्म कुर्ता सेट, शॉल या सफ़ेद या केसरिया दुपट्टा दोनों दिनों के लिए ठीक है। कपड़ों के लिए ऐसा सेलर चुनें जो आसानी से साइज़ बदलने देता हो।"),
+            ],
+        },
+    },
+    {
+        "slug": "basant-panchami-yellow-outfit-ideas",
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-paithani-saree",
+        "links": [("Yellow kurta sets for women", "महिलाओं के पीले कुर्ता सेट", "yellow kurta set for women"),
+                  ("Mustard yellow sarees", "सरसों रंग की पीली साड़ियाँ", "mustard yellow saree for women"),
+                  ("Gold-tone jhumkas", "गोल्ड-टोन झुमके", "gold plated jhumka earrings")],
+        "related": ["haldi-function-outfit-guide", "colour-combinations-kurta-dupatta-jewellery", "holi-white-outfit-guide", "republic-day-26-january-outfit-ideas-women"],
+        "en": {
+            "title": "Basant Panchami outfit ideas: easy yellow looks for 2027",
+            "label": "Seasonal style",
+            "desc": "What to wear on Basant Panchami (11 February 2027): yellow kurta sets, mustard sarees, Saraswati Puja looks for school and college, and colours that go with yellow.",
+            "card": "Yellow for spring: easy looks for Saraswati Puja, college and kite flying.",
+            "intro": [
+                "In 2027, Basant Panchami (also called Vasant Panchami) falls on Thursday, 11 February, according to the panchang sources we checked. It marks the start of spring, and in many homes, schools and colleges it is also the day of Saraswati Puja.",
+                "Yellow is the traditional colour of the day. It is linked with spring and with the mustard fields that bloom at this time, and many families offer yellow flowers and sweets. Here is how to wear it without fuss.",
+            ],
+            "sections": [
+                {"h": "Pick a yellow that suits you", "paras": [
+                    "Yellow comes in many shades, and you do not need the brightest one. Mustard and turmeric yellow look rich and festive. Lemon yellow is bright and fresh. Butter or pastel yellow is soft and easy for daytime. Marigold, a yellow with a little orange in it, looks warm in photos.",
+                    "If a full yellow outfit feels like too much, a yellow dupatta over a white, cream or pastel suit still says Basant.",
+                ]},
+                {"h": "Outfit ideas that work", "bullets": [
+                    "Yellow kurta set with a contrast dupatta: Pink, red, green or royal blue against yellow looks fresh. This is the easiest choice for most plans.",
+                    "Mustard saree with a red or green border: A cotton silk or silk saree in mustard suits a puja at home or a family function. Pair it with a contrasting blouse.",
+                    "White or cream kurta with a yellow dupatta: Simple, neat and easy to wear again.",
+                    "Yellow kurti with jeans: A comfortable choice for college, with a printed scarf or a light jacket.",
+                    "Yellow anarkali or sharara: For a cultural programme or an evening get-together, a flared outfit looks festive.",
+                ]},
+                {"h": "For Saraswati Puja at school or college", "bullets": [
+                    "You may sit on the floor for the puja, so choose a kurta with straight pants, salwar or palazzo, or a saree you can manage while sitting.",
+                    "Cotton and cotton silk are comfortable for a long morning. Avoid very heavy embroidery that scratches.",
+                    "February mornings can still be cool in North India. Carry a cream shawl or a light cardigan that goes with yellow.",
+                    "Keep jewellery light: small jhumkas, a few bangles and a bindi are enough.",
+                ]},
+                {"h": "Kite flying, hair and feet", "bullets": [
+                    "In Punjab and other parts of North India, Basant is also a day for kite flying. Wear close-fitting sleeves and tie the dupatta back so it does not catch in the string.",
+                    "Flowers in the hair suit the day: a small gajra, or yellow artificial flowers that last all day.",
+                    "Footwear: Juttis, kolhapuris or flat sandals are comfortable on a terrace or a school ground.",
+                ]},
+            ],
+            "faq": [
+                ("Do I have to wear yellow on Basant Panchami?", "No. Yellow is a custom, not a rule. Any colour you like is fine, and many people add just a yellow dupatta or stole."),
+                ("Which colours go with yellow?", "Pink, red, maroon, green, royal blue and white all look good with yellow. A pink or green dupatta is a classic pairing."),
+                ("What should I wear to Saraswati Puja at college?", "A yellow or white kurta set, or a simple saree, with flat footwear and light jewellery. Carry a light layer for the morning."),
+            ],
+        },
+        "hi": {
+            "title": "बसंत पंचमी के आउटफ़िट आइडिया: 2027 के आसान पीले लुक",
+            "label": "मौसमी स्टाइल",
+            "desc": "बसंत पंचमी (11 फ़रवरी 2027) पर क्या पहनें: पीले कुर्ता सेट, सरसों रंग की साड़ी, स्कूल और कॉलेज की सरस्वती पूजा के लुक, और पीले के साथ जमने वाले रंग।",
+            "card": "वसंत का पीला रंग: सरस्वती पूजा, कॉलेज और पतंगबाज़ी के आसान लुक।",
+            "intro": [
+                "2027 में बसंत पंचमी (जिसे वसंत पंचमी भी कहते हैं) गुरुवार, 11 फ़रवरी को है, हमने जो पंचांग स्रोत देखे उनके अनुसार। ये वसंत ऋतु की शुरुआत का दिन है, और कई घरों, स्कूलों और कॉलेजों में इसी दिन सरस्वती पूजा भी होती है।",
+                "इस दिन का पारंपरिक रंग पीला है। ये वसंत से और इस समय खिलने वाले सरसों के खेतों से जुड़ा है, और कई परिवार पीले फूल और मिठाई चढ़ाते हैं। यहाँ बताया है कि इसे बिना झंझट के कैसे पहनें।",
+            ],
+            "sections": [
+                {"h": "अपने लिए सही पीला चुनें", "paras": [
+                    "पीले के कई शेड होते हैं, और सबसे चटक शेड ज़रूरी नहीं। सरसों और हल्दी वाला पीला भरा-भरा और त्योहारी लगता है। नींबू जैसा पीला चमकीला और ताज़ा है। मक्खन जैसा हल्का पीला नरम लगता है और दिन के लिए आसान है। गेंदे जैसा पीला, जिसमें थोड़ा नारंगी होता है, फ़ोटो में गर्माहट भरा लगता है।",
+                    "अगर पूरा पीला आउटफ़िट ज़्यादा लगे, तो सफ़ेद, क्रीम या हल्के रंग के सूट पर पीला दुपट्टा भी बसंत का एहसास देता है।",
+                ]},
+                {"h": "काम के आउटफ़िट आइडिया", "bullets": [
+                    "पीला कुर्ता सेट और कंट्रास्ट दुपट्टा: पीले के साथ गुलाबी, लाल, हरा या गहरा नीला ताज़ा लगता है। ज़्यादातर प्लान के लिए ये सबसे आसान चुनाव है।",
+                    "लाल या हरे बॉर्डर वाली सरसों रंग की साड़ी: घर की पूजा या पारिवारिक फंक्शन में कॉटन-सिल्क या सिल्क की सरसों रंग की साड़ी अच्छी लगती है। साथ में कंट्रास्ट ब्लाउज़ पहनें।",
+                    "सफ़ेद या क्रीम कुर्ता और पीला दुपट्टा: सादा, साफ़-सुथरा, और दोबारा पहनने में आसान।",
+                    "जींस के साथ पीली कुर्ती: कॉलेज के लिए आरामदायक चुनाव, प्रिंटेड स्कार्फ़ या हल्की जैकेट के साथ।",
+                    "पीली अनारकली या शरारा: सांस्कृतिक कार्यक्रम या शाम की मुलाक़ात में घेरदार आउटफ़िट त्योहारी लगता है।",
+                ]},
+                {"h": "स्कूल या कॉलेज की सरस्वती पूजा के लिए", "bullets": [
+                    "पूजा में ज़मीन पर बैठना पड़ सकता है, इसलिए सीधी पैंट, सलवार या पलाज़ो वाला कुर्ता चुनें, या ऐसी साड़ी जिसे बैठकर संभाल सकें।",
+                    "लंबी सुबह के लिए कॉटन और कॉटन-सिल्क आरामदायक रहते हैं। बहुत भारी कढ़ाई से बचें जो चुभे।",
+                    "उत्तर भारत में फ़रवरी की सुबह अब भी ठंडी हो सकती है। पीले से मेल खाती क्रीम शॉल या हल्का कार्डिगन साथ रखें।",
+                    "ज्वेलरी हल्की रखें: छोटे झुमके, कुछ चूड़ियाँ और बिंदी काफ़ी हैं।",
+                ]},
+                {"h": "पतंगबाज़ी, बाल और पैर", "bullets": [
+                    "पंजाब और उत्तर भारत के कुछ हिस्सों में बसंत पर पतंग भी उड़ाई जाती है। कसी आस्तीन पहनें और दुपट्टा पीछे बाँधें ताकि वो डोर में न फँसे।",
+                    "बालों में फूल इस दिन पर जँचते हैं: छोटा गजरा, या पीले नकली फूल जो दिन भर टिके रहें।",
+                    "फुटवियर: छत या स्कूल के मैदान पर जूती, कोल्हापुरी या फ्लैट सैंडल आरामदायक रहते हैं।",
+                ]},
+            ],
+            "faq": [
+                ("क्या बसंत पंचमी पर पीला पहनना ज़रूरी है?", "नहीं। पीला एक परंपरा है, नियम नहीं। आपको जो रंग पसंद हो वो पहनें, और कई लोग सिर्फ़ पीला दुपट्टा या स्टोल जोड़ लेते हैं।"),
+                ("पीले के साथ कौन-से रंग अच्छे लगते हैं?", "गुलाबी, लाल, मरून, हरा, गहरा नीला और सफ़ेद, सब पीले के साथ अच्छे लगते हैं। गुलाबी या हरा दुपट्टा पुरानी और पक्की जोड़ी है।"),
+                ("कॉलेज की सरस्वती पूजा में क्या पहनें?", "पीला या सफ़ेद कुर्ता सेट, या सादी साड़ी, फ्लैट फुटवियर और हल्की ज्वेलरी के साथ। सुबह के लिए हल्की लेयर साथ रखें।"),
+            ],
+        },
+    },
+    {
+        "slug": "valentines-day-outfit-ideas-indian-fusion",
+        "date": "2026-12-26", "cat": "dress", "photo": "p-pinkpaisley",
+        "links": [("Red and pink kurta sets", "लाल और गुलाबी कुर्ता सेट", "red kurta set for women"),
+                  ("Midi dresses for a date", "डेट के लिए मिडी ड्रेस", "women midi dress"),
+                  ("Short denim jackets", "छोटी डेनिम जैकेट", "women denim jacket")],
+        "related": ["gift-ideas-for-women-under-500-1000-2000", "christmas-new-year-red-outfit-ideas", "winter-party-wear-dress-designs", "get-the-look-bollywood-chiffon-saree"],
+        "en": {
+            "title": "Valentine's Day outfit ideas: Indian and fusion looks",
+            "label": "Seasonal style",
+            "desc": "What to wear on Valentine's Day: kurta sets, sarees, dresses and fusion looks for a dinner, a day out or a quiet evening at home, plus colours beyond red.",
+            "card": "Date-night and day-out looks, in Indian, fusion and western styles.",
+            "intro": [
+                "Valentine's Day is on 14 February, which is a Sunday in 2027. That makes a long lunch, a day out or a dinner more likely than a quick evening after work.",
+                "The best outfit is one you feel like yourself in and can sit, walk and eat in comfortably. Here are easy ideas in Indian, fusion and western styles.",
+            ],
+            "sections": [
+                {"h": "Start with the plan", "bullets": [
+                    "Dinner at a restaurant: A kurta set with an organza or chiffon dupatta, a soft saree, or a dress with a jacket.",
+                    "A day out or a café: A kurti with jeans, a co-ord set, or a midi dress with flat shoes for walking.",
+                    "At home: A pretty kurta or a comfortable dress in a colour you love. Add earrings and you are done.",
+                ]},
+                {"h": "Indian looks", "bullets": [
+                    "Red, pink or wine kurta set: Add a sheer or embroidered dupatta for the evening.",
+                    "Chiffon or georgette saree: Light, easy to drape and soft in photos. A plain saree with a modern blouse looks fresh.",
+                    "Short anarkali: Festive without being heavy, and easy to sit in at dinner.",
+                ]},
+                {"h": "Fusion and western looks", "bullets": [
+                    "Short kurti with straight jeans and a denim jacket: Relaxed and right for a day out.",
+                    "Co-ord set: A printed or solid co-ord looks put together with very little effort. Add a sling bag.",
+                    "Midi or maxi dress: Wear it with a shrug or a short jacket, because February evenings can still be cool in North India.",
+                    "Saree with a belt or a jacket blouse: For something different, if you already enjoy draping a saree.",
+                ]},
+                {"h": "Colours, shoes and finishing touches", "paras": [
+                    "Red and pink are the usual Valentine's colours, but they are not required. Wine, maroon, blush, lavender, white and black all work well. Pick the shade you are happiest in.",
+                    "Choose shoes you can walk in: block heels, juttis or neat flats. Keep jewellery to one focus, such as statement earrings or a fine chain, so the look feels easy.",
+                ]},
+            ],
+            "faq": [
+                ("Do I have to wear red on Valentine's Day?", "No. Red and pink are popular, but wine, lavender, white, black or any colour you like works just as well."),
+                ("Can I wear ethnic wear on a Valentine's date?", "Yes. A kurta set, an anarkali or a light saree suits a dinner date. Choose a fabric you can sit in comfortably."),
+                ("What should I wear on a first date?", "Something you already know is comfortable and suits you, such as a neat kurti with jeans, a co-ord set or a simple dress."),
+            ],
+        },
+        "hi": {
+            "title": "वैलेंटाइन डे के आउटफ़िट आइडिया: भारतीय और फ़्यूज़न लुक",
+            "label": "मौसमी स्टाइल",
+            "desc": "वैलेंटाइन डे पर क्या पहनें: डिनर, घूमने या घर पर सादी शाम के लिए कुर्ता सेट, साड़ी, ड्रेस और फ़्यूज़न लुक, और लाल के अलावा दूसरे रंग।",
+            "card": "डेट और घूमने के लिए लुक, भारतीय, फ़्यूज़न और वेस्टर्न स्टाइल में।",
+            "intro": [
+                "वैलेंटाइन डे 14 फ़रवरी को है, जो 2027 में रविवार है। इसलिए काम के बाद की जल्दी वाली शाम की जगह लंबा लंच, दिन भर घूमना या डिनर ज़्यादा संभव है।",
+                "सबसे अच्छा आउटफ़िट वो है जिसमें आप ख़ुद जैसा महसूस करें, और आराम से बैठ, चल और खा सकें। यहाँ भारतीय, फ़्यूज़न और वेस्टर्न स्टाइल के आसान आइडिया हैं।",
+            ],
+            "sections": [
+                {"h": "प्लान से शुरू करें", "bullets": [
+                    "रेस्टोरेंट में डिनर: ऑर्गेंज़ा या शिफॉन दुपट्टे के साथ कुर्ता सेट, मुलायम साड़ी, या जैकेट के साथ ड्रेस।",
+                    "घूमना या कैफ़े: जींस के साथ कुर्ती, को-ऑर्ड सेट, या चलने के लिए फ्लैट जूतों के साथ मिडी ड्रेस।",
+                    "घर पर: अपने पसंदीदा रंग का सुंदर कुर्ता या आरामदायक ड्रेस। ईयररिंग पहन लें, बस हो गया।",
+                ]},
+                {"h": "भारतीय लुक", "bullets": [
+                    "लाल, गुलाबी या वाइन रंग का कुर्ता सेट: शाम के लिए पारदर्शी या कढ़ाई वाला दुपट्टा जोड़ें।",
+                    "शिफॉन या जॉर्जेट साड़ी: हल्की, ड्रेप करने में आसान और फ़ोटो में नरम दिखती है। मॉडर्न ब्लाउज़ के साथ सादी साड़ी ताज़ा लगती है।",
+                    "छोटी अनारकली: भारी हुए बिना त्योहारी, और डिनर पर बैठने में आसान।",
+                ]},
+                {"h": "फ़्यूज़न और वेस्टर्न लुक", "bullets": [
+                    "सीधी जींस और डेनिम जैकेट के साथ छोटी कुर्ती: आरामदायक और घूमने के लिए सही।",
+                    "को-ऑर्ड सेट: प्रिंटेड या सादा को-ऑर्ड बहुत कम मेहनत में तैयार लुक देता है। साथ में स्लिंग बैग लें।",
+                    "मिडी या मैक्सी ड्रेस: श्रग या छोटी जैकेट के साथ पहनें, क्योंकि उत्तर भारत में फ़रवरी की शाम अब भी ठंडी हो सकती है।",
+                    "बेल्ट या जैकेट ब्लाउज़ के साथ साड़ी: कुछ अलग के लिए, अगर आपको साड़ी ड्रेप करना पहले से पसंद है।",
+                ]},
+                {"h": "रंग, जूते और आख़िरी टच", "paras": [
+                    "लाल और गुलाबी वैलेंटाइन के आम रंग हैं, पर ज़रूरी नहीं। वाइन, मरून, हल्का गुलाबी, लैवेंडर, सफ़ेद और काला भी अच्छे लगते हैं। वो शेड चुनें जिसमें आप सबसे ख़ुश रहें।",
+                    "ऐसे जूते चुनें जिनमें चल सकें: ब्लॉक हील, जूती या साफ़-सुथरे फ्लैट। ज्वेलरी में एक ही चीज़ पर ध्यान रखें, जैसे स्टेटमेंट ईयररिंग या पतली चेन, ताकि लुक सहज लगे।",
+                ]},
+            ],
+            "faq": [
+                ("क्या वैलेंटाइन डे पर लाल पहनना ज़रूरी है?", "नहीं। लाल और गुलाबी लोकप्रिय हैं, पर वाइन, लैवेंडर, सफ़ेद, काला या आपका कोई भी पसंदीदा रंग उतना ही अच्छा है।"),
+                ("क्या वैलेंटाइन डेट पर एथनिक पहन सकते हैं?", "हाँ। डिनर डेट के लिए कुर्ता सेट, अनारकली या हल्की साड़ी अच्छी रहती है। ऐसा कपड़ा चुनें जिसमें आराम से बैठ सकें।"),
+                ("पहली डेट पर क्या पहनें?", "कुछ ऐसा जो आपको पता हो कि आरामदायक है और आप पर जँचता है, जैसे जींस के साथ साफ़-सुथरी कुर्ती, को-ऑर्ड सेट या सादी ड्रेस।"),
+            ],
+        },
+    },
+    {
+        "slug": "holi-white-outfit-guide",
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-white-blockprint-kurta",
+        "links": [("White cotton kurtas", "सफ़ेद कॉटन कुर्ते", "white cotton kurta for women"),
+                  ("Bandhani dupattas", "बंधनी दुपट्टे", "bandhani dupatta for women"),
+                  ("Cotton leggings", "कॉटन लेगिंग्स", "cotton leggings for women")],
+        "related": ["basant-panchami-yellow-outfit-ideas", "republic-day-26-january-outfit-ideas-women", "fabric-guide-cotton-rayon-georgette", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Holi outfit guide: how to wear white for 2027",
+            "label": "Seasonal style",
+            "desc": "What to wear for Holi 2027 (23 March): a white outfit that stays modest when wet, fabrics, footwear, protecting hair and skin, and what to wear to a Holi party.",
+            "card": "A white Holi outfit that stays comfortable and modest, even when soaked.",
+            "intro": [
+                "In 2027, Holi, the day of colours, falls on Tuesday, 23 March, with Holika Dahan on the evening before in most places, according to the calendars we checked. Some regional calendars list the dates a day earlier, so check your local panchang.",
+                "White is the classic Holi outfit because every colour shows up brightly on it. It is a custom, not a rule. If you do wear white, a little planning keeps it comfortable through water, colour and a lot of hugging.",
+            ],
+            "sections": [
+                {"h": "Choose a white that works when wet", "bullets": [
+                    "Thin white cotton can turn see-through when it is wet. Hold the fabric up to the light before you choose it, and wear a slip, a camisole or a light-coloured inner layer underneath.",
+                    "Cotton is the best choice: it is soft, it breathes and it is easy to wash. Avoid silk, net and delicate embroidery.",
+                    "Full or three-quarter sleeves cover more skin, which means less colour to scrub off later.",
+                    "Straight pants, cotton leggings or a churidar are easier than a wide palazzo, which gets heavy when soaked.",
+                    "Pick an old white kurta or an inexpensive one. Strong colours may never wash out fully.",
+                ]},
+                {"h": "Dupatta, hair and accessories", "bullets": [
+                    "A bright bandhani or cotton dupatta looks lovely against white, but tie it across your body or skip it while playing, so nothing trails or tangles.",
+                    "Tie your hair in a braid or a bun, or cover it with a cotton scarf or bandana. Many people oil their hair before playing so colour washes out more easily.",
+                    "Sunglasses help keep dry colour away from your eyes.",
+                    "Leave real gold, silver and precious jewellery at home. Small pieces get lost easily in a crowd.",
+                    "Keep your phone in a zip pouch or a waterproof cover.",
+                ]},
+                {"h": "Footwear and skin", "bullets": [
+                    "Floors get wet and slippery. Wear flip-flops or sport sandals with a good grip, or old sneakers you do not mind ruining.",
+                    "A layer of moisturiser or oil on your face, arms and feet before playing makes colour easier to wash off. Dark nail polish protects nails from staining.",
+                    "Choose colours sold as skin-safe or herbal where you can, and wash off promptly if your skin feels itchy.",
+                ]},
+                {"h": "If you are going to a Holi party, not playing", "paras": [
+                    "For a Holi milan or a family lunch where you will only get a little gulal, you can dress up a little more: a white chikankari kurta with a bright dupatta, a white or pastel saree with a coloured border, or a white kurta with a mirror-work jacket.",
+                    "After playing, wash your Holi clothes separately in cold water, and keep a change of clothes and an old towel ready for the ride home.",
+                ]},
+            ],
+            "faq": [
+                ("Is it compulsory to wear white on Holi?", "No. White is popular because colours show up well on it, but any old cotton outfit in any colour is fine."),
+                ("How do I stop a white kurta from turning see-through?", "Choose thicker cotton, check it against the light, and wear a slip, a camisole or a light-coloured inner layer underneath."),
+                ("Will Holi colours wash out of white clothes?", "Often not completely. Wash them separately in cold water soon after playing, and treat the outfit as your Holi set for next year."),
+            ],
+        },
+        "hi": {
+            "title": "होली आउटफ़िट गाइड: 2027 में सफ़ेद कैसे पहनें",
+            "label": "मौसमी स्टाइल",
+            "desc": "होली 2027 (23 मार्च) पर क्या पहनें: ऐसा सफ़ेद आउटफ़िट जो भीगने पर भी शालीन रहे, कपड़ा, फुटवियर, बाल और त्वचा की हिफ़ाज़त, और होली पार्टी का लुक।",
+            "card": "होली का सफ़ेद आउटफ़िट जो भीगने पर भी आरामदायक और शालीन रहे।",
+            "intro": [
+                "2027 में रंगों का त्योहार होली मंगलवार, 23 मार्च को है, और ज़्यादातर जगहों पर होलिका दहन उससे पहले की शाम को, हमने जो कैलेंडर देखे उनके अनुसार। कुछ इलाक़ों के कैलेंडर में तारीख़ एक दिन पहले बताई गई है, इसलिए अपना स्थानीय पंचांग देख लें।",
+                "सफ़ेद होली का पुराना पसंदीदा आउटफ़िट है, क्योंकि उस पर हर रंग खिलकर दिखता है। ये परंपरा है, नियम नहीं। अगर आप सफ़ेद पहन रही हैं, तो थोड़ी तैयारी से पानी, रंग और ढेर सारे गले मिलने के बीच भी आराम बना रहता है।",
+            ],
+            "sections": [
+                {"h": "ऐसा सफ़ेद चुनें जो भीगने पर भी ठीक रहे", "bullets": [
+                    "पतला सफ़ेद कॉटन भीगने पर पारदर्शी हो सकता है। चुनने से पहले कपड़े को रोशनी के सामने रखकर देखें, और अंदर स्लिप, कैमिसोल या हल्के रंग की इनर लेयर पहनें।",
+                    "कॉटन सबसे अच्छा है: नरम, हवादार और धोने में आसान। सिल्क, नेट और नाज़ुक कढ़ाई से बचें।",
+                    "फुल या तीन-चौथाई आस्तीन ज़्यादा त्वचा ढकती है, यानी बाद में कम रंग रगड़ना पड़ता है।",
+                    "चौड़े पलाज़ो की तुलना में सीधी पैंट, कॉटन लेगिंग्स या चूड़ीदार आसान रहते हैं, क्योंकि भीगा पलाज़ो भारी हो जाता है।",
+                    "पुराना सफ़ेद कुर्ता या सस्ता वाला चुनें। गाढ़े रंग शायद पूरी तरह कभी न छूटें।",
+                ]},
+                {"h": "दुपट्टा, बाल और एक्सेसरी", "bullets": [
+                    "सफ़ेद पर चटक बंधनी या कॉटन दुपट्टा बहुत सुंदर लगता है, पर खेलते समय उसे शरीर पर तिरछा बाँध लें या छोड़ दें, ताकि कुछ लटके या उलझे नहीं।",
+                    "बालों की चोटी या जूड़ा बनाएँ, या कॉटन स्कार्फ़ या बंदाना से ढक लें। कई लोग खेलने से पहले बालों में तेल लगाते हैं ताकि रंग आसानी से छूटे।",
+                    "धूप का चश्मा सूखे रंग को आँखों से दूर रखने में मदद करता है।",
+                    "असली सोना, चाँदी और कीमती गहने घर पर छोड़ें। भीड़ में छोटे पीस आसानी से खो जाते हैं।",
+                    "फ़ोन को ज़िप वाली थैली या वॉटरप्रूफ़ कवर में रखें।",
+                ]},
+                {"h": "फुटवियर और त्वचा", "bullets": [
+                    "फ़र्श गीले और फिसलन भरे हो जाते हैं। अच्छी पकड़ वाली चप्पल या स्पोर्ट सैंडल पहनें, या पुराने जूते जिनके ख़राब होने की परवाह न हो।",
+                    "खेलने से पहले चेहरे, बाँहों और पैरों पर मॉइस्चराइज़र या तेल की परत लगाने से रंग धोना आसान होता है। गहरी नेल पॉलिश नाख़ूनों पर दाग़ लगने से बचाती है।",
+                    "जहाँ हो सके, त्वचा के लिए सुरक्षित या हर्बल बताए गए रंग चुनें, और त्वचा में खुजली लगे तो जल्दी धो लें।",
+                ]},
+                {"h": "अगर होली पार्टी में जा रही हैं, खेलने नहीं", "paras": [
+                    "होली मिलन या पारिवारिक लंच में, जहाँ बस थोड़ा गुलाल लगेगा, आप थोड़ा और सज सकती हैं: चटक दुपट्टे के साथ सफ़ेद चिकनकारी कुर्ता, रंगीन बॉर्डर वाली सफ़ेद या हल्के रंग की साड़ी, या मिरर वर्क जैकेट के साथ सफ़ेद कुर्ता।",
+                    "खेलने के बाद होली के कपड़े अलग से ठंडे पानी में धोएँ, और घर लौटने के लिए एक जोड़ी कपड़े और पुराना तौलिया तैयार रखें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या होली पर सफ़ेद पहनना ज़रूरी है?", "नहीं। सफ़ेद इसलिए लोकप्रिय है क्योंकि उस पर रंग अच्छे दिखते हैं, पर किसी भी रंग का पुराना कॉटन आउटफ़िट ठीक है।"),
+                ("सफ़ेद कुर्ता पारदर्शी होने से कैसे बचाएँ?", "मोटा कॉटन चुनें, रोशनी के सामने रखकर देखें, और अंदर स्लिप, कैमिसोल या हल्के रंग की इनर लेयर पहनें।"),
+                ("क्या होली के रंग सफ़ेद कपड़ों से छूट जाते हैं?", "अक्सर पूरी तरह नहीं। खेलने के जल्दी बाद उन्हें अलग से ठंडे पानी में धोएँ, और उस आउटफ़िट को अगले साल का होली सेट मान लें।"),
             ],
         },
     },
