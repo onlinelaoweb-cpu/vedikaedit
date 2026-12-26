@@ -5,6 +5,8 @@
 #   cat   : kurti | saree | coord | dress | jhumka | bag | jutti | jacket
 #   photo : one of the site's own photos (cat-kurti, cat-saree, cat-dress, cat-coord, cat-jacket,
 #           cat-bag, cat-jhumka, cat-jutti, g-office, g-wedding, g-winter, g-haldi, g-nightwear, ...)
+#           Use a photo ONLY if it shows the same kind of garment in the same colour as the product.
+#           Otherwise set "photo": None: the card shows a plain category tile ("See the real photos on Amazon").
 #   band  : optional soft budget label: budget | mid | premium (never a number; set only if you saw the price)
 #   facts : optional {"en": [...], "hi": [...]} bullet facts read from the product page (fabric, sleeve, care). Only what the page states.
 #   occ   : optional list: wedding | daily | winter (which "Picks" list page it joins)
@@ -18,7 +20,7 @@ COLLECTION = [
         "facts": {"en": ['V-neck kurta with bell sleeves', 'White wide-leg palazzo with a matching border', 'Printed floral kurta, two-piece set'], "hi": ['बेल स्लीव वाला वी-नेक कुर्ता', 'मैचिंग बॉर्डर वाला सफ़ेद वाइड-लेग पलाज़ो', 'प्रिंटेड फ्लोरल कुर्ता, दो-पीस सेट']},
         "occ": ['daily'],
         "cat": "coord",   # kurti saree coord dress jhumka bag jutti jacket
-        "photo": "p-pinkpaisley",
+        "photo": None,
         "en": {"tag": "Co-ord set", "name": "Blue floral print kurta with white wide-leg palazzo set",
                "note": "A V-neck kurta with bell sleeves and a matching border palazzo. Light and easy to style."},
         "hi": {"tag": "को-ऑर्ड सेट", "name": "नीला फ्लोरल प्रिंट कुर्ता और सफ़ेद वाइड-लेग पलाज़ो सेट",
@@ -42,7 +44,7 @@ COLLECTION = [
         "facts": {"en": ['Cotton silk blend', 'Pista green skirt with contrast dupatta', 'Zari border and weave', 'Unstitched blouse piece, free size'], "hi": ['कॉटन सिल्क ब्लेंड', 'पिस्ता ग्रीन लहंगा, कंट्रास्ट दुपट्टा', 'ज़री बॉर्डर और वीव', 'अनस्टिच्ड ब्लाउज़ पीस, फ्री साइज़']},
         "occ": ['wedding'],
         "cat": "saree",
-        "photo": "p-redlehenga",
+        "photo": None,
         "en": {"tag": "Lehenga", "name": "Cotton silk blend lehenga choli dupatta set with zari weave",
                "note": "A lehenga set in a pista green skirt with a contrast dupatta and zari border. Comes with an unstitched blouse piece, free size."},
         "hi": {"tag": "लहंगा", "name": "ज़री वीव वाला कॉटन सिल्क ब्लेंड लहंगा चोली दुपट्टा सेट",
@@ -64,7 +66,7 @@ COLLECTION = [
         "facts": {"en": ['Pack of 3 short kurtis', 'Printed cotton blend', 'Round neck, three-quarter sleeves'], "hi": ['3 शॉर्ट कुर्ती का पैक', 'प्रिंटेड कॉटन ब्लेंड', 'राउंड नेक, थ्री-फोर्थ स्लीव']},
         "occ": ['daily'],
         "cat": "kurti",
-        "photo": "g-redkurti",
+        "photo": None,
         "en": {"tag": "Kurti combo", "name": "Pinkmint printed cotton blend short kurtis, pack of 3",
                "note": "Round neck and three-quarter sleeves, an easy set for daily, college and office wear."},
         "hi": {"tag": "कुर्ती कॉम्बो", "name": "पिंकमिंट प्रिंटेड कॉटन ब्लेंड शॉर्ट कुर्ती, 3 का पैक",
@@ -90,7 +92,7 @@ COLLECTION = [
         "facts": {"en": ['Viscose blend fabric', 'Bell sleeves, round neck with slit', 'Embroidered, straight fit', 'Dry clean only'], "hi": ['विस्कोस ब्लेंड कपड़ा', 'बेल स्लीव, स्लिट वाला राउंड नेक', 'एम्ब्रॉयडरी, स्ट्रेट फिट', 'सिर्फ़ ड्राई क्लीन']},
         "band": "budget",
         "cat": "kurti",
-        "photo": "p-pinkkurta",
+        "photo": None,
         "en": {"tag": "Salwar suit", "name": "Anni Designer sky blue embroidered kurta, farshi salwar and dupatta set",
                "note": "A viscose blend three-piece set with bell sleeves and a round neck with slit. Light embroidery that works for office, parties and weddings."},
         "hi": {"tag": "सलवार सूट", "name": "अन्नी डिज़ाइनर स्काई ब्लू एम्ब्रॉयडरी कुर्ता, फर्शी सलवार और दुपट्टा सेट",
@@ -103,7 +105,7 @@ COLLECTION = [
         "facts": {"en": ['Cotton blend, printed', 'Knee-length kurta, V neck, three-quarter sleeves', 'Sold with palazzo; check on Amazon exactly what is included'], "hi": ['कॉटन ब्लेंड, प्रिंटेड', 'घुटनों तक का कुर्ता, वी नेक, थ्री-फोर्थ स्लीव', 'पलाज़ो के साथ; क्या-क्या शामिल है, यह अमेज़न पर देख लें']},
         "band": "budget",
         "cat": "kurti",
-        "photo": "p-floralshirt",
+        "photo": "u-mint-kurta-set",
         "en": {"tag": "Kurta set", "name": "Meera Fab green printed cotton blend straight kurta with palazzo and dupatta",
                "note": "A knee-length kurta with a V neck and three-quarter sleeves, paired with palazzo and a dupatta. Easy for daily, office and festive wear."},
         "hi": {"tag": "कुर्ता सेट", "name": "मीरा फैब ग्रीन प्रिंटेड कॉटन ब्लेंड स्ट्रेट कुर्ता, पलाज़ो और दुपट्टा",
@@ -115,7 +117,7 @@ COLLECTION = [
         "facts": {"en": ['Short kurti / tunic top with Kashmiri-style embroidery', 'V neck, three-quarter sleeves', 'Floral design, styled to wear with jeans'], "hi": ['कश्मीरी स्टाइल कढ़ाई वाली शॉर्ट कुर्ती / ट्यूनिक टॉप', 'वी नेक, थ्री-फोर्थ स्लीव', 'फ्लोरल डिज़ाइन, जींस के साथ पहनने के लिए']},
         "band": "budget",
         "cat": "kurti",
-        "photo": "hero2",
+        "photo": None,
         "en": {"tag": "Short kurti", "name": "LIBOZA embroidered Kashmiri tunic top, V-neck short kurti",
                "note": "A short kurti with floral embroidery, a V neck and three-quarter sleeves. Easy to wear with jeans for daily, college or casual outings."},
         "hi": {"tag": "शॉर्ट कुर्ती", "name": "लिबोज़ा एम्ब्रॉयडरी कश्मीरी ट्यूनिक टॉप, वी-नेक शॉर्ट कुर्ती",
@@ -127,7 +129,7 @@ COLLECTION = [
         "facts": {"en": ['Woollen, embroidered winter set', 'Two pieces: kurta and palazzo', 'Full sleeves, regular fit', 'Side pockets in the palazzo'], "hi": ['ऊनी, कढ़ाई वाला विंटर सेट', 'दो पीस: कुर्ता और पलाज़ो', 'फुल स्लीव, रेगुलर फिट', 'पलाज़ो में साइड पॉकेट']},
         "band": "mid",
         "cat": "coord",
-        "photo": "cat-kurti",
+        "photo": None,
         "en": {"tag": "Winter set", "name": "Rosary woollen embroidered winter kurta palazzo set",
                "note": "A two-piece woollen set with a full-sleeve embroidered kurta and palazzo with side pockets. For cold days at work, home or family visits."},
         "hi": {"tag": "विंटर सेट", "name": "रोज़री ऊनी एम्ब्रॉयडरी विंटर कुर्ता पलाज़ो सेट",

@@ -48,6 +48,8 @@ from photo_desc import PHOTO_DESC, photo_alt
 
 
 def og_for(name):
+    if not name:
+        return None  # product without a matching photo: site-wide og-image.png
     """1200x630 share image (og:image) made from one of our photos; returns its path, e.g. photos/og/hero1.jpg.
     Portrait photos are shown whole on a blurred copy of themselves, so the outfit is not cut off.
     The file is kept in assets/photos/og/ and only made again when the photo is newer than it."""
@@ -495,6 +497,16 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
 """ + GUIDE_CARD_CSS + PHOTO_CSS + PICK_CSS + LANG_CSS + HI_CSS + HI_GUIDE_CSS
 
 READ_CSS = """
+  /* product cards: buttons line up at the bottom, long titles clamped (Dec 26 review) */
+  .ccard .cbody .clink { margin-top: auto; }
+  .cbody h2, .cbody h3 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+  .inline-pick .cbody h2, .inline-pick .cbody h3 { -webkit-line-clamp: unset; line-clamp: unset; display: block; }
+  .cph { position: relative; aspect-ratio: 4 / 5; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+    padding: 22px; text-align: center; color: var(--hero-fg); background: radial-gradient(circle at 30% 18%, rgba(201,162,77,.28), transparent 62%), var(--hero-bg); }
+  .cph::before { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(201,162,77,.6); border-radius: 4px; pointer-events: none; }
+  .cph-tag { font-family: var(--font-display); font-size: clamp(1.25rem, 4.6vw, 1.75rem); line-height: 1.2; color: var(--gold); }
+  .cph-note { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; opacity: .9; }
+  .pdp .cph { border-radius: 6px; }
   /* readability: bigger body text and small print (audit Dec 2026) */
   body { font-size: 18px; }
   .note-small, .pdp-note { font-size: 0.95rem; }
@@ -753,6 +765,9 @@ def wa_mini(lang, where, dark=False):
     return (f'<div class="wa-mini{" wa-dark" if dark else ""}"><span class="wa-mini-t">{esc(t["mini"])}</span>{_wa_btn(lang, where)}</div>')
 
 
+HOW_PICK = {"en": "How we pick", "hi": "हम कैसे चुनते हैं"}
+
+
 def footer(lang):
     u = UI[lang]
     return f"""<footer class="band-foot">
@@ -760,7 +775,7 @@ def footer(lang):
     <span class="foot-brand">The Vedika <i>Edit</i></span>
     <p>{esc(u['foot_assoc'])}</p>
     <p>{esc(u['foot_disc'])}</p>
-    <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a> &middot; <a href="{WA_CHANNEL}" target="_blank" rel="noopener">{esc(WA_TXT[lang]['foot'])}</a></p>
+    <p>{COLL_FOOT(lang)}{BLOG_FOOT(lang)}<a href="{fname(lang, 'about')}">{esc(u['about'])}</a> &middot; <a href="{fname(lang, 'about')}#how-we-pick">{HOW_PICK[lang]}</a> &middot; <a href="{fname(lang, 'privacy')}">{esc(u['privacy'])}</a> &middot; <a href="{fname(lang, 'contact')}">{esc(u['contact_h'])}</a> &middot; <a href="{WA_CHANNEL}" target="_blank" rel="noopener">{esc(WA_TXT[lang]['foot'])}</a></p>
     <p data-contact data-label="{escq(u['contact_label'])}" hidden></p>
     <p class="foot-photo">{FOOT_PHOTO_NOTE[lang]}</p>
     <p>&copy; {TODAY[:4]} The Vedika Edit</p>
@@ -991,6 +1006,20 @@ def _coll_href(url):
     return url
 
 
+PH_NOTE = {"en": "See the real photos on Amazon", "hi": "असली फ़ोटो Amazon पर देखें"}
+PH_ALT = {"en": "No photo shown for this pick. See the real product photos on Amazon.",
+          "hi": "इस पिक की फ़ोटो यहाँ नहीं है। प्रोडक्ट की असली फ़ोटो Amazon पर देखें।"}
+
+
+def product_visual(p, lang, eager=False):
+    """Card / product-page picture. A product gets a stock photo only when the photo shows the same kind of
+    garment in the same colour; otherwise "photo": None and a plain category tile (never a different product)."""
+    if p.get("photo"):
+        return photo_img(p["photo"], p[lang]["name"], eager=eager, lang=lang)
+    return (f'<div class="cph" role="img" aria-label="{escq(PH_ALT[lang])}"><span class="cph-tag">{esc(p[lang]["tag"])}</span>'
+            f'<span class="cph-note">{esc(PH_NOTE[lang])}</span></div>')
+
+
 BAND_TXT = {"budget": ("Budget-friendly", "बजट में"), "mid": ("Mid-range", "मिड-रेंज"), "premium": ("Premium", "प्रीमियम")}
 
 
@@ -1004,7 +1033,7 @@ def pcard(p, lang, where, h="h3", note=True):
     why_html = f'<p class="cwhy">{esc(COLL_TXT[lang]["why"])}: {esc(why)}</p>' if why else ""
     note_html = f'<p>{esc(t["note"])}</p>' if note else ""
     band = f' data-band="{p["band"]}"' if p.get("band") else ""
-    return (f'<article class="ccard" data-cat="{p["cat"]}"{band}>{photo_img(p["photo"], t["name"], lang=lang)}'
+    return (f'<article class="ccard" data-cat="{p["cat"]}"{band}>{product_visual(p, lang)}'
             f'<div class="cbody"><span class="ctag">{esc(t["tag"])}</span><{h}>{esc(t["name"])}</{h}>{note_html}{why_html}'
             f'<a class="clink" href="{fname(lang, "product", asin.lower())}">{esc(COLL_TXT[lang]["details"])} &rarr;</a>'
             f'<a class="cbtn" data-pick="{asin}" data-where="{where}" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(COLL_TXT[lang]["btn"])} &rarr;</a></div></article>')
@@ -1066,11 +1095,11 @@ def product_page(p, lang):
         more += f'<section><h2>{esc(c["arts_h"])}</h2><div class="guides">' + "".join(article_card(lang, x) for x in arts) + "</div></section>"
     more += budget_section(lang, BS.CAT_DEFAULT.get(p["cat"], []), "product-budget")
     body = (journal_band(lang, "product", asin.lower(), crumbs, t["tag"], t["name"])
-            + f'\n<main class="inner"><div class="pdp"><div>{photo_img(p["photo"], t["name"], eager=True, lang=lang)}<p class="pdp-note">{PDP_PHOTO_NOTE[lang]}</p></div><div>'
+            + f'\n<main class="inner"><div class="pdp"><div>{product_visual(p, lang, eager=True)}{('<p class="pdp-note">' + PDP_PHOTO_NOTE[lang] + '</p>') if p.get("photo") else ""}</div><div>'
             f'<p>{esc(t["note"])}</p>{why_html}{facts_html}'
             f'{faq_html}<h2>{esc(c["before_h"])}</h2><p>{esc(c["before"])}</p>'
             f'<p><a class="cbtn" data-pick="{asin}" data-where="product" data-cat="{p["cat"]}" href="{escq(_coll_href(p["url"]))}" target="_blank" rel="noopener noreferrer sponsored nofollow">{esc(c["btn"])} &rarr;</a></p>'
-            f'{share_row(lang, fname(lang, "product", asin.lower()), t["name"], p["photo"])}'
+            f'{share_row(lang, fname(lang, "product", asin.lower()), t["name"], p.get("photo") or "hero1")}'
             f'{lists_html}<p class="note-small">{esc(c["note"])}</p></div></div>{more}'
             f'<p><a class="clink" href="{fname(lang, "collection")}">&larr; {esc(c["back"])}</a></p></main>\n' + footer(lang))
     title = (c["ptitle"] % t["name"])
@@ -1098,12 +1127,12 @@ def list_page(L, lang):
             + f'<div class="cgrid">{cards}</div>'
             + f'<article class="article"><section><h2>{esc(c["tips_h"])}</h2>{tips}</section></article>'
             + arts_html
-            + share_row(lang, fname(lang, "list", L["slug"]), t["h1"], items[0]["photo"] if items else "hero1")
+            + share_row(lang, fname(lang, "list", L["slug"]), t["h1"], (items[0].get("photo") or "hero1") if items else "hero1")
             + f'<p class="note-small">{esc(c["note"])}</p><p><a class="clink" href="{fname(lang, "collection")}">&larr; {esc(c["back"])}</a></p></main>\n' + footer(lang))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t["h1"], "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": p[lang]["name"], "url": f"{SITE_URL}/{fname(lang, 'product', re.search(r'/dp/([A-Z0-9]{10})', p['url']).group(1).lower())}"} for i, p in enumerate(items)]}
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-    return document(lang, t["title"], t["desc"], body, extra, "list", L["slug"], og_img=og_for(items[0]["photo"]) if items else None)
+    return document(lang, t["title"], t["desc"], body, extra, "list", L["slug"], og_img=og_for(items[0].get("photo")) if items else None)
 
 
 GIFT_SLUG = "gift-ideas-for-women-under-500-1000-2000"
@@ -1125,7 +1154,7 @@ def collection_page(lang):
     cards = ""
     for p in COLLECTION:
         assert p["cat"] in CAT_SLUGS, p["cat"]
-        assert os.path.exists(os.path.join(HERE, "assets", "photos", p["photo"] + ".webp")), p["photo"]
+        assert not p.get("photo") or os.path.exists(os.path.join(HERE, "assets", "photos", p["photo"] + ".webp")), p["photo"]
         cards += pcard(p, lang, "collection", h="h2")
     counts = {s: sum(1 for p in COLLECTION if p["cat"] == s) for s in CAT_SLUGS}
     chips = f'<a class="chip" href="#all" data-f="all">{esc(c["all"])}</a>' + "".join(
@@ -1271,7 +1300,7 @@ def article_page(a, lang):
     _look = look_section(lang, SL.ARTICLE_LOOKS.get(a["slug"], []), "look-" + a["slug"][:30])
     if _look:
         parts.append(_look)
-    picks = [] if a.get("family") else [p for p in COLLECTION if p["cat"] == a["cat"]][:3]  # women's picks do not fit Family articles
+    picks = [] if a.get("family") else sorted([p for p in COLLECTION if p["cat"] == a["cat"]], key=lambda p: not p.get("photo"))[:3]  # women's picks do not fit Family articles
     if picks:
         cards = "".join(pcard(p, lang, "article-" + a["slug"][:30]) for p in picks)
         if len(parts) >= 3:
@@ -1351,7 +1380,7 @@ def blog_page(lang):
 
 def simple_page(lang, kind, data, label, contact=False):
     u = UI[lang]
-    secs = "".join(f"<section><h2>{esc(h)}</h2><p>{esc(p)}</p></section>" for h, p in data["paras"])
+    secs = "".join(f'<section{(chr(32) + "id=" + chr(34) + x[2] + chr(34)) if len(x) > 2 else ""}><h2>{esc(x[0])}</h2><p>{esc(x[1])}</p></section>' for x in data["paras"])
     if contact:
         secs += (f'<section><h2>{esc(u["contact_h"])}</h2><p data-contact data-label="{escq(u["contact_label"])}" hidden></p>'
                  f'<p class="note-small">{esc(u["contact_note"])}</p></section>')
