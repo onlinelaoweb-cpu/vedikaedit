@@ -3617,4 +3617,190 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "kurta-kurti-history-ancient-to-modern",
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-navy-floral-kurta",
+        "photo_note": "illustrative",
+        "links": [("Kurtis for women", "महिलाओं की कुर्ती", "kurti for women"),
+                  ("Kurta sets with bottoms", "बॉटम के साथ कुर्ता सेट", "kurta set for women"),
+                  ("Straight cut kurtis", "स्ट्रेट कट कुर्ती", "straight kurti for women")],
+        "related": ["salwar-kameez-history-ancient-to-modern", "kurti-neckline-sleeve-guide", "plain-kurta-set-four-ways", "fabric-guide-cotton-rayon-georgette"],
+        "en": {
+            "title": "History of the kurta and kurti: from Central Asian tunics to everyday wear",
+            "label": "Fashion history",
+            "desc": "Where the kurta comes from, how the Mughal court shaped it, what Lucknowi, Bhopali and kalidar mean, how the short kurti arrived, and what to check when you buy one.",
+            "card": "Kurta and kurti history, plainly told, with tips on cut, length and fabric.",
+            "intro": [
+                "The kurta is in almost every Indian wardrobe, and the kurti is probably the most searched piece of clothing on this site. Its history is long, but historians do not agree on every date, so we only write what our sources agree on.",
+                "We read an encyclopaedia entry (Wikipedia), a long feature on Homegrown and an article on IMP (a museum-style textile resource). Where they differ, we say so.",
+            ],
+            "sections": [
+                {"h": "Where it comes from", "paras": [
+                    "The English word comes from Urdu and Persian, where kurta means a tunic or a long loose shirt. Wikipedia traces the garment to the tunics worn by nomadic people of Central Asia in the late-ancient or early-medieval period. IMP likewise says it was probably inspired by a Central Asian tunic.",
+                    "The sources differ on how it reached India. Wikipedia and Homegrown point to stitched clothing arriving from Central Asia and Persia over many centuries, with a big wave after the late 12th century. IMP stresses the Mughals. Both ideas can be true: stitched tunics came in stages, and the Mughal court made them fashionable.",
+                ]},
+                {"h": "The Mughal court and the kurta-pyjama", "paras": [
+                    "Homegrown says kurta and pyjama became royal attire and that many variations were created in the Mughal period, with different bottoms such as churidar, salwar and gharara. Wikipedia says the Mughal court set the model for a refined, decorative urban costume that included the kurta, pyjama and salwar.",
+                    "IMP adds that by the 18th century the kurta had become a garment worn on its own, and describes a style that was fitted on top and flared below the waist with gored panels and side slits.",
+                ]},
+                {"h": "Regional kurtas you will still see", "bullets": [
+                    "Lucknowi: Today the name usually means a straight kurta with chikan embroidery, which is a speciality of Lucknow.",
+                    "Kalidar: A kurta made of many panels, which gives a flare. It is worn by both men and women.",
+                    "Bhopali: Known for pleats and a flowing, skirt-like fall. Our sources disagree on the exact length and pleat position, so go by the product photo rather than the name.",
+                    "Hyderabadi: Wikipedia describes a short, traditionally white top with a keyhole neck.",
+                    "Straight-cut: The plain, simple kurta. In Bangladesh, West Bengal and Assam it is called a panjabi.",
+                ]},
+                {"h": "How the kurti arrived", "paras": [
+                    "Wikipedia says that in modern usage a short kurta for women is called a kurti, and that it was reinvented for women who had begun to wear jeans and trousers, with a version that covers the hips. IMP describes the kurti as much shorter than the kurta, often ending just below the waist. The sources give no exact year, and the older meaning of the word kurti also differs between them, so we do not give a date.",
+                    "What they agree on is the result: kurtas and kurtis are now worn by men and women, in cotton, silk, linen and rayon, with churidars, salwars, palazzos, jeans or leggings.",
+                ]},
+                {"h": "What this means when you buy one", "bullets": [
+                    "Length: A short kurti works with jeans, leggings and trousers. A knee-length or longer kurta needs a straight or churidar bottom to look balanced.",
+                    "Cut: Straight cuts are easy for daily wear. Kalidar and flared cuts give movement but need more fabric, so check that the hem does not feel heavy.",
+                    "Fabric: Cotton is easy in summer and for daily use. In winter look for a warmer blend or layer a jacket. Our fabric guide explains the common choices.",
+                    "Embroidery: Chikan and other fine work look best on soft fabric. Hand-wash gently and dry in shade.",
+                    "Fit: Check the shoulder and bust measurements on the size chart, since the kurti is a straight shape and a tight shoulder shows quickly.",
+                ]},
+            ],
+            "faq": [
+                ("What is the difference between a kurta and a kurti?", "In modern use a kurti is the shorter, usually women's version, often ending near the hip or knee. A kurta is longer, and is worn by men and women. Brands use the words loosely, so check the length in the size chart."),
+                ("What does kalidar mean?", "It means a kurta made of several panels sewn together, which makes the lower part flare. Check the product photo for how much flare you get."),
+                ("Which bottom goes best with a kurti?", "Leggings, churidar or straight pants suit most kurtis. Jeans work with shorter ones. A very flared kurta looks neat with a slim bottom."),
+            ],
+        },
+        "hi": {
+            "title": "कुर्ता और कुर्ती का इतिहास: मध्य एशिया के ट्यूनिक से रोज़ के पहनावे तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "कुर्ता कहाँ से आया, मुग़ल दरबार ने उसे कैसे गढ़ा, लखनवी, भोपाली और कलीदार का मतलब, छोटी कुर्ती कैसे आई, और खरीदते समय क्या देखें।",
+            "card": "कुर्ता और कुर्ती का इतिहास सरल भाषा में, कट, लंबाई और कपड़े की टिप्स के साथ।",
+            "intro": [
+                "कुर्ता लगभग हर भारतीय अलमारी में मिलता है, और कुर्ती शायद इस साइट पर सबसे ज़्यादा खोजा जाने वाला कपड़ा है। इसका इतिहास लंबा है, पर इतिहासकार हर तारीख़ पर एकमत नहीं हैं, इसलिए हम वही लिखते हैं जिस पर हमारे स्रोत सहमत हैं।",
+                "हमने एक एनसाइक्लोपीडिया प्रविष्टि (विकिपीडिया), Homegrown का एक लंबा लेख और IMP का एक लेख (टेक्सटाइल पर म्यूज़ियम जैसा संसाधन) पढ़ा। जहाँ वो अलग बात कहते हैं, वहाँ हमने ये साफ़ लिखा है।",
+            ],
+            "sections": [
+                {"h": "ये कहाँ से आया", "paras": [
+                    "अंग्रेज़ी का शब्द उर्दू और फ़ारसी से आया है, जहाँ कुर्ता यानी ट्यूनिक या लंबी ढीली कमीज़। विकिपीडिया इसकी जड़ें मध्य एशिया के घुमंतू लोगों के ट्यूनिक में बताता है, जो देर-प्राचीन या शुरुआती-मध्यकालीन दौर के थे। IMP भी कहता है कि ये शायद मध्य एशिया के किसी ट्यूनिक से प्रेरित है।",
+                    "भारत कैसे पहुँचा, इस पर स्रोत अलग हैं। विकिपीडिया और Homegrown कहते हैं कि सिले हुए कपड़े सदियों में मध्य एशिया और फ़ारस से आए, और 12वीं सदी के आख़िर के बाद बड़ी लहर आई। IMP मुग़लों पर ज़ोर देता है। दोनों बातें सही हो सकती हैं: सिले हुए ट्यूनिक चरणों में आए, और मुग़ल दरबार ने उन्हें फ़ैशन बनाया।",
+                ]},
+                {"h": "मुग़ल दरबार और कुर्ता-पायजामा", "paras": [
+                    "Homegrown के अनुसार कुर्ता-पायजामा शाही पोशाक बना और मुग़ल दौर में इसके कई रूप बने, अलग-अलग बॉटम के साथ जैसे चूड़ीदार, सलवार और ग़रारा। विकिपीडिया कहता है कि मुग़ल दरबार ने सुसंस्कृत, सजावटी शहरी पोशाक का नमूना तय किया, जिसमें कुर्ता, पायजामा और सलवार शामिल थे।",
+                    "IMP जोड़ता है कि 18वीं सदी तक कुर्ता अकेले पहनी जाने वाली पोशाक बन चुका था, और वो ऊपर से फिटेड तथा कमर के नीचे कलियों और साइड स्लिट के साथ फैला हुआ होता था।",
+                ]},
+                {"h": "क्षेत्रीय कुर्ते जो आज भी दिखते हैं", "bullets": [
+                    "लखनवी: आज इसका मतलब आम तौर पर चिकनकारी वाला सीधा कुर्ता है, और चिकन लखनऊ की ख़ासियत है।",
+                    "कलीदार: कई कलियों (पैनल) से बना कुर्ता, जिससे घेर बनता है। इसे पुरुष और महिलाएँ दोनों पहनते हैं।",
+                    "भोपाली: प्लीट्स और बहते, स्कर्ट जैसे गिराव के लिए जाना जाता है। लंबाई और प्लीट्स की जगह पर हमारे स्रोत अलग हैं, इसलिए नाम से ज़्यादा प्रोडक्ट की फ़ोटो देखें।",
+                    "हैदराबादी: विकिपीडिया इसे छोटा, पारंपरिक रूप से सफ़ेद टॉप बताता है जिसमें की-होल नेक होती है।",
+                    "स्ट्रेट कट: सादा, सीधा कुर्ता। बांग्लादेश, पश्चिम बंगाल और असम में इसे पंजाबी कहते हैं।",
+                ]},
+                {"h": "कुर्ती कैसे आई", "paras": [
+                    "विकिपीडिया के अनुसार आज के चलन में महिलाओं का छोटा कुर्ता कुर्ती कहलाता है, और उन महिलाओं के लिए नए सिरे से बना जो जींस और ट्राउज़र पहनने लगी थीं, ऐसा रूप जो हिप्स को ढके। IMP कुर्ती को कुर्ते से काफ़ी छोटा बताता है, जो अक्सर कमर के ठीक नीचे ख़त्म होती है। स्रोत कोई सटीक साल नहीं देते, और \"कुर्ती\" शब्द का पुराना मतलब भी उनमें अलग है, इसलिए हम कोई तारीख़ नहीं लिख रहे।",
+                    "जिस पर वो सहमत हैं वो नतीजा है: कुर्ता और कुर्ती आज पुरुष और महिलाएँ दोनों पहनते हैं, कॉटन, सिल्क, लिनन और रेयॉन में, चूड़ीदार, सलवार, पलाज़ो, जींस या लेगिंग के साथ।",
+                ]},
+                {"h": "खरीदते समय इसका मतलब", "bullets": [
+                    "लंबाई: छोटी कुर्ती जींस, लेगिंग और ट्राउज़र के साथ जँचती है। घुटने तक या उससे लंबे कुर्ते के साथ सीधा या चूड़ीदार बॉटम बैलेंस देता है।",
+                    "कट: स्ट्रेट कट रोज़ के लिए आसान हैं। कलीदार और घेरदार कट में मूवमेंट मिलता है पर कपड़ा ज़्यादा लगता है, इसलिए देखें कि हेम भारी न लगे।",
+                    "कपड़ा: गर्मी और रोज़ के लिए कॉटन आसान है। सर्दी में गर्म ब्लेंड देखें या ऊपर जैकेट पहनें। हमारी फ़ैब्रिक गाइड में आम विकल्प समझाए हैं।",
+                    "कढ़ाई: चिकन और बारीक काम नरम कपड़े पर अच्छा लगता है। हल्के हाथ से धोएँ और छाँव में सुखाएँ।",
+                    "फिटिंग: साइज़ चार्ट में कंधे और बस्ट का नाप देखें, क्योंकि कुर्ती सीधी शेप की होती है और तंग कंधा तुरंत दिखता है।",
+                ]},
+            ],
+            "faq": [
+                ("कुर्ता और कुर्ती में क्या फ़र्क़ है?", "आज के चलन में कुर्ती छोटा, आम तौर पर महिलाओं का रूप है, जो हिप या घुटने के पास ख़त्म होता है। कुर्ता लंबा होता है और पुरुष-महिला दोनों पहनते हैं। ब्रांड ये शब्द ढीले ढंग से इस्तेमाल करते हैं, इसलिए साइज़ चार्ट में लंबाई देखें।"),
+                ("कलीदार का मतलब क्या है?", "यानी कई पैनल जोड़कर बना कुर्ता, जिससे नीचे का हिस्सा फैलता है। कितना घेर मिलेगा, ये प्रोडक्ट की फ़ोटो में देखें।"),
+                ("कुर्ती के साथ कौन-सा बॉटम सबसे अच्छा लगता है?", "ज़्यादातर कुर्तियों के साथ लेगिंग, चूड़ीदार या स्ट्रेट पैंट जँचते हैं। छोटी कुर्ती के साथ जींस चलती है। बहुत घेरदार कुर्ती के साथ स्लिम बॉटम साफ़-सुथरा लगता है।"),
+            ],
+        },
+    },
+    {
+        "slug": "get-the-look-jab-we-met-geet-patiala-kurti",
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-pink-kurta-set",
+        "photo_note": "illustrative",
+        "links": [("Patiala salwar suits", "पटियाला सलवार सूट", "patiala salwar suit for women"),
+                  ("Juttis for women", "महिलाओं की जुत्ती", "jutti for women"),
+                  ("Printed scarves and stoles", "प्रिंटेड स्कार्फ़ और स्टोल", "printed scarf for women")],
+        "related": ["kurta-kurti-history-ancient-to-modern", "salwar-kameez-history-ancient-to-modern", "jutti-size-fit-break-in", "colour-combinations-kurta-dupatta-jewellery"],
+        "en": {
+            "title": "Get the look: the Jab We Met Geet style, patiala and short kurti, on a budget",
+            "label": "Get the look",
+            "desc": "Recreate the bright patiala and short kurti look from Jab We Met on a budget: colours, juttis, a scarf, a backpack and easy styling for winter.",
+            "card": "Bright patiala, short kurti, jutti and a scarf: the Geet look in simple steps.",
+            "intro": [
+                "Jab We Met came out in 2007, and fashion writers still bring up the character Geet's wardrobe. ELLE India credits designer Manish Malhotra for the patiala salwars and short kurtas, and a SheThePeople column describes bright colours, a colourful scarf, juttis and a backpack.",
+                "This is not about copying a costume piece by piece. It is about the idea: a bright patiala, a short kurti and easy accessories you can wear to college, a trip or a casual family event.",
+            ],
+            "sections": [
+                {"h": "What makes the look", "bullets": [
+                    "Patiala salwar: The wide, pleated bottom is the centre of the look. It gives movement and is comfortable for walking and travel.",
+                    "Short kurti: Hip-length or a little longer, in a plain or lightly printed fabric, so the patiala stays the hero.",
+                    "Bright colour: The column describes electric pink, yellow and blue. Pick one bold colour for the bottom and keep the top simpler or in white.",
+                    "Juttis and a scarf: Flat juttis for comfort and a colourful scarf or dupatta around the neck.",
+                    "A backpack: Easy for college or travel days, and it keeps the look casual.",
+                ]},
+                {"h": "How to put it together", "bullets": [
+                    "Choose one bright patiala and a plain or small-print short kurti in white, cream or a soft shade that does not fight the colour.",
+                    "Keep the scarf in a second colour that appears in the kurti print, or pick a neutral one.",
+                    "Wear flat juttis. Read our jutti size and break-in guide first so your feet stay comfortable.",
+                    "Keep jewellery small: studs or small jhumkas, and a thin bangle or two.",
+                    "Fold the dupatta or scarf neatly rather than letting it trail, since patiala pleats and long travel days do not mix well with loose ends.",
+                ]},
+                {"h": "Making it work in winter", "paras": [
+                    "The original look is bright and light, so for cold days add a plain cardigan, a denim or quilted jacket, or a shrug in a neutral colour over the kurti. A thin thermal underneath keeps you warm without adding bulk to the patiala, which already has a lot of fabric.",
+                    "Keep the layers in neutral shades such as grey, black, beige or white, so the bright patiala still stands out.",
+                ]},
+                {"h": "A simple shopping list", "bullets": [
+                    "One patiala salwar in a bold colour, with a matching or contrast dupatta if you like.",
+                    "One plain or lightly printed short kurti in a neutral shade.",
+                    "A pair of flat juttis and a printed scarf.",
+                    "A neutral cardigan or jacket for winter, and a small backpack.",
+                ]},
+            ],
+            "faq": [
+                ("Which kurti length goes best with a patiala?", "A short or hip-length kurti works well because the patiala already has volume. A very long kurta with a patiala can look heavy unless it is straight and light."),
+                ("Can I wear this look in winter?", "Yes. Add a plain jacket or cardigan in a neutral shade, wear a thin thermal underneath and keep the patiala as the one bright piece."),
+                ("Is a patiala comfortable for travel?", "Usually yes, because it is loose and easy to walk in. Pick a soft fabric such as cotton or a cotton blend and check that the waist is comfortable for long hours."),
+            ],
+        },
+        "hi": {
+            "title": "गेट द लुक: जब वी मेट की गीत वाला स्टाइल, पटियाला और छोटी कुर्ती, कम बजट में",
+            "label": "गेट द लुक",
+            "desc": "जब वी मेट वाला चटक पटियाला और छोटी कुर्ती का लुक कम बजट में बनाएँ: रंग, जुत्ती, स्कार्फ़, बैकपैक और सर्दी के लिए आसान स्टाइलिंग।",
+            "card": "चटक पटियाला, छोटी कुर्ती, जुत्ती और स्कार्फ़: गीत वाला लुक आसान स्टेप्स में।",
+            "intro": [
+                "जब वी मेट 2007 में आई थी, और फ़ैशन लेखक आज भी किरदार गीत की वार्डरोब का ज़िक्र करते हैं। ELLE इंडिया पटियाला सलवार और छोटे कुर्तों का श्रेय डिज़ाइनर मनीष मल्होत्रा को देता है, और SheThePeople के एक कॉलम में चटक रंग, रंगीन स्कार्फ़, जुत्ती और बैकपैक का ज़िक्र है।",
+                "बात हर पीस की हूबहू नक़ल की नहीं है। बात उस आइडिया की है: चटक पटियाला, छोटी कुर्ती और आसान एक्सेसरीज़, जो आप कॉलेज, ट्रिप या कैज़ुअल पारिवारिक मौक़े पर पहन सकें।",
+            ],
+            "sections": [
+                {"h": "लुक किससे बनता है", "bullets": [
+                    "पटियाला सलवार: चौड़ा, प्लीट्स वाला बॉटम लुक का केंद्र है। इसमें मूवमेंट मिलता है और चलने-घूमने में आराम रहता है।",
+                    "छोटी कुर्ती: हिप तक या थोड़ी लंबी, सादे या हल्के प्रिंट के कपड़े में, ताकि पटियाला ही हीरो रहे।",
+                    "चटक रंग: कॉलम में इलेक्ट्रिक पिंक, पीले और नीले रंग का ज़िक्र है। बॉटम के लिए एक गहरा चटक रंग चुनें और ऊपर का हिस्सा सादा या सफ़ेद रखें।",
+                    "जुत्ती और स्कार्फ़: आराम के लिए फ़्लैट जुत्ती और गले में रंगीन स्कार्फ़ या दुपट्टा।",
+                    "बैकपैक: कॉलेज या सफ़र के दिनों के लिए आसान, और लुक को कैज़ुअल रखता है।",
+                ]},
+                {"h": "इसे कैसे बनाएँ", "bullets": [
+                    "एक चटक पटियाला चुनें और उसके साथ सफ़ेद, क्रीम या हल्के शेड की सादी या छोटे प्रिंट वाली छोटी कुर्ती, जो रंग से टकराए नहीं।",
+                    "स्कार्फ़ दूसरे रंग का रखें जो कुर्ती के प्रिंट में हो, या न्यूट्रल चुनें।",
+                    "फ़्लैट जुत्ती पहनें। पहले हमारी जुत्ती साइज़ और ब्रेक-इन गाइड पढ़ लें ताकि पैर आराम में रहें।",
+                    "ज्वेलरी छोटी रखें: स्टड या छोटे झुमके, और एक-दो पतली चूड़ियाँ।",
+                    "दुपट्टा या स्कार्फ़ सलीक़े से मोड़कर रखें, खुला लटकता न छोड़ें, क्योंकि पटियाला की प्लीट्स और लंबा सफ़र ढीले सिरों के साथ ठीक नहीं बैठते।",
+                ]},
+                {"h": "सर्दी में कैसे निभाएँ", "paras": [
+                    "असली लुक चटक और हल्का है, इसलिए ठंडे दिनों में कुर्ती के ऊपर न्यूट्रल रंग का सादा कार्डिगन, डेनिम या क्विल्टेड जैकेट, या श्रग डालें। नीचे पतला थर्मल गर्माहट देता है और पटियाला में, जिसमें पहले से काफ़ी कपड़ा होता है, भारीपन नहीं बढ़ाता।",
+                    "लेयर्स ग्रे, काले, बेज या सफ़ेद जैसे न्यूट्रल शेड में रखें, ताकि चटक पटियाला फिर भी उभरकर दिखे।",
+                ]},
+                {"h": "खरीदारी की सरल सूची", "bullets": [
+                    "गहरे चटक रंग में एक पटियाला सलवार, चाहें तो मैचिंग या कॉन्ट्रास्ट दुपट्टे के साथ।",
+                    "न्यूट्रल शेड में एक सादी या हल्के प्रिंट की छोटी कुर्ती।",
+                    "फ़्लैट जुत्ती की एक जोड़ी और एक प्रिंटेड स्कार्फ़।",
+                    "सर्दी के लिए न्यूट्रल कार्डिगन या जैकेट, और एक छोटा बैकपैक।",
+                ]},
+            ],
+            "faq": [
+                ("पटियाला के साथ कितनी लंबी कुर्ती अच्छी लगती है?", "छोटी या हिप तक की कुर्ती अच्छी लगती है, क्योंकि पटियाला में पहले से घेर होता है। बहुत लंबा कुर्ता पटियाला के साथ भारी लग सकता है, जब तक वो सीधा और हल्का न हो।"),
+                ("क्या ये लुक सर्दी में पहन सकते हैं?", "हाँ। न्यूट्रल शेड की सादी जैकेट या कार्डिगन डालें, नीचे पतला थर्मल पहनें और पटियाला को अकेला चटक पीस रहने दें।"),
+                ("क्या सफ़र में पटियाला आरामदायक रहता है?", "आम तौर पर हाँ, क्योंकि वो ढीला होता है और चलने में आसान। कॉटन या कॉटन ब्लेंड जैसा नरम कपड़ा चुनें और देखें कि कमर लंबे समय तक आरामदायक रहे।"),
+            ],
+        },
+    },
 ]
