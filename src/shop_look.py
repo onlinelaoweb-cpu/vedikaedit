@@ -182,9 +182,9 @@ def search_url(q, lo=None, hi=None):
 # ---------------------------------------------------------------- gift guide tiers
 # slug -> list of tiers: (lo rupees or None, hi rupees or None, EN heading, HI heading, [(EN label, HI label, query)])
 GIFT_TXT = {
-    "en": {"h": "Gift ideas by budget", "p": "Each button opens an Amazon search filtered to that price range. Prices change often, so check the live price there.",
+    "en": {"h": "Gift ideas by budget", "p": "Each button opens an Amazon search filtered to that price range. Check the live price, size and reviews there.",
            "under": "Under ₹{b}", "range": "₹{a} to ₹{b}"},
-    "hi": {"h": "बजट के हिसाब से तोहफ़े", "p": "हर बटन उसी दाम की रेंज वाली अमेज़न सर्च खोलता है। दाम अक्सर बदलते हैं, इसलिए ताज़ा कीमत वहीं देखें।",
+    "hi": {"h": "बजट के हिसाब से तोहफ़े", "p": "हर बटन उसी दाम की रेंज वाली अमेज़न सर्च खोलता है। ताज़ा कीमत, साइज़ और रिव्यू वहीं देखें।",
            "under": "₹{b} तक", "range": "₹{a} से ₹{b}"},
 }
 
