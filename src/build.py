@@ -523,6 +523,9 @@ READ_CSS = """
   .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
   :root:lang(hi) .look-role { min-width: 6em; }
+  /* Home link in the top nav */
+  .top nav a.nav-home { color: var(--hero-fg); font-weight: 600; }
+  .top nav a[aria-current="page"] { color: var(--gold); border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
   /* WhatsApp channel: brand card (plum + gold) with a WhatsApp-green button */
   .wa-btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; background: #1E7A45; color: #fff !important; font-weight: 700; font-size: 1rem; line-height: 1.2; text-decoration: none; box-shadow: 0 6px 16px -6px rgba(15, 80, 45, .55); transition: transform .15s ease, background .15s ease; }
   .wa-btn:hover, .wa-btn:focus-visible { background: #156036; transform: translateY(-1px); }
@@ -868,7 +871,7 @@ def header_band(lang, en_file, hi_file, label, h1, updated=True):
     <header class="top">
       <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
-        <nav aria-label="{escq(u['nav_aria'])}"><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
         {lang_switcher(lang, en_file, hi_file)}
       </div>
     </header>
@@ -1168,7 +1171,7 @@ def collection_page(lang):
     <header class="top">
       <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
-        <nav aria-label="{escq(u['nav_aria'])}"><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
         {lang_switcher(lang, fname('en', 'collection'), fname('hi', 'collection'))}
       </div>
     </header>
@@ -1225,7 +1228,7 @@ def journal_band(lang, kind, slug, crumbs, label, h1, sub=""):
     <header class="top">
       <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
-        <nav aria-label="{escq(u['nav_aria'])}"><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
         {lang_switcher(lang, fname('en', kind, slug), fname('hi', kind, slug))}
       </div>
     </header>
@@ -1563,6 +1566,7 @@ def home_parts(lang):
       <a class="brand" href="#top"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
         <nav aria-label="{escq(u['nav_aria'])}">
+          <a class="nav-home" href="#top" aria-current="page">{esc(u['g_home'])}</a>
           <a href="#finder">{esc(u['nav_finder'])}</a>
           <a href="#shop">{esc(u['nav_shop'])}</a>
           <a href="#guides">{esc(u['nav_guides'])}</a>
