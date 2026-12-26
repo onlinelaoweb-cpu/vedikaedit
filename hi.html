@@ -407,6 +407,21 @@
   .look-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
   .look-list li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .look-role { min-width: 7.5em; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .fam-card { display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; text-decoration: none; color: var(--hero-fg);
+    background: linear-gradient(135deg, var(--hero-bg), var(--hero-bg-2)); border: 1px solid var(--gold-line); border-top: 4px solid var(--gold); border-radius: 10px; box-shadow: 0 24px 44px -30px var(--shadow); }
+  .fam-pics { position: relative; display: block; aspect-ratio: 4 / 3; max-height: 280px; overflow: hidden; }
+  .fam-pics .fm { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+  .fam-pics .fk { position: absolute; right: 14px; bottom: 14px; width: 30%; max-width: 120px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 3px solid var(--hero-bg); outline: 2px solid var(--gold); border-radius: 999px 999px 8px 8px; }
+  .fam-body { display: flex; flex-direction: column; gap: 8px; padding: 20px 20px 18px; }
+  .fam-body .label { color: var(--gold); }
+  .fam-h { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.15; color: #FFFFFF; }
+  .fam-p { color: var(--hero-muted); font-size: 1rem; line-height: 1.5; }
+  .fam-btn { align-self: flex-start; margin-top: 6px; padding: 11px 20px; border-radius: 999px; background: var(--gold); color: var(--hero-bg); font-weight: 700; }
+  .fam-card:hover .fam-btn { background: #F4D58B; }
+  .fam-card:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .fam-cr { font-size: .72rem; color: var(--hero-muted); opacity: .85; }
+  .fam-journal { margin: 18px 0 8px; }
+  @media (min-width: 700px) { .fam-card { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: stretch; } .fam-pics { aspect-ratio: auto; max-height: none; min-height: 260px; } .fam-body { justify-content: center; padding: 28px; } }
   .gift-link { display: block; margin: 18px 0 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; text-decoration: none; font-weight: 600; }
   /* cookie notice */
   .ck { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; max-width: 640px; margin-inline: auto; background: var(--surface); color: var(--ink);
@@ -456,6 +471,7 @@
           <a href="#guides">गाइड</a>
           <a href="#notes">स्टाइल नोट्स</a>
           <a href="hi-collection.html">कलेक्शन</a>
+          <a href="hi-family.html">परिवार</a>
           <a href="hi-blog.html">जर्नल</a>
         </nav>
         <details class="lang"><summary aria-label="भाषा"><span aria-hidden="true">&#127760;</span> हिन्दी</summary><div class="lang-menu"><a href="index.html" lang="en" hreflang="en">English</a><a href="hi.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी<small>Hindi</small></a><div class="lang-sep">अन्य भाषाएँ (Google द्वारा अपने-आप अनुवादित)</div><p class="lang-hint" hidden>क्षेत्रीय भाषाएँ लाइव वेबसाइट पर काम करती हैं, इस प्रीव्यू में नहीं।</p><a href="#" data-tl="ta" lang="ta">தமிழ்<small>Tamil</small></a><a href="#" data-tl="te" lang="te">తెలుగు<small>Telugu</small></a><a href="#" data-tl="bn" lang="bn">বাংলা<small>Bengali</small></a><a href="#" data-tl="mr" lang="mr">मराठी<small>Marathi</small></a><a href="#" data-tl="gu" lang="gu">ગુજરાતી<small>Gujarati</small></a><a href="#" data-tl="kn" lang="kn">ಕನ್ನಡ<small>Kannada</small></a><a href="#" data-tl="ml" lang="ml">മലയാളം<small>Malayalam</small></a><a href="#" data-tl="pa" lang="pa">ਪੰਜਾਬੀ<small>Punjabi</small></a><a href="#" data-tl="or" lang="or">ଓଡ଼ିଆ<small>Odia</small></a><a href="#" data-tl="as" lang="as">অসমীয়া<small>Assamese</small></a><a href="#" data-tl="ur" lang="ur">اردو<small>Urdu</small></a></div></details>
@@ -489,6 +505,7 @@
     </div>
     <div class="grid" id="grid"></div>
   </section>
+  <section class="fam-sec fam-home" aria-labelledby="fam-h-home"><a class="fam-card" href="hi-family.html"><span class="fam-pics" aria-hidden="true"><img class="fm" src="photos/hero/u-couple-red-gold-pool-640.webp" srcset="photos/hero/u-couple-red-gold-pool-360.webp 360w, photos/hero/u-couple-red-gold-pool-640.webp 640w" sizes="(max-width: 700px) calc(100vw - 32px), 360px" width="640" height="427" alt="" loading="lazy" decoding="async"><img class="fk" src="photos/hero/u-girl-red-lehenga-dandiya-220.webp" width="220" height="176" alt="" loading="lazy" decoding="async"></span><span class="fam-body"><span class="label">आपके परिवार के लिए</span><span class="fam-h" id="fam-h-home" role="heading" aria-level="2">परिवार के लिए भी खरीदारी कर रही हैं?</span><span class="fam-p">शादी और त्योहार के लिए बच्चों के एथनिक कपड़े, कपल मैचिंग आउटफ़िट, और पति या पिता के लिए तोहफ़ों के आइडिया।</span><span class="fam-btn">परिवार गाइड देखें &rarr;</span><small class="fam-cr">सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो: Amish Thakkar और Joydeep Sensarma (Unsplash)।</small></span></a></section>
 
   <section id="finder" aria-labelledby="finder-h">
     <details class="fbox" id="finderBox">

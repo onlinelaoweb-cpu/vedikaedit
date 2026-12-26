@@ -544,6 +544,21 @@ READ_CSS = """
   .look-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
   .look-list li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .look-role { min-width: 7.5em; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .fam-card { display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; text-decoration: none; color: var(--hero-fg);
+    background: linear-gradient(135deg, var(--hero-bg), var(--hero-bg-2)); border: 1px solid var(--gold-line); border-top: 4px solid var(--gold); border-radius: 10px; box-shadow: 0 24px 44px -30px var(--shadow); }
+  .fam-pics { position: relative; display: block; aspect-ratio: 4 / 3; max-height: 280px; overflow: hidden; }
+  .fam-pics .fm { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+  .fam-pics .fk { position: absolute; right: 14px; bottom: 14px; width: 30%; max-width: 120px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 3px solid var(--hero-bg); outline: 2px solid var(--gold); border-radius: 999px 999px 8px 8px; }
+  .fam-body { display: flex; flex-direction: column; gap: 8px; padding: 20px 20px 18px; }
+  .fam-body .label { color: var(--gold); }
+  .fam-h { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.15; color: #FFFFFF; }
+  .fam-p { color: var(--hero-muted); font-size: 1rem; line-height: 1.5; }
+  .fam-btn { align-self: flex-start; margin-top: 6px; padding: 11px 20px; border-radius: 999px; background: var(--gold); color: var(--hero-bg); font-weight: 700; }
+  .fam-card:hover .fam-btn { background: #F4D58B; }
+  .fam-card:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .fam-cr { font-size: .72rem; color: var(--hero-muted); opacity: .85; }
+  .fam-journal { margin: 18px 0 8px; }
+  @media (min-width: 700px) { .fam-card { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: stretch; } .fam-pics { aspect-ratio: auto; max-height: none; min-height: 260px; } .fam-body { justify-content: center; padding: 28px; } }
   .gift-link { display: block; margin: 18px 0 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; text-decoration: none; font-weight: 600; }
   /* cookie notice */
   .ck { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; max-width: 640px; margin-inline: auto; background: var(--surface); color: var(--ink);
@@ -903,7 +918,7 @@ def header_band(lang, en_file, hi_file, label, h1, updated=True):
     <header class="top">
       <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
-        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{FAM_NAV(lang)}{BLOG_NAV(lang)}</nav>
         {lang_switcher(lang, en_file, hi_file)}
       </div>
     </header>
@@ -1225,7 +1240,7 @@ def collection_page(lang):
     <header class="top">
       <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
-        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{FAM_NAV(lang)}{BLOG_NAV(lang)}</nav>
         {lang_switcher(lang, fname('en', 'collection'), fname('hi', 'collection'))}
       </div>
     </header>
@@ -1235,7 +1250,7 @@ def collection_page(lang):
     <p class="updated">{esc(c['lede'])}</p>
   </div>
 </div>
-<main class="inner">{wa_mini(lang, "collection-top")}{gift_link(lang)}{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
+<main class="inner">{wa_mini(lang, "collection-top")}{gift_link(lang)}{family_link(lang)}{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
 {"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS + ["b-" + b for b in bands_present])}<div class="cgrid">{cards}</div>{empties}
 <div class="cempty" id="cnomatch" hidden><p>{esc(c['nomatch'])}</p></div>{bshop}<p class="note-small cnote">{esc(c['note'])}</p></main>
 """ + footer(lang) + js
@@ -1282,7 +1297,7 @@ def journal_band(lang, kind, slug, crumbs, label, h1, sub=""):
     <header class="top">
       <a class="brand" href="{home}"><img class="brand-mark" src="logo-mark.png" width="26" height="35" alt="">The Vedika <i>Edit</i></a>
       <div class="top-right">
-        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{BLOG_NAV(lang)}</nav>
+        <nav aria-label="{escq(u['nav_aria'])}"><a class="nav-home" href="{home}">{esc(u['g_home'])}</a><a href="{home}#finder">{esc(u['nav_finder'])}</a><a href="{home}#guides">{esc(u['nav_guides'])}</a>{COLL_NAV(lang)}{FAM_NAV(lang)}{BLOG_NAV(lang)}</nav>
         {lang_switcher(lang, fname('en', kind, slug), fname('hi', kind, slug))}
       </div>
     </header>
@@ -1364,7 +1379,7 @@ def article_page(a, lang):
     body = (journal_band(lang, "article", a["slug"], crumbs, t["label"], t["title"], f'{c["by"]} · {c["pub"]}: {_pub(lang, a["date"])}' + (f' · {c["upd"]}: {_pub(lang, a["updated"])}' if a.get("updated") else ""))
             + '\n<main class="inner"><article class="article">\n'
             + f'<figure class="gphoto">{hero_img(a["photo"], t.get("photo_alt", t["title"]), lang=lang)}<figcaption>{note}</figcaption></figure>\n'
-            + "\n".join(parts) + "\n</article></main>\n" + footer(lang))
+            + "\n".join(parts) + (family_link(lang) if a["slug"] == GIFT_SLUG else "") + "\n</article></main>\n" + footer(lang))
     return document(lang, t["title"], t["desc"], body, extra, "article", a["slug"], og_img=a.get("og") or og_for(a["photo"]))
 
 
@@ -1381,6 +1396,34 @@ FAMILY_TXT = {
            "link": "परिवार: बच्चों के एथनिक कपड़े, मैचिंग आउटफ़िट और उनके लिए तोहफ़े"},
 }
 FAMILY = [a for a in ARTICLES if a.get("family")]
+
+
+def FAM_NAV(lang):
+    return f'<a href="{fname(lang, "family")}">{esc(FAMILY_TXT[lang]["nav"])}</a>' if FAMILY else ""
+
+
+FAM_CARD = {
+    "en": {"label": "For your family", "h": "Shopping for the family too?",
+           "p": "Kids' ethnic wear for weddings and festivals, couple matching outfits, and gift ideas for your husband or father.",
+           "btn": "See Family guides", "cr": "Illustrative stock photos by Amish Thakkar and Joydeep Sensarma (Unsplash)."},
+    "hi": {"label": "आपके परिवार के लिए", "h": "परिवार के लिए भी खरीदारी कर रही हैं?",
+           "p": "शादी और त्योहार के लिए बच्चों के एथनिक कपड़े, कपल मैचिंग आउटफ़िट, और पति या पिता के लिए तोहफ़ों के आइडिया।",
+           "btn": "परिवार गाइड देखें", "cr": "सिर्फ़ उदाहरण के लिए स्टॉक फ़ोटो: Amish Thakkar और Joydeep Sensarma (Unsplash)।"},
+}
+
+
+def family_card(lang, where="home"):
+    """Photo banner to the Family section (home after categories, Journal top)."""
+    if not FAMILY:
+        return ""
+    c = FAM_CARD[lang]
+    m1, m2 = hero_file("u-couple-red-gold-pool", 360, 0.75, 0.45, 72), hero_file("u-couple-red-gold-pool", 640, 0.75, 0.45, 72)
+    k = hero_file("u-girl-red-lehenga-dandiya", 220, 1.25, 0.30, 72)
+    return (f'<section class="fam-sec fam-{where}" aria-labelledby="fam-h-{where}"><a class="fam-card" href="{fname(lang, "family")}">'
+            f'<span class="fam-pics" aria-hidden="true"><img class="fm" src="{m2[0]}" srcset="{m1[0]} 360w, {m2[0]} 640w" sizes="(max-width: 700px) calc(100vw - 32px), 360px" width="{m2[1]}" height="{m2[2]}" alt="" loading="lazy" decoding="async">'
+            f'<img class="fk" src="{k[0]}" width="{k[1]}" height="{k[2]}" alt="" loading="lazy" decoding="async"></span>'
+            f'<span class="fam-body"><span class="label">{esc(c["label"])}</span><span class="fam-h" id="fam-h-{where}" role="heading" aria-level="2">{esc(c["h"])}</span>'
+            f'<span class="fam-p">{esc(c["p"])}</span><span class="fam-btn">{esc(c["btn"])} &rarr;</span><small class="fam-cr">{esc(c["cr"])}</small></span></a></section>')
 
 
 def family_link(lang):
@@ -1404,7 +1447,7 @@ def blog_page(lang):
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; {esc(c["crumb"])}'
     cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=art_sortdate, reverse=True))
     body = (journal_band(lang, "blog", None, crumbs, c["label"], c["h1"], c["lede"])
-            + f'\n<main class="inner">{wa_mini(lang, "journal-top")}{family_link(lang)}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+            + f'\n<main class="inner">{wa_mini(lang, "journal-top")}{family_card(lang, "journal")}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
     return document(lang, c["title"], c["desc"], body, "", "blog")
 
 
@@ -1658,6 +1701,7 @@ def home_parts(lang):
           <a href="#guides">{esc(u['nav_guides'])}</a>
           <a href="#notes">{esc(u['nav_notes'])}</a>
           {COLL_NAV(lang)}
+          {FAM_NAV(lang)}
           {BLOG_NAV(lang)}
         </nav>
         {lang_switcher(lang, en_file, hi_file)}
@@ -1688,6 +1732,7 @@ def home_parts(lang):
     </div>
     <div class="grid" id="grid"></div>
   </section>
+  {family_card(lang)}
 
   <section id="finder" aria-labelledby="finder-h">
     <details class="fbox" id="finderBox">
