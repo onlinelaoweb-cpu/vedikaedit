@@ -530,6 +530,10 @@ READ_CSS = """
   .wa-btn { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1F7A45; color: #fff; font-weight: 600; text-decoration: none; }
   .wa-btn:hover, .wa-btn:focus-visible { background: #165C33; color: #fff; }
   main.inner > .wa-box { margin: 8px auto 40px; max-width: 720px; }
+  .wa-mini { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; max-width: none !important; }
+  .wa-mini .wa-btn { padding: 9px 16px; font-size: 0.95rem; }
+  .wa-dark { margin: 14px 0 6px; background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.22); border-left-color: #3FBF73; color: var(--hero-fg); }
+  main.inner > .wa-mini { margin: 18px 0 0; }
 """
 STYLE_CSS += READ_CSS
 
@@ -709,14 +713,21 @@ def lang_switcher(lang, en_file, hi_file):
 WA_CHANNEL = "https://whatsapp.com/channel/0029VbEze9UKwqSXC6YCDp1p"  # The Vedika Edit WhatsApp channel (owner's link, Dec 26 2026)
 WA_TXT = {
     "en": {"h": "Our WhatsApp channel", "p": "New looks, seasonal guides and outfit ideas, shared on The Vedika Edit WhatsApp channel. It is free to join.",
-           "btn": "Join WhatsApp channel", "foot": "WhatsApp channel"},
+           "btn": "Join WhatsApp channel", "foot": "WhatsApp channel", "mini": "New looks and outfit ideas on WhatsApp."},
     "hi": {"h": "हमारा व्हाट्सऐप चैनल", "p": "नए लुक, मौसमी गाइड और आउटफ़िट आइडिया हमारे व्हाट्सऐप चैनल पर मिलते हैं। जॉइन करना मुफ़्त है।",
-           "btn": "व्हाट्सऐप चैनल जॉइन करें", "foot": "व्हाट्सऐप चैनल"},
+           "btn": "व्हाट्सऐप चैनल जॉइन करें", "foot": "व्हाट्सऐप चैनल", "mini": "नए लुक और आउटफ़िट आइडिया व्हाट्सऐप पर।"},
 }
 def wa_follow(lang, where):
     t = WA_TXT[lang]
     return (f'<section class="wa-box" aria-label="{escq(t["h"])}"><h2>{esc(t["h"])}</h2><p>{esc(t["p"])}</p>'
             f'<a class="wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener" data-where="{escq(where)}">{esc(t["btn"])} &rarr;</a></section>')
+
+
+def wa_mini(lang, where, dark=False):
+    """Compact one-line version near the top of a page (home hero, Collection, after an article's intro)."""
+    t = WA_TXT[lang]
+    return (f'<p class="wa-mini{" wa-dark" if dark else ""}"><span>{esc(t["mini"])}</span> '
+            f'<a class="wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener" data-where="{escq(where)}">{esc(t["btn"])} &rarr;</a></p>')
 
 
 def footer(lang):
@@ -906,6 +917,7 @@ def guide_page(g, lang):
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in t["faq"])
     parts.append(f"<section><h2>{esc(u['faq_h'])}</h2><div>{faq}</div></section>")
     parts.append(wa_follow(lang, "guide-" + g["slug"][:30]))
+    parts.insert(1, wa_mini(lang, "guide-top-" + g["slug"][:26]))
     parts.append(f"""<section class="cta"><h2>{esc(u['cta_h'])}</h2>
   <p>{esc(u['cta_p'])}</p>
   <a href="{fname(lang, 'home')}#finder">{esc(u['cta_btn'])}</a></section>""")
@@ -1145,7 +1157,7 @@ def collection_page(lang):
     <p class="updated">{esc(c['lede'])}</p>
   </div>
 </div>
-<main class="inner">{gift_link(lang)}{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
+<main class="inner">{wa_mini(lang, "collection-top")}{gift_link(lang)}{lists_row}<input class="csearch" id="cq" type="search" placeholder="{escq(c['search_ph'])}" aria-label="{escq(c['search_ph'])}"><div class="chips" role="navigation" aria-label="{escq(c['cats_aria'])}">{chips}</div>{bchips}
 {"".join(f'<span id="{s}"></span>' for s in ["all"] + CAT_SLUGS + ["b-" + b for b in bands_present])}<div class="cgrid">{cards}</div>{empties}
 <div class="cempty" id="cnomatch" hidden><p>{esc(c['nomatch'])}</p></div>{bshop}<p class="note-small cnote">{esc(c['note'])}</p></main>
 """ + footer(lang) + js
@@ -1252,6 +1264,7 @@ def article_page(a, lang):
     parts.append(f'<section><h2>{esc(c["shop_h"])}</h2><p class="note-small">{esc(UI[lang]["aff_note"])}</p><div class="amz-links">{links}</div></section>')
     parts.append(f'<section><h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in t["faq"]) + "</section>")
     parts.append(wa_follow(lang, "article-" + a["slug"][:30]))
+    parts.insert(1, wa_mini(lang, "article-top-" + a["slug"][:26]))
     by = {x["slug"]: x for x in ARTICLES}
     rel = [by[r] for r in a.get("related", []) if r in by]
     if rel:
@@ -1516,6 +1529,7 @@ def home_parts(lang):
         {u['alt_line']}
         <p class="lede">{esc(u['lede'])}</p>
         <ul class="tags" id="bands" aria-label="{escq(u['bands_aria'])}"></ul>
+        {wa_mini(lang, "home-top", dark=True)}
         <p class="disclosure">{esc(u['disclosure'])}</p>
       </div>
 {HERO_ART}    </section>

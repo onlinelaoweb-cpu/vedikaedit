@@ -291,3 +291,7 @@
   .wa-btn { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1F7A45; color: #fff; font-weight: 600; text-decoration: none; }
   .wa-btn:hover, .wa-btn:focus-visible { background: #165C33; color: #fff; }
   main.inner > .wa-box { margin: 8px auto 40px; max-width: 720px; }
+  .wa-mini { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1F8F4E; border-radius: 6px; max-width: none !important; }
+  .wa-mini .wa-btn { padding: 9px 16px; font-size: 0.95rem; }
+  .wa-dark { margin: 14px 0 6px; background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.22); border-left-color: #3FBF73; color: var(--hero-fg); }
+  main.inner > .wa-mini { margin: 18px 0 0; }
