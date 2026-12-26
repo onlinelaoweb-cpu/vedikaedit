@@ -7,7 +7,8 @@
 FAMILY_ARTICLES = [
     {
         "slug": "kids-ethnic-wear-wedding-diwali-republic-day",
-        "date": "2026-12-26", "cat": "kurti", "photo": "kurta-sets-table", "family": True,
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-boy-gold-kurta-haldi", "family": True,
+        "body_photos": [{"photo": "u-girl-red-lehenga-dandiya", "after": 0}, {"photo": "u-boy-white-kurta-jacket", "after": 1}, {"photo": "u-boy-blue-kurta-sparkler", "after": 2}],
         "links": [("Boys' kurta pajama sets", "लड़कों के कुर्ता पजामा सेट", "boys kurta pajama set"),
                   ("Girls' lehenga choli", "लड़कियों के लहंगा चोली", "girls lehenga choli"),
                   ("Kids' ethnic juttis", "बच्चों की एथनिक जूती", "kids ethnic jutti")],
@@ -118,7 +119,8 @@ FAMILY_ARTICLES = [
     },
     {
         "slug": "family-couple-matching-outfits-weddings-festivals",
-        "date": "2026-12-26", "cat": "kurti", "photo": "p-anarkali", "family": True,
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-couple-red-gold-river", "family": True,
+        "body_photos": [{"photo": "u-couple-red-gold-pool", "after": 2}, {"photo": "u-mehndi-hands-chooda", "after": 3}],
         "links": [("Couple matching ethnic outfits", "कपल मैचिंग एथनिक आउटफ़िट", "couple matching ethnic outfit"),
                   ("Men's kurta pajama sets", "पुरुषों के कुर्ता पजामा सेट", "men kurta pajama set"),
                   ("Family matching kurta sets", "परिवार के लिए मैचिंग कुर्ता सेट", "family matching kurta set")],
@@ -223,7 +225,8 @@ FAMILY_ARTICLES = [
     },
     {
         "slug": "gift-ideas-for-husband-father-under-500-1000-2000",
-        "date": "2026-12-26", "cat": "jacket", "photo": "u-maroon-cardigan", "family": True,
+        "date": "2026-12-26", "cat": "jacket", "photo": "u-mens-accessories-flatlay", "family": True,
+        "body_photos": [{"photo": "u-man-yellow-kurta", "after": 2}, {"photo": "u-green-gift-box", "after": 5}],
         "links": [("Men's leather wallets", "पुरुषों के लेदर वॉलेट", "men leather wallet"),
                   ("Men's analog watches", "पुरुषों की एनालॉग घड़ियाँ", "men analog watch"),
                   ("Men's kurta pajama sets", "पुरुषों के कुर्ता पजामा सेट", "men kurta pajama set")],

@@ -74,6 +74,17 @@ PHOTO_DESC = {
     "u-orange-jutti": {"by": "Farhan Chohan", "en": "Pair of orange embroidered juttis beside a lantern and yellow flowers", "hi": "लालटेन और पीले फूलों के पास नारंगी कढ़ाई वाली जूतियों की जोड़ी"},
     "u-green-embroidered-kurta": {"by": "Arto Suraj", "en": "Smiling woman in a dark green kurta with floral embroidery on the neckline", "hi": "गले पर फूलों की कढ़ाई वाले गहरे हरे कुर्ते में मुस्कुराती एक महिला"},
     "u-navy-floral-kurta": {"by": "Anil Sharma", "en": "Woman in a navy floral printed straight kurta with jeans", "hi": "जींस के साथ नेवी फूलों वाले प्रिंट के सीधे कुर्ते में एक महिला"},
+    # Unsplash photos for the Family articles, chosen and downloaded by the site owner (Dec 27, 2026)
+    "u-boy-gold-kurta-haldi": {"by": "Malik Naveed", "en": "Smiling boy in a golden silk kurta sitting on a yellow stage decorated with marigolds", "hi": "गेंदे के फूलों से सजे पीले स्टेज पर बैठा, सुनहरे सिल्क कुर्ते में मुस्कुराता एक लड़का"},
+    "u-boy-white-kurta-jacket": {"by": "Jamshaid Mughal", "en": "Boy in a white kurta pajama with an embroidered white jacket and black juttis", "hi": "कढ़ाई वाली सफ़ेद जैकेट, सफ़ेद कुर्ता पजामा और काली जूती में एक लड़का"},
+    "u-girl-red-lehenga-dandiya": {"by": "Joydeep Sensarma", "en": "Smiling girl in a red lehenga holding two dandiya sticks", "hi": "दो डांडिया पकड़े, लाल लहंगे में मुस्कुराती एक लड़की"},
+    "u-boy-blue-kurta-sparkler": {"by": "Debabrata Hazra", "en": "Smiling boy in a blue kurta holding a lit sparkler at night", "hi": "रात में जलती फुलझड़ी पकड़े, नीले कुर्ते में मुस्कुराता एक लड़का"},
+    "u-mens-accessories-flatlay": {"by": "Old Youth", "en": "Men's accessories on a wooden table: a wooden watch, sunglasses, cufflinks, a tie and brown shoes", "hi": "लकड़ी की मेज़ पर पुरुषों की चीज़ें: लकड़ी की घड़ी, धूप का चश्मा, कफ़लिंक, टाई और भूरे जूते"},
+    "u-man-yellow-kurta": {"by": "Noor Alam", "en": "Man in a yellow embroidered kurta and white pajama sitting on a chair", "hi": "कुर्सी पर बैठा, पीले कढ़ाई वाले कुर्ते और सफ़ेद पजामे में एक आदमी"},
+    "u-couple-red-gold-river": {"by": "Sean Williams", "en": "Bride in a red embroidered lehenga and groom in a gold sherwani with a red turban and dupatta, by a river", "hi": "नदी किनारे लाल कढ़ाई वाले लहंगे में दुल्हन और लाल पगड़ी-दुपट्टे के साथ सुनहरी शेरवानी में दूल्हा"},
+    "u-couple-red-gold-pool": {"by": "Amish Thakkar", "en": "Bride and groom in red and gold wedding outfits standing by a pool with palm trees", "hi": "ताड़ के पेड़ों वाले पूल के किनारे लाल-सुनहरे शादी के कपड़ों में दूल्हा-दुल्हन"},
+    "u-mehndi-hands-chooda": {"by": "Love Arya", "en": "Close-up of a bride's mehndi hands with a red chooda, held by the groom's hand", "hi": "लाल चूड़े के साथ दुल्हन के मेहंदी वाले हाथों का क्लोज़-अप, दूल्हे के हाथ में"},
+    "u-green-gift-box": {"by": "Baibhav Kumar", "en": "Gift box in green paper tied with twine, beside a vase of roses", "hi": "गुलाब के फूलदान के पास, सुतली से बँधा हरे काग़ज़ वाला गिफ़्ट बॉक्स"},
 }
 
 ALT_PREFIX = {

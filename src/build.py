@@ -1264,7 +1264,7 @@ def article_page(a, lang):
     note = photo_note(a["photo"], lang)
     # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
     for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
-        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{hero_img(bp["photo"], bp["alt"][lang], lang=lang, eager=False)}<figcaption>{photo_note(bp["photo"], lang)}</figcaption></figure>')
+        parts.insert(bp["after"] + 2, f'<figure class="gphoto">{hero_img(bp["photo"], bp.get("alt", {}).get(lang, ""), lang=lang, eager=False)}<figcaption>{photo_note(bp["photo"], lang)}</figcaption></figure>')
     _gift = gift_section(lang, a["slug"])
     if _gift:
         parts.append(_gift)
