@@ -76,7 +76,7 @@ def og_for(name):
             card.save(dst, "JPEG", quality=82, optimize=True, progressive=True)
     return f"photos/og/{name}.jpg"
 HERO_W = (480, 720, 960)
-HERO_POS = {"cat-kurti": 0.78, "hero2": 0.78, "cat-dress": 0.62}  # same as the object-position overrides in PHOTO_CSS  # widths made for page-top photos (the article column is at most 720 CSS px wide)
+HERO_POS = {"cat-kurti": 0.78, "hero2": 0.78, "cat-dress": 0.62, "u-couple-red-gold-river": 0.72}  # same as the object-position overrides in PHOTO_CSS  # widths made for page-top photos (the article column is at most 720 CSS px wide)
 def hero_file(name, w, aspect=0.85, pos=None, q=72):
     """Smaller, cropped copy of a photo for the top of a page; returns (path, width, height).
     The .gphoto box is at most 360px tall, so a tall portrait never shows more than about w/0.85 of its height:
