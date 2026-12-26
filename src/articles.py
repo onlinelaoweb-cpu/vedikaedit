@@ -1219,7 +1219,7 @@ ARTICLES = [
     },
     {
         "slug": "winter-co-ord-set-guide",
-        "date": "2026-12-12", "cat": "coord", "photo": "hero2",
+        "date": "2026-12-12", "cat": "coord", "photo": "u-navy-printed-coord",
         "links": [("Winter co-ord sets", "विंटर को-ऑर्ड सेट", "winter co ord set for women"),
                   ("Woollen co-ord sets", "ऊनी को-ऑर्ड सेट", "woollen co ord set for women"),
                   ("Velvet co-ord sets", "वेलवेट को-ऑर्ड सेट", "velvet co ord set for women")],
@@ -1829,7 +1829,7 @@ ARTICLES = [
     },
     {
         "slug": "christmas-new-year-red-outfit-ideas",
-        "date": "2026-12-16", "cat": "dress", "photo": "g-redkurti",
+        "date": "2026-12-16", "cat": "dress", "photo": "u-red-embroidered-suit",
         "links": [("Red dresses", "रेड ड्रेस", "red dress for women party wear"),
                   ("Red kurtis", "लाल कुर्ती", "red kurti for women"),
                   ("Red sarees", "लाल साड़ी", "red saree for women party wear")],
@@ -3447,7 +3447,7 @@ ARTICLES = [
                     ('मैचिंग सेट लें या अलग-अलग पीस?', 'सेट आसान होते हैं, पर अलग पीस ज़्यादा मिक्स होते हैं। सादे रंग का सेट दोनों काम करता है: साथ पहनें या अलग-अलग।')]}},
     {
         "slug": "salwar-kameez-history-ancient-to-modern",
-        "date": "2026-12-25", "cat": "kurti", "photo": "p-pinksuit",
+        "date": "2026-12-25", "cat": "kurti", "photo": "u-black-embroidered-suit",
         "photo_note": "illustrative",
         "links": [("Salwar suits for women", "सलवार सूट", "salwar suit for women"),
                   ("Churidar kurta sets", "चूड़ीदार कुर्ता सेट", "churidar kurta set for women"),
@@ -3619,7 +3619,7 @@ ARTICLES = [
     },
     {
         "slug": "kurta-kurti-history-ancient-to-modern",
-        "date": "2026-12-26", "cat": "kurti", "photo": "u-navy-floral-kurta",
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-cream-printed-kurta",
         "photo_note": "illustrative",
         "links": [("Kurtis for women", "महिलाओं की कुर्ती", "kurti for women"),
                   ("Kurta sets with bottoms", "बॉटम के साथ कुर्ता सेट", "kurta set for women"),
@@ -4079,7 +4079,7 @@ ARTICLES = [
     },
     {
         "slug": "holi-white-outfit-guide",
-        "date": "2026-12-26", "cat": "kurti", "photo": "u-white-blockprint-kurta",
+        "date": "2026-12-26", "cat": "kurti", "photo": "u-white-kurta-striped-pants",
         "links": [("White cotton kurtas", "सफ़ेद कॉटन कुर्ते", "white cotton kurta for women"),
                   ("Bandhani dupattas", "बंधनी दुपट्टे", "bandhani dupatta for women"),
                   ("Cotton leggings", "कॉटन लेगिंग्स", "cotton leggings for women")],

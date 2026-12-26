@@ -87,6 +87,19 @@ PHOTO_DESC = {
     "u-man-wallet-pocket": {"by": "Clay Banks", "en": "Man in a grey blazer slipping a slim brown leather wallet into his inside pocket", "hi": "स्लेटी ब्लेज़र की अंदर की जेब में पतला भूरा लेदर बटुआ रखता एक आदमी"},
     "u-man-watch-jacket": {"by": "Hunters Race", "en": "Man in a dark jacket wearing an analog watch with a white dial and navy strap", "hi": "गहरे रंग की जैकेट में सफ़ेद डायल और नेवी पट्टे वाली एनालॉग घड़ी पहने एक आदमी"},
     "u-green-gift-box": {"by": "Baibhav Kumar", "en": "Gift box in green paper tied with twine, beside a vase of roses", "hi": "गुलाब के फूलदान के पास, सुतली से बँधा हरे काग़ज़ वाला गिफ़्ट बॉक्स"},
+    # Unsplash photos chosen and downloaded by the site owner for product cards and a few articles (Dec 27, 2026)
+    "u-indigo-floral-kurta-palazzo": {"by": "Nikhil Uttam", "en": "Woman in an indigo floral block-print kurta and palazzo with a sheer white printed dupatta", "hi": "पारदर्शी सफ़ेद प्रिंट वाले दुपट्टे के साथ इंडिगो फूलों वाले ब्लॉक-प्रिंट कुर्ते और पलाज़ो में एक महिला"},
+    "u-banarasi-lehenga-red-dupatta": {"by": "Prateek Jaiswal", "en": "Woman at a wedding in a navy and green Banarasi zari lehenga with a red dupatta", "hi": "शादी में लाल दुपट्टे के साथ नेवी और हरे बनारसी ज़री लहंगे में एक महिला"},
+    "u-pink-floral-print-kurti": {"by": "Nikhil Uttam", "en": "Woman in a pink floral printed kurti with a silver choker, by a blue window", "hi": "नीली खिड़की के पास चाँदी के चोकर के साथ गुलाबी फूलों वाले प्रिंट की कुर्ती में एक महिला"},
+    "u-royal-blue-embroidered-suit": {"by": "Muneeb Malhotra", "en": "Woman in a royal blue embroidered kurta and pants with a beige dupatta", "hi": "बेज दुपट्टे के साथ रॉयल ब्लू कढ़ाई वाले कुर्ते और पैंट में एक महिला"},
+    "u-pink-kashmiri-kaftan": {"by": "Nikhil Uttam", "en": "Woman in a pink kaftan kurti with Kashmiri-style floral embroidery around the V-neck", "hi": "वी-नेक के आसपास कश्मीरी स्टाइल फूलों की कढ़ाई वाली गुलाबी काफ़्तान कुर्ती में एक महिला"},
+    "u-maroon-yoke-kurta": {"by": "Nikhil Uttam", "en": "Woman in a maroon kurta with a gold thread and mirror work yoke", "hi": "सुनहरे धागे और शीशे के काम वाले योक के साथ मैरून कुर्ते में एक महिला"},
+    "u-red-embroidered-suit": {"by": "Muneeb Malhotra", "en": "Woman in a red embroidered kurta and pants seated on a wooden chair", "hi": "लकड़ी की कुर्सी पर बैठी, लाल कढ़ाई वाले कुर्ते और पैंट में एक महिला"},
+    "u-navy-printed-coord": {"by": "Imana", "en": "Woman in a navy kurta and pants co-ord set with gold leaf print", "hi": "सुनहरे पत्तों के प्रिंट वाले नेवी कुर्ता और पैंट को-ऑर्ड सेट में एक महिला"},
+    "u-black-embroidered-suit": {"by": "Muneeb Malhotra", "en": "Woman in a black salwar suit with gold embroidery and a matching dupatta", "hi": "सुनहरी कढ़ाई और मैचिंग दुपट्टे वाले काले सलवार सूट में एक महिला"},
+    "u-cream-lehenga-black-blouse": {"by": "Dibakar Roy", "en": "Woman in a cream floral lehenga with a black blouse and black zari dupatta", "hi": "काले ब्लाउज़ और काले ज़री दुपट्टे के साथ क्रीम फूलों वाले लहंगे में एक महिला"},
+    "u-white-kurta-striped-pants": {"by": "Naseebo", "en": "Woman in a white printed kurta with blue striped pants", "hi": "नीली धारीदार पैंट के साथ सफ़ेद प्रिंट वाले कुर्ते में एक महिला"},
+    "u-cream-printed-kurta": {"by": "Naris Aly", "en": "Woman in a cream kurta with a navy floral print beside white flowers", "hi": "सफ़ेद फूलों के पास नेवी फूलों वाले प्रिंट के क्रीम कुर्ते में एक महिला"},
 }
 
 ALT_PREFIX = {
