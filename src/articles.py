@@ -4199,6 +4199,172 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "bangles-choodi-history-ancient-to-modern",
+        "date": "2026-12-27", "cat": "jhumka", "photo": "p-mehndi-hands",
+        "photo_note": "illustrative",
+        "links": [("Bangles for women", "महिलाओं की चूड़ियाँ", "bangles for women"),
+                  ("Glass bangles set", "काँच की चूड़ियों का सेट", "glass bangles set for women"),
+                  ("Kada bracelet for women", "महिलाओं के लिए कड़ा", "kada bracelet for women")],
+        "related": ["jhumka-history-ancient-to-modern", "jewellery-according-to-neckline", "artificial-jewellery-care-storage", "mehndi-function-outfit-guide"],
+        "en": {
+            "title": "History of bangles (choodi): from Indus shell to wedding chooda",
+            "label": "Fashion history",
+            "desc": "Where Indian bangles come from: Indus shell bangles, the Mehrgarh evidence, glass, lac and metal traditions, the wedding chooda, and how to buy and wear them today.",
+            "card": "Bangle history plainly told, with tips on size, material and stacking.",
+            "intro": [
+                "Bangles are one of the oldest ornaments in South Asia and still one of the most worn. Some dates around them are debated, so we only write what our sources agree on and leave out the rest.",
+                "We read a Harappa.com museum slide, an article on shell bangle-making on ThePrint, a feature on Enroute Indian History and a Smarthistory page on the Mohenjo-daro bronze figure. Where they differ, we say so.",
+            ],
+            "sections": [
+                {"h": "The earliest bangles", "paras": [
+                    "Two of our sources point to Mehrgarh, an early farming site in present-day Pakistan, as the place with the earliest evidence of bangles. ThePrint describes a grave there with shell bangles and calls it very old evidence of shell-working. The sources give the period loosely, so we do not state a year.",
+                    "In the Indus cities, shell bangles were a major craft. ThePrint says the thick conch shell found off the Gulf of Kutch was mainly used to make bangles, and names shell-working sites such as Nageshwar, Bagasra, Dholavira, Lothal and a workshop at Mohenjo-daro. Enroute Indian History lists gold, silver, stoneware, copper, faience, shell and terracotta among the materials found in Indus bangle fragments. A Harappa.com slide shows two simple copper or bronze bangles made from a hammered rod bent into a circle.",
+                ]},
+                {"h": "The bronze figure with many bangles", "paras": [
+                    "The small bronze figure from Mohenjo-daro, known as the Dancing Girl, is shown wearing many bangles on her arms. Smarthistory counts 24 on the left arm and 4 on the right, while another source says 29 in all, so the exact count is not settled. Her date is also given differently by different sources, and Smarthistory notes that scholars now question the name Dancing Girl itself. What we can safely say is that bangles were worn in layers in the Indus world, and layering is still how people wear them.",
+                ]},
+                {"h": "Glass, lac and metal traditions", "paras": [
+                    "Enroute Indian History, our only source on this part, links lac bangles with Rajasthan and glass bangles with Firozabad in Uttar Pradesh, both from later periods. It also mentions silver bangles in Gujarat and Rajasthan, wood and clay bangles in West Bengal and Odisha, and conch shell and iron bangles worn by Bengali women. It ties meenakari and kundan bangles to the Mughal era.",
+                    "Because this section rests on one article, treat it as a guide to regional styles you will still see in shops, not as exact dates.",
+                ]},
+                {"h": "Bangles and weddings", "paras": [
+                    "Enroute Indian History describes the chooda, a set of red and white bangles, as part of the bride's sixteen adornments (solah singar), with glass bangles seen as a symbol of marriage. Customs differ by community and region, so ask your family what is followed in yours.",
+                ]},
+                {"h": "What this means when you buy and wear them", "bullets": [
+                    "Size: Measure across the widest part of your hand, with the thumb folded in, and match it to the seller's size chart. Bangles come in sizes like 2.2, 2.4, 2.6 and 2.8 inches, but check each listing.",
+                    "Material: Glass looks lovely but breaks on knocks, so keep a few spare sets for a function. Metal and kada styles are sturdier for daily wear. Lac and thread bangles are lighter.",
+                    "Stacking: A stack of thin bangles on one wrist with a single plain one on the other keeps the look balanced, the way layered arms have been worn for ages.",
+                    "Match: Pick a colour from your outfit or dupatta. Gold-tone bangles go with most colours. Our jewellery and neckline guide helps you decide what to keep light.",
+                    "Care: Wipe artificial and plated bangles after wearing and store them apart from each other so they do not scratch.",
+                ]},
+            ],
+            "faq": [
+                ("How do I find my bangle size?", "Fold your thumb and fingers together and measure around the widest part of the hand, where the bangle has to pass. Compare it with the size chart on the listing, because sizing differs between sellers."),
+                ("Are glass or metal bangles better for daily wear?", "Metal, kada and lac styles stand up better to daily knocks. Glass is good for functions and festivals, and it helps to carry a few spare sets."),
+                ("How many bangles should I wear?", "There is no rule. A common balanced look is a stack on one wrist and one or two on the other. Heavy work on the outfit or a big watch usually means fewer bangles."),
+            ],
+        },
+        "hi": {
+            "title": "चूड़ी (बैंगल्स) का इतिहास: सिंधु के शंख से शादी के चूड़े तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "भारतीय चूड़ियाँ कहाँ से आईं: सिंधु शहरों की शंख की चूड़ियाँ, मेहरगढ़ के सबूत, बाद की काँच, लाख और धातु की परंपराएँ, शादी का चूड़ा, और आज इन्हें कैसे चुनें और पहनें।",
+            "card": "चूड़ियों का इतिहास सरल भाषा में, साइज़, मटीरियल और स्टैकिंग की टिप्स के साथ।",
+            "intro": [
+                "चूड़ियाँ दक्षिण एशिया के सबसे पुराने गहनों में से हैं और आज भी सबसे ज़्यादा पहनी जाती हैं। इनसे जुड़ी कुछ तारीख़ों पर बहस है, इसलिए हम वही लिखते हैं जिस पर हमारे स्रोत सहमत हैं और बाक़ी छोड़ देते हैं।",
+                "हमने Harappa.com की म्यूज़ियम स्लाइड, ThePrint का शंख की चूड़ियाँ बनाने पर लेख, Enroute Indian History का एक फ़ीचर और मोहनजोदड़ो की कांस्य मूर्ति पर Smarthistory का पेज पढ़ा। जहाँ वो अलग बात कहते हैं, वहाँ हमने साफ़ लिखा है।",
+            ],
+            "sections": [
+                {"h": "सबसे पुरानी चूड़ियाँ", "paras": [
+                    "हमारे दो स्रोत मेहरगढ़ को, जो आज के पाकिस्तान में खेती करने वाली शुरुआती बस्ती थी, चूड़ियों के सबसे पुराने सबूत वाली जगह बताते हैं। ThePrint वहाँ एक क़ब्र का ज़िक्र करता है जिसमें शंख की चूड़ियाँ मिलीं, और इसे शंख-शिल्प का बहुत पुराना सबूत कहता है। स्रोत काल को मोटे तौर पर बताते हैं, इसलिए हम कोई साल नहीं लिख रहे।",
+                    "सिंधु के शहरों में शंख की चूड़ियाँ एक बड़ा शिल्प थीं। ThePrint के अनुसार कच्छ की खाड़ी के पास मिलने वाला मोटा शंख मुख्य रूप से चूड़ियाँ बनाने में इस्तेमाल होता था, और वो नागेश्वर, बगासरा, धोलावीरा, लोथल और मोहनजोदड़ो की एक वर्कशॉप जैसी जगहें गिनाता है। Enroute Indian History के मुताबिक़ सिंधु की चूड़ियों के टुकड़ों में सोना, चाँदी, स्टोनवेयर, तांबा, फ़ाएंस, शंख और टेराकोटा जैसी चीज़ें मिली हैं। Harappa.com की एक स्लाइड में तांबे या कांसे की दो सादी चूड़ियाँ दिखती हैं, जो हथौड़े से पीटी छड़ को गोल मोड़कर बनी हैं।",
+                ]},
+                {"h": "बहुत सारी चूड़ियों वाली कांस्य मूर्ति", "paras": [
+                    "मोहनजोदड़ो की छोटी कांस्य मूर्ति, जिसे डांसिंग गर्ल कहा जाता है, बाँहों में कई चूड़ियाँ पहने दिखती है। Smarthistory बाएँ हाथ में 24 और दाएँ में 4 गिनता है, जबकि एक और स्रोत कुल 29 कहता है, यानी सटीक गिनती तय नहीं है। उसकी तारीख़ भी अलग-अलग स्रोतों में अलग है, और Smarthistory बताता है कि विद्वान अब \"डांसिंग गर्ल\" नाम पर ही सवाल उठाते हैं। जो हम पक्के तौर पर कह सकते हैं: सिंधु दुनिया में चूड़ियाँ परत-दर-परत पहनी जाती थीं, और आज भी लोग इन्हें इसी तरह पहनते हैं।",
+                ]},
+                {"h": "काँच, लाख और धातु की परंपराएँ", "paras": [
+                    "इस हिस्से पर हमारा एकमात्र स्रोत Enroute Indian History है। वो लाख की चूड़ियों को राजस्थान से और काँच की चूड़ियों को उत्तर प्रदेश के फ़िरोज़ाबाद से जोड़ता है, दोनों बाद के दौर की। वो गुजरात और राजस्थान की चाँदी की चूड़ियों, पश्चिम बंगाल और ओडिशा की लकड़ी और मिट्टी की चूड़ियों, और बंगाली महिलाओं की शंख और लोहे की चूड़ियों का भी ज़िक्र करता है। मीनाकारी और कुंदन की चूड़ियों को वो मुग़ल दौर से जोड़ता है।",
+                    "क्योंकि ये हिस्सा एक ही लेख पर टिका है, इसे दुकानों में मिलने वाली क्षेत्रीय शैलियों की जानकारी समझें, सटीक तारीख़ें नहीं।",
+                ]},
+                {"h": "चूड़ियाँ और शादी", "paras": [
+                    "Enroute Indian History चूड़े को, यानी लाल और सफ़ेद चूड़ियों के सेट को, दुल्हन के सोलह श्रृंगार का हिस्सा बताता है, और काँच की चूड़ियों को सुहाग का प्रतीक मानता है। रीति-रिवाज समुदाय और इलाक़े के हिसाब से अलग होते हैं, इसलिए अपने परिवार में जो चलन है, वो बड़ों से पूछ लें।",
+                ]},
+                {"h": "खरीदते और पहनते समय इसका मतलब", "bullets": [
+                    "साइज़: हाथ का सबसे चौड़ा हिस्सा, अँगूठा मोड़कर, नापें और विक्रेता के साइज़ चार्ट से मिलाएँ। चूड़ियाँ 2.2, 2.4, 2.6 और 2.8 इंच जैसे साइज़ में आती हैं, पर हर लिस्टिंग देख लें।",
+                    "मटीरियल: काँच सुंदर लगता है पर टकराने से टूटता है, इसलिए फ़ंक्शन के लिए कुछ अतिरिक्त सेट रखें। धातु और कड़ा रोज़ के लिए ज़्यादा टिकाऊ हैं। लाख और धागे की चूड़ियाँ हल्की होती हैं।",
+                    "स्टैकिंग: एक कलाई पर पतली चूड़ियों का ढेर और दूसरी पर एक सादी चूड़ी लुक को संतुलित रखती है, जैसे परतों में पहनने का पुराना तरीक़ा।",
+                    "मैचिंग: अपने आउटफ़िट या दुपट्टे से कोई एक रंग उठा लें। गोल्ड-टोन चूड़ियाँ ज़्यादातर रंगों के साथ चलती हैं। क्या हल्का रखना है, ये तय करने में हमारी ज्वेलरी और नेकलाइन गाइड मदद करेगी।",
+                    "देखभाल: आर्टिफ़िशियल और प्लेटेड चूड़ियाँ पहनने के बाद पोंछें और अलग-अलग रखें ताकि आपस में खरोंच न लगे।",
+                ]},
+            ],
+            "faq": [
+                ("अपनी चूड़ी का साइज़ कैसे पता करें?", "उँगलियाँ और अँगूठा जोड़कर हाथ का वो सबसे चौड़ा हिस्सा नापें जहाँ से चूड़ी गुज़रनी है। फिर लिस्टिंग के साइज़ चार्ट से मिलाएँ, क्योंकि विक्रेताओं के साइज़ अलग हो सकते हैं।"),
+                ("रोज़ के लिए काँच की या धातु की चूड़ियाँ बेहतर हैं?", "धातु, कड़ा और लाख की चूड़ियाँ रोज़ की टक्कर बेहतर सह लेती हैं। काँच फ़ंक्शन और त्योहार के लिए अच्छा है, और कुछ अतिरिक्त सेट साथ रखना ठीक रहता है।"),
+                ("कितनी चूड़ियाँ पहननी चाहिए?", "कोई नियम नहीं है। एक कलाई पर ढेर और दूसरी पर एक-दो चूड़ियाँ संतुलित लुक देती हैं। आउटफ़िट पर भारी काम हो या बड़ी घड़ी हो तो चूड़ियाँ कम रखें।"),
+            ],
+        },
+    },
+    {
+        "slug": "new-years-eve-party-indian-wear-plan",
+        "date": "2026-12-27", "cat": "dress", "photo": "u-black-pant-suit",
+        "photo_note": "illustrative",
+        "links": [("Party wear for women", "महिलाओं के लिए पार्टी वियर", "party wear for women"),
+                  ("Sequin or embellished kurta sets", "सीक्विन या एम्बेलिश्ड कुर्ता सेट", "embellished kurta set for women party"),
+                  ("Shrug or cape jacket for women", "महिलाओं के लिए श्रग या केप जैकेट", "cape jacket for women party wear")],
+        "related": ["christmas-new-year-red-outfit-ideas", "winter-party-dress-stay-warm", "winter-party-wear-dress-designs", "mix-and-match-ethnic-wardrobe-new-year"],
+        "en": {
+            "title": "31 December party in Indian wear: pick the outfit by the venue",
+            "label": "Seasonal guide",
+            "desc": "A venue-wise plan for a 31 December party: house party, rooftop and hotel, with outfit shapes, shoes, jewellery and a warm layer that still looks planned.",
+            "card": "Choose your New Year's Eve outfit by venue, with comfort and warmth sorted.",
+            "intro": [
+                "New Year's Eve is a few days away, and most of the outfit lists online are product-led. This guide works the other way round: decide the venue first, then the outfit shape, shoes and layer.",
+                "We read several current New Year outfit guides from Indian fashion brands and kept only the points that came up in more than one. We do not list prices or claim any outfit is a trend winner.",
+            ],
+            "sections": [
+                {"h": "Step 1: match the venue", "bullets": [
+                    "House party or family dinner: A kurta set, anarkali or saree in a rich colour is easy to sit and eat in. Several guides also suggest pre-draped sarees for ease of movement.",
+                    "Rooftop or terrace: It will be cold at midnight. Choose a closed shape such as a long kurta with trousers, or a co-ord, and plan a real layer rather than a thin dupatta.",
+                    "Hotel or club: Sequin dresses, velvet and satin come up again and again. Pick one shiny element and keep the rest plain.",
+                ]},
+                {"h": "Step 2: pick colour and fabric", "paras": [
+                    "Deep jewel shades such as maroon, emerald, royal blue and burgundy appear across the guides, along with black and gold. Velvet, satin, silk blends and organza are the usual party fabrics. Cotton is mentioned for long nights because it breathes, so it suits an indoor party where it will get warm.",
+                    "If you already own a plain kurta set, our mix-and-match guide shows how to change its look with a different dupatta and jewellery.",
+                ]},
+                {"h": "Step 3: one focal point, not three", "paras": [
+                    "Guides from both fashion and jewellery brands repeat the same idea: choose one statement piece. With a heavily embellished outfit, keep jewellery small or skip the necklace. With a plain outfit, use bold earrings or a striking necklace.",
+                    "Warm tones such as maroon and rust usually sit well with yellow-gold tones, while cooler shades like emerald and navy look sharp with silver or white-metal tones.",
+                ]},
+                {"h": "Step 4: shoes, bag and warmth", "bullets": [
+                    "Shoes: Block heels, embellished juttis or flats are the common suggestions for dancing and standing. Wear new shoes at home first. Our jutti fit guide explains how to break them in.",
+                    "Bag: A small structured clutch or sling holds a phone and keys and stays on you while you dance.",
+                    "Layer: A shrug, blazer, cape or jacket that matches the outfit looks planned. For a thermal under a kurta or saree, see our thermals guide.",
+                    "Sit-and-dance test: Before the day, sit, climb a few stairs and lift your arms in the outfit. If something pulls, change it.",
+                ]},
+            ],
+            "faq": [
+                ("What is the easiest Indian outfit to dance in on New Year's Eve?", "Most guides lean towards flowing shapes such as an anarkali, a sharara or a pre-draped saree, or a co-ord set with straight or palazzo bottoms. Do the sit-and-dance test before the day."),
+                ("How do I stay warm at a midnight terrace party without hiding the outfit?", "Pick a layer in the same colour family: a shrug, cape or blazer. A thermal under the outfit and closed shoes help more than a thin shawl."),
+                ("Which colour is safe for a New Year party?", "Black, burgundy, maroon, emerald and royal blue come up repeatedly, and gold-toned jewellery works with most of them."),
+            ],
+        },
+        "hi": {
+            "title": "31 दिसंबर की पार्टी में इंडियन वियर: जगह देखकर आउटफ़िट चुनें",
+            "label": "सीज़नल गाइड",
+            "desc": "31 दिसंबर की पार्टी के लिए जगह के हिसाब से प्लान: घर की पार्टी, रूफ़टॉप और होटल, आउटफ़िट की शेप, जूते, ज्वेलरी और गर्म लेयर जो प्लान की हुई लगे।",
+            "card": "न्यू ईयर ईव का आउटफ़िट जगह के हिसाब से चुनें, आराम और गर्माहट के साथ।",
+            "intro": [
+                "न्यू ईयर ईव में कुछ ही दिन बचे हैं, और ऑनलाइन ज़्यादातर आउटफ़िट लिस्ट प्रोडक्ट से शुरू होती हैं। ये गाइड उल्टा चलती है: पहले जगह तय करें, फिर आउटफ़िट की शेप, जूते और लेयर।",
+                "हमने भारतीय फ़ैशन ब्रांड्स की कई ताज़ा न्यू ईयर आउटफ़िट गाइड पढ़ीं और सिर्फ़ वो बातें रखीं जो एक से ज़्यादा जगह मिलीं। हम कीमतें नहीं लिखते और किसी आउटफ़िट को ट्रेंड का विजेता नहीं बताते।",
+            ],
+            "sections": [
+                {"h": "स्टेप 1: जगह के हिसाब से चुनें", "bullets": [
+                    "घर की पार्टी या फ़ैमिली डिनर: गहरे रंग का कुर्ता सेट, अनारकली या साड़ी बैठने और खाने में आसान रहती है। कई गाइड आराम के लिए प्री-ड्रेप्ड साड़ी भी सुझाती हैं।",
+                    "रूफ़टॉप या छत: आधी रात को ठंड होगी। लंबा कुर्ता ट्राउज़र के साथ या को-ऑर्ड जैसी ढकी हुई शेप चुनें, और पतले दुपट्टे की जगह असली लेयर का प्लान रखें।",
+                    "होटल या क्लब: सीक्विन ड्रेस, वेलवेट और सैटिन बार-बार सुझाए गए हैं। एक ही चमकदार चीज़ चुनें और बाक़ी सादा रखें।",
+                ]},
+                {"h": "स्टेप 2: रंग और कपड़ा चुनें", "paras": [
+                    "मरून, एमरल्ड, रॉयल ब्लू और बरगंडी जैसे गहरे रत्न-रंग, साथ में काला और सुनहरा, कई गाइड में दिखते हैं। वेलवेट, सैटिन, सिल्क ब्लेंड और ऑर्गेंज़ा आम पार्टी फ़ैब्रिक हैं। लंबी रात के लिए कॉटन का ज़िक्र है क्योंकि वो साँस लेता है, इसलिए गर्म इनडोर पार्टी में चलता है।",
+                    "अगर आपके पास पहले से सादा कुर्ता सेट है, तो हमारी मिक्स-एंड-मैच गाइड बताती है कि अलग दुपट्टे और ज्वेलरी से उसका लुक कैसे बदलें।",
+                ]},
+                {"h": "स्टेप 3: एक फ़ोकस, तीन नहीं", "paras": [
+                    "फ़ैशन और ज्वेलरी ब्रांड्स दोनों की गाइड में एक ही बात दोहराई गई है: एक स्टेटमेंट पीस चुनें। भारी एम्बेलिशमेंट वाले आउटफ़िट के साथ ज्वेलरी छोटी रखें या नेकलेस छोड़ दें। सादे आउटफ़िट के साथ बड़े झुमके या असरदार नेकलेस लें।",
+                    "मरून और रस्ट जैसे गर्म रंग आम तौर पर पीले-सुनहरे टोन के साथ अच्छे लगते हैं, जबकि एमरल्ड और नेवी जैसे ठंडे शेड चाँदी या सफ़ेद-धातु टोन के साथ निखरते हैं।",
+                ]},
+                {"h": "स्टेप 4: जूते, बैग और गर्माहट", "bullets": [
+                    "जूते: नाचने और खड़े रहने के लिए ब्लॉक हील, एम्बेलिश्ड जूती या फ़्लैट्स आम सुझाव हैं। नए जूते पहले घर पर पहनकर देखें। हमारी जूती फ़िट गाइड में उन्हें ढालने का तरीक़ा है।",
+                    "बैग: छोटा स्ट्रक्चर्ड क्लच या स्लिंग फ़ोन और चाबी रखता है और नाचते समय साथ रहता है।",
+                    "लेयर: आउटफ़िट से मेल खाता श्रग, ब्लेज़र, केप या जैकेट प्लान किया हुआ लगता है। कुर्ते या साड़ी के नीचे थर्मल के लिए हमारी थर्मल्स गाइड देखें।",
+                    "बैठो-और-नाचो टेस्ट: पार्टी से पहले आउटफ़िट में बैठें, कुछ सीढ़ियाँ चढ़ें और हाथ ऊपर उठाएँ। कहीं खिंचे तो बदल लें।",
+                ]},
+            ],
+            "faq": [
+                ("न्यू ईयर ईव पर नाचने के लिए सबसे आसान इंडियन आउटफ़िट कौन-सा है?", "ज़्यादातर गाइड बहती शेप की तरफ़ झुकती हैं, जैसे अनारकली, शरारा या प्री-ड्रेप्ड साड़ी, या सीधे या पलाज़ो बॉटम वाला को-ऑर्ड सेट। पार्टी से पहले बैठो-और-नाचो टेस्ट कर लें।"),
+                ("आउटफ़िट छुपाए बिना आधी रात की छत वाली पार्टी में गर्म कैसे रहें?", "उसी रंग-परिवार की लेयर चुनें: श्रग, केप या ब्लेज़र। पतली शॉल से ज़्यादा मदद नीचे थर्मल और बंद जूते करते हैं।"),
+                ("न्यू ईयर पार्टी के लिए कौन-सा रंग सुरक्षित है?", "काला, बरगंडी, मरून, एमरल्ड और रॉयल ब्लू बार-बार आते हैं, और सुनहरे टोन की ज्वेलरी इनमें से ज़्यादातर के साथ चलती है।"),
+            ],
+        },
+    },
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
