@@ -100,6 +100,10 @@ PHOTO_DESC = {
     "u-cream-lehenga-black-blouse": {"by": "Dibakar Roy", "en": "Woman in a cream floral lehenga with a black blouse and black zari dupatta", "hi": "काले ब्लाउज़ और काले ज़री दुपट्टे के साथ क्रीम फूलों वाले लहंगे में एक महिला"},
     "u-white-kurta-striped-pants": {"by": "Naseebo", "en": "Woman in a white printed kurta with blue striped pants", "hi": "नीली धारीदार पैंट के साथ सफ़ेद प्रिंट वाले कुर्ते में एक महिला"},
     "u-cream-printed-kurta": {"by": "Naris Aly", "en": "Woman in a cream kurta with a navy floral print beside white flowers", "hi": "सफ़ेद फूलों के पास नेवी फूलों वाले प्रिंट के क्रीम कुर्ते में एक महिला"},
+    "u-pastel-bangles-stack": {"en": "Stack of pastel blue, pink and lilac bangles with silver and gold stone work", "hi": "चाँदी और सुनहरे स्टोन वर्क वाली नीली, गुलाबी और बैंगनी चूड़ियों का ढेर"},
+    "u-bangle-stacks-colours": {"en": "Tall columns of colourful bangles in blue, orange, green, red and yellow", "hi": "नीली, नारंगी, हरी, लाल और पीली रंग-बिरंगी चूड़ियों के ऊँचे ढेर"},
+    "u-red-jutti-gold-baubles": {"en": "Pair of red embroidered juttis on a white rug with gold sequin baubles and a lantern", "hi": "सफ़ेद रग पर सुनहरे सीक्विन बॉल और लालटेन के साथ रखी लाल कढ़ाई वाली जूतियों की जोड़ी"},
+    "u-sparkle-net-fabrics": {"en": "Hanging sequin and beaded net fabrics in cream, navy, blush and gold", "hi": "क्रीम, नेवी, ब्लश और सुनहरे रंग के लटके हुए सीक्विन और बीड वाले नेट कपड़े"},
 }
 
 ALT_PREFIX = {
