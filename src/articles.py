@@ -4371,6 +4371,174 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "saree-blouse-choli-history",
+        "date": "2026-12-28", "cat": "saree", "photo": "u-cream-lehenga-black-blouse",
+        "photo_note": "illustrative",
+        "links": [("Readymade saree blouses", "रेडीमेड साड़ी ब्लाउज़", "readymade saree blouse for women"),
+                  ("Contrast blouses for sarees", "साड़ी के लिए कॉन्ट्रास्ट ब्लाउज़", "contrast blouse for saree"),
+                  ("Blouse with lehenga", "लहंगे के साथ चोली", "choli for lehenga for women")],
+        "related": ["saree-history-ancient-to-modern", "saree-blouse-fit-neck-sleeve-guide", "lehenga-history-ancient-to-modern", "saree-for-beginners"],
+        "en": {
+            "title": "History of the saree blouse and choli: how the fitted blouse came to be",
+            "label": "Fashion history",
+            "desc": "Where the saree blouse and choli come from: bare and bandeau-style beginnings, regional cholis, the 19th-century change, and what it means when you buy a blouse today.",
+            "card": "The blouse story told plainly, with what is agreed and what is still debated.",
+            "intro": [
+                "The blouse feels like a fixed part of the saree today, but its history is more recent and more debated than most people think. Online accounts often disagree, and some repeat popular stories without proof.",
+                "We read three feature articles (The Better India, Homegrown and Harper's Bazaar India) and kept only what they broadly agree on. Dates and details that the sources contradict are left out.",
+            ],
+            "sections": [
+                {"h": "Before the fitted blouse", "bullets": [
+                    "The saree itself is very old, but the sources say a stitched, fitted blouse worn under it is not. A textile writer quoted by Harper's Bazaar India says that in most regions the blouse was not worn until about the mid-19th century.",
+                    "Earlier, women across regions wore different upper garments or cloths, such as a simple bandeau-style covering. Practice varied by region and community, and some communities did not wear a choli at all.",
+                    "Regional stitched upper garments existed too: the kanchli of the Rajasthani kurti-kanchli set and the choli worn with the Gujarati chaniya or the lehenga are examples named in the sources.",
+                ]},
+                {"h": "The 19th-century change", "bullets": [
+                    "In the 19th century, contact with the British and with trading communities such as the Parsis changed what many urban women wore, and blouses and petticoats under the saree became fashionable.",
+                    "One writer quoted in Harper's makes a careful point: the blouse did not come directly from the British, but through interaction with them.",
+                    "Jnanadanandini Devi, from the Tagore family of Bengal, is widely credited with popularising the modern combination of blouse, petticoat and pallu over the shoulder. Sources differ on how much she created herself, and the popular club-entry story is told by only some of them, so treat the details as unproven.",
+                ]},
+                {"h": "From bodice to fashion piece", "paras": [
+                    "Once the blouse became standard, it also became a place for design: necklines, sleeve lengths, backs, embroidery, and contrast colours. Today a plain saree can look completely new with a different blouse.",
+                    "Cholis for lehengas followed their own path, often cropped, embroidered and matched to the skirt and dupatta.",
+                ]},
+                {"h": "What this means when you buy or style it", "bullets": [
+                    "Treat the blouse as the part that decides fit. A good saree with a badly fitting blouse looks off, so check the size chart for bust, shoulder and sleeve rather than guessing.",
+                    "A contrast blouse is an easy way to refresh a saree you already own. Pick a colour that already appears in the border or pallu.",
+                    "In winter, a full or elbow-length sleeve blouse is more practical, and you can layer a thermal underneath if it fits.",
+                    "If you do not want to wait for stitching, readymade blouses and cholis in standard sizes are available, but check the fabric stretch and the hook or zip placement before ordering.",
+                ]},
+            ],
+            "faq": [
+                ("Did women always wear a blouse with the saree?", "No. The sources we read say the fitted blouse became common only around the 19th century, and in many regions and communities earlier practice was different."),
+                ("Who invented the saree blouse?", "There is no single proven inventor. Jnanadanandini Devi of the Tagore family is widely credited with popularising the modern style, but accounts differ on the details."),
+                ("Is a choli the same as a blouse?", "They are close. Choli is the usual word for the cropped top worn with a lehenga or ghagra, while blouse is the word most people use with a saree."),
+            ],
+        },
+        "hi": {
+            "title": "साड़ी ब्लाउज़ और चोली का इतिहास: फ़िट ब्लाउज़ कैसे आया",
+            "label": "फ़ैशन इतिहास",
+            "desc": "साड़ी ब्लाउज़ और चोली कहाँ से आए: शुरुआती पहनावे, क्षेत्रीय चोलियाँ, 19वीं सदी का बदलाव, और आज ब्लाउज़ खरीदते समय इससे क्या सीख मिलती है।",
+            "card": "ब्लाउज़ की कहानी सीधी भाषा में: क्या पक्का है और क्या अब भी बहस में।",
+            "intro": [
+                "आज ब्लाउज़ साड़ी का पक्का हिस्सा लगता है, पर इसका इतिहास ज़्यादातर लोगों की सोच से नया है और उस पर बहस भी है। इंटरनेट पर कई बातें एक-दूसरे से मेल नहीं खातीं, और कुछ किस्से बिना सबूत के दोहराए जाते हैं।",
+                "हमने तीन फ़ीचर लेख पढ़े (द बेटर इंडिया, होमग्रोन और हार्पर्स बाज़ार इंडिया) और सिर्फ़ वही लिखा है जिस पर वे मोटे तौर पर सहमत हैं। जहाँ स्रोत आपस में टकराते हैं, वो तारीख़ें और बातें हमने छोड़ दी हैं।",
+            ],
+            "sections": [
+                {"h": "फ़िट ब्लाउज़ से पहले", "bullets": [
+                    "साड़ी बहुत पुरानी है, पर स्रोत बताते हैं कि उसके नीचे पहना जाने वाला सिला, फ़िट ब्लाउज़ पुराना नहीं है। हार्पर्स बाज़ार इंडिया में एक वस्त्र लेखिका के हवाले से लिखा है कि ज़्यादातर इलाकों में ब्लाउज़ लगभग 19वीं सदी के मध्य से पहले पहना ही नहीं जाता था।",
+                    "उससे पहले अलग-अलग इलाकों में महिलाएँ अलग ऊपरी वस्त्र या कपड़े पहनती थीं, जैसे बैंडो जैसा सादा आवरण। रिवाज इलाके और समुदाय के हिसाब से बदलता था, और कुछ समुदायों में चोली पहनी ही नहीं जाती थी।",
+                    "क्षेत्रीय सिले हुए ऊपरी पहनावे भी थे: राजस्थान की कुर्ती-कंचली वाली कंचली, और गुजराती चनिया या लहंगे के साथ पहनी जाने वाली चोली, जिनके नाम स्रोतों में आते हैं।",
+                ]},
+                {"h": "19वीं सदी का बदलाव", "bullets": [
+                    "19वीं सदी में अंग्रेज़ों और पारसी जैसे व्यापारी समुदायों से मेल-जोल के बाद शहरी महिलाओं का पहनावा बदला, और साड़ी के नीचे ब्लाउज़ और पेटीकोट का चलन बढ़ा।",
+                    "हार्पर्स में एक लेखिका बहुत सोच-समझकर कहती हैं कि ब्लाउज़ सीधे अंग्रेज़ों से नहीं आया, बल्कि उनसे मेल-जोल के ज़रिए आया।",
+                    "बंगाल के टैगोर परिवार की ज्ञानदानंदिनी देवी को आधुनिक ब्लाउज़, पेटीकोट और कंधे पर पल्लू वाले मेल को लोकप्रिय बनाने का श्रेय दिया जाता है। उन्होंने खुद कितना कुछ गढ़ा, इस पर स्रोत एकमत नहीं हैं, और क्लब में रोके जाने वाला किस्सा सिर्फ़ कुछ ही स्रोत सुनाते हैं, इसलिए उसे पक्का न मानें।",
+                ]},
+                {"h": "अंदर के कपड़े से फ़ैशन तक", "paras": [
+                    "ब्लाउज़ आम होने के बाद डिज़ाइन का भी मौका बन गया: नेकलाइन, आस्तीन, पीठ, कढ़ाई और कॉन्ट्रास्ट रंग। आज सादी साड़ी भी अलग ब्लाउज़ से बिल्कुल नई लग सकती है।",
+                    "लहंगे की चोली का सफ़र थोड़ा अलग रहा, ज़्यादातर छोटी, कढ़ाईदार और स्कर्ट व दुपट्टे से मेल खाती हुई।",
+                ]},
+                {"h": "खरीदते या पहनते समय इसका मतलब", "bullets": [
+                    "ब्लाउज़ को फ़िट तय करने वाला हिस्सा मानिए। अच्छी साड़ी के साथ ढीला या तंग ब्लाउज़ बेकार लगता है, इसलिए अंदाज़े से नहीं, साइज़ चार्ट में बस्ट, कंधे और आस्तीन की नाप देखकर लें।",
+                    "कॉन्ट्रास्ट ब्लाउज़ पुरानी साड़ी को नया दिखाने का आसान तरीका है। ऐसा रंग चुनिए जो साड़ी के बॉर्डर या पल्लू में पहले से हो।",
+                    "सर्दियों में पूरी या कोहनी तक की आस्तीन ज़्यादा काम की है, और फ़िट आए तो नीचे थर्मल भी पहन सकती हैं।",
+                    "अगर सिलाई का इंतज़ार नहीं करना, तो स्टैंडर्ड साइज़ में रेडीमेड ब्लाउज़ और चोली मिलते हैं, पर ऑर्डर से पहले कपड़े का स्ट्रेच और हुक या ज़िप की जगह देख लें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या महिलाएँ हमेशा साड़ी के साथ ब्लाउज़ पहनती थीं?", "नहीं। हमारे पढ़े स्रोत बताते हैं कि फ़िट ब्लाउज़ लगभग 19वीं सदी में आम हुआ, और कई इलाकों व समुदायों में पहले रिवाज अलग था।"),
+                ("साड़ी ब्लाउज़ किसने बनाया?", "कोई एक पक्का आविष्कारक नहीं बताया जा सकता। टैगोर परिवार की ज्ञानदानंदिनी देवी को आधुनिक रूप लोकप्रिय करने का श्रेय दिया जाता है, पर ब्यौरों पर अलग-अलग बातें मिलती हैं।"),
+                ("क्या चोली और ब्लाउज़ एक ही हैं?", "दोनों काफ़ी मिलते हैं। चोली आम तौर पर लहंगे या घाघरे के साथ पहने जाने वाले छोटे टॉप को कहते हैं, और साड़ी के साथ ज़्यादातर लोग ब्लाउज़ कहते हैं।"),
+            ],
+        },
+    },
+    {
+        "slug": "engagement-sagai-outfit-guest-winter",
+        "date": "2026-12-28", "cat": "kurti", "photo": "p-mehndi-friends",
+        "photo_note": "illustrative",
+        "links": [("Anarkali suits for women", "महिलाओं के अनारकली सूट", "anarkali suit for women"),
+                  ("Kurta set with dupatta", "दुपट्टे वाला कुर्ता सेट", "kurta set with dupatta for women"),
+                  ("Embroidered shrug for women", "महिलाओं के लिए कढ़ाईदार श्रग", "embroidered shrug for women")],
+        "related": ["wedding-guest-lehenga-saree-anarkali", "winter-sangeet-outfit-easy-to-dance", "warm-saree-winter-wedding", "colour-combinations-kurta-dupatta-jewellery"],
+        "en": {
+            "title": "What to wear to an engagement (sagai) or ring ceremony in winter",
+            "label": "Style notes",
+            "desc": "Engagement or sagai outfit ideas for women guests in winter: what to wear, colours to avoid, warm layers that still look dressy, and a simple checklist before you buy.",
+            "card": "Sagai guest outfit guide: colours, fabrics and warm layers that look festive.",
+            "intro": [
+                "December and January are busy months for wedding functions, and engagements are often held in the evening, outdoors or in a cold banquet hall. Guests need an outfit that looks festive but also keeps them warm.",
+                "This guide is for guests, not the bride or her close family, and it focuses on practical choices rather than rules. Family customs differ, so when in doubt, ask the host family.",
+            ],
+            "sections": [
+                {"h": "Pick the outfit type", "bullets": [
+                    "Anarkali or long kurta set with dupatta: Easy to move in, easy to layer, and dressy enough for an evening ceremony.",
+                    "Saree: A lovely choice, but plan for the cold. Choose a heavier fabric and a full or elbow-sleeve blouse.",
+                    "Lehenga: Fine for close relatives and evening events, but a heavy one is tiring if you will be standing for hours.",
+                    "Indo-western co-ord set: A comfortable option if you want a modern look without much weight.",
+                ]},
+                {"h": "Colours that work", "bullets": [
+                    "Jewel tones such as maroon, bottle green, royal blue and plum look rich in evening light and suit winter.",
+                    "Pastels like powder pink or mint work for a daytime ceremony.",
+                    "Avoid head-to-toe white or cream, and be careful with bridal red, because these can clash with what the bride or her family may wear. A quick message to a friend in the family is a good check.",
+                ]},
+                {"h": "Staying warm without hiding the outfit", "bullets": [
+                    "Wear a thermal or full-sleeve inner under a thin kurta or blouse. Choose a neckline so it does not show.",
+                    "Use a velvet or embroidered shrug, a cape-style jacket, or a pashmina-style shawl as part of the look.",
+                    "Closed footwear such as juttis with socks if the floor is cold, and keep a small stole in the bag.",
+                    "Carry a potli or small sling that holds a phone, a lip balm and a hand cream.",
+                ]},
+                {"h": "Checklist before you buy", "paras": [
+                    "Check the fabric: velvet, brocade and heavier crepe hold warmth better than thin georgette. Read the size chart for bust and sleeve, because winter layers make a tight fit uncomfortable.",
+                    "Keep jewellery simple and light, since you will be sitting and clicking photos. A pair of jhumkas and a bangle or two is enough if the outfit is embroidered.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear a saree to a winter engagement?", "Yes. Pick a heavier fabric, a full or elbow-sleeve blouse, and add a shawl or a warm wrap that fits the look."),
+                ("Is black okay for a sagai?", "Many people avoid it for auspicious functions, though it is increasingly common in some families. Check with the host family, or pick a jewel tone instead."),
+                ("What is easiest to wear for a long evening?", "An anarkali or a kurta set with a dupatta is usually the most comfortable, because it is easy to sit in, easy to layer and does not need constant adjusting."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दियों में सगाई या रिंग सेरेमनी में क्या पहनें",
+            "label": "स्टाइल नोट्स",
+            "desc": "सर्दियों की सगाई में महिला मेहमानों के लिए आउटफ़िट आइडिया: क्या पहनें, कौन से रंग टालें, गर्म लेयर जो फिर भी ड्रेसी लगें, और खरीदने से पहले की चेकलिस्ट।",
+            "card": "सगाई में मेहमान का आउटफ़िट: रंग, कपड़े और गर्म लेयर जो फ़ेस्टिव लगें।",
+            "intro": [
+                "दिसंबर और जनवरी में शादी के फ़ंक्शन खूब होते हैं, और सगाई अक्सर शाम को, खुले में या ठंडे बैंक्वेट हॉल में होती है। मेहमान को ऐसा आउटफ़िट चाहिए जो फ़ेस्टिव भी लगे और ठंड से भी बचाए।",
+                "ये गाइड मेहमानों के लिए है, दुल्हन या उसके करीबी परिवार के लिए नहीं, और इसमें नियमों से ज़्यादा काम की सलाह है। हर परिवार के रीति-रिवाज अलग होते हैं, इसलिए शक हो तो मेज़बान परिवार से पूछ लें।",
+            ],
+            "sections": [
+                {"h": "आउटफ़िट का प्रकार चुनें", "bullets": [
+                    "अनारकली या लंबा कुर्ता सेट दुपट्टे के साथ: चलने-बैठने में आसान, ऊपर लेयर करना आसान, और शाम के समारोह के लिए काफ़ी ड्रेसी।",
+                    "साड़ी: बहुत सुंदर विकल्प है, पर ठंड का ध्यान रखें। भारी कपड़ा और पूरी या कोहनी तक की आस्तीन वाला ब्लाउज़ चुनें।",
+                    "लहंगा: करीबी रिश्तेदारों और शाम के फ़ंक्शन के लिए ठीक है, पर घंटों खड़े रहना हो तो भारी लहंगा थका देता है।",
+                    "इंडो-वेस्टर्न को-ऑर्ड सेट: बिना ज़्यादा वज़न के मॉडर्न लुक चाहिए तो आरामदायक विकल्प।",
+                ]},
+                {"h": "ऐसे रंग जो जँचते हैं", "bullets": [
+                    "मरून, बॉटल ग्रीन, रॉयल ब्लू और प्लम जैसे गहरे रंग शाम की रोशनी में रिच लगते हैं और सर्दी में जँचते हैं।",
+                    "पाउडर पिंक या मिंट जैसे पेस्टल दिन के समारोह के लिए ठीक हैं।",
+                    "पूरा सफ़ेद या क्रीम न पहनें, और दुल्हन वाले लाल रंग में सावधानी रखें, क्योंकि ये दुल्हन या उसके परिवार के रंगों से टकरा सकते हैं। परिवार में किसी जान-पहचान वाली से एक मैसेज करके पूछ लेना अच्छा रहता है।",
+                ]},
+                {"h": "आउटफ़िट छिपाए बिना गर्म रहना", "bullets": [
+                    "पतले कुर्ते या ब्लाउज़ के नीचे थर्मल या फ़ुल-स्लीव इनर पहनें, और नेकलाइन का ध्यान रखें ताकि वो दिखे नहीं।",
+                    "वेलवेट या कढ़ाईदार श्रग, केप स्टाइल जैकेट या पश्मीना जैसी शॉल को लुक का हिस्सा बनाइए।",
+                    "फ़र्श ठंडा हो तो मोज़े के साथ बंद जूती या फ़ुटवेयर पहनें, और बैग में एक छोटा स्टोल रखें।",
+                    "छोटा पोटली या स्लिंग लें जिसमें फ़ोन, लिप बाम और हैंड क्रीम आ जाए।",
+                ]},
+                {"h": "खरीदने से पहले चेकलिस्ट", "paras": [
+                    "कपड़ा देखिए: वेलवेट, ब्रोकेड और भारी क्रेप पतले जॉर्जेट से ज़्यादा गर्मी रोकते हैं। बस्ट और आस्तीन की नाप साइज़ चार्ट में देखें, क्योंकि सर्दी की लेयर के साथ तंग फ़िट परेशान करता है।",
+                    "ज्वेलरी सादी और हल्की रखें, क्योंकि आप बैठेंगी भी और फ़ोटो भी खिंचवाएँगी। आउटफ़िट कढ़ाईदार हो तो एक जोड़ी झुमके और एक-दो चूड़ियाँ काफ़ी हैं।",
+                ]},
+            ],
+            "faq": [
+                ("क्या सर्दियों की सगाई में साड़ी पहन सकती हूँ?", "हाँ। भारी कपड़ा चुनें, पूरी या कोहनी तक की आस्तीन का ब्लाउज़ लें, और लुक से मेल खाती शॉल या गर्म रैप जोड़ें।"),
+                ("क्या सगाई में काला रंग ठीक है?", "कई लोग शुभ फ़ंक्शन में काले से बचते हैं, हालाँकि कुछ परिवारों में अब ये आम है। मेज़बान परिवार से पूछ लें, या उसकी जगह कोई गहरा रंग चुन लें।"),
+                ("लंबी शाम के लिए सबसे आसान क्या रहेगा?", "अनारकली या दुपट्टे वाला कुर्ता सेट आमतौर पर सबसे आरामदायक रहता है, क्योंकि उसमें बैठना, लेयर करना आसान है और बार-बार ठीक नहीं करना पड़ता।"),
+            ],
+        },
+    },
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
