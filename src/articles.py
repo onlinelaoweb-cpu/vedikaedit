@@ -4541,7 +4541,7 @@ ARTICLES = [
     },
     {
         "slug": "bandhani-history-ancient-to-modern",
-        "date": "2026-12-29", "cat": "saree", "photo": "g-redkurti",
+        "date": "2026-12-29", "cat": "saree", "photo": "u-bandhani-saree-blue-pink",
         "photo_note": "illustrative",
         "links": [("Bandhani sarees", "बांधनी साड़ी", "bandhani saree for women"),
                   ("Bandhani dupattas", "बांधनी दुपट्टे", "bandhani dupatta for women"),
@@ -4636,8 +4636,11 @@ ARTICLES = [
     },
     {
         "slug": "pongal-2027-outfit-ideas-cooking-kolam-family",
-        "date": "2026-12-29", "cat": "kurti", "photo": "u-navy-floral-kurta",
+        "date": "2026-12-29", "cat": "kurti", "photo": "u-pongal-pot-kolam",
         "photo_note": "illustrative",
+        "body_photos": [{"photo": "u-half-saree-green-pink", "after": 1,
+                         "alt": {"en": "Woman twirling in a green and pink cotton half saree with jasmine flowers in her hair",
+                                 "hi": "बालों में चमेली के फूलों के साथ हरी-गुलाबी सूती हाफ़ साड़ी में घूमती एक महिला"}}],
         "links": [("Cotton sarees for women", "महिलाओं की सूती साड़ियाँ", "cotton saree for women"),
                   ("Cotton kurta set with dupatta", "दुपट्टे वाला सूती कुर्ता सेट", "cotton kurta set with dupatta for women"),
                   ("Jutti or flats for women", "महिलाओं की जूती या फ्लैट्स", "jutti for women")],

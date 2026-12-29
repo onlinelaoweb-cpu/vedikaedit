@@ -73,6 +73,9 @@ PHOTO_DESC = {
     "u-cream-beaded-jutti": {"by": "Farhan Chohan", "en": "Pair of cream juttis with gold and pink beadwork on a white fur rug", "hi": "सफ़ेद फ़र रग पर सुनहरे और गुलाबी मोतियों के काम वाली क्रीम जूतियों की जोड़ी"},
     "u-orange-jutti": {"by": "Farhan Chohan", "en": "Pair of orange embroidered juttis beside a lantern and yellow flowers", "hi": "लालटेन और पीले फूलों के पास नारंगी कढ़ाई वाली जूतियों की जोड़ी"},
     "u-green-embroidered-kurta": {"by": "Arto Suraj", "en": "Smiling woman in a dark green kurta with floral embroidery on the neckline", "hi": "गले पर फूलों की कढ़ाई वाले गहरे हरे कुर्ते में मुस्कुराती एक महिला"},
+    "u-bandhani-saree-blue-pink": {"en": "Woman in a blue and pink bandhani saree with a rose flower crown under green trees", "hi": "हरे पेड़ों के नीचे गुलाब के फूलों का मुकुट पहने नीली और गुलाबी बांधनी साड़ी में एक महिला"},
+    "u-pongal-pot-kolam": {"en": "Clay pot of boiling milk and rice on a firewood hearth of three stones, with white kolam drawings around it", "hi": "तीन पत्थरों के लकड़ी के चूल्हे पर उबलते दूध-चावल की मिट्टी की हांडी, चारों ओर सफ़ेद कोलम"},
+    "u-half-saree-green-pink": {"en": "Woman twirling in a green and pink cotton half saree with a pink blouse and jasmine flowers in her hair", "hi": "गुलाबी ब्लाउज़ और बालों में चमेली के फूलों के साथ हरी-गुलाबी सूती हाफ़ साड़ी में घूमती एक महिला"},
     "u-navy-floral-kurta": {"by": "Anil Sharma", "en": "Woman in a navy floral printed straight kurta with jeans", "hi": "जींस के साथ नेवी फूलों वाले प्रिंट के सीधे कुर्ते में एक महिला"},
     # Unsplash photos for the Family articles, chosen and downloaded by the site owner (Dec 27, 2026)
     "u-boy-gold-kurta-haldi": {"by": "Malik Naveed", "en": "Smiling boy in a golden silk kurta sitting on a yellow stage decorated with marigolds", "hi": "गेंदे के फूलों से सजे पीले स्टेज पर बैठा, सुनहरे सिल्क कुर्ते में मुस्कुराता एक लड़का"},
