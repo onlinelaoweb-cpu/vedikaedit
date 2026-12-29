@@ -4539,6 +4539,198 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "bandhani-history-ancient-to-modern",
+        "date": "2026-12-29", "cat": "saree", "photo": "g-redkurti",
+        "photo_note": "illustrative",
+        "links": [("Bandhani sarees", "बांधनी साड़ी", "bandhani saree for women"),
+                  ("Bandhani dupattas", "बांधनी दुपट्टे", "bandhani dupatta for women"),
+                  ("Bandhani kurtis", "बांधनी कुर्ती", "bandhani kurti for women")],
+        "related": ["saree-history-ancient-to-modern", "dupatta-history-ancient-to-modern", "banarasi-brocade-history-ancient-to-modern", "colour-combinations-kurta-dupatta-jewellery"],
+        "en": {
+            "title": "History of bandhani (bandhej): the tie-dye of Gujarat and Rajasthan",
+            "label": "Fashion history",
+            "desc": "Where bandhani comes from: the tied-dot technique, early references, the Khatri craftspeople of Kutch, colours and meanings, the gharchola, and how to buy real bandhani.",
+            "card": "Bandhani history plainly told, with tips to spot real tie-dye and care for it.",
+            "intro": [
+                "Bandhani, also called bandhej, is cloth dotted with thousands of tiny tied knots before dyeing. Its early history is not fully settled, so we write only what our sources agree on and say where they differ.",
+                "We read an encyclopaedia entry on Bandhani, a Deccan Herald feature, a Google Arts and Culture object page and a page from Khamir, a Kachchh craft organisation. Some of these are general sources, so treat dates as broad pointers.",
+            ],
+            "sections": [
+                {"h": "What bandhani is, and where the name comes from", "paras": [
+                    "Our sources link the name to a Sanskrit root meaning to tie or bind. The technique is simple to describe: the cloth is tied tightly with thread at many points and then dyed, so the tied spots resist the colour and stay as dots. Groups of dots make flowers, peacocks, waves and other designs.",
+                    "The encyclopaedia entry says a metre of cloth can carry thousands of tiny knots, traditionally tied with the fingernails, and that some craftspeople in Rajasthan use a metal ring with a pointed nail. Making a fine piece can take from a couple of days to well over a month, according to a producer quoted by Deccan Herald.",
+                ]},
+                {"h": "How old is it?", "paras": [
+                    "Nobody can give one firm date. The encyclopaedia entry says dyeing was done at Indus Valley sites very early and that Mohenjo-daro may have early traces of bandhani, but it states this cautiously and the evidence is about dyeing in general. It also says dots like bandhani dots can perhaps be seen in 6th-century paintings at the Ajanta Caves, again with a hedge.",
+                    "The same entry says the first mention of a bandhani sari is in Banabhatta's Harshacharita, at a royal wedding. It gives no year, and the Khamir page's own date for the craft is unclear in print, so we leave out any exact century. What the sources agree on is that it is an old craft and that it was well established by the 18th century, when Deccan Herald says spotted scarves became known in English as bandanas.",
+                ]},
+                {"h": "Who made it, and where", "paras": [
+                    "Gujarat is the main region named. The encyclopaedia entry credits the Khatri community of Kutch and Saurashtra, and Khamir says the Khatris are today the main producers in Gujarat and that they are Hindu or Muslim. Khamir also says the Khatris came to Kachchh from Sindh.",
+                    "Origins are told differently in different places. Deccan Herald says some believe Muslim Khatri women brought the craft to Kutch, while some in Rajasthan credit the Neelgar and Chippa communities. Towns named across the sources include Bhuj, Mandvi, Jamnagar and Pethapur in Gujarat, and Jaipur, Udaipur, Ajmer and Bikaner in Rajasthan. Rajasthan's colours and designs differ from Kutch and Saurashtra.",
+                ]},
+                {"h": "Colours and what they mean", "paras": [
+                    "The encyclopaedia entry lists yellow, red, blue, green and black as the main colours. It says the lightest colour goes on first and the cloth is tied again and dyed darker. It cites a 19th-century source for natural dyes such as red and indigo from flowers and yellow from turmeric with buttermilk. Khamir says chemical dyes took over after the 1956 Kachchh earthquake, and Deccan Herald says synthetic colours are used today.",
+                    "On meaning, the entry says red is linked to marriage and married women, yellow to spring and childbirth, and black and maroon to mourning. It adds that in Rajasthan a yellow sari with a broad red border is a gift for a new mother. Custom varies by family, so ask your elders if the colour matters for an occasion.",
+                ]},
+                {"h": "The gharchola and the wedding", "paras": [
+                    "Several sources say Gujarati brides wear a bandhani gharchola (spelled several ways) for the wedding. Khamir calls it the traditional wedding odhani of Gujarati Hindu and Jain brides, while the encyclopaedia entry and Deccan Herald describe it as a sari. Khamir adds that the chandrokhani is worn by Muslim brides. The sources do not agree on whether it is a sari or an odhani, so we simply say it is a bandhani wedding garment.",
+                ]},
+                {"h": "What this means when you buy and style it", "bullets": [
+                    "Spot the difference: Real bandhani is tied by hand, so the dots are slightly uneven and the cloth puckers a little at each dot. A perfectly flat, identical dot pattern is probably a printed imitation. Many listings do not say which it is, so read the description and customer photos.",
+                    "Fabric: The traditional cloths named are georgette and malmal (a fine cotton), and chiffon and crepe are used now. Cotton-type fabric is more comfortable in warm weather, georgette drapes better for evening.",
+                    "Colour fastness: The encyclopaedia entry says some traditional colours fade or wash off easily. Wash a new piece alone the first time, in cold water with mild soap, and dry it in shade.",
+                    "Styling: Bandhani is already busy, so keep the rest simple: plain bottoms with a bandhani dupatta, or a bandhani kurti with plain palazzo, and light jewellery in gold or oxidised tones. Our colour combination guide helps with pairing.",
+                    "Occasion: A bandhani dupatta or saree works for festivals, haldi and day functions. For a formal evening pick a deeper shade in a softer fabric.",
+                ]},
+            ],
+            "faq": [
+                ("What is the difference between bandhani and bandhej?", "They are two names for the same tie-dye craft. Both come from the idea of tying the cloth before dyeing it, and you will also see spellings like bandhni."),
+                ("How do I know if bandhani is handmade?", "Look for small, slightly uneven dots and tiny puckers where the cloth was tied. A flat, perfectly uniform dot print is likely printed. Seller descriptions and customer photos help you decide."),
+                ("How should I wash a bandhani dupatta or saree?", "Wash it separately in cold water with mild soap for the first few washes, because some colours can run. Do not soak it for long, and dry it in the shade."),
+            ],
+        },
+        "hi": {
+            "title": "बांधनी (बंधेज) का इतिहास: गुजरात और राजस्थान की टाई-डाई कला",
+            "label": "फ़ैशन इतिहास",
+            "desc": "बांधनी कहाँ से आई: गाँठें बाँधकर रंगने की तकनीक, शुरुआती ज़िक्र, कच्छ के खत्री कारीगर, रंग और उनके मायने, घरचोला, और असली बांधनी कैसे पहचानें।",
+            "card": "बांधनी का इतिहास सरल भाषा में, असली टाई-डाई पहचानने और देखभाल की टिप्स के साथ।",
+            "intro": [
+                "बांधनी, जिसे बंधेज भी कहते हैं, वो कपड़ा है जिसे रंगने से पहले हज़ारों छोटी गाँठों से बाँधा जाता है। इसके शुरुआती इतिहास पर पूरी सहमति नहीं है, इसलिए हम वही लिखते हैं जिस पर हमारे स्रोत सहमत हैं और जहाँ फ़र्क़ है वहाँ बता देते हैं।",
+                "हमने बांधनी पर एक ज्ञानकोश का लेख, Deccan Herald का एक फ़ीचर, Google Arts and Culture का एक पेज और कच्छ की शिल्प संस्था Khamir का एक पेज पढ़ा। इनमें कुछ आम स्रोत हैं, इसलिए तारीख़ों को मोटा संकेत ही समझें।",
+            ],
+            "sections": [
+                {"h": "बांधनी क्या है और नाम कहाँ से आया", "paras": [
+                    "हमारे स्रोत नाम को संस्कृत के उस मूल से जोड़ते हैं जिसका मतलब बाँधना है। तकनीक सीधी है: कपड़े को कई जगह धागे से कसकर बाँधा जाता है और फिर रंगा जाता है, इसलिए बँधी हुई जगहों पर रंग नहीं चढ़ता और वहाँ बिंदियाँ बन जाती हैं। इन बिंदियों के समूह से फूल, मोर, लहरें और दूसरे डिज़ाइन बनते हैं।",
+                    "ज्ञानकोश के लेख के अनुसार एक मीटर कपड़े में हज़ारों छोटी गाँठें हो सकती हैं, जो पारंपरिक रूप से नाख़ूनों से बाँधी जाती थीं, और राजस्थान में कुछ कारीगर नुकीली कील वाली धातु की अँगूठी इस्तेमाल करते हैं। Deccan Herald में एक उत्पादक के हवाले से लिखा है कि बारीक टुकड़ा बनने में कुछ दिन से लेकर महीने भर से ज़्यादा लग सकता है।",
+                ]},
+                {"h": "कितनी पुरानी है?", "paras": [
+                    "कोई एक पक्की तारीख़ नहीं बताई जा सकती। ज्ञानकोश का लेख कहता है कि सिंधु घाटी की जगहों पर रंगाई बहुत पहले हो चुकी थी और मोहनजोदड़ो में बांधनी के शुरुआती निशान हो सकते हैं, पर वो ये बात सावधानी से कहता है और सबूत आम रंगाई के हैं। वो ये भी कहता है कि बांधनी जैसी बिंदियाँ शायद अजंता गुफाओं की छठी सदी की चित्रकारी में दिखती हैं, ये भी अनिश्चितता के साथ।",
+                    "उसी लेख के अनुसार बांधनी साड़ी का पहला ज़िक्र बाणभट्ट के हर्षचरित में एक शाही विवाह के प्रसंग में मिलता है। उसमें कोई साल नहीं दिया है, और Khamir के पेज पर शिल्प की अपनी तारीख़ छपाई में साफ़ नहीं है, इसलिए हम कोई सटीक सदी नहीं लिख रहे। स्रोत इस पर सहमत हैं कि ये पुराना शिल्प है और 18वीं सदी तक काफ़ी जमा हुआ था, जब Deccan Herald के अनुसार धब्बेदार स्कार्फ़ अंग्रेज़ी में \"बंडाना\" कहलाने लगे।",
+                ]},
+                {"h": "किसने बनाई और कहाँ", "paras": [
+                    "मुख्य इलाक़ा गुजरात बताया गया है। ज्ञानकोश का लेख कच्छ और सौराष्ट्र के खत्री समुदाय को इसका श्रेय देता है, और Khamir के अनुसार आज गुजरात में खत्री ही मुख्य उत्पादक हैं, जो हिंदू या मुसलमान हैं। Khamir ये भी कहता है कि खत्री सिंध से कच्छ आए थे।",
+                    "शुरुआत की कहानी अलग-अलग जगह अलग है। Deccan Herald के अनुसार कुछ लोग मानते हैं कि मुस्लिम खत्री महिलाएँ ये कला कच्छ लाईं, जबकि राजस्थान में कुछ लोग नीलगर और छीपा समुदायों को श्रेय देते हैं। स्रोतों में भुज, मांडवी, जामनगर और पेठापुर (गुजरात), और जयपुर, उदयपुर, अजमेर और बीकानेर (राजस्थान) जैसे शहर आते हैं। राजस्थान के रंग और डिज़ाइन कच्छ और सौराष्ट्र से अलग होते हैं।",
+                ]},
+                {"h": "रंग और उनके मायने", "paras": [
+                    "ज्ञानकोश का लेख पीला, लाल, नीला, हरा और काला मुख्य रंग गिनाता है। वो बताता है कि सबसे हल्का रंग पहले चढ़ता है, फिर कपड़ा दोबारा बाँधकर गहरे रंग में रंगा जाता है। वो 19वीं सदी के एक स्रोत के हवाले से प्राकृतिक रंगों का ज़िक्र करता है, जैसे फूलों से लाल और नील, और छाछ के साथ हल्दी से पीला। Khamir के अनुसार 1956 के कच्छ भूकंप के बाद रासायनिक रंग हावी हो गए, और Deccan Herald कहता है कि आज सिंथेटिक रंग इस्तेमाल होते हैं।",
+                    "मायनों के बारे में लेख कहता है कि लाल शादी और सुहागिनों से जुड़ा है, पीला वसंत और संतान जन्म से, और काला व मैरून शोक से। वो जोड़ता है कि राजस्थान में चौड़ी लाल किनारी वाली पीली साड़ी नई माँ को उपहार में दी जाती है। रीति परिवार के हिसाब से बदलती है, इसलिए किसी मौक़े पर रंग मायने रखता हो तो बड़ों से पूछ लें।",
+                ]},
+                {"h": "घरचोला और शादी", "paras": [
+                    "कई स्रोत कहते हैं कि गुजराती दुल्हनें शादी में बांधनी का घरचोला पहनती हैं (इसकी वर्तनी कई तरह से लिखी जाती है)। Khamir इसे गुजराती हिंदू और जैन दुल्हनों की पारंपरिक शादी की ओढ़नी कहता है, जबकि ज्ञानकोश का लेख और Deccan Herald इसे साड़ी बताते हैं। Khamir ये भी जोड़ता है कि चंद्रोखानी मुस्लिम दुल्हनें पहनती हैं। साड़ी या ओढ़नी पर स्रोत एक राय नहीं रखते, इसलिए हम इतना ही कहते हैं कि ये बांधनी का शादी का परिधान है।",
+                ]},
+                {"h": "खरीदते और पहनते समय इसका मतलब", "bullets": [
+                    "फ़र्क़ पहचानें: असली बांधनी हाथ से बाँधी जाती है, इसलिए बिंदियाँ थोड़ी ऊँची-नीची होती हैं और हर बिंदी पर कपड़ा हल्का सिकुड़ा दिखता है। बिल्कुल सपाट और एक जैसी बिंदियाँ शायद प्रिंटेड नक़ल हैं। कई लिस्टिंग में ये नहीं लिखा होता, इसलिए डिस्क्रिप्शन और ग्राहकों की फ़ोटो देखें।",
+                    "कपड़ा: पारंपरिक रूप से जॉर्जेट और मलमल (बारीक सूती) बताए गए हैं, और आज शिफ़ॉन और क्रेप भी चलते हैं। गर्मी में सूती किस्म का कपड़ा आरामदेह है, शाम के लिए जॉर्जेट बेहतर गिरता है।",
+                    "रंग पक्का है या नहीं: ज्ञानकोश के अनुसार कुछ पारंपरिक रंग आसानी से फीके पड़ते या धुल जाते हैं। नए कपड़े को पहली बार अकेले, ठंडे पानी और हल्के साबुन से धोएँ और छाँव में सुखाएँ।",
+                    "स्टाइलिंग: बांधनी पहले से भरी-भरी होती है, इसलिए बाक़ी चीज़ें सादी रखें: सादे बॉटम के साथ बांधनी दुपट्टा, या बांधनी कुर्ती के साथ सादा पलाज़ो, और सुनहरे या ऑक्सीडाइज़्ड टोन के हल्के गहने। मैचिंग में हमारी कलर कॉम्बिनेशन गाइड मदद करेगी।",
+                    "मौक़ा: बांधनी का दुपट्टा या साड़ी त्योहार, हल्दी और दिन के फ़ंक्शन में जँचती है। औपचारिक शाम के लिए नरम कपड़े में गहरा शेड चुनें।",
+                ]},
+            ],
+            "faq": [
+                ("बांधनी और बंधेज में क्या फ़र्क़ है?", "ये एक ही टाई-डाई शिल्प के दो नाम हैं। दोनों कपड़े को रंगने से पहले बाँधने के विचार से आते हैं, और आपको बांधनी की जगह \"बंधनी\" जैसी वर्तनी भी दिखेगी।"),
+                ("कैसे पता करें कि बांधनी हाथ की बनी है?", "छोटी, थोड़ी ऊँची-नीची बिंदियाँ और हर बिंदी पर हल्की सिकुड़न देखें। सपाट और बिल्कुल एक जैसी बिंदियों वाला प्रिंट शायद छपा हुआ है। विक्रेता का डिस्क्रिप्शन और ग्राहकों की फ़ोटो मदद करती हैं।"),
+                ("बांधनी दुपट्टा या साड़ी कैसे धोएँ?", "शुरू के कुछ वॉश में इसे अकेले, ठंडे पानी और हल्के साबुन से धोएँ, क्योंकि कुछ रंग छूट सकते हैं। देर तक भिगोएँ नहीं और छाँव में सुखाएँ।"),
+            ],
+        },
+    },
+    {
+        "slug": "pongal-2027-outfit-ideas-cooking-kolam-family",
+        "date": "2026-12-29", "cat": "kurti", "photo": "u-navy-floral-kurta",
+        "photo_note": "illustrative",
+        "links": [("Cotton sarees for women", "महिलाओं की सूती साड़ियाँ", "cotton saree for women"),
+                  ("Cotton kurta set with dupatta", "दुपट्टे वाला सूती कुर्ता सेट", "cotton kurta set with dupatta for women"),
+                  ("Jutti or flats for women", "महिलाओं की जूती या फ्लैट्स", "jutti for women")],
+        "related": ["lohri-makar-sankranti-outfit-ideas", "saree-comfort-all-day-wedding", "fabric-guide-cotton-rayon-georgette", "jutti-size-fit-break-in", "plain-kurta-set-four-ways"],
+        "en": {
+            "title": "Pongal 2027 outfit ideas: easy looks for cooking, kolam and family visits",
+            "label": "Seasonal style",
+            "desc": "What to wear for Pongal 2027 (14 to 17 January): comfortable cotton sarees and kurta sets for cooking outdoors, drawing kolam and visiting family, with footwear tips.",
+            "card": "Cotton sarees and kurta sets that work for the pot, the kolam and the visits.",
+            "intro": [
+                "Pongal is a four-day harvest festival in mid-January. The two sources we read, redBus and HinduTone, give Thursday 14 January 2027 as Bhogi and Friday 15 January as Thai Pongal, the main day, followed by Mattu Pongal on Saturday 16 and Kaanum Pongal on Sunday 17. Another listing says only that Pongal falls on or around 14 January, so check your local panchang or calendar.",
+                "Both sources say families bathe early and wear new or clean clothes. They do not set fixed colours, so this guide is about comfort and ease, not rules. You will be bending, sitting on the floor and standing near a fire, and the outfit should allow all that.",
+            ],
+            "sections": [
+                {"h": "Thai Pongal morning: the pot and the kolam", "paras": [
+                    "The sources describe a new clay pot of rice and milk cooked outdoors at sunrise until it boils over, and a kolam drawn in rice flour at the doorstep before sunrise. That means early hours, floor-level work and a flame nearby.",
+                ], "bullets": [
+                    "Fabric: Cotton or cotton-blend is the most comfortable for heat from the stove and for long hours. Avoid very flowy synthetic fabric near an open flame.",
+                    "Dupatta: Pin it at the shoulder or tuck it in so it does not swing near the fire. Many people skip it for the cooking and add it later for photos and visits.",
+                    "Saree: A cotton saree with pleats pinned at the waist and the pallu pinned to the blouse stays in place while you bend to draw the kolam. Our all-day saree comfort guide has more pinning tips.",
+                    "Kurta set: A straight kurta with palazzo or pants and a light dupatta is quicker to put on and easier to sit in than a saree.",
+                ]},
+                {"h": "A simple plan for the four days", "bullets": [
+                    "Bhogi (14 January): The sources describe a clearing-out day with a small fire before dawn. Wear something easy and comfortable, and keep a light shawl for the early cold.",
+                    "Thai Pongal (15 January): Your best outfit of the festival, since this is the main day and the day for photos with family. A fresh cotton saree or a new kurta set fits the new-clothes custom.",
+                    "Mattu Pongal (16 January): The sources describe cattle being bathed, decorated and fed. If you are going to a village or a farm, wear practical clothes and closed or easy flat footwear.",
+                    "Kaanum Pongal (17 January): Family visits and outings. A lighter, brighter kurta set or saree with a bit of jewellery works well.",
+                ]},
+                {"h": "Colour and jewellery", "paras": [
+                    "The pages we read do not prescribe colours. Retailers often suggest yellow, green and similar festive shades, and those suit the harvest feeling, but wear what you like. Cotton in a bright solid colour with a contrast border looks festive without needing heavy work.",
+                    "Keep jewellery light for a day of cooking and sitting on the floor: small jhumkas, thin bangles and a simple chain. Heavy earrings can get tiring. Our guide on wearing heavy earrings comfortably helps if you want a bigger pair for the evening.",
+                ]},
+                {"h": "Footwear that works at a festival at home", "paras": [
+                    "Many homes ask visitors to remove footwear at the door, and you may be walking across a courtyard or yard. Pick flats or jutti that slip on and off easily and are comfortable on rough ground. If you are buying a new pair, break them in at home first, as our jutti size and fit guide explains.",
+                ]},
+                {"h": "What this means when you buy", "bullets": [
+                    "Read the fabric line in the description and choose pure cotton or cotton blend for the cooking day.",
+                    "Check the length and the size chart if you plan to sit on the floor, since a very narrow kurta or straight skirt limits movement.",
+                    "Order a few days early. Festival weeks can slow delivery, and you want time to wash and iron the outfit.",
+                    "Wash new cotton once before wearing so any stiffness and extra dye come out.",
+                ]},
+            ],
+            "faq": [
+                ("When is Pongal in 2027?", "The sources we read give Thursday 14 January as Bhogi and Friday 15 January as Thai Pongal, with the festival running to 17 January. One source says Thai Pongal can fall a day earlier in some countries, so check a calendar for your location."),
+                ("Is there a fixed colour for Pongal?", "The pages we read say families wear new or clean clothes but give no fixed colour. Yellow, green and bright solids are popular choices, but you can wear any colour you like."),
+                ("What should I wear to cook Pongal outdoors?", "Pick breathable cotton, pin your dupatta or pallu so it stays away from the flame, and wear footwear that is easy to take off. A kurta set is often easier than a saree for this part of the day."),
+            ],
+        },
+        "hi": {
+            "title": "पोंगल 2027 आउटफ़िट आइडियाज़: खाना बनाने, कोलम और परिवार से मिलने के लिए आसान लुक",
+            "label": "सीज़नल स्टाइल",
+            "desc": "पोंगल 2027 (14 से 17 जनवरी) में क्या पहनें: बाहर पोंगल पकाने, कोलम बनाने और परिवार से मिलने के लिए आरामदेह सूती साड़ी और कुर्ता सेट, फ़ुटवियर टिप्स के साथ।",
+            "card": "सूती साड़ी और कुर्ता सेट जो पोंगल की हांडी, कोलम और मुलाक़ातों में आरामदेह रहें।",
+            "intro": [
+                "पोंगल जनवरी के बीच में चार दिन चलने वाला फ़सल का त्योहार है। हमारे दो स्रोत, redBus और HinduTone, गुरुवार 14 जनवरी 2027 को भोगी और शुक्रवार 15 जनवरी को थाई पोंगल (मुख्य दिन) बताते हैं, फिर शनिवार 16 को मट्टू पोंगल और रविवार 17 को कनुम पोंगल। एक और लिस्टिंग सिर्फ़ इतना कहती है कि पोंगल 14 जनवरी के आसपास पड़ता है, इसलिए अपने इलाक़े का पंचांग या कैलेंडर देख लें।",
+                "दोनों स्रोत कहते हैं कि परिवार जल्दी नहाकर नए या साफ़ कपड़े पहनते हैं। वो कोई तय रंग नहीं बताते, इसलिए ये गाइड आराम और सहूलियत के बारे में है, नियमों के बारे में नहीं। आप झुकेंगी, फ़र्श पर बैठेंगी और आग के पास खड़ी होंगी, और आउटफ़िट को इन सबकी छूट देनी चाहिए।",
+            ],
+            "sections": [
+                {"h": "थाई पोंगल की सुबह: हांडी और कोलम", "paras": [
+                    "स्रोत बताते हैं कि सूर्योदय के समय बाहर नई मिट्टी की हांडी में चावल और दूध उबाल आने तक पकाए जाते हैं, और सूरज निकलने से पहले दरवाज़े पर चावल के आटे से कोलम बनता है। यानी सुबह जल्दी, फ़र्श पर काम और पास में आग।",
+                ], "bullets": [
+                    "कपड़ा: चूल्हे की गर्मी और लंबे समय के लिए सूती या सूती मिक्स सबसे आरामदेह रहता है। खुली आग के पास बहुत लहराता सिंथेटिक कपड़ा न पहनें।",
+                    "दुपट्टा: इसे कंधे पर पिन कर लें या खोंस लें ताकि आग के पास न झूले। कई लोग खाना बनाते समय दुपट्टा नहीं लेते और बाद में फ़ोटो और मुलाक़ात के लिए ओढ़ लेते हैं।",
+                    "साड़ी: कमर पर पिन की हुई प्लीट्स और ब्लाउज़ पर पिन किया पल्लू वाली सूती साड़ी कोलम बनाने के लिए झुकते समय टिकी रहती है। पिन लगाने की और टिप्स हमारी सारा दिन आरामदेह साड़ी वाली गाइड में हैं।",
+                    "कुर्ता सेट: पलाज़ो या पैंट के साथ सीधा कुर्ता और हल्का दुपट्टा साड़ी से जल्दी पहना जाता है और बैठने में आसान है।",
+                ]},
+                {"h": "चार दिनों का आसान प्लान", "bullets": [
+                    "भोगी (14 जनवरी): स्रोत इसे सफ़ाई वाला दिन बताते हैं, जिसमें भोर से पहले छोटी आग जलती है। आसान और आरामदेह कपड़े पहनें और सुबह की ठंड के लिए हल्की शॉल रखें।",
+                    "थाई पोंगल (15 जनवरी): त्योहार का आपका सबसे अच्छा आउटफ़िट, क्योंकि यही मुख्य दिन है और परिवार के साथ फ़ोटो का दिन है। नई सूती साड़ी या नया कुर्ता सेट नए कपड़े पहनने की रीति के साथ मेल खाता है।",
+                    "मट्टू पोंगल (16 जनवरी): स्रोत बताते हैं कि इस दिन पशुओं को नहलाया, सजाया और खिलाया जाता है। गाँव या खेत जा रही हों तो व्यावहारिक कपड़े और बंद या आसान फ़्लैट फ़ुटवियर पहनें।",
+                    "कनुम पोंगल (17 जनवरी): परिवार से मिलना और घूमना। हल्का, चटक कुर्ता सेट या साड़ी और थोड़ी ज्वेलरी अच्छी लगती है।",
+                ]},
+                {"h": "रंग और ज्वेलरी", "paras": [
+                    "हमारे पढ़े पेजों में रंग तय नहीं किए गए हैं। दुकानें अक्सर पीला, हरा और ऐसे ही त्योहारी रंग सुझाती हैं, जो फ़सल के माहौल से मेल खाते हैं, पर जो पसंद हो वही पहनें। चटक सादे रंग की सूती साड़ी या सूट पर कंट्रास्ट बॉर्डर भारी काम के बिना भी त्योहारी लगता है।",
+                    "खाना बनाने और फ़र्श पर बैठने वाले दिन ज्वेलरी हल्की रखें: छोटे झुमके, पतली चूड़ियाँ और सादी चेन। भारी बालियाँ थका देती हैं। शाम को बड़े झुमके पहनने हों तो हमारी भारी झुमके आराम से पहनने वाली गाइड काम आएगी।",
+                ]},
+                {"h": "घर के त्योहार में काम आने वाला फ़ुटवियर", "paras": [
+                    "कई घरों में मेहमान दरवाज़े पर चप्पल उतारते हैं, और आपको आँगन या कच्ची ज़मीन पर भी चलना पड़ सकता है। ऐसे फ़्लैट या जूती चुनें जो आसानी से पहनी-उतारी जा सकें और खुरदरी ज़मीन पर आरामदेह हों। नई जोड़ी लें तो पहले घर पर पहनकर नरम कर लें, जैसा हमारी जूती साइज़ और फ़िट गाइड बताती है।",
+                ]},
+                {"h": "खरीदते समय इसका मतलब", "bullets": [
+                    "डिस्क्रिप्शन में कपड़े की लाइन पढ़ें और खाना बनाने वाले दिन के लिए शुद्ध सूती या सूती मिक्स चुनें।",
+                    "फ़र्श पर बैठना हो तो लंबाई और साइज़ चार्ट देखें, क्योंकि बहुत तंग कुर्ता या सीधी स्कर्ट चलने-बैठने में रुकावट बनती है।",
+                    "कुछ दिन पहले ऑर्डर करें। त्योहार के हफ़्ते में डिलीवरी धीमी हो सकती है, और आपको धोने-प्रेस करने का समय चाहिए।",
+                    "नया सूती कपड़ा पहनने से पहले एक बार धो लें ताकि अकड़न और ज़्यादा रंग निकल जाए।",
+                ]},
+            ],
+            "faq": [
+                ("2027 में पोंगल कब है?", "हमारे पढ़े स्रोत गुरुवार 14 जनवरी को भोगी और शुक्रवार 15 जनवरी को थाई पोंगल बताते हैं, और त्योहार 17 जनवरी तक चलता है। एक स्रोत कहता है कि कुछ देशों में थाई पोंगल एक दिन पहले पड़ सकता है, इसलिए अपने स्थान का कैलेंडर देख लें।"),
+                ("क्या पोंगल का कोई तय रंग है?", "हमारे पढ़े पेज कहते हैं कि परिवार नए या साफ़ कपड़े पहनते हैं, पर कोई तय रंग नहीं बताते। पीला, हरा और चटक सादे रंग लोकप्रिय हैं, पर आप कोई भी पसंदीदा रंग पहन सकती हैं।"),
+                ("बाहर पोंगल पकाते समय क्या पहनें?", "हवादार सूती कपड़ा चुनें, दुपट्टा या पल्लू पिन करें ताकि आग से दूर रहे, और आसानी से उतरने वाला फ़ुटवियर पहनें। दिन के इस हिस्से के लिए कुर्ता सेट अक्सर साड़ी से आसान रहता है।"),
+            ],
+        },
+    },
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
