@@ -4734,6 +4734,188 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "anarkali-history-ancient-to-modern",
+        "date": "2026-12-30", "cat": "kurti", "photo": "p-anarkali",
+        "photo_note": "illustrative",
+        "links": [("Anarkali suits for women", "महिलाओं के अनारकली सूट", "anarkali suit for women"),
+                  ("Anarkali kurtis", "अनारकली कुर्ती", "anarkali kurti for women"),
+                  ("Churidar leggings", "चूड़ीदार लेगिंग्स", "churidar leggings for women")],
+        "related": ["salwar-kameez-history-ancient-to-modern", "kurta-kurti-history-ancient-to-modern", "lehenga-history-ancient-to-modern", "wedding-guest-lehenga-saree-anarkali", "dupatta-history-ancient-to-modern"],
+        "en": {
+            "title": "History of the Anarkali suit: legend, court dress and the film that made it famous",
+            "label": "Fashion history",
+            "desc": "Where the Anarkali suit gets its name, the court dress it is linked to, how a 1960 film made it famous, and how to pick the right length, flare and fabric today.",
+            "card": "The Anarkali story told plainly, with tips on length, flare and styling.",
+            "intro": [
+                "The Anarkali is a long kameez that fits close to the waist and then flares out. Its history is partly legend, and our sources do not fully agree, so we write only what they share and say where they differ.",
+                "We read two Wikipedia articles (on the Anarkali salwar kameez and on the peshwaz), a DNA India feature, a Utsavpedia article on the film Mughal-e-Azam and a Financial Express (Bangladesh) feature. Several are general sources, so treat dates as broad pointers.",
+            ],
+            "sections": [
+                {"h": "The name and the legend", "paras": [
+                    "The suit is named after Anarkali, said in the legend to be a courtesan at the court of the Mughal emperor Akbar who was punished over her bond with Prince Salim, the future Jahangir. The name is usually translated as a pomegranate bud.",
+                    "Whether she really lived is doubtful. The Peshwaj article says plainly that historically Anarkali did not exist, the Financial Express feature says there is no concrete evidence of her in the Ain-i-Akbari or the Tuzuk-i-Jahangiri, and Utsavpedia says many historians doubt the story. DNA India, by contrast, treats the naming as fact. So the safest way to put it is that the dress is named after a legendary figure.",
+                ]},
+                {"h": "The court dress it is linked to", "paras": [
+                    "The Wikipedia article on the peshwaz describes it as a costume of Mughal and nawabi court ladies, popular in the 17th century among Hindu and Muslim women, with a fitted bodice, a flared floor-length skirt and long slim sleeves. It calls the peshwaz the ancestor of the modern Anarkali. The Financial Express adds that Bengal, especially Dhaka, later adapted the style in the 17th and 18th centuries, and it also links the look to long silk and velvet frocks in 16th-century courts, but gives no source for that.",
+                    "So the sources point to a Mughal-era court style with a fitted top and flared skirt as the root, but they give different centuries and places. We do not claim a single exact origin.",
+                ]},
+                {"h": "How a 1960 film made it famous", "paras": [
+                    "Three sources link the suit's fame to the film Mughal-e-Azam (1960), in which Madhubala plays Anarkali. Utsavpedia describes the film's costume as fitted to the waist with an umbrella-shaped lower half, and notes the costumes were made by Delhi tailors skilled in zardozi and embroidered by specialists from Surat.",
+                    "The sources differ on timing. Utsavpedia says the look was revived and made popular with the public in the mid-1960s, while DNA India says it became a popular trend in the 1970s and 1980s. We therefore say only that the film made the silhouette widely known and that it stayed in fashion for decades.",
+                ]},
+                {"h": "The Anarkali today", "paras": [
+                    "Wikipedia lists floor-length, cape, jacket, layered, gown-style and palazzo versions, and the Financial Express says it is often paired with churidar bottoms and a light dupatta. Utsavpedia mentions floor-length and midi-flared versions, and the Peshwaj article says designers such as Ritu Kumar and Manish Malhotra have made it a popular wedding costume. The Financial Express also reports a recent revival on social media, with pastel versions worn with sneakers or statement jewellery.",
+                ]},
+                {"h": "What this means when you buy and style it", "bullets": [
+                    "Length: A floor-length Anarkali looks formal and dramatic, a calf or midi length is easier to walk, sit and travel in. Check the length in the size chart against your height.",
+                    "Fit at the top: The style depends on a snug bodice, so check chest and waist measurements, not just the size letter. Our guide on measuring size for online clothes helps.",
+                    "Flare: A very full flare looks grand but takes a lot of fabric. If you will dance or climb stairs, a moderate flare is more manageable.",
+                    "Bottoms: Churidar or a slim straight pant keeps the look classic, palazzo gives a relaxed version. Plain leggings in a matching or contrast shade are the easy option.",
+                    "Dupatta and jewellery: A heavily worked Anarkali needs a lighter dupatta and simple earrings, while a plain one can carry a statement dupatta or bigger jhumkas.",
+                    "Fabric: Check the fabric line in the description. A flared skirt in a light fabric moves nicely, a stiffer fabric holds the shape but feels heavier through a long function.",
+                ]},
+            ],
+            "faq": [
+                ("Why is it called an Anarkali suit?", "It is named after Anarkali, a figure from a legend set in the Mughal court. Historians doubt she was a real person, so the name rests on the legend and on the 1960 film that made the style famous."),
+                ("What is the difference between an Anarkali and a regular straight kurta set?", "An Anarkali is fitted at the bodice and flares out from the waist or just below it, while a straight kurta falls in a line from the shoulder. Anarkalis are usually paired with churidar or a slim bottom."),
+                ("Which length of Anarkali is easier to wear all day?", "A calf or midi-length Anarkali with a moderate flare is easier to walk and sit in than a full floor-length one. Floor-length suits formal evenings, when you will not be moving around much."),
+            ],
+        },
+        "hi": {
+            "title": "अनारकली सूट का इतिहास: किस्सा, दरबारी पोशाक और वो फ़िल्म जिसने इसे मशहूर किया",
+            "label": "फ़ैशन इतिहास",
+            "desc": "अनारकली सूट का नाम कहाँ से आया, किस दरबारी पोशाक से जुड़ा है, 1960 की फ़िल्म ने इसे कैसे मशहूर किया, और आज सही लंबाई, घेर और कपड़ा कैसे चुनें।",
+            "card": "अनारकली की कहानी सरल भाषा में, लंबाई, घेर और स्टाइलिंग की टिप्स के साथ।",
+            "intro": [
+                "अनारकली एक लंबा कुर्ता है जो कमर तक फ़िट रहता है और फिर नीचे फैल जाता है। इसका इतिहास कुछ हद तक किस्से-कहानी पर टिका है और हमारे स्रोत पूरी तरह एकमत नहीं हैं, इसलिए हम वही लिखते हैं जिस पर वे सहमत हैं और जहाँ फ़र्क़ है वहाँ बता देते हैं।",
+                "हमने Wikipedia के दो लेख (अनारकली सलवार कमीज़ और पेशवाज़ पर), DNA India का एक फ़ीचर, फ़िल्म मुग़ल-ए-आज़म पर Utsavpedia का लेख और Financial Express (बांग्लादेश) का एक फ़ीचर पढ़ा। इनमें कई आम स्रोत हैं, इसलिए तारीख़ों को मोटा संकेत ही समझें।",
+            ],
+            "sections": [
+                {"h": "नाम और किस्सा", "paras": [
+                    "सूट का नाम अनारकली पर है, जिसके बारे में किस्सा कहता है कि वो मुग़ल बादशाह अकबर के दरबार की एक नर्तकी थी और शहज़ादे सलीम (आगे चलकर जहाँगीर) से रिश्ते के कारण उसे सज़ा मिली। नाम का आम तौर पर मतलब अनार की कली किया जाता है।",
+                    "वो सचमुच थी या नहीं, इस पर शक है। Peshwaj वाला लेख साफ़ कहता है कि इतिहास में अनारकली का कोई अस्तित्व नहीं था, Financial Express कहता है कि अकबर के समय की आईन-ए-अकबरी और जहाँगीर की तुज़ुक-ए-जहाँगीरी में उसका कोई ठोस सबूत नहीं मिलता, और Utsavpedia के अनुसार कई इतिहासकार इस कहानी को नहीं मानते। वहीं DNA India नाम को एक तथ्य की तरह लिखता है। इसलिए सबसे सुरक्षित बात यही है कि ये पोशाक एक किस्सों वाली शख़्सियत के नाम पर है।",
+                ]},
+                {"h": "किस दरबारी पोशाक से जुड़ी है", "paras": [
+                    "पेशवाज़ पर Wikipedia का लेख इसे मुग़ल और नवाबी दरबार की महिलाओं की पोशाक बताता है, जो 17वीं सदी में हिंदू और मुस्लिम दोनों महिलाओं में लोकप्रिय थी, जिसमें फ़िट चोली, फ़र्श तक फैला घेरदार निचला हिस्सा और लंबी पतली आस्तीनें होती थीं। वो पेशवाज़ को आज की अनारकली का पूर्वज कहता है। Financial Express जोड़ता है कि बाद में 17वीं-18वीं सदी में बंगाल, ख़ासकर ढाका, ने ये शैली अपनाई, और वो इसे 16वीं सदी के दरबारों के लंबे रेशमी और मख़मली फ़्रॉक से भी जोड़ता है, पर इसका कोई स्रोत नहीं देता।",
+                    "यानी स्रोत इस ओर इशारा करते हैं कि जड़ में मुग़ल दौर की कोई दरबारी शैली थी जिसमें फ़िट ऊपरी हिस्सा और घेरदार स्कर्ट था, पर वो अलग-अलग सदी और जगह बताते हैं। हम कोई एक पक्की शुरुआत का दावा नहीं करते।",
+                ]},
+                {"h": "1960 की फ़िल्म और शोहरत", "paras": [
+                    "तीन स्रोत इस सूट की शोहरत को फ़िल्म मुग़ल-ए-आज़म (1960) से जोड़ते हैं, जिसमें मधुबाला ने अनारकली का किरदार निभाया। Utsavpedia फ़िल्म की पोशाक को कमर तक फ़िट और नीचे छतरीनुमा घेर वाली बताता है, और ये भी कि पोशाकें दिल्ली के ज़रदोज़ी में माहिर दर्ज़ियों ने बनाईं और सूरत के कारीगरों ने उन पर कढ़ाई की।",
+                    "समय को लेकर स्रोत अलग-अलग हैं। Utsavpedia कहता है कि ये लुक 1960 के दशक के बीच में दोबारा लोकप्रिय हुआ, जबकि DNA India इसे 1970 और 80 के दशक का ट्रेंड बताता है। इसलिए हम बस इतना कहते हैं कि फ़िल्म ने ये सिल्हूट घर-घर पहुँचाया और ये दशकों तक चलन में रहा।",
+                ]},
+                {"h": "आज की अनारकली", "paras": [
+                    "Wikipedia फ़र्श तक की, केप, जैकेट, लेयर्ड, गाउन-स्टाइल और पलाज़ो वाली अनारकली गिनाता है, और Financial Express के अनुसार इसे अक्सर चूड़ीदार और हल्के दुपट्टे के साथ पहना जाता है। Utsavpedia फ़र्श तक और मिडी घेरदार किस्में बताता है, और Peshwaj वाला लेख कहता है कि रितु कुमार और मनीष मल्होत्रा जैसे डिज़ाइनरों ने इसे शादियों की लोकप्रिय पोशाक बनाया है। Financial Express सोशल मीडिया पर हाल के दौर की वापसी का भी ज़िक्र करता है, जिसमें पेस्टल अनारकली स्नीकर्स या स्टेटमेंट गहनों के साथ पहनी जाती है।",
+                ]},
+                {"h": "खरीदते और पहनते समय इसका मतलब", "bullets": [
+                    "लंबाई: फ़र्श तक की अनारकली औपचारिक और भव्य लगती है, पिंडली या मिडी लंबाई में चलना, बैठना और सफ़र करना आसान रहता है। साइज़ चार्ट में लंबाई अपनी ऊँचाई से मिलाकर देखें।",
+                    "ऊपर की फ़िटिंग: इस स्टाइल की जान फ़िट चोली है, इसलिए सिर्फ़ साइज़ का अक्षर नहीं, छाती और कमर का नाप भी देखें। हमारी ऑनलाइन कपड़ों का साइज़ नापने वाली गाइड काम आएगी।",
+                    "घेर: बहुत घेरदार अनारकली शानदार लगती है पर उसमें कपड़ा बहुत लगता है। नाचना हो या सीढ़ियाँ चढ़नी हों तो मध्यम घेर संभालना आसान रहता है।",
+                    "बॉटम: चूड़ीदार या स्लिम सीधी पैंट लुक को क्लासिक रखती है, पलाज़ो आरामदेह वर्ज़न देता है। मैचिंग या कंट्रास्ट रंग की सादी लेगिंग आसान विकल्प है।",
+                    "दुपट्टा और गहने: भारी काम वाली अनारकली के साथ हल्का दुपट्टा और सादे झुमके रखें, जबकि सादी अनारकली पर भारी दुपट्टा या बड़े झुमके जँचते हैं।",
+                    "कपड़ा: डिस्क्रिप्शन में कपड़े की लाइन पढ़ें। हल्के कपड़े का घेर अच्छा लहराता है, कड़क कपड़ा शेप पकड़ता है पर लंबे फ़ंक्शन में भारी लग सकता है।",
+                ]},
+            ],
+            "faq": [
+                ("इसे अनारकली सूट क्यों कहते हैं?", "इसका नाम अनारकली पर है, जो मुग़ल दरबार के एक किस्से की किरदार है। इतिहासकार उसके असली होने पर शक करते हैं, इसलिए नाम किस्से और उस 1960 की फ़िल्म पर टिका है जिसने ये स्टाइल मशहूर किया।"),
+                ("अनारकली और सीधे कुर्ता सेट में क्या फ़र्क़ है?", "अनारकली चोली पर फ़िट रहती है और कमर या उसके ज़रा नीचे से फैलती है, जबकि सीधा कुर्ता कंधे से सीधी लाइन में गिरता है। अनारकली के साथ आम तौर पर चूड़ीदार या स्लिम बॉटम पहना जाता है।"),
+                ("सारा दिन पहनने के लिए कौन सी लंबाई आसान है?", "मध्यम घेर वाली पिंडली या मिडी लंबाई की अनारकली फ़र्श तक वाली से चलने-बैठने में आसान रहती है। फ़र्श तक की औपचारिक शाम के लिए ठीक है, जब ज़्यादा घूमना न हो।"),
+            ],
+        },
+    },
+    {
+        "slug": "winter-static-cling-clothes-fix",
+        "date": "2026-12-30", "cat": "kurti", "photo": "u-knit-sweater",
+        "photo_note": "illustrative",
+        "links": [("Cotton thermal inner for women", "महिलाओं का सूती थर्मल इनर", "cotton thermal inner for women"),
+                  ("Cotton kurtis for women", "महिलाओं की सूती कुर्ती", "cotton kurti for women"),
+                  ("Cotton dupattas", "सूती दुपट्टे", "cotton dupatta for women")],
+        "related": ["thermals-under-kurti-suit-saree", "wash-store-woollens-at-home", "fabric-guide-cotton-rayon-georgette", "winter-night-suit-fabric-guide", "woollen-kurti-buying-guide"],
+        "en": {
+            "title": "Why your kurti and saree stick to you in winter, and how to stop static cling",
+            "label": "Style notes",
+            "desc": "Georgette and polyester clinging, crackling or sticking in winter? Why static cling happens in dry air and simple washing, drying and styling fixes that work at home.",
+            "card": "Simple fixes for clothes that cling and crackle in dry winter air.",
+            "intro": [
+                "Many people notice in winter that a georgette saree or a polyester kurti sticks to the legs, rides up or crackles when taken off. This is static cling, and it is common in cold, dry weather.",
+                "We read three laundry guides: Whirlpool, Snuggle and Mental Floss. Two of them come from appliance or fabric-softener brands, so we keep to the advice they share and skip product claims.",
+            ],
+            "sections": [
+                {"h": "Why it happens", "paras": [
+                    "All three guides say static is more common in dry air, and cold air is dry air. Whirlpool and Snuggle add that synthetic fabrics such as polyester and nylon are more prone to it than natural fibres, and that fabrics rubbing against each other, for example in a dryer, builds up charge. Whirlpool also says drying clothes too long makes it worse.",
+                ]},
+                {"h": "At the washing stage", "bullets": [
+                    "Wash synthetic clothes separately from cotton and other natural fibres, as both Whirlpool and Snuggle suggest.",
+                    "A fabric softener in the wash helps, according to all three guides. Add it in the final rinse as the bottle directs.",
+                    "Do not overload the machine, as Whirlpool advises. Whirlpool also warns against putting vinegar in the washing machine, because it can damage parts.",
+                ]},
+                {"h": "At the drying stage", "bullets": [
+                    "Line-dry when you can. Whirlpool and Snuggle both say air-drying avoids the friction of a tumble dryer, and most homes dry clothes on a line anyway.",
+                    "If you use a dryer, take clothes out while still slightly damp. Both guides say over-drying increases static.",
+                    "Shake the clothes out and hang or fold them promptly instead of leaving them in a heap.",
+                ]},
+                {"h": "While you are wearing it", "bullets": [
+                    "Lightly mist the garment with water from a spray bottle, which Whirlpool, Mental Floss and Snuggle all mention. Do this on a plain washable fabric and test a hidden spot first.",
+                    "Whirlpool suggests running a metal hanger over the clothes to discharge static while you are wearing them.",
+                    "Choose natural fibres next to the skin. Both Whirlpool and Snuggle name cotton, wool and silk as less prone. A cotton inner under a georgette kurti or saree stops the synthetic cloth from rubbing directly on your legs or skin.",
+                    "Raise humidity in the room. Whirlpool and Snuggle suggest a humidifier or houseplants, as dry air drives static.",
+                ]},
+                {"h": "What this means when you buy", "bullets": [
+                    "Read the fabric line in the description. For daily winter wear, cotton or cotton blend is less likely to cling than pure polyester.",
+                    "If you love a georgette or crepe saree, plan a cotton petticoat or inner and a cotton blouse lining so the fabric does not stick to your legs.",
+                    "Wash new synthetic clothes separately before wearing, and avoid strong detergent or hot water that can leave fabric rough.",
+                    "Pair synthetic dupattas with a cotton or wool top layer if the dupatta keeps clinging to your sweater. Our thermals and fabric guides cover layers in more detail.",
+                ]},
+            ],
+            "faq": [
+                ("Why does my saree stick to me only in winter?", "Winter air is dry, and dry air lets static charge build up. Synthetic fabrics like georgette, polyester and nylon are more prone to it than cotton, so they cling more in the cold."),
+                ("Does fabric softener really help with static?", "All three guides we read say it does. Use it in the final rinse as the label says. Whirlpool advises against putting vinegar in the washing machine, because it can harm the machine parts."),
+                ("Can I fix static quickly when I am already dressed?", "Lightly mist the clothes with water, or run a metal hanger over them as Whirlpool suggests. For the longer term, wear a cotton layer under synthetic clothes and keep the room less dry."),
+            ],
+        },
+        "hi": {
+            "title": "सर्दी में कुर्ती और साड़ी बदन से क्यों चिपकती है और स्टैटिक कैसे रोकें",
+            "label": "स्टाइल नोट्स",
+            "desc": "सर्दी में जॉर्जेट और पॉलिएस्टर चिपकते या चटचट करते हैं? सूखी हवा में स्टैटिक क्लिंग क्यों होता है और धोने, सुखाने और पहनने के आसान घरेलू उपाय।",
+            "card": "सर्दी की सूखी हवा में चिपकते और चटकते कपड़ों के आसान उपाय।",
+            "intro": [
+                "सर्दियों में कई बार जॉर्जेट की साड़ी या पॉलिएस्टर की कुर्ती पैरों से चिपकती है, ऊपर चढ़ जाती है, या उतारते समय चटचट करती है। इसे स्टैटिक क्लिंग कहते हैं और ठंडे, सूखे मौसम में ये आम बात है।",
+                "हमने तीन लॉन्ड्री गाइड पढ़ीं: Whirlpool, Snuggle और Mental Floss। इनमें दो एक अप्लायंस और एक फ़ैब्रिक सॉफ़्टनर ब्रांड की हैं, इसलिए हम वही सलाह लिख रहे हैं जो इनमें साझा है और किसी प्रोडक्ट के दावे छोड़ दिए हैं।",
+            ],
+            "sections": [
+                {"h": "ऐसा क्यों होता है", "paras": [
+                    "तीनों गाइड कहती हैं कि सूखी हवा में स्टैटिक ज़्यादा होता है, और ठंडी हवा सूखी होती है। Whirlpool और Snuggle जोड़ती हैं कि पॉलिएस्टर और नायलॉन जैसे सिंथेटिक कपड़े प्राकृतिक रेशों से ज़्यादा इसकी चपेट में आते हैं, और कपड़ों के आपस में रगड़ खाने से, जैसे ड्रायर में, चार्ज जमा होता है। Whirlpool ये भी कहती है कि कपड़े ज़रूरत से ज़्यादा सुखाने पर हालत और बिगड़ती है।",
+                ]},
+                {"h": "धोते समय", "bullets": [
+                    "सिंथेटिक कपड़ों को सूती और दूसरे प्राकृतिक रेशों से अलग धोएँ, जैसा Whirlpool और Snuggle दोनों सुझाती हैं।",
+                    "तीनों गाइड के अनुसार वॉश में फ़ैब्रिक सॉफ़्टनर मदद करता है। इसे बोतल पर लिखे तरीक़े से आख़िरी रिंस में डालें।",
+                    "मशीन में ज़्यादा कपड़े न भरें, जैसा Whirlpool कहती है। Whirlpool मशीन में सिरका डालने से भी मना करती है, क्योंकि इससे पुर्ज़ों को नुक़सान हो सकता है।",
+                ]},
+                {"h": "सुखाते समय", "bullets": [
+                    "हो सके तो रस्सी पर सुखाएँ। Whirlpool और Snuggle दोनों कहती हैं कि हवा में सुखाने से ड्रायर की रगड़ से बचा जाता है, और ज़्यादातर घरों में वैसे भी कपड़े रस्सी पर ही सूखते हैं।",
+                    "ड्रायर इस्तेमाल करें तो कपड़े हल्के गीले रहते ही निकाल लें। दोनों गाइड कहती हैं कि ज़्यादा सुखाने से स्टैटिक बढ़ता है।",
+                    "कपड़ों को झाड़कर तुरंत हैंगर पर टाँगें या तह करें, ढेर में न छोड़ें।",
+                ]},
+                {"h": "पहनते समय", "bullets": [
+                    "कपड़े पर स्प्रे बोतल से पानी की हल्की फुहार मारें, जिसका ज़िक्र Whirlpool, Mental Floss और Snuggle तीनों करती हैं। ये सादे धोने लायक कपड़े पर करें और पहले किसी छिपी जगह पर जाँच लें।",
+                    "Whirlpool पहने हुए कपड़ों पर धातु का हैंगर फेरने की सलाह देती है ताकि स्टैटिक निकल जाए।",
+                    "त्वचा के पास प्राकृतिक रेशे रखें। Whirlpool और Snuggle दोनों सूती, ऊनी और रेशमी कपड़ों को कम प्रभावित बताती हैं। जॉर्जेट कुर्ती या साड़ी के नीचे सूती इनर सिंथेटिक कपड़े को सीधे पैरों या त्वचा पर रगड़ने से रोकता है।",
+                    "कमरे में नमी बढ़ाएँ। Whirlpool और Snuggle ह्यूमिडिफ़ायर या घर के पौधे सुझाती हैं, क्योंकि सूखी हवा स्टैटिक की वजह है।",
+                ]},
+                {"h": "खरीदते समय इसका मतलब", "bullets": [
+                    "डिस्क्रिप्शन में कपड़े की लाइन पढ़ें। रोज़ की सर्दी के पहनावे के लिए सूती या सूती मिक्स शुद्ध पॉलिएस्टर से कम चिपकता है।",
+                    "जॉर्जेट या क्रेप साड़ी पसंद हो तो सूती पेटीकोट या इनर और सूती ब्लाउज़ अस्तर का इंतज़ाम रखें ताकि कपड़ा पैरों से न चिपके।",
+                    "नए सिंथेटिक कपड़े पहनने से पहले अलग से धोएँ, और तेज़ डिटर्जेंट या गर्म पानी से बचें जो कपड़े को खुरदरा कर सकते हैं।",
+                    "दुपट्टा बार-बार स्वेटर से चिपके तो सिंथेटिक दुपट्टे के साथ ऊपर सूती या ऊनी लेयर रखें। लेयर के बारे में हमारी थर्मल और फ़ैब्रिक गाइड में और जानकारी है।",
+                ]},
+            ],
+            "faq": [
+                ("मेरी साड़ी सिर्फ़ सर्दी में ही क्यों चिपकती है?", "सर्दी की हवा सूखी होती है और सूखी हवा में स्टैटिक चार्ज आसानी से जमा होता है। जॉर्जेट, पॉलिएस्टर और नायलॉन जैसे सिंथेटिक कपड़े सूती से ज़्यादा इसकी चपेट में आते हैं, इसलिए ठंड में ज़्यादा चिपकते हैं।"),
+                ("क्या फ़ैब्रिक सॉफ़्टनर सच में स्टैटिक में मदद करता है?", "हमारी पढ़ी तीनों गाइड यही कहती हैं। इसे लेबल के हिसाब से आख़िरी रिंस में डालें। Whirlpool मशीन में सिरका डालने से मना करती है क्योंकि इससे मशीन के पुर्ज़ों को नुक़सान हो सकता है।"),
+                ("कपड़े पहन लेने के बाद जल्दी से स्टैटिक कैसे हटाएँ?", "कपड़ों पर हल्की पानी की फुहार मारें, या Whirlpool के सुझाव के अनुसार उन पर धातु का हैंगर फेरें। लंबे समय के लिए सिंथेटिक कपड़ों के नीचे सूती लेयर पहनें और कमरे को कम सूखा रखें।"),
+            ],
+        },
+    },
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
