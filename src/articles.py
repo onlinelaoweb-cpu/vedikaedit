@@ -4916,6 +4916,188 @@ ARTICLES = [
             ],
         },
     },
+    {'slug': 'kanjivaram-silk-saree-history-ancient-to-modern',
+     'date': '2026-12-31',
+     'cat': 'saree',
+     'photo': 'u-paithani-saree',
+     'photo_note': 'illustrative',
+     'links': [('Kanjivaram style silk sarees', 'कांजीवरम स्टाइल सिल्क साड़ी', 'kanjivaram silk saree for women'),
+               ('Silk saree blouses', 'सिल्क साड़ी के ब्लाउज़', 'silk saree blouse readymade'),
+               ('Saree storage covers', 'साड़ी स्टोरेज कवर', 'saree storage cover bags')],
+     'related': ['saree-history-ancient-to-modern', 'banarasi-brocade-history-ancient-to-modern', 'warm-saree-winter-wedding', 'saree-blouse-choli-history'],
+     'en': {'title': 'History of the Kanjivaram (Kanchipuram) silk saree: temple town to wedding trousseau',
+            'label': 'Fashion history',
+            'desc': "Where the Kanjivaram saree comes from: Kanchipuram's weavers, temple-inspired borders, how body and border are joined, the 2005-06 GI recognition, and how to buy one.",
+            'card': 'Kanjivaram history plainly told, with tips on spotting the real thing and storing a silk saree.',
+            'intro': ['The Kanjivaram, or Kanchipuram, saree is the heavy silk saree many South Indian families keep for weddings. Its early history is told in different ways, so we write only what our '
+                      'sources agree on and flag where they differ.',
+                      'We read four pages: a Wikipedia entry, a heritage feature on Live History India (2017), a Vikaspedia handloom page and the Kancheepuram district website. Treat the old dates as '
+                      'broad pointers, not exact facts.'],
+            'sections': [{'h': 'Where it comes from',
+                          'paras': ['Kanchipuram is a temple town in Tamil Nadu. The Live History India feature notes a legend that the weavers descend from Sage Markanda, the weaver of the gods, and '
+                                    'then says the historical record tells a different story. We treat the legend as a legend.',
+                                    'On history, the feature says Kanchipuram was a Pallava capital from the 6th century CE, credits the Chola dynasty with patronage of the silk industry, and says it is '
+                                    "believed that Raja Raja Chola I (985 to 1014 CE) invited weavers from Saurashtra. It places the big growth in Krishnadevaraya's reign (1509 to 1529 CE), with Devanga "
+                                    'and Saligar weavers moving south from Andhra Pradesh. Vikaspedia only says the saree has been woven for over 400 years, and the district website says only that it '
+                                    'goes back centuries and was once woven in temples. So the exact start is not settled.']},
+                         {'h': 'How it is made',
+                          'paras': ['All four sources say Kanjivaram uses pure mulberry silk with zari. The district website and the feature say the silk comes from Karnataka and the gold zari from '
+                                    'Surat, not from Kanchipuram itself. Wikipedia and the district site say three shuttles are used.',
+                                    'The body and the border (and the pallu, called the mundhi) are woven separately and then joined. Our sources use different words, with some saying interlocked and '
+                                    'others stitched, but they agree the join is strong: even if the saree tears, the border will not detach. A zigzag line often marks the join between the body and the '
+                                    'mundhi.']},
+                         {'h': 'Temple motifs and designs',
+                          'paras': ['Wikipedia says temple borders, checks, stripes and buttas (small floral motifs) are traditional designs, inspired by images and scriptures in South Indian temples '
+                                    'and by leaves, birds and animals. Vikaspedia and the district website name rudraksham (rudraksha beads), gopuram (temple tower), mayilkan (peacock eye) and kuyilkan '
+                                    "(nightingale's eye), and say early designs were simple gold lines or dots.",
+                                    'The mundhi can carry larger pictures. Wikipedia says it may show paintings by Raja Ravi Varma or scenes from the Mahabharata and Ramayana.']},
+                         {'h': 'GI recognition and fakes',
+                          'paras': ['The Tamil Nadu government applied for Geographical Indication status in 2005, and the sources say it has been officially recognised since 2005-06. Vikaspedia says a '
+                                    'saree sold as Kanchipuram should meet set standards for weight and zari and be made in the region. It also warns that many machine-made copies dominate markets.',
+                                    'The district website lists practices that hurt the name, such as silk-cotton bodies, polyester borders and less gold and silver in the zari. It also says a zari '
+                                    'testing unit was set up. None of our sources gives a numeric test a shopper can do at home.']},
+                         {'h': 'What this means when you buy and style it',
+                          'bullets': ['Ask for details: A genuine Kanjivaram listing should say pure silk, zari type and where it was woven. If a listing says none of this, treat it as a '
+                                      'Kanjivaram-style saree and set your expectations accordingly.',
+                                      'Check the join: On a handloom piece the body-to-pallu join is strong and visible as a zigzag line. Look at close-up photos of it.',
+                                      'Weight and feel: It is a heavy saree by design. If you will be on your feet all day, plan a good pleat tuck and a comfortable blouse. Our all-day saree comfort '
+                                      'guide helps.',
+                                      'Style it simply: The border and pallu do the talking, so keep jewellery to one statement piece and a plain or matching blouse. See the blouse fit guide before you '
+                                      'order one.',
+                                      'Store it well (general advice, not from our sources): Keep it folded in a soft cotton cloth, not plastic, and refold along different lines every few months so the '
+                                      'zari does not crack at the creases. Dry-clean it rather than washing at home.']}],
+            'faq': [('Is Kanjivaram the same as Kanchipuram silk?',
+                     'Yes. Kanjivaram, Kanjeevaram and Kanchipuram all refer to the silk saree woven in and around Kanchipuram in Tamil Nadu. Spellings vary, and the products sold as Kanjivaram-style '
+                     'may not be made there.'),
+                    ('Why is the border woven separately from the body?',
+                     'Our sources say the border and body are woven separately and then joined, and that the join is so strong the border will not come off even if the saree tears. This is what gives '
+                     'the contrast border its sharp look.'),
+                    ('How do I care for a Kanjivaram saree?',
+                     'This is general advice, not from our sources: dry-clean it, keep it away from perfume and direct sun, and store it folded in a cotton cloth. Refold it every few months along new '
+                     'lines.')]},
+     'hi': {'title': 'कांजीवरम (कांचीपुरम) सिल्क साड़ी का इतिहास: मंदिरों के शहर से दुल्हन के जोड़े तक',
+            'label': 'फ़ैशन इतिहास',
+            'desc': 'कांजीवरम साड़ी कहाँ से आई: कांचीपुरम के बुनकर, मंदिरों से प्रेरित बॉर्डर, बॉडी और बॉर्डर का जोड़, 2005-06 की GI मान्यता, और सोच-समझकर कैसे खरीदें।',
+            'card': 'कांजीवरम का इतिहास सरल भाषा में, असली पहचानने और सिल्क साड़ी सँभालने की टिप्स के साथ।',
+            'intro': ['कांजीवरम या कांचीपुरम साड़ी वो भारी सिल्क साड़ी है जिसे दक्षिण भारत के कई परिवार शादी के लिए रखते हैं। इसके शुरुआती इतिहास को अलग-अलग तरह से बताया जाता है, इसलिए हम वही लिखते हैं '
+                      'जिस पर हमारे स्रोत सहमत हैं और जहाँ फ़र्क़ है वहाँ बता देते हैं।',
+                      'हमने चार पेज पढ़े: Wikipedia का एक लेख, Live History India का एक हेरिटेज फ़ीचर (2017), Vikaspedia का हैंडलूम पेज और कांचीपुरम ज़िले की वेबसाइट। पुरानी तारीख़ों को मोटा संकेत '
+                      'समझें, पक्का तथ्य नहीं।'],
+            'sections': [{'h': 'कहाँ से आई',
+                          'paras': ['कांचीपुरम तमिलनाडु का मंदिरों वाला शहर है। Live History India का फ़ीचर एक किंवदंती बताता है कि यहाँ के बुनकर देवताओं के बुनकर ऋषि मार्कंडेय के वंशज हैं, और फिर कहता '
+                                    'है कि ऐतिहासिक तथ्य कुछ और कहानी कहते हैं। हम इसे किंवदंती ही मानते हैं।',
+                                    'इतिहास के बारे में फ़ीचर कहता है कि कांचीपुरम छठी सदी ईस्वी से पल्लवों की राजधानी था, सिल्क उद्योग को चोल वंश के संरक्षण का श्रेय देता है, और कहता है कि माना जाता है '
+                                    'राजराज चोल प्रथम (985 से 1014 ईस्वी) ने सौराष्ट्र से बुनकरों को बुलाया था। बड़ा विकास वो कृष्णदेवराय के शासन (1509 से 1529 ईस्वी) में रखता है, जब देवांग और सालिगर '
+                                    'बुनकर आंध्र प्रदेश से दक्षिण आए। Vikaspedia सिर्फ़ इतना कहता है कि साड़ी 400 साल से ज़्यादा से बुनी जा रही है, और ज़िले की वेबसाइट कहती है कि ये सदियों पुरानी है और '
+                                    'कभी मंदिरों में बुनी जाती थी। यानी शुरुआत की सही तारीख़ तय नहीं है।']},
+                         {'h': 'कैसे बनती है',
+                          'paras': ['चारों स्रोत कहते हैं कि कांजीवरम में ज़री के साथ शुद्ध शहतूत (मलबरी) सिल्क इस्तेमाल होता है। ज़िले की वेबसाइट और फ़ीचर के अनुसार सिल्क कर्नाटक से और सोने की ज़री '
+                                    'सूरत से आती है, कांचीपुरम में नहीं बनती। Wikipedia और ज़िले की वेबसाइट के अनुसार बुनाई में तीन शटल लगते हैं।',
+                                    'बॉडी, बॉर्डर और पल्लू (जिसे मुंधी कहते हैं) अलग-अलग बुने जाते हैं और फिर जोड़े जाते हैं। स्रोत अलग शब्द इस्तेमाल करते हैं, कुछ इंटरलॉक्ड और कुछ सिला हुआ कहते हैं, पर '
+                                    'सब मानते हैं कि जोड़ मज़बूत है: साड़ी फट भी जाए तो बॉर्डर अलग नहीं होता। बॉडी और मुंधी के जोड़ पर अक्सर एक ज़िगज़ैग रेखा दिखती है।']},
+                         {'h': 'मंदिर वाले मोटिफ़ और डिज़ाइन',
+                          'paras': ['Wikipedia के अनुसार मंदिर जैसे बॉर्डर, चेक, धारियाँ और बूटे पारंपरिक डिज़ाइन हैं, जो दक्षिण भारत के मंदिरों की आकृतियों और ग्रंथों, और पत्तों, पक्षियों व जानवरों से '
+                                    'प्रेरित हैं। Vikaspedia और ज़िले की वेबसाइट रुद्राक्षम, गोपुरम (मंदिर का शिखर), मयिलकन (मोर की आँख) और कुयिलकन (कोयल की आँख) के नाम लेती हैं, और कहती हैं कि पुराने '
+                                    'डिज़ाइन सादी सुनहरी रेखाओं या बिंदियों के थे।',
+                                    'मुंधी पर बड़े चित्र भी हो सकते हैं। Wikipedia के अनुसार उस पर राजा रवि वर्मा की पेंटिंग या महाभारत और रामायण के दृश्य हो सकते हैं।']},
+                         {'h': 'GI मान्यता और नक़ली माल',
+                          'paras': ['तमिलनाडु सरकार ने 2005 में भौगोलिक संकेत (GI) के लिए आवेदन किया, और स्रोतों के अनुसार इसे 2005-06 से आधिकारिक मान्यता मिली हुई है। Vikaspedia कहता है कि कांचीपुरम के '
+                                    'नाम से बिकने वाली साड़ी को वज़न और ज़री के तय मानकों पर खरा उतरना चाहिए और उसी इलाक़े में बनी होनी चाहिए। वो ये भी चेताता है कि बाज़ार में मशीन से बनी बहुत सी नक़लें '
+                                    'छाई हैं।',
+                                    'ज़िले की वेबसाइट उन तरीक़ों को गिनाती है जो नाम को नुक़सान पहुँचाते हैं, जैसे सिल्क-कॉटन की बॉडी, पॉलिएस्टर का बॉर्डर और ज़री में कम सोना-चाँदी। वो ये भी बताती है कि '
+                                    'ज़री जाँचने की एक यूनिट बनाई गई। हमारे किसी स्रोत में घर पर करने लायक कोई संख्या वाली जाँच नहीं दी गई है।']},
+                         {'h': 'खरीदते और पहनते समय इसका मतलब',
+                          'bullets': ['डिटेल पूछें: असली कांजीवरम की लिस्टिंग में शुद्ध सिल्क, ज़री का प्रकार और कहाँ बुनी गई, ये लिखा होना चाहिए। अगर ये कुछ नहीं लिखा, तो उसे कांजीवरम-स्टाइल साड़ी '
+                                      'मानें और उसी हिसाब से उम्मीद रखें।',
+                                      'जोड़ देखें: हैंडलूम पीस में बॉडी और पल्लू का जोड़ मज़बूत होता है और ज़िगज़ैग रेखा के रूप में दिखता है। इसकी क्लोज़-अप फ़ोटो देखें।',
+                                      'वज़न और एहसास: ये डिज़ाइन से ही भारी साड़ी है। पूरा दिन खड़े रहना हो तो प्लीट्स अच्छे से खोंसें और आरामदेह ब्लाउज़ लें। हमारी साड़ी कम्फ़र्ट गाइड काम आएगी।',
+                                      'सादा स्टाइल करें: बॉर्डर और पल्लू खुद बोलते हैं, इसलिए गहनों में एक स्टेटमेंट पीस और सादा या मैचिंग ब्लाउज़ रखें। ब्लाउज़ मँगवाने से पहले हमारी ब्लाउज़ फ़िट गाइड '
+                                      'देखें।',
+                                      'सँभालकर रखें (आम सलाह, हमारे स्रोतों से नहीं): इसे प्लास्टिक में नहीं, मुलायम सूती कपड़े में लपेटकर रखें, और हर कुछ महीनों में अलग तहों पर दोबारा मोड़ें ताकि तह की '
+                                      'जगह ज़री न टूटे। घर पर धोने की जगह ड्राई-क्लीन करवाएँ।']}],
+            'faq': [('क्या कांजीवरम और कांचीपुरम सिल्क एक ही हैं?',
+                     'हाँ। कांजीवरम, कांजीवरम और कांचीपुरम तीनों नाम तमिलनाडु के कांचीपुरम में बनी सिल्क साड़ी के लिए हैं। वर्तनी अलग हो सकती है, और कांजीवरम-स्टाइल कहकर बिकने वाला माल ज़रूरी नहीं कि '
+                     'वहीं बना हो।'),
+                    ('बॉर्डर बॉडी से अलग क्यों बुना जाता है?',
+                     'हमारे स्रोत कहते हैं कि बॉर्डर और बॉडी अलग बुने जाकर जोड़े जाते हैं, और जोड़ इतना मज़बूत होता है कि साड़ी फटने पर भी बॉर्डर अलग नहीं होता। इसी से कॉन्ट्रास्ट बॉर्डर की साफ़ झलक '
+                     'मिलती है।'),
+                    ('कांजीवरम साड़ी की देखभाल कैसे करें?',
+                     'ये आम सलाह है, हमारे स्रोतों से नहीं: इसे ड्राई-क्लीन करवाएँ, परफ़्यूम और सीधी धूप से दूर रखें, और सूती कपड़े में तह करके रखें। हर कुछ महीनों में नई तहों पर दोबारा मोड़ें।')]}},
+    {'slug': 'wedding-week-outfit-checklist-saree-lehenga',
+     'date': '2026-12-31',
+     'cat': 'saree',
+     'photo': 'u-cream-lehenga-black-blouse',
+     'photo_note': 'illustrative',
+     'links': [('Saree safety pins', 'साड़ी के सेफ़्टी पिन', 'saree safety pins pack'),
+               ('Double sided fashion tape', 'डबल साइडेड फ़ैशन टेप', 'double sided fashion tape for clothes'),
+               ('Saree shapewear and petticoats', 'साड़ी शेपवियर और पेटीकोट', 'saree shapewear petticoat for women')],
+     'related': ['warm-saree-winter-wedding', 'saree-comfort-all-day-wedding', 'wedding-guest-lehenga-saree-anarkali', 'pack-outfits-wedding-trip-winter'],
+     'en': {'title': 'Wedding week outfit checklist: saree or lehenga ready in 7 days',
+            'label': 'Style notes',
+            'desc': 'A checklist for the week before a wedding: fitting, blouse and hem checks, steaming, a dress rehearsal and a small emergency kit for your saree or lehenga.',
+            'card': 'Fitting, steaming, a trial run and an emergency kit: the last 7 days before a wedding.',
+            'intro': ['Winter is a busy wedding season for many families, and outfit problems usually show up on the morning of the function: a blouse that pinches, a hem that drags, a pleat that will '
+                      'not stay. Most of it can be caught a week earlier.',
+                      'This is a practical checklist, not a rule book. Skip what does not apply to your outfit and adjust the days to your own schedule.'],
+            'sections': [{'h': 'Seven to five days before: fit and fix',
+                          'bullets': ['Try everything on together: Wear the saree or lehenga with the exact blouse, petticoat or underskirt, shoes and jewellery you plan to use. Looking at them '
+                                      'separately hides problems.',
+                                      'Blouse check: Raise both arms, sit down and hug someone. If it cuts in or rides up, give it to the tailor now. Our blouse fit guide lists what to ask for.',
+                                      'Hem check: Stand in the shoes you will wear. A lehenga or saree should clear the floor so you do not step on it. Get the hem altered with those shoes, not flats.',
+                                      'Hooks, zips and drawstrings: Check that each one closes and opens easily, and sew on any loose hook before the day.']},
+                         {'h': 'Four to two days before: press and rehearse',
+                          'paras': ['Press or steam the outfit according to its label. Silk, zari, sequins and velvet can be damaged by a hot iron, so use low heat with a thin cloth in between, or take '
+                                    'it to a professional presser. If you are unsure, do not guess.',
+                                    'Do a full dress rehearsal for fifteen minutes. Walk up a few stairs, sit on a chair, and dance one song if there is a sangeet. Note anything that slips, itches or '
+                                    'feels tight and fix it with a pin, tape or a tailor.']},
+                         {'h': 'The emergency kit',
+                          'bullets': ['Safety pins: Carry a few small and a few larger ones for the pleats and the pallu.',
+                                      'Double-sided fashion tape: Useful for a slipping neckline or a gaping blouse edge. Test on a hidden spot first.',
+                                      'Needle and thread: In your outfit colour and in black, plus a hook-and-eye set.',
+                                      'Small extras: A lint roller, tissues, a few hair pins and a spare dupatta pin are easy to fit in a potli. Our wedding bag guide shows what fits.']},
+                         {'h': 'Winter-specific checks',
+                          'paras': ['Plan the warm layer before the day, not on it. A thin thermal under a saree blouse, a shawl that matches the outfit and closed shoes or socks with a jutti keep you '
+                                    'comfortable at an evening function. Our guides on thermals under saree and warm sarees cover this.',
+                                    'Hang the outfit in a room away from damp walls, and keep the dupatta and shawl folded separately so they do not crush the embroidery.']}],
+            'faq': [('How early should I do the final fitting?',
+                     'Aim for about a week before, so there is time for the tailor to fix things. A second quick check two or three days before catches small issues.'),
+                    ('Can I iron a silk or embellished saree at home?',
+                     'Check the care label first. If you do, use low heat with a thin cotton cloth between the iron and the fabric and never press directly on zari, sequins or beads. When unsure, ask a '
+                     'professional.'),
+                    ('What is the one thing people forget?', 'Trying the full outfit with the actual shoes. Hem length and balance change a lot with heel height.')]},
+     'hi': {'title': 'शादी से एक हफ़्ता पहले आउटफ़िट चेकलिस्ट: साड़ी या लहंगा 7 दिन में तैयार',
+            'label': 'स्टाइल नोट्स',
+            'desc': 'शादी से पहले के हफ़्ते की दिन-दर-दिन चेकलिस्ट: फ़िटिंग, ब्लाउज़ और हेम की जाँच, स्टीमिंग, ड्रेस रिहर्सल और छोटी इमरजेंसी किट, ताकि साड़ी या लहंगा आरामदेह रहे।',
+            'card': 'फ़िटिंग, प्रेसिंग, ट्रायल और इमरजेंसी किट: शादी से पहले के आख़िरी 7 दिन।',
+            'intro': ['सर्दियों में कई परिवारों में शादियों का सीज़न चलता है, और आउटफ़िट की दिक़्क़तें अक्सर फ़ंक्शन की सुबह सामने आती हैं: ब्लाउज़ कसता है, हेम घिसटता है, प्लीट्स टिकते नहीं। ज़्यादातर '
+                      'चीज़ें एक हफ़्ता पहले पकड़ी जा सकती हैं।',
+                      'ये एक व्यावहारिक चेकलिस्ट है, कोई सख़्त नियम नहीं। जो आपके आउटफ़िट पर लागू न हो उसे छोड़ दें और दिन अपने शेड्यूल के हिसाब से बदल लें।'],
+            'sections': [{'h': 'सात से पाँच दिन पहले: फ़िटिंग और सुधार',
+                          'bullets': ['सब कुछ साथ पहनकर देखें: साड़ी या लहंगा उसी ब्लाउज़, पेटीकोट या अंडरस्कर्ट, जूते-चप्पल और गहनों के साथ पहनें जो आप असल में पहनने वाले हैं। अलग-अलग देखने से '
+                                      'दिक़्क़तें छिप जाती हैं।',
+                                      'ब्लाउज़ जाँचें: दोनों हाथ ऊपर उठाएँ, बैठें और किसी को गले लगाएँ। अगर कहीं चुभता है या ऊपर चढ़ता है, तो अभी दर्ज़ी को दें। दर्ज़ी से क्या कहना है, ये हमारी ब्लाउज़ '
+                                      'फ़िट गाइड में है।',
+                                      'हेम जाँचें: जो जूते पहनेंगे उन्हीं में खड़े होकर देखें। लहंगा या साड़ी फ़र्श से ऊपर रहनी चाहिए ताकि पैर में न फँसे। हेम उन्हीं जूतों के साथ ठीक करवाएँ, फ़्लैट्स के '
+                                      'साथ नहीं।',
+                                      'हुक, ज़िप और नाड़े: हर एक आसानी से बंद और खुलना चाहिए। कोई हुक ढीला हो तो दिन से पहले सिल लें।']},
+                         {'h': 'चार से दो दिन पहले: प्रेस और रिहर्सल',
+                          'paras': ['आउटफ़िट को उसके लेबल के हिसाब से प्रेस या स्टीम करें। सिल्क, ज़री, सीक्वेन और वेलवेट गरम प्रेस से ख़राब हो सकते हैं, इसलिए कम आँच पर बीच में पतला कपड़ा रखकर प्रेस '
+                                    'करें, या किसी पेशेवर से करवाएँ। पक्का न हो तो अंदाज़ा न लगाएँ।',
+                                    'पंद्रह मिनट का पूरा ड्रेस रिहर्सल करें। कुछ सीढ़ियाँ चढ़ें, कुर्सी पर बैठें, और संगीत हो तो एक गाने पर नाचकर देखें। जो फिसले, चुभे या कसे, उसे पिन, टेप या दर्ज़ी से '
+                                    'ठीक करें।']},
+                         {'h': 'इमरजेंसी किट',
+                          'bullets': ['सेफ़्टी पिन: प्लीट्स और पल्लू के लिए कुछ छोटे और कुछ बड़े पिन साथ रखें।',
+                                      'डबल साइडेड फ़ैशन टेप: खिसकती नेकलाइन या खुलते ब्लाउज़ के किनारे के लिए काम का है। पहले किसी छिपी जगह पर आज़माएँ।',
+                                      'सुई-धागा: आउटफ़िट के रंग का और काला, साथ में हुक-एंड-आई सेट।',
+                                      'छोटी चीज़ें: लिंट रोलर, टिश्यू, कुछ हेयर पिन और एक अतिरिक्त दुपट्टा पिन पोटली में आसानी से आ जाते हैं। क्या-क्या आता है, ये हमारी वेडिंग बैग गाइड में देखें।']},
+                         {'h': 'सर्दी के हिसाब से जाँच',
+                          'paras': ['गर्म परत की योजना दिन से पहले बनाएँ, उसी दिन नहीं। साड़ी के ब्लाउज़ के नीचे पतला थर्मल, आउटफ़िट से मेल खाता शॉल, और जूती के साथ बंद जूते या मोज़े शाम के फ़ंक्शन में '
+                                    'आराम देते हैं। इसके लिए हमारी साड़ी के नीचे थर्मल और गर्म साड़ी वाली गाइड देखें।',
+                                    'आउटफ़िट को सीलन वाली दीवार से दूर किसी कमरे में टाँगें, और दुपट्टा-शॉल को अलग तह करके रखें ताकि कढ़ाई दबे नहीं।']}],
+            'faq': [('फ़ाइनल फ़िटिंग कितने दिन पहले करें?', 'लगभग एक हफ़्ता पहले, ताकि दर्ज़ी के पास सुधार का समय रहे। दो-तीन दिन पहले एक और छोटी जाँच से छोटी गड़बड़ियाँ पकड़ में आ जाती हैं।'),
+                    ('क्या सिल्क या कढ़ाई वाली साड़ी घर पर प्रेस कर सकते हैं?',
+                     'पहले केयर लेबल देखें। करना हो तो कम आँच पर प्रेस और कपड़े के बीच पतला सूती कपड़ा रखें, और ज़री, सीक्वेन या मोतियों पर सीधे प्रेस न करें। पक्का न हो तो किसी पेशेवर से पूछें।'),
+                    ('लोग सबसे ज़्यादा क्या भूल जाते हैं?', 'असली जूतों के साथ पूरा आउटफ़िट पहनकर देखना। हील की ऊँचाई से हेम की लंबाई और संतुलन काफ़ी बदल जाता है।')]}},
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
