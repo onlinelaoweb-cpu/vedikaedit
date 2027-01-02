@@ -5238,6 +5238,184 @@ ARTICLES = [
          'faq': [('कौन सा बॉटम लगभग हर कुर्ती के साथ चलता है?', 'काले, बेज या नेवी जैसे न्यूट्रल रंग की सादी, सही फ़िट वाली स्ट्रेट पैंट ज़्यादातर कुर्तियों के साथ चल जाती है।'),
                  ('क्या कम हाइट वाली महिलाएँ पलाज़ो पहन सकती हैं?', 'हाँ। हाई वेस्ट, जूते तक पहुँचने वाली लंबाई और छोटी या फ़िटेड कुर्ती चुनें ताकि आउटफ़िट भारी न लगे।'),
                  ('क्या शरारा रोज़ पहन सकते हैं?', 'ये मुख्य रूप से त्योहार का पहनावा है, पर हल्का सूती शरारा सादी कुर्ती के साथ आरामदेह आउटिंग के लिए चल सकता है।')]}},
+    {
+        "slug": "paithani-saree-history-ancient-to-modern",
+        "date": "2027-01-02", "cat": "saree", "photo": "u-paithani-saree",
+        "photo_note": "illustrative",
+        "links": [("Paithani sarees", "पैठणी साड़ी", "paithani saree for women"),
+                  ("Silk sarees for weddings", "शादी के लिए सिल्क साड़ी", "silk saree for wedding"),
+                  ("Jhumkas to wear with a saree", "साड़ी के साथ झुमके", "jhumka for saree")],
+        "related": ["saree-history-ancient-to-modern", "kanjivaram-silk-saree-history-ancient-to-modern", "banarasi-brocade-history-ancient-to-modern", "saree-blouse-choli-history"],
+        "en": {
+            "title": "Paithani saree history: from Paithan looms to today's weddings",
+            "label": "Fashion history",
+            "desc": "How the Paithani saree grew out of the town of Paithan in Maharashtra: peacock and lotus motifs, Peshwa patronage, Yeola, and what to check when you buy one.",
+            "card": "Peacocks, lotuses and silk with zari: the story of Maharashtra's Paithani.",
+            "intro": [
+                "The Paithani is the saree many Maharashtrian families keep for weddings and festivals. It is named after Paithan, a town in Maharashtra, and it is woven in silk with zari (metallic thread).",
+                "This is a short, plain history based on what Sahapedia, the Deccan Herald and Wikipedia agree on. Where they differ, especially on dates, we say so instead of picking one.",
+            ],
+            "sections": [
+                {"h": "Where it began", "paras": [
+                    "All the sources we read place the origin at Paithan, an old trading town in present-day Maharashtra. They link it to the Satavahana period and to trade with the Greek and Roman world, and Sahapedia cites trade records of Paithan's silk and cotton from around the 2nd century BCE. Sources differ on how exact the early dates are, so treat the very early dates as historians' estimates, not settled facts.",
+                    "Wikipedia and Sahapedia also mention how closely the motifs are tied to the art of the region, with Wikipedia pointing to the nearby Ajanta caves.",
+                ]},
+                {"h": "Kings, Peshwas and Yeola", "paras": [
+                    "The Peshwas are named as patrons of Paithani in every source we read, and Sahapedia adds that the craft also received patronage under earlier rulers. Paithani weaving today is strongly linked with Yeola in Maharashtra, although the sources tell the story of how weavers settled there differently. Sahapedia describes an older move in the 12th century, while Wikipedia describes weavers being shifted to Yeola in the 17th century under the Peshwas.",
+                    "The sources agree that the craft declined at one time and was revived in later years. Paithani received a Geographical Indication (GI) tag, which Wikipedia and the Deccan Herald date to 2010.",
+                ]},
+                {"h": "What a Paithani looks like", "bullets": [
+                    "Silk and zari: The body is silk, and the border and pallu carry zari work.",
+                    "Peacock (mor): The best-known motif, often on the pallu.",
+                    "Lotus (kamal), parrot (popat or maina), asavali and narali: Other classic motifs named in the sources; the parrot is usually green.",
+                    "Rich colours: Deep jewel shades are common, with a contrast border.",
+                    "Slow weaving: Sources say a handwoven piece can take from a few months to a year or more, depending on the design. They give different figures, so ask the seller what the time was for the piece you are looking at.",
+                ]},
+                {"h": "What this means when you buy or style one", "bullets": [
+                    "Look at the pallu and border first. A genuine woven design looks the same, with clean edges, on both the front and the back of the motifs.",
+                    "Ask whether it is handloom or powerloom, and what the GI or authenticity details are. Many sarees sold as Paithani are machine-made or Paithani-style prints, which are fine if you know what you are buying.",
+                    "Keep the styling simple: a plain or contrast blouse, one pair of good jhumkas and a small bindi let the pallu do the work.",
+                    "Store it folded in soft cotton or muslin, and refold it along different lines now and then so the zari does not crack along one crease.",
+                    "If you want the look without the weight, a Paithani-style saree or dupatta in a lighter fabric is an easy way to try the motifs.",
+                ]},
+            ],
+            "faq": [
+                ("How old is the Paithani saree?", "Sources link it to Paithan's ancient textile trade and the Satavahana period, with some citing references from around the 2nd century BCE. The exact dates are not settled, so it is safest to say it is a very old craft."),
+                ("How can I tell a handwoven Paithani from a print?", "Look at the back of the pallu and border. In a woven design the motif appears on both sides with neat thread work, while in a print the back is plain or faded. Ask the seller for handloom details."),
+                ("How do I care for a Paithani?", "Dry clean it, keep it away from perfume and damp, and store it folded in soft cotton. Change the folds now and then so the zari does not break along one line."),
+            ],
+        },
+        "hi": {
+            "title": "पैठणी साड़ी का इतिहास: पैठण के करघों से आज की शादियों तक",
+            "label": "फ़ैशन इतिहास",
+            "desc": "महाराष्ट्र के पैठण शहर से निकली पैठणी साड़ी की कहानी: मोर और कमल के बूटे, पेशवाओं का संरक्षण, येवला, और ख़रीदते समय क्या देखें।",
+            "card": "मोर, कमल और ज़री वाला रेशम: महाराष्ट्र की पैठणी की कहानी।",
+            "intro": [
+                "पैठणी वो साड़ी है जिसे कई मराठी परिवार शादी और त्योहार के लिए सँभालकर रखते हैं। इसका नाम महाराष्ट्र के शहर पैठण पर पड़ा है, और ये रेशम में ज़री (धातु के धागे) के साथ बुनी जाती है।",
+                "ये छोटा और सीधा इतिहास उन बातों पर टिका है जिन पर सहापीडिया, डेक्कन हेराल्ड और विकिपीडिया एकमत हैं। जहाँ वे अलग कहते हैं, ख़ासकर तारीख़ों पर, वहाँ हमने साफ़ लिख दिया है।",
+            ],
+            "sections": [
+                {"h": "शुरुआत कहाँ से हुई", "paras": [
+                    "हमारे पढ़े सभी स्रोत इसकी शुरुआत पैठण में मानते हैं, जो आज के महाराष्ट्र का पुराना व्यापारिक शहर है। वे इसे सातवाहन काल और यूनानी-रोमन दुनिया के व्यापार से जोड़ते हैं, और सहापीडिया पैठण के रेशम और सूती कपड़े के व्यापार के रिकॉर्ड ईसा पूर्व दूसरी सदी के आसपास से बताता है। शुरुआती तारीख़ों पर स्रोत एकमत नहीं हैं, इसलिए बहुत पुरानी तारीख़ों को इतिहासकारों का अनुमान मानें, पक्की बात नहीं।",
+                    "विकिपीडिया और सहापीडिया बूटों के क्षेत्र की कला से जुड़ाव की बात भी करते हैं, और विकिपीडिया पास की अजंता गुफाओं का ज़िक्र करता है।",
+                ]},
+                {"h": "राजा, पेशवा और येवला", "paras": [
+                    "हमारे पढ़े हर स्रोत में पेशवाओं को पैठणी का संरक्षक बताया गया है, और सहापीडिया के अनुसार इससे पहले के शासकों से भी इस कला को संरक्षण मिला। आज पैठणी की बुनाई का गहरा रिश्ता महाराष्ट्र के येवला से है, हालाँकि बुनकर वहाँ कैसे बसे, इस पर स्रोत अलग-अलग कहानी बताते हैं। सहापीडिया 12वीं सदी की एक पुरानी बात बताता है, जबकि विकिपीडिया के अनुसार 17वीं सदी में पेशवाओं के समय कुछ बुनकर येवला भेजे गए।",
+                    "स्रोत इस पर सहमत हैं कि एक दौर में ये कला कमज़ोर पड़ी और बाद के सालों में इसे फिर जगाया गया। पैठणी को भौगोलिक संकेतक (GI) का दर्जा भी मिला, जिसे विकिपीडिया और डेक्कन हेराल्ड 2010 का बताते हैं।",
+                ]},
+                {"h": "पैठणी कैसी दिखती है", "bullets": [
+                    "रेशम और ज़री: साड़ी का बदन रेशम का होता है, और बॉर्डर व पल्लू में ज़री का काम रहता है।",
+                    "मोर: सबसे मशहूर बूटा, जो अक्सर पल्लू पर दिखता है।",
+                    "कमल, तोता या पोपट-मैना, असावली और नारली: स्रोतों में बताए गए दूसरे पारंपरिक बूटे; तोता आमतौर पर हरे रंग का होता है।",
+                    "गहरे रंग: गहरे रत्नों जैसे रंग आम हैं, साथ में कॉन्ट्रास्ट बॉर्डर।",
+                    "धीमी बुनाई: स्रोतों के अनुसार हाथ से बुनी साड़ी में डिज़ाइन के हिसाब से कुछ महीनों से लेकर साल भर या उससे ज़्यादा लग सकता है। स्रोत अलग-अलग आँकड़े देते हैं, इसलिए जो साड़ी देख रहे हैं उसके बारे में विक्रेता से पूछें।",
+                ]},
+                {"h": "ख़रीदते या पहनते समय इसका मतलब", "bullets": [
+                    "पहले पल्लू और बॉर्डर देखें। असली बुनाई में बूटे के किनारे साफ़ होते हैं और पीछे की तरफ़ भी वही डिज़ाइन दिखता है।",
+                    "पूछें कि हैंडलूम है या पावरलूम, और GI या प्रामाणिकता की क्या जानकारी है। पैठणी के नाम पर बिकने वाली कई साड़ियाँ मशीन की बनी या पैठणी-स्टाइल प्रिंट होती हैं, जो ठीक हैं बशर्ते आपको पता हो कि आप क्या ले रही हैं।",
+                    "स्टाइलिंग सादी रखें: सादा या कॉन्ट्रास्ट ब्लाउज़, अच्छे झुमके की एक जोड़ी और छोटी बिंदी, ताकि पल्लू अपना काम करे।",
+                    "इसे नरम सूती या मलमल में लपेटकर रखें और कभी-कभी तह बदलती रहें, ताकि ज़री एक ही सिलवट पर टूटे नहीं।",
+                    "अगर बिना भारीपन के वो लुक चाहिए, तो हल्के कपड़े में पैठणी-स्टाइल साड़ी या दुपट्टा बूटों को आज़माने का आसान तरीक़ा है।",
+                ]},
+            ],
+            "faq": [
+                ("पैठणी साड़ी कितनी पुरानी है?", "स्रोत इसे पैठण के प्राचीन कपड़ा व्यापार और सातवाहन काल से जोड़ते हैं, और कुछ ईसा पूर्व दूसरी सदी के आसपास के हवाले देते हैं। सही तारीख़ें तय नहीं हैं, इसलिए इतना कहना सुरक्षित है कि ये बहुत पुरानी कला है।"),
+                ("हाथ की बुनी पैठणी और प्रिंट में फ़र्क़ कैसे पहचानें?", "पल्लू और बॉर्डर का पिछला हिस्सा देखें। बुनाई में बूटा दोनों तरफ़ साफ़ धागों से दिखता है, जबकि प्रिंट में पीछे की तरफ़ सादा या फीका रहता है। विक्रेता से हैंडलूम की जानकारी माँगें।"),
+                ("पैठणी की देखभाल कैसे करें?", "इसे ड्राई क्लीन करवाएँ, परफ़्यूम और सीलन से दूर रखें और नरम सूती कपड़े में तह करके रखें। कभी-कभी तह बदलें ताकि ज़री एक ही लकीर पर न टूटे।"),
+            ],
+        },
+    },
+    {
+        "slug": "get-the-look-jodhaa-akbar-royal-lehenga",
+        "date": "2027-01-02", "cat": "saree", "photo": "u-banarasi-lehenga-red-dupatta",
+        "photo_note": "illustrative",
+        "links": [("Lehengas for women", "महिलाओं के लिए लहँगा", "lehenga for women"),
+                  ("Jhumkas for lehenga", "लहँगे के साथ झुमके", "jhumka for lehenga"),
+                  ("Potli bags", "पोटली बैग", "potli bag for women")],
+        "related": ["lehenga-history-ancient-to-modern", "wedding-guest-lehenga-saree-anarkali", "wear-heavy-earrings-comfortably", "wedding-bag-potli-clutch-sling", "how-to-style-shawl-with-suit-saree"],
+        "en": {
+            "title": "Get the look: a royal lehenga in the spirit of Jodhaa Akbar",
+            "label": "Get the look",
+            "desc": "Create a royal, historical-drama lehenga look on a budget: rich colour, embroidery, a draped dupatta, traditional jewellery and how to stay warm at winter weddings.",
+            "card": "Rich colour, embroidery, a draped dupatta and classic jewellery: a royal lehenga look.",
+            "intro": [
+                "Jodhaa Akbar (2008) is still one of the films people name when they talk about royal Indian costume. Designer Neeta Lulla made the costumes for the whole cast and won the Best Costume Design award at the National Film Awards, and at the Producers Guild and IIFA awards too, according to the film's list of accolades on Wikipedia.",
+                "In a 2008 Gulf News interview she said there was no reference material, so she looked at paintings and books to find fabrics and embroidery that looked close to that era, and she used materials such as crepes, tissues and woven fabrics with embroidery. We are not copying any costume here. This is a styling idea inspired by the general mood of a royal, historical look, for weddings and winter functions.",
+            ],
+            "sections": [
+                {"h": "What makes the mood", "bullets": [
+                    "Rich colour: Deep red, maroon, emerald, royal blue or mustard gold feel regal. Pick one main colour.",
+                    "Embroidery with some weight: Look for thread, zari or sequin-style work on the blouse, hem or border rather than all-over glitter.",
+                    "A structured lehenga with a fuller flare: It gives the flowing, dancing look that period drama outfits are known for.",
+                    "A draped dupatta: Carry it over one shoulder or over the head for a ceremony, with a border that matches the skirt.",
+                    "Traditional jewellery: Jhumkas, a maang tikka, bangles and a choker or a long necklace. Choose one or two statement pieces, not all of them.",
+                ]},
+                {"h": "How to build it on a budget", "bullets": [
+                    "Spend on one hero piece: a lehenga or a heavy embroidered dupatta. Keep the blouse and accessories simpler.",
+                    "Look at fabric as well as colour: georgette, crepe, silk blends and soft net drape well. Very stiff, shiny fabric can look costume-like and feels heavy.",
+                    "Check the waist and the lining, and keep a spare inch for alterations, because a lehenga must sit well to look royal.",
+                    "Pick one jewellery focus: if the earrings are big, keep the necklace simple. Read our guide on wearing heavy earrings comfortably.",
+                    "Add a potli or a small clutch in the same colour family rather than a big bag.",
+                ]},
+                {"h": "Keeping warm at winter weddings", "paras": [
+                    "A full-sleeve or three-quarter-sleeve blouse already adds warmth. Over it, a plain shawl in a deep or cream shade, or a light velvet or embroidered jacket, keeps the look royal instead of bulky. See our notes on styling a shawl for more ideas.",
+                    "A thin thermal under the blouse and closed footwear make a long evening much easier, and neither shows in the photos.",
+                ]},
+                {"h": "A simple shopping list", "bullets": [
+                    "One rich-colour lehenga with an embroidered hem or border.",
+                    "A dupatta with a border that matches, or a contrast one.",
+                    "Jhumkas or a maang tikka, and a few bangles.",
+                    "A shawl or jacket for the cold, and a potli.",
+                ]},
+            ],
+            "faq": [
+                ("Do I need a heavy lehenga for this look?", "No. The royal feel comes from the colour, the flare and the dupatta. A medium-weight lehenga with good embroidery and simple accessories looks very good, and it is easier to carry."),
+                ("Which colours work best?", "Deep reds, maroons, emerald, royal blue and mustard gold suit the mood. Pick one main colour and use a contrast only in the dupatta or the border."),
+                ("Can I wear this to a daytime event?", "Yes, choose a lighter fabric and softer shade, cut back on jewellery and skip the heavy dupatta draping."),
+            ],
+        },
+        "hi": {
+            "title": "गेट द लुक: जोधा अकबर की झलक वाला शाही लहँगा",
+            "label": "गेट द लुक",
+            "desc": "कम बजट में शाही, ऐतिहासिक फ़िल्म जैसा लहँगा लुक बनाएँ: गहरा रंग, कढ़ाई, लहराता दुपट्टा, पारंपरिक गहने और सर्दी की शादियों के लिए गर्माहट के तरीक़े।",
+            "card": "गहरा रंग, कढ़ाई, दुपट्टा और पारंपरिक गहने: शाही लहँगा लुक।",
+            "intro": [
+                "जोधा अकबर (2008) आज भी उन फ़िल्मों में गिनी जाती है जिनका नाम शाही भारतीय पोशाक की बात पर आता है। विकिपीडिया पर फ़िल्म के सम्मानों की सूची के अनुसार, डिज़ाइनर नीता लुल्ला ने पूरी कास्ट के कॉस्ट्यूम बनाए और राष्ट्रीय फ़िल्म पुरस्कार के साथ-साथ प्रोड्यूसर्स गिल्ड और IIFA में भी सर्वश्रेष्ठ कॉस्ट्यूम डिज़ाइन का पुरस्कार जीता।",
+                "2008 के गल्फ़ न्यूज़ के एक इंटरव्यू में उन्होंने कहा कि कोई संदर्भ सामग्री नहीं थी, इसलिए उन्होंने पेंटिंग और किताबें देखकर उस दौर के क़रीब लगने वाले कपड़े और कढ़ाई चुनी, और क्रेप, टिशू और कढ़ाई वाले बुने हुए कपड़ों जैसी सामग्री इस्तेमाल की। यहाँ हम किसी कॉस्ट्यूम की नक़ल नहीं कर रहे। ये शादियों और सर्दी के समारोहों के लिए शाही, ऐतिहासिक मिज़ाज से प्रेरित एक स्टाइलिंग आइडिया है।",
+            ],
+            "sections": [
+                {"h": "मिज़ाज किससे बनता है", "bullets": [
+                    "गहरा रंग: गहरा लाल, मैरून, पन्ना हरा, रॉयल ब्लू या सुनहरा सरसों शाही लगते हैं। एक मुख्य रंग चुनें।",
+                    "कुछ वज़न वाली कढ़ाई: पूरे कपड़े पर चमक की जगह ब्लाउज़, घेर या बॉर्डर पर धागे, ज़री या सीक्वेन वाला काम देखें।",
+                    "ज़्यादा घेर वाला स्ट्रक्चर्ड लहँगा: इससे वो लहराता, नाचता हुआ रूप मिलता है जिसके लिए पीरियड ड्रामा की पोशाकें जानी जाती हैं।",
+                    "सलीक़े से ओढ़ा दुपट्टा: एक कंधे पर या रस्म में सिर पर लें, बॉर्डर स्कर्ट से मेल खाता हुआ।",
+                    "पारंपरिक गहने: झुमके, माँग टीका, चूड़ियाँ और चोकर या लंबा हार। एक-दो स्टेटमेंट पीस चुनें, सब एक साथ नहीं।",
+                ]},
+                {"h": "कम बजट में कैसे बनाएँ", "bullets": [
+                    "एक हीरो पीस पर पैसा लगाएँ: लहँगा या भारी कढ़ाई वाला दुपट्टा। ब्लाउज़ और एक्सेसरीज़ सादी रखें।",
+                    "रंग के साथ कपड़ा भी देखें: जॉर्जेट, क्रेप, सिल्क ब्लेंड और नरम नेट अच्छे गिरते हैं। बहुत कड़क, चमकीला कपड़ा कॉस्ट्यूम जैसा लगता है और भारी भी होता है।",
+                    "कमर और अस्तर जाँचें और अल्टरेशन के लिए एक इंच ज़्यादा रखें, क्योंकि लहँगा ठीक बैठे तभी शाही लगता है।",
+                    "गहनों में एक ही फ़ोकस रखें: झुमके बड़े हों तो हार सादा रखें। भारी झुमके आराम से पहनने की हमारी गाइड पढ़ें।",
+                    "बड़े बैग की जगह उसी रंग-परिवार की पोटली या छोटा क्लच लें।",
+                ]},
+                {"h": "सर्दी की शादियों में गर्म कैसे रहें", "paras": [
+                    "पूरी या थ्री-फ़ोर्थ बाँह का ब्लाउज़ पहले से गर्माहट देता है। उसके ऊपर गहरे या क्रीम रंग की सादी शॉल, या हल्की वेलवेट या कढ़ाई वाली जैकेट लुक को भारी किए बिना शाही बनाए रखती है। ज़्यादा आइडिया के लिए हमारी शॉल स्टाइलिंग वाली गाइड देखें।",
+                    "ब्लाउज़ के नीचे पतला थर्मल और बंद फ़ुटवियर लंबी शाम को आसान बना देते हैं, और फ़ोटो में कुछ नहीं दिखता।",
+                ]},
+                {"h": "खरीदारी की सरल सूची", "bullets": [
+                    "कढ़ाई वाले घेर या बॉर्डर के साथ गहरे रंग का एक लहँगा।",
+                    "मेल खाते बॉर्डर वाला या कॉन्ट्रास्ट दुपट्टा।",
+                    "झुमके या माँग टीका, और कुछ चूड़ियाँ।",
+                    "ठंड के लिए शॉल या जैकेट, और एक पोटली।",
+                ]},
+            ],
+            "faq": [
+                ("क्या इस लुक के लिए भारी लहँगा ज़रूरी है?", "नहीं। शाही एहसास रंग, घेर और दुपट्टे से आता है। अच्छी कढ़ाई वाला मध्यम वज़न का लहँगा और सादी एक्सेसरीज़ बहुत अच्छे लगते हैं, और उन्हें सँभालना भी आसान है।"),
+                ("कौन से रंग सबसे अच्छे रहते हैं?", "गहरा लाल, मैरून, पन्ना हरा, रॉयल ब्लू और सुनहरा सरसों इस मिज़ाज पर फबते हैं। एक मुख्य रंग लें और कॉन्ट्रास्ट सिर्फ़ दुपट्टे या बॉर्डर में रखें।"),
+                ("क्या दिन के कार्यक्रम में पहन सकते हैं?", "हाँ, हल्का कपड़ा और नरम शेड चुनें, गहने कम रखें और भारी दुपट्टा ओढ़ने से बचें।"),
+            ],
+        },
+    },
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
