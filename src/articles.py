@@ -1404,6 +1404,7 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("What does maxi length mean?", "A maxi dress is a long dress that reaches the ankle or the floor. In Hindi you can say it is a टखने या फ़र्श तक की लंबी ड्रेस. Midi falls between the knee and the ankle, and mini sits above the knee."),
                 ("Which dress length is the most versatile?", "A midi is a safe choice. It can look relaxed with sneakers and dressy with heels."),
                 ("Can petite women wear maxi dresses?", "Yes. Choose a fitted or defined waist, a smaller print and a length that does not drag, or have it shortened."),
                 ("How do I know the length before ordering?", "Read the length in the size chart and compare it with your own shoulder-to-hem measurement."),
@@ -1437,6 +1438,7 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("मैक्सी लंबाई का मतलब क्या है?", "मैक्सी ड्रेस वो लंबी ड्रेस होती है जो टखने या फ़र्श तक आती है। मिडी घुटने और टखने के बीच आती है, और मिनी घुटने से ऊपर रहती है।"),
                 ("कौन-सी ड्रेस लंबाई सबसे ज़्यादा काम आती है?", "मिडी एक सुरक्षित चुनाव है। स्नीकर्स के साथ कैज़ुअल और हील के साथ सजी हुई लग सकती है।"),
                 ("क्या कम हाइट वाली महिलाएँ मैक्सी ड्रेस पहन सकती हैं?", "हाँ। फिट या साफ़ कमर वाली, छोटे प्रिंट की और ऐसी लंबाई चुनें जो ज़मीन पर न घिसटे, या छोटी करा लें।"),
                 ("ऑर्डर से पहले लंबाई कैसे पता करें?", "साइज़ चार्ट में ड्रेस की लंबाई पढ़ें और उसे अपने कंधे से घेरे तक के नाप से मिलाएँ।"),
@@ -2489,6 +2491,7 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("What is a lehenga?", "A lehenga is a long skirt gathered at the waist, worn with a choli or blouse and a dupatta. It is worn for weddings, festivals and other celebrations."),
                 ("Is a lehenga the same as a ghagra?", "They are closely related long, gathered skirts. The names change with region and with the way the skirt is cut, and shops often use them loosely."),
                 ("Which lehenga style is easiest to dance in?", "A wide-flare, panelled (kalidar) style gives you room to move. Check that the lining is soft and not too heavy."),
                 ("Can I wear a lehenga more than once?", "Yes. A plainer lehenga in cotton or silk-blend can be paired with different blouses and dupattas, which makes it easy to repeat."),
@@ -2525,6 +2528,7 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("लहंगा क्या होता है?", "लहंगा कमर पर चुन्नट वाली लंबी स्कर्ट है, जिसे चोली या ब्लाउज़ और दुपट्टे के साथ पहना जाता है। इसे शादी, त्योहार और दूसरे उत्सवों में पहनते हैं।"),
                 ("क्या लहंगा और घाघरा एक ही हैं?", "दोनों करीबी रिश्तेदार हैं, यानी लंबे घेरदार घाघरे। इलाके और कट के हिसाब से नाम बदलते हैं, और दुकानें अक्सर दोनों नाम ढीले-ढाले ढंग से इस्तेमाल करती हैं।"),
                 ("किस स्टाइल का लहंगा पहनकर नाचना आसान है?", "चौड़े घेर वाला कलीदार स्टाइल चलने-नाचने की जगह देता है। देख लें कि अस्तर मुलायम हो और बहुत भारी न हो।"),
                 ("क्या लहंगा एक से ज़्यादा बार पहन सकते हैं?", "हाँ। कॉटन या सिल्क-ब्लेंड का सादा लहंगा अलग ब्लाउज़ और दुपट्टे के साथ पहना जा सकता है, जिससे उसे दोहराना आसान हो जाता है।"),
@@ -2657,6 +2661,7 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("What is a jutti called in English?", "There is no single English word. It is usually described as traditional Indian flat shoes, or handmade leather slip-ons. Mojari and jutti are the common names in India."),
                 ("Is a jutti the same as a mojari?", "They are very close. Jutti is the usual name in Punjab and mojari the usual name in Rajasthan and many other places. The shapes vary slightly, and shops often use the names loosely."),
                 ("Why do juttis not have a left and right foot?", "Traditional juttis are made in one shape for both feet, and the leather moulds to your feet as you wear them. Some modern pairs are made with a left and right."),
                 ("Can I wear juttis in winter?", "Yes. Wear them with thin socks if you can, or choose a closed-toe style. Check our winter footwear guide for ideas."),
@@ -2695,6 +2700,7 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("जूती को अंग्रेज़ी में क्या कहते हैं?", "इसका कोई एक अंग्रेज़ी शब्द नहीं है। आमतौर पर इसे पारंपरिक भारतीय फ़्लैट जूते या हाथ से बने चमड़े के स्लिप-ऑन कहा जाता है। भारत में जूती और मोजड़ी नाम चलते हैं।"),
                 ("क्या जूती और मोजड़ी एक ही चीज़ है?", "दोनों बहुत करीबी हैं। पंजाब में जूती और राजस्थान व कई और जगह मोजड़ी नाम ज़्यादा चलता है। आकार में थोड़ा फ़र्क हो सकता है, और दुकानें नाम ढीले-ढाले इस्तेमाल करती हैं।"),
                 ("जूती में दायाँ-बायाँ पैर क्यों नहीं होता?", "पारंपरिक जूतियाँ दोनों पैरों के लिए एक ही आकार में बनती हैं, और चमड़ा पहनते हुए आपके पैर के अनुसार ढल जाता है। कुछ नई जोड़ियाँ दायाँ-बायाँ अलग भी बनती हैं।"),
                 ("क्या सर्दी में जूती पहन सकते हैं?", "हाँ। हो सके तो पतले मोज़े के साथ पहनें, या बंद पंजे वाला स्टाइल चुनें। और आइडिया के लिए हमारी विंटर फुटवियर गाइड देखें।"),
