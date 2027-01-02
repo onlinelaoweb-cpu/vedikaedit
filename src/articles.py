@@ -281,6 +281,8 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("Is georgette good for summer?", "It can be, because georgette is light and flowy. But heat comfort depends on the fibre, and many georgette listings are polyester or a blend, which holds heat. For very hot days pick cotton or linen, and if you choose georgette look for a light colour, short or three-quarter sleeves and a listing that names the fibre."),
+                ("Georgette and rayon: which is cooler?", "Rayon usually feels cooler and softer against the skin, while georgette is better for a dressy, flowy look. Check the fibre line in both cases, since blends change the feel."),
                 ("Which fabric is best for daily office wear?", "Cotton or a cotton blend. It is breathable, easy to wash and comfortable through the day."),
                 ("Does cotton shrink?", "It can, especially in the first wash. Size up if you are between sizes, or wash in cold water."),
                 ("Is rayon the same as viscose?", "They are closely related. Viscose is a type of rayon, and the terms are often used interchangeably in listings."),
@@ -313,6 +315,8 @@ ARTICLES = [
                 ]},
             ],
             "faq": [
+                ("क्या जॉर्जेट गर्मियों के लिए अच्छा है?", "हो सकता है, क्योंकि जॉर्जेट हल्का और बहता हुआ कपड़ा है। पर गर्मी में आराम रेशे पर निर्भर करता है, और कई जॉर्जेट लिस्टिंग पॉलिएस्टर या ब्लेंड की होती हैं, जो गर्मी रोकती हैं। बहुत गर्म दिनों में कॉटन या लिनन चुनें, और जॉर्जेट लेना हो तो हल्का रंग, छोटी या थ्री-फ़ोर्थ स्लीव और रेशे का नाम बताने वाली लिस्टिंग देखें।"),
+                ("जॉर्जेट और रेयॉन में कौन ज़्यादा ठंडा रहता है?", "रेयॉन आमतौर पर त्वचा पर ज़्यादा ठंडा और नरम लगता है, जबकि जॉर्जेट ड्रेसी, बहते हुए लुक के लिए बेहतर है। दोनों में रेशे की लाइन देखें, क्योंकि ब्लेंड से एहसास बदल जाता है।"),
                 ("रोज़ ऑफिस के लिए सबसे अच्छा फैब्रिक कौन-सा है?", "कॉटन या कॉटन ब्लेंड। ये हवादार है, धोने में आसान और पूरे दिन आरामदायक।"),
                 ("क्या कॉटन सिकुड़ता है?", "हाँ, ख़ासकर पहली धुलाई में। दो साइज़ के बीच हों तो बड़ा साइज़ लें, या ठंडे पानी में धोएँ।"),
                 ("क्या रेयॉन और विस्कोस एक ही हैं?", "दोनों बहुत करीब हैं। विस्कोस रेयॉन का ही एक प्रकार है, और लिस्टिंग में दोनों शब्द अक्सर एक-दूसरे की जगह इस्तेमाल होते हैं।"),
