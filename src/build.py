@@ -489,7 +489,19 @@ STYLE_CSS = "/* The Vedika Edit: shared styles for guide, About and Privacy page
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
   .bshop { padding-top: 24px; }
   .bcat[hidden] { display: none !important; }
-  .bcat-h { margin: 22px 0 4px; font-size: 1.15rem; }
+  .bcat-h { margin: 0; font-size: 1.15rem; display: inline; }
+  details.bcat { border-bottom: 1px solid var(--line); }
+  details.bcat summary { padding: 14px 2px; cursor: pointer; }
+  .jfilter .chips { padding-top: 14px; margin-bottom: 22px; }
+  button.chip { font-family: inherit; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .gcard[hidden] { display: none !important; }
+  .toc { margin: 18px 0; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .toc p { margin: 0 0 6px; font-weight: 700; }
+  .toc ul { margin: 0; padding-left: 18px; }
+  .toc li { margin: 5px 0; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  .article section[id] { scroll-margin-top: 16px; }
   .brow { padding: 12px 0; border-top: 1px solid var(--line); }
   .brow h3, .brow h4 { margin: 0 0 10px; font-size: 1rem; }
   .amz-b { font-size: 0.88rem; padding: 9px 14px; }
@@ -1215,7 +1227,7 @@ def collection_page(lang):
     for s, n in zip(CAT_SLUGS, names):
         keys = [g[0] for g in BS.GROUPS if g[1] == s and g[0] not in BS.ARTICLE_ONLY]
         if keys:
-            bshop += f'<div class="bcat" data-cat="{s}"><h3 class="bcat-h">{esc(n)}</h3>{budget_rows(lang, keys, "collection-budget", h="h4")}</div>'
+            bshop += f'<details class="bcat" data-cat="{s}"><summary><h3 class="bcat-h">{esc(n)}</h3></summary>{budget_rows(lang, keys, "collection-budget", h="h4")}</details>'
     bshop = (f'<section class="bshop" id="budget" aria-labelledby="budget-h"><h2 id="budget-h">{esc(bt["h"])}</h2>'
              f'<p class="note-small">{esc(bt["p"])}</p>{bshop}</section>')
     js = """<script>
@@ -1227,7 +1239,7 @@ def collection_page(lang):
     for (i = 0; i < cards.length; i++) { var on = f === "all" || cards[i].getAttribute("data-cat") === f || "b-" + cards[i].getAttribute("data-band") === f;
       if (on && term && cards[i].textContent.toLowerCase().indexOf(term) < 0) on = false; cards[i].hidden = !on; if (on) n++; }
     var bc = document.querySelectorAll(".bcat");
-    for (i = 0; i < bc.length; i++) bc[i].hidden = !(f === "all" || f.indexOf("b-") === 0 || bc[i].getAttribute("data-cat") === f);
+    for (i = 0; i < bc.length; i++) { bc[i].hidden = !(f === "all" || f.indexOf("b-") === 0 || bc[i].getAttribute("data-cat") === f); if (bc[i].getAttribute("data-cat") === f) bc[i].open = true; }
     for (i = 0; i < empties.length; i++) empties[i].hidden = !(n === 0 && !term && empties[i].getAttribute("data-empty") === f);
     nm.hidden = !(n === 0 && term);
     for (i = 0; i < chips.length; i++) { if (chips[i].getAttribute("data-f") === f) chips[i].setAttribute("aria-current", "true"); else chips[i].removeAttribute("aria-current"); }
@@ -1310,11 +1322,56 @@ def journal_band(lang, kind, slug, crumbs, label, h1, sub=""):
 </div>"""
 
 
+JF = {"en": {"all": "All", "history": "Fashion history", "look": "Get the look", "season": "Festivals & seasons", "style": "Style & care", "family": "Family & gifts",
+             "ph": "Search articles (saree, jhumka, winter…)", "none": "No article matches. Try another word.", "aria": "Article topics", "toc": "In this article"},
+      "hi": {"all": "सभी", "history": "फ़ैशन इतिहास", "look": "गेट द लुक", "season": "त्योहार और मौसम", "style": "स्टाइल और देखभाल", "family": "परिवार और तोहफ़े",
+             "ph": "लेख खोजें (साड़ी, झुमका, सर्दी…)", "none": "कोई लेख नहीं मिला। दूसरा शब्द आज़माएँ।", "aria": "लेखों के विषय", "toc": "इस लेख में"}}
+
+
+def art_group(a):
+    label = a["en"]["label"].lower()
+    if "history" in label:
+        return "history"
+    if "get the look" in label:
+        return "look"
+    if a.get("family") or "gift" in label:
+        return "family"
+    return "season" if "season" in label else "style"
+
+
 def article_card(lang, a):
     t = a[lang]
-    return (f'<a class="gcard" href="{fname(lang, "article", a["slug"])}"><span class="gthumb">{photo_img(a["photo"], t["title"], lang=lang)}</span>'
+    return (f'<a class="gcard" data-g="{art_group(a)}" href='
+            f'"{fname(lang, "article", a["slug"])}"><span class="gthumb">{photo_img(a["photo"], t["title"], lang=lang)}</span>'
             f'<span class="glabel">{esc(t["label"])}</span><h3>{esc(t["title"])}</h3><p>{esc(t["card"])}</p>'
             f'<span class="go">{esc(BLOG_TXT[lang]["read"])} &rarr;</span></a>')
+
+
+
+
+def blog_filters(lang):
+    c = JF[lang]
+    have = {art_group(a) for a in ARTICLES}
+    chips = "".join(f'<button type="button" class="chip" data-j="{k}" aria-pressed="{"true" if k == "all" else "false"}">{esc(c[k])}</button>'
+                    for k in ("all", "history", "look", "season", "style", "family") if k == "all" or k in have)
+    return (f'<div class="jfilter" hidden><input class="csearch" id="jq" type="search" placeholder="{escq(c["ph"])}" aria-label="{escq(c["ph"])}">'
+            f'<div class="chips" role="group" aria-label="{escq(c["aria"])}">{chips}</div><p class="note-small" id="jnone" hidden>{esc(c["none"])}</p></div>')
+
+
+JF_JS = """<script>
+(function () {
+  var box = document.querySelector(".jfilter"), q = document.getElementById("jq"), chips = box.querySelectorAll(".chip"),
+    cards = document.querySelectorAll(".blog-list .gcard"), none = document.getElementById("jnone"), f = "all";
+  function show() {
+    var term = q.value.trim().toLowerCase(), n = 0, i;
+    for (i = 0; i < cards.length; i++) { var on = (f === "all" || cards[i].getAttribute("data-g") === f) && (!term || cards[i].textContent.toLowerCase().indexOf(term) >= 0); cards[i].hidden = !on; if (on) n++; }
+    for (i = 0; i < chips.length; i++) chips[i].setAttribute("aria-pressed", chips[i].getAttribute("data-j") === f ? "true" : "false");
+    none.hidden = n > 0;
+  }
+  for (var i = 0; i < chips.length; i++) chips[i].addEventListener("click", function () { f = this.getAttribute("data-j"); show(); });
+  q.addEventListener("input", show); box.hidden = false; show();
+})();
+</script>"""
 
 
 ARTICLE_LASTMOD_FLOOR = "2026-12-26"  # last change made to every article (byline, Shop by budget / Shop the look); bump when all articles change again
@@ -1331,11 +1388,11 @@ def article_page(a, lang):
     t = a[lang]
     home = fname(lang, "home")
     parts = ['<section class="lead">' + "".join(f"<p>{esc(p)}</p>" for p in t["intro"]) + "</section>"]
-    for s in t["sections"]:
+    for n, s in enumerate(t["sections"], 1):
         inner = "".join(f"<p>{esc(p)}</p>" for p in s.get("paras", []))
         if s.get("bullets"):
             inner += '<ul class="checklist">' + "".join(bullet_html(x) for x in s["bullets"]) + "</ul>"
-        parts.append(f"<section><h2>{esc(s['h'])}</h2>{inner}</section>")
+        parts.append(f'<section id="s{n}"><h2>{esc(s["h"])}</h2>{inner}</section>')
     note = photo_note(a["photo"], lang)
     # Optional extra photos inside the body: {"photo": name, "after": section index, "alt": {"en":..,"hi":..}}
     for bp in sorted(a.get("body_photos", []), key=lambda x: -x["after"]):
@@ -1363,6 +1420,8 @@ def article_page(a, lang):
     parts.append(f'<section><h2>{esc(c["faq_h"])}</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in t["faq"]) + "</section>")
     parts.append(wa_follow(lang, "article-" + a["slug"][:30]))
     parts.insert(1, wa_mini(lang, "article-top-" + a["slug"][:26]))
+    toc = "".join(f'<li><a href="#s{n}">{esc(s["h"])}</a></li>' for n, s in enumerate(t["sections"], 1))
+    parts.insert(1, f'<nav class="toc" aria-label="{escq(JF[lang]["toc"])}"><p>{esc(JF[lang]["toc"])}</p><ul>{toc}</ul></nav>')
     by = {x["slug"]: x for x in ARTICLES}
     rel = [by[r] for r in a.get("related", []) if r in by]
     if rel:
@@ -1448,7 +1507,7 @@ def blog_page(lang):
     crumbs = f'<a href="{home}">{esc(UI[lang]["g_home"])}</a> &rsaquo; {esc(c["crumb"])}'
     cards = "".join(article_card(lang, a) for a in sorted(ARTICLES, key=art_sortdate, reverse=True))
     body = (journal_band(lang, "blog", None, crumbs, c["label"], c["h1"], c["lede"])
-            + f'\n<main class="inner">{wa_mini(lang, "journal-top")}{family_card(lang, "journal")}<div class="guides blog-list">{cards}</div></main>\n' + footer(lang))
+            + f'\n<main class="inner">{wa_mini(lang, "journal-top")}{blog_filters(lang)}<div class="guides blog-list">{cards}</div>{family_card(lang, "journal")}{JF_JS}</main>\n' + footer(lang))
     return document(lang, c["title"], c["desc"], body, "", "blog")
 
 
