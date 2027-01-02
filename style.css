@@ -101,7 +101,19 @@
   .amz-links { display: flex; flex-wrap: wrap; gap: 10px; }
   .bshop { padding-top: 24px; }
   .bcat[hidden] { display: none !important; }
-  .bcat-h { margin: 22px 0 4px; font-size: 1.15rem; }
+  .bcat-h { margin: 0; font-size: 1.15rem; display: inline; }
+  details.bcat { border-bottom: 1px solid var(--line); }
+  details.bcat summary { padding: 14px 2px; cursor: pointer; }
+  .jfilter .chips { padding-top: 14px; margin-bottom: 22px; }
+  button.chip { font-family: inherit; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  .gcard[hidden] { display: none !important; }
+  .toc { margin: 18px 0; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .toc p { margin: 0 0 6px; font-weight: 700; }
+  .toc ul { margin: 0; padding-left: 18px; }
+  .toc li { margin: 5px 0; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  .article section[id] { scroll-margin-top: 16px; }
   .brow { padding: 12px 0; border-top: 1px solid var(--line); }
   .brow h3, .brow h4 { margin: 0 0 10px; font-size: 1rem; }
   .amz-b { font-size: 0.88rem; padding: 9px 14px; }
