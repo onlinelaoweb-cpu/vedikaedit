@@ -2281,7 +2281,7 @@ ARTICLES = [
         "links": [("Velvet dresses for women", "महिलाओं की वेलवेट ड्रेस", "velvet dress for women"),
                   ("Full sleeve party dresses", "फुल स्लीव पार्टी ड्रेस", "full sleeve party wear dress for women"),
                   ("Sweater dresses", "स्वेटर ड्रेस", "sweater dress for women")],
-        "related": ["winter-party-dress-stay-warm", "christmas-new-year-red-outfit-ideas", "dress-length-guide-mini-midi-maxi", "valentines-day-outfit-ideas-indian-fusion"],
+        "related": ["winter-party-dress-stay-warm", "new-years-eve-party-indian-wear-plan", "winter-jacket-buying-guide-women", "winter-footwear-with-ethnic-wear", "thermals-under-kurti-suit-saree", "christmas-new-year-red-outfit-ideas", "dress-length-guide-mini-midi-maxi", "valentines-day-outfit-ideas-indian-fusion"],
         "en": {
             "title": "Winter party wear dress for women: 5 designs and how to choose",
             "label": "Style notes",
@@ -2305,6 +2305,17 @@ ARTICLES = [
                     "Check the neckline, because a high or boat neck is warmer than a deep one.",
                     "Look for a lining in the listing if the fabric is sheer or thin.",
                 ]},
+                {"h": "How to wear a party dress in cold weather", "bullets": [
+                    "Layer on top: A structured blazer, a cropped jacket or a long coat over the dress keeps you warm and still looks dressy. A shrug works for indoor parties.",
+                    "Layer underneath: Opaque or fleece-lined tights, or a thin thermal under a longer dress, add warmth without showing.",
+                    "Choose the right footwear: Ankle boots or closed heels are warmer than open sandals. Keep a pair of flats in your bag if you will dance or travel.",
+                    "Keep accessories light: A scarf or stole that matches the dress works as a warm layer and can come off indoors.",
+                ]},
+                {"h": "Which design for which party", "bullets": [
+                    "New Year's Eve or a night party: Velvet, satin or sequin, with a jacket for the outdoor part.",
+                    "Office or friends' get-together: A sweater, wrap or A-line dress in a dark solid colour.",
+                    "Family function or day event: A midi A-line or knitted dress in a soft shade, with a shawl or cardigan.",
+                ]},
                 {"h": "Before you order", "paras": [
                     "Read the size chart for bust, waist and hip measurements and compare them with your own, since party dresses are often cut close to the body.",
                     "Check the fabric details and customer photos. A dress can look different in studio light than it does in a normal room.",
@@ -2314,6 +2325,7 @@ ARTICLES = [
                 ("Which dress design is warmest for winter parties?", "Full-sleeve velvet or knitted designs, usually with a lining. Add a jacket for outdoor events."),
                 ("Which design is easiest to dance in?", "An A-line or wrap dress, since both have room around the hips and legs."),
                 ("Can I wear a satin dress in winter?", "Yes, if you layer it with a jacket or shrug and wear stockings underneath. The dress alone is thin."),
+                ("How do I wear a party dress in winter without feeling cold?", "Layer over and under it: a jacket or coat on top, opaque or fleece-lined tights underneath, and closed footwear such as ankle boots. Keep a stole for indoors."),
             ],
         },
         "hi": {
@@ -2339,6 +2351,17 @@ ARTICLES = [
                     "नेकलाइन देखें, क्योंकि ऊँची या बोट नेक डीप नेक से ज़्यादा गर्म होती है।",
                     "अगर फैब्रिक पतला या पारदर्शी हो तो लिस्टिंग में लाइनिंग देखें।",
                 ]},
+                {"h": "ठंड में पार्टी ड्रेस कैसे पहनें", "bullets": [
+                    "ऊपर से लेयर करें: ड्रेस के ऊपर ब्लेज़र, क्रॉप जैकेट या लंबा कोट गर्माहट देता है और लुक भी ड्रेसी रहता है। घर के अंदर की पार्टी के लिए श्रग चलता है।",
+                    "नीचे से लेयर करें: ओपेक या फ़्लीस वाली टाइट्स, या लंबी ड्रेस के नीचे पतला थर्मल, बिना दिखे गर्माहट देते हैं।",
+                    "सही फ़ुटवियर चुनें: एंकल बूट्स या बंद हील्स खुली सैंडल से ज़्यादा गर्म रहती हैं। डांस या सफ़र हो तो बैग में फ़्लैट्स की एक जोड़ी रखें।",
+                    "एक्सेसरीज़ हल्की रखें: ड्रेस से मेल खाता स्कार्फ़ या स्टोल गर्म लेयर का काम करता है और अंदर आकर उतारा जा सकता है।",
+                ]},
+                {"h": "कौन सी पार्टी के लिए कौन सा डिज़ाइन", "bullets": [
+                    "न्यू ईयर की रात या नाइट पार्टी: वेलवेट, सैटिन या सीक्वेन, और बाहर के हिस्से के लिए जैकेट।",
+                    "ऑफ़िस या दोस्तों का गेट-टुगेदर: गहरे सादे रंग में स्वेटर, रैप या ए-लाइन ड्रेस।",
+                    "पारिवारिक फ़ंक्शन या दिन का कार्यक्रम: हल्के शेड में मिडी ए-लाइन या बुनी हुई ड्रेस, साथ में शॉल या कार्डिगन।",
+                ]},
                 {"h": "ऑर्डर से पहले", "paras": [
                     "बस्ट, वेस्ट और हिप का साइज़ चार्ट पढ़कर अपने नाप से मिलाएँ, क्योंकि पार्टी ड्रेस अक्सर शरीर के क़रीब सिली होती हैं।",
                     "फैब्रिक की जानकारी और ग्राहकों की फोटो देखें। स्टूडियो की रोशनी में ड्रेस कमरे की आम रोशनी से अलग दिख सकती है।",
@@ -2348,6 +2371,7 @@ ARTICLES = [
                 ("सर्दी की पार्टी के लिए सबसे गरम ड्रेस डिज़ाइन कौन-सा है?", "फुल स्लीव वेलवेट या बुने हुए डिज़ाइन, आमतौर पर लाइनिंग के साथ। बाहर के इवेंट में ऊपर से जैकेट पहनें।"),
                 ("किस डिज़ाइन में डांस करना सबसे आसान है?", "ए-लाइन या रैप ड्रेस, क्योंकि दोनों में कूल्हों और पैरों के आसपास जगह रहती है।"),
                 ("क्या सर्दी में सैटिन ड्रेस पहन सकते हैं?", "हाँ, अगर जैकेट या श्रग से लेयर करें और नीचे स्टॉकिंग्स पहनें। अकेली ड्रेस पतली होती है।"),
+                ("ठंड लगे बिना सर्दी में पार्टी ड्रेस कैसे पहनें?", "ऊपर और नीचे दोनों तरफ़ लेयर करें: ऊपर जैकेट या कोट, नीचे ओपेक या फ़्लीस टाइट्स, और एंकल बूट्स जैसा बंद फ़ुटवियर। अंदर के लिए एक स्टोल साथ रखें।"),
             ],
         },
     },
