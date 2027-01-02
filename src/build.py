@@ -567,6 +567,7 @@ READ_CSS = """
   .ck a { color: var(--accent); }
   .ck button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; margin-right: 8px; }
   .ck button.ok { background: var(--hero-bg); border-color: var(--hero-bg); color: var(--hero-fg); }
+  @media (max-width: 480px) { .ck { left: 8px; right: 8px; bottom: 8px; padding: 10px 12px; font-size: 0.8rem; line-height: 1.4; } .ck p { margin-bottom: 7px; } .ck button { padding: 5px 14px; } }
   :root:lang(hi) .look-role { min-width: 6em; }
   /* Home link in the top nav */
   .top nav a[aria-current="page"] { color: var(--gold); border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
