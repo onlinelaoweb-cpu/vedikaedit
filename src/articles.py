@@ -5440,6 +5440,93 @@ ARTICLES = [
             ],
         },
     },
+    {
+        "slug": "how-to-drape-shawl-with-jeans-kurti-top",
+        "date": "2027-01-02", "cat": "jacket", "photo": "u-rust-scarf",
+        "photo_note": "illustrative",
+        "links": [("Woollen shawls", "ऊनी शॉल", "woollen shawl for women"),
+                  ("Stoles and scarves for winter", "सर्दियों के स्टोल और स्कार्फ़", "winter stole scarf for women"),
+                  ("Jeans for women", "महिलाओं की जींस", "jeans for women")],
+        "related": ["how-to-style-shawl-with-suit-saree", "winter-office-outfit-layering-women", "winter-footwear-with-ethnic-wear", "thermals-under-kurti-suit-saree"],
+        "en": {
+            "title": "How to drape a shawl with jeans: 5 easy ways for kurti, top or sweater",
+            "label": "Style notes",
+            "desc": "Five simple ways to wear a shawl with jeans and a kurti, top or sweater: the classic wrap, one-shoulder drape, belted shawl, scarf fold and a cape style.",
+            "card": "Wrap, one-shoulder, belted, scarf fold: easy shawl styles to wear with jeans.",
+            "intro": [
+                "A shawl is the easiest winter layer to add to jeans, and it turns a plain kurti or top into a finished outfit. The trick is choosing a drape that stays in place while you walk, sit and carry a bag.",
+                "These five ways use one regular shawl or stole, with no pins or special skills needed.",
+            ],
+            "sections": [
+                {"h": "Five ways to drape it", "bullets": [
+                    "Classic wrap: Fold the shawl in half lengthwise, put it around your back and let both ends fall in front. Good for offices and college.",
+                    "One-shoulder drape: Place it over one shoulder and let the front end hang loose, or tuck it lightly in the waistband. Looks neat with a short kurti.",
+                    "Belted shawl: Wrap it around your shoulders like a cape and put a thin belt over it at the waist. This keeps a large shawl from slipping.",
+                    "Scarf fold: Fold it into a long strip, loop it once around your neck and leave both ends hanging. Best with a sweater or a plain top.",
+                    "Cape style: Keep it open over both shoulders with a small knot or pin in front. Warm for outings, but keep your bag strap under it.",
+                ]},
+                {"h": "Match the shawl to the outfit", "bullets": [
+                    "Plain kurti or top: A printed, checked or embroidered shawl gives the outfit interest.",
+                    "Printed or embroidered kurti: Choose a solid shawl in one colour from the print, so the two do not compete.",
+                    "Sweater or hoodie: A light scarf fold works better than a big shawl, which can look bulky.",
+                    "Denim colour: Rust, mustard, maroon, grey and cream sit well with blue jeans, and with black jeans too.",
+                ]},
+                {"h": "Keep it comfortable", "paras": [
+                    "Soft wool blends and acrylic shawls stay warm without the weight of a heavy woollen one. If you get itchy with wool, wear a thin cotton layer underneath.",
+                    "Use a thin belt or a small brooch if the shawl keeps slipping, and avoid very long fringes if you travel by bike or public transport.",
+                ]},
+                {"h": "Before you buy", "bullets": [
+                    "Check the size in the listing: around 2 metres long is easier to drape than a very short stole.",
+                    "Check the fabric details and whether it is a wool blend, acrylic or pashmina-style, since the feel and warmth differ.",
+                    "Look at customer photos to see the real colour in daylight.",
+                ]},
+            ],
+            "faq": [
+                ("Can I wear a shawl over a kurti with jeans?", "Yes. It is a common winter combination. Choose a short or mid-length kurti and a shawl in a colour that matches one shade of the kurti."),
+                ("How do I stop a shawl from slipping?", "Wear it belted, or put a small pin or brooch on one shoulder. A stole that is not too smooth helps too."),
+                ("Which shawl is best for office wear?", "A solid or lightly checked shawl in a neutral colour, draped in the classic wrap or one-shoulder style."),
+            ],
+        },
+        "hi": {
+            "title": "जींस के साथ शॉल कैसे ओढ़ें: कुर्ती, टॉप या स्वेटर के साथ 5 आसान तरीके",
+            "label": "स्टाइल नोट्स",
+            "desc": "जींस और कुर्ती, टॉप या स्वेटर के साथ शॉल ओढ़ने के 5 आसान तरीके: क्लासिक रैप, एक कंधे पर ड्रेप, बेल्ट वाली शॉल, स्कार्फ़ फ़ोल्ड और केप स्टाइल।",
+            "card": "रैप, एक कंधा, बेल्ट, स्कार्फ़ फ़ोल्ड: जींस के साथ आसान शॉल स्टाइल।",
+            "intro": [
+                "जींस के साथ शॉल सबसे आसान विंटर लेयर है, और ये सादी कुर्ती या टॉप को पूरा आउटफ़िट बना देती है। असली बात ऐसा ड्रेप चुनना है जो चलते, बैठते और बैग टाँगते वक़्त अपनी जगह पर रहे।",
+                "ये पाँच तरीक़े एक आम शॉल या स्टोल से बनते हैं, न पिन चाहिए न कोई ख़ास हुनर।",
+            ],
+            "sections": [
+                {"h": "ओढ़ने के पाँच तरीक़े", "bullets": [
+                    "क्लासिक रैप: शॉल को लंबाई में आधा मोड़ें, पीठ के पीछे से लेकर आएँ और दोनों सिरे आगे गिरने दें। ऑफ़िस और कॉलेज के लिए अच्छा।",
+                    "एक कंधे पर ड्रेप: इसे एक कंधे पर रखें और आगे का सिरा खुला छोड़ें या हल्का सा कमर में दबा दें। छोटी कुर्ती के साथ साफ़-सुथरा लगता है।",
+                    "बेल्ट वाली शॉल: शॉल को केप की तरह कंधों पर लपेटें और कमर पर पतली बेल्ट लगाएँ। इससे बड़ी शॉल फिसलती नहीं।",
+                    "स्कार्फ़ फ़ोल्ड: इसे लंबी पट्टी में मोड़ें, गले में एक बार लपेटें और दोनों सिरे लटकने दें। स्वेटर या सादे टॉप के साथ सबसे अच्छा।",
+                    "केप स्टाइल: दोनों कंधों पर खुली रखें, आगे छोटी गाँठ या पिन लगाएँ। घूमने के लिए गर्म, पर बैग का स्ट्रैप शॉल के नीचे रखें।",
+                ]},
+                {"h": "शॉल को आउटफ़िट से मिलाएँ", "bullets": [
+                    "सादी कुर्ती या टॉप: प्रिंटेड, चेक वाली या कढ़ाई वाली शॉल आउटफ़िट में जान डाल देती है।",
+                    "प्रिंटेड या कढ़ाई वाली कुर्ती: प्रिंट के एक रंग की सादी शॉल चुनें, ताकि दोनों आपस में टकराएँ नहीं।",
+                    "स्वेटर या हुडी: बड़ी शॉल भारी लग सकती है, इसलिए हल्का स्कार्फ़ फ़ोल्ड बेहतर रहता है।",
+                    "रंग: नीली जींस के साथ रस्ट, सरसों, मैरून, ग्रे और क्रीम अच्छे लगते हैं, और काली जींस के साथ भी।",
+                ]},
+                {"h": "आराम का ध्यान रखें", "paras": [
+                    "नरम ऊनी मिक्स और एक्रिलिक शॉल भारी ऊनी शॉल के वज़न के बिना गर्म रखती हैं। ऊन से खुजली होती हो तो नीचे पतली सूती लेयर पहन लें।",
+                    "शॉल बार-बार फिसले तो पतली बेल्ट या छोटा ब्रोच इस्तेमाल करें, और अगर बाइक या पब्लिक ट्रांसपोर्ट से सफ़र करती हैं तो बहुत लंबी झालर से बचें।",
+                ]},
+                {"h": "ख़रीदने से पहले", "bullets": [
+                    "लिस्टिंग में साइज़ देखें: क़रीब 2 मीटर लंबी शॉल बहुत छोटे स्टोल से ओढ़ने में आसान रहती है।",
+                    "फैब्रिक की जानकारी देखें कि ऊनी मिक्स है, एक्रिलिक या पश्मीना-स्टाइल, क्योंकि एहसास और गर्माहट अलग होती है।",
+                    "दिन की रोशनी में असली रंग देखने के लिए ग्राहकों की फोटो देखें।",
+                ]},
+            ],
+            "faq": [
+                ("क्या जींस के साथ कुर्ती के ऊपर शॉल ओढ़ सकते हैं?", "हाँ, ये सर्दी का आम कॉम्बिनेशन है। छोटी या मध्यम लंबाई की कुर्ती चुनें और शॉल कुर्ती के किसी एक रंग से मिलती हुई लें।"),
+                ("शॉल को फिसलने से कैसे रोकें?", "इसे बेल्ट के साथ पहनें, या एक कंधे पर छोटी पिन या ब्रोच लगाएँ। बहुत चिकनी न होने वाली स्टोल भी मदद करती है।"),
+                ("ऑफ़िस के लिए कौन सी शॉल सबसे अच्छी है?", "न्यूट्रल रंग की सादी या हल्के चेक वाली शॉल, क्लासिक रैप या एक कंधे वाले तरीक़े से।"),
+            ],
+        },
+    },
 ]
 
 # Family section (kids, matching outfits, gifts for him): kept in family_articles.py
